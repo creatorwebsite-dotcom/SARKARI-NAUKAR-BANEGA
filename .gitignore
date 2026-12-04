@@ -1,0 +1,24 @@
+# Python Bytecode & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Atomic Temp & Local Backup Files
+*.tmp
+*.bak
+*.log
+
+# Local Secrets & Environment Keys
+.env
+.env.*
+
+# Editor & OS Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
