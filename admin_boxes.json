@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "06 Dec 2026, 03:31:47 AM IST",
-  "last_2hr_sync_ist": "06 Dec 2026, 03:31:47 AM IST",
+  "updated_at": "06 Dec 2026, 05:28:39 AM IST",
+  "last_2hr_sync_ist": "06 Dec 2026, 05:28:39 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -165,13 +165,13 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-06T03:31:47+05:30",
+  "last_2hr_sync_iso": "2026-12-06T05:28:39+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 5,
-  "unseen_auto_published_count": 349,
+  "pruned_posts_last_run": 6,
+  "unseen_auto_published_count": 352,
   "category_counts": {
-    "latest_jobs": 71,
-    "results": 75,
+    "latest_jobs": 72,
+    "results": 76,
     "admit_cards": 72,
     "answer_keys": 46,
     "syllabus": 41,
@@ -185,12 +185,12 @@
     "Syllabus",
     "Admission"
   ],
-  "last_trigger_source": "cron-job.org / Admin Dispatch",
+  "last_trigger_source": "6-Hr GitHub Backup",
   "sync_health": {
     "editorial_engine": "ok",
     "recruitment_engine": "ok",
-    "verified_posts": 418,
+    "verified_posts": 422,
     "restored_from_backup": [],
-    "extra_pruned": 7
+    "extra_pruned": 8
   }
 }
