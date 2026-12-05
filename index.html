@@ -23831,3 +23831,353 @@
   })();
   </script>
 <!-- ==================== END OF INSTANT 0ms FULL-WEBSITE TRILINGUAL ENGINE PATCH ==================== -->
+  ‎
+‎<!-- ==================== ZERO-CONFLICT RUNTIME SECURITY PROTECTION SHIELD (ANTI-XSS, ANTI-CLICKJACKING, PROTOCOL GUARD & LIVE DOM SENTINEL — ZERO DATA-FETCH BLOCKING) ==================== -->
+‎  <script id="snZeroConflictSecurityShield">
+‎  (function () {
+‎    "use strict";
+‎
+‎    if (window.__SN_SECURITY_SHIELD_LOADED__) return;
+‎    window.__SN_SECURITY_SHIELD_LOADED__ = true;
+‎
+‎    const TRUSTED_SCRIPT_HOSTS = new Set([
+‎      "cdnjs.cloudflare.com",
+‎      "cdn.jsdelivr.net"
+‎    ]);
+‎
+‎    const TRUSTED_IFRAME_HOSTS = new Set([
+‎      "www.youtube.com",
+‎      "youtube.com",
+‎      "www.youtube-nocookie.com",
+‎      "docs.google.com"
+‎    ]);
+‎
+‎    const DANGEROUS_PROTO_RX = /^\s*(?:javascript|vbscript|livescript|file)\s*:/i;
+‎    const DANGEROUS_DATA_RX = /^\s*data\s*:\s*(?:text\/html|application\/xhtml|image\/svg\+xml|text\/javascript)/i;
+‎    const BLOCKED_TAGS = new Set(["SCRIPT", "OBJECT", "EMBED", "APPLET", "BASE", "META", "LINK"]);
+‎    const ROGUE_EVENT_ATTRS = ["onerror", "onload", "onmouseover", "onmouseenter", "onfocus", "onanimationstart", "ontoggle", "onpointerenter"];
+‎
+‎    const telemetry = {
+‎      active: true,
+‎      blockedScripts: 0,
+‎      blockedIframes: 0,
+‎      blockedUrls: 0,
+‎      sanitizedEvents: 0,
+‎      frameBustTriggered: false,
+‎      lastEvent: "none"
+‎    };
+‎
+‎    function recordBlock(type, detail) {
+‎      if (type === "script") telemetry.blockedScripts++;
+‎      else if (type === "iframe") telemetry.blockedIframes++;
+‎      else if (type === "url") telemetry.blockedUrls++;
+‎      else if (type === "event") telemetry.sanitizedEvents++;
+‎      telemetry.lastEvent = `${type}:${String(detail || "").substring(0, 80)}`;
+‎    }
+‎
+‎    // =========================================================================
+‎    // 1. ACODE-SAFE ANTI-CLICKJACKING FRAME BUSTER
+‎    //    (Allows localhost, 127.0.0.1, file:// & same-origin; breaks rogue clones!)
+‎    // =========================================================================
+‎    function enforceAntiClickjacking() {
+‎      try {
+‎        if (window.self === window.top) return;
+‎        const host = String(window.location.hostname || "").toLowerCase();
+‎        const proto = String(window.location.protocol || "").toLowerCase();
+‎        if (!host || host === "localhost" || host === "127.0.0.1" || proto === "file:") return;
+‎
+‎        // Check if parent frame is legitimately same-origin
+‎        let isSameOriginParent = false;
+‎        try {
+‎          isSameOriginParent = Boolean(window.top.location && window.top.location.origin === window.location.origin);
+‎        } catch (crossOriginErr) {
+‎          isSameOriginParent = false;
+‎        }
+‎
+‎        if (!isSameOriginParent) {
+‎          telemetry.frameBustTriggered = true;
+‎          try {
+‎            window.top.location.replace(window.location.href);
+‎          } catch (e) {
+‎            // If sandboxed iframe blocks top navigation, neutralize clickjacking overlay safely
+‎            document.documentElement.style.display = "none";
+‎          }
+‎        }
+‎      } catch (e) {}
+‎    }
+‎
+‎    // =========================================================================
+‎    // 2. STRICT URL & PROTOCOL VALIDATOR (ZERO IMPACT ON HTTPS EXTERNAL LINKS)
+‎    // =========================================================================
+‎    function isDangerousUrl(rawUrl) {
+‎      if (rawUrl === null || rawUrl === undefined) return false;
+‎      const cleaned = String(rawUrl).replace(/[\u0000-\u0020]+/g, "");
+‎      if (!cleaned) return false;
+‎      return DANGEROUS_PROTO_RX.test(cleaned) || DANGEROUS_DATA_RX.test(cleaned);
+‎    }
+‎
+‎    function sanitizeUrl(rawUrl, fallbackUrl) {
+‎      const str = String(rawUrl || "").trim();
+‎      if (!str) return fallbackUrl || "#";
+‎      if (isDangerousUrl(str)) {
+‎        recordBlock("url", str);
+‎        return fallbackUrl || "#";
+‎      }
+‎      return str;
+‎    }
+‎
+‎    function isTrustedHostFor(urlStr, hostSet) {
+‎      const s = String(urlStr || "").trim();
+‎      if (!s || s.startsWith("blob:") || s.startsWith("/") || s.startsWith("./") || s.startsWith("../")) return true;
+‎      try {
+‎        const parsed = new URL(s, window.location.href);
+‎        if (parsed.origin === window.location.origin) return true;
+‎        return hostSet.has(parsed.hostname.toLowerCase());
+‎      } catch (e) {
+‎        return false;
+‎      }
+‎    }
+‎
+‎    // =========================================================================
+‎    // 3. NON-EXECUTING DOMPARSER HTML SANITIZER FOR EXTERNAL SCRAPED CONTENT
+‎    //    (Strips malicious scripts/handlers while preserving 100% of real data!)
+‎    // =========================================================================
+‎    function sanitizeHtml(dirtyHtml) {
+‎      const raw = String(dirtyHtml || "");
+‎      if (!raw) return "";
+‎      if (typeof DOMParser === "undefined") {
+‎        return raw.replace(/<script[\s\S]*?<\/script>/gi, "").replace(/\son\w+\s*=/gi, " data-blocked=");
+‎      }
+‎      try {
+‎        const doc = new DOMParser().parseFromString(raw, "text/html");
+‎        doc.querySelectorAll("script, iframe, object, embed, applet, base, meta, link, form").forEach(el => el.remove());
+‎        doc.querySelectorAll("*").forEach(el => {
+‎          Array.from(el.attributes || []).forEach(attr => {
+‎            const name = attr.name.toLowerCase();
+‎            const val = attr.value || "";
+‎            if (name.startsWith("on")) {
+‎              el.removeAttribute(attr.name);
+‎              recordBlock("event", name);
+‎            } else if ((name === "href" || name === "src" || name === "xlink:href" || name === "action") && isDangerousUrl(val)) {
+‎              el.removeAttribute(attr.name);
+‎              recordBlock("url", val);
+‎            }
+‎          });
+‎          if (el.tagName === "A" && el.getAttribute("target") === "_blank") {
+‎            el.setAttribute("rel", "noopener noreferrer");
+‎          }
+‎        });
+‎        return doc.body ? doc.body.innerHTML : "";
+‎      } catch (e) {
+‎        return raw.replace(/<script[\s\S]*?<\/script>/gi, "");
+‎      }
+‎    }
+‎
+‎    function sanitizePlainText(val) {
+‎      return String(val || "")
+‎        .replace(/<script[\s\S]*?<\/script>/gi, "")
+‎        .replace(/<[^>]+>/g, "")
+‎        .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "")
+‎        .trim();
+‎    }
+‎
+‎    // Safe Deep-Cleaner for any external JSON Post object (blocks __proto__ pollution & XSS links)
+‎    function sanitizePostRecord(postObj) {
+‎      if (!postObj || typeof postObj !== "object") return postObj;
+‎      const clean = Object.create(null);
+‎      Object.keys(postObj).forEach(k => {
+‎        if (k === "__proto__" || k === "constructor" || k === "prototype") return;
+‎        const v = postObj[k];
+‎        if (typeof v === "string") {
+‎          clean[k] = /url|link|href|apply|pdf|official/i.test(k) ? sanitizeUrl(v, "") : v.replace(/<script[\s\S]*?<\/script>/gi, "");
+‎        } else {
+‎          clean[k] = v;
+‎        }
+‎      });
+‎      return Object.assign({}, clean);
+‎    }
+‎
+‎    // =========================================================================
+‎    // 4. GLOBAL CLICK & WINDOW.OPEN PROTOCOL + TABNABBING SHIELD
+‎    //    (100% preserves Part 12 blank print window & blob PDF downloads!)
+‎    // =========================================================================
+‎    function installNavigationAndLinkShield() {
+‎      // 1. Capture-phase click guard on all <a> elements
+‎      document.addEventListener("click", function (ev) {
+‎        const anchor = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+‎        if (!anchor) return;
+‎        const href = anchor.getAttribute("href") || "";
+‎
+‎        if (isDangerousUrl(href)) {
+‎          ev.preventDefault();
+‎          ev.stopImmediatePropagation();
+‎          anchor.setAttribute("href", "#");
+‎          recordBlock("url", href);
+‎          return;
+‎        }
+‎
+‎        // Enforce Tabnabbing shield on every external link opened in new tab
+‎        if (anchor.getAttribute("target") === "_blank") {
+‎          const curRel = String(anchor.getAttribute("rel") || "").toLowerCase();
+‎          if (!curRel.includes("noopener") || !curRel.includes("noreferrer")) {
+‎            anchor.setAttribute("rel", "noopener noreferrer");
+‎          }
+‎        }
+‎      }, true);
+‎
+‎      // 2. Safe window.open wrapper
+‎      if (typeof window.open === "function" && !window.open.__snShielded) {
+‎        const nativeOpen = window.open;
+‎        const safeOpen = function (url, target, features) {
+‎          const uStr = url === undefined || url === null ? "" : String(url).trim();
+‎          // Allow empty / about:blank directly (used by Part 12 Vector A4 Resume Print Window!)
+‎          if (!uStr || uStr.toLowerCase() === "about:blank") {
+‎            return nativeOpen.apply(window, arguments);
+‎          }
+‎          if (isDangerousUrl(uStr)) {
+‎            recordBlock("url", uStr);
+‎            return null;
+‎          }
+‎          let safeFeat = features;
+‎          let isExternal = false;
+‎          try {
+‎            const parsed = new URL(uStr, window.location.href);
+‎            isExternal = (parsed.protocol === "http:" || parsed.protocol === "https:") && parsed.origin !== window.location.origin;
+‎          } catch (e) {}
+‎
+‎          if (isExternal && (!target || target === "_blank")) {
+‎            const fStr = String(features || "");
+‎            safeFeat = fStr ? (fStr.includes("noopener") ? fStr : fStr + ",noopener,noreferrer") : "noopener,noreferrer";
+‎          }
+‎          const openedWin = nativeOpen.call(window, uStr, target, safeFeat);
+‎          if (isExternal && openedWin) {
+‎            try { openedWin.opener = null; } catch (e) {}
+‎          }
+‎          return openedWin;
+‎        };
+‎        safeOpen.__snShielded = true;
+‎        window.open = safeOpen;
+‎      }
+‎    }
+‎
+‎    // =========================================================================
+‎    // 5. LIVE DOM INJECTION SENTINEL (ZERO LAG — INSPECTS ONLY NEW NODES)
+‎    //    (Never touches legitimate portal onclick handlers or trusted CDNs!)
+‎    // =========================================================================
+‎    function inspectAndNeutralizeNode(node) {
+‎      if (!node || node.nodeType !== 1) return;
+‎      const tag = node.tagName;
+‎
+‎      // Block unauthorized external <script src="...">
+‎      if (tag === "SCRIPT") {
+‎        const src = node.getAttribute("src");
+‎        if (src && !isTrustedHostFor(src, TRUSTED_SCRIPT_HOSTS)) {
+‎          recordBlock("script", src);
+‎          node.type = "text/plain";
+‎          if (node.parentNode) node.parentNode.removeChild(node);
+‎          return;
+‎        }
+‎      }
+‎
+‎      // Block dangerous plugin/base tags completely
+‎      if (tag === "OBJECT" || tag === "EMBED" || tag === "APPLET" || tag === "BASE") {
+‎        recordBlock("script", tag);
+‎        if (node.parentNode) node.parentNode.removeChild(node);
+‎        return;
+‎      }
+‎
+‎      // Block unauthorized or invisible rogue <iframe> tags
+‎      if (tag === "IFRAME") {
+‎        const src = node.getAttribute("src") || "";
+‎        const srcdoc = node.getAttribute("srcdoc");
+‎        if (srcdoc || isDangerousUrl(src) || (src && !isTrustedHostFor(src, TRUSTED_IFRAME_HOSTS))) {
+‎          recordBlock("iframe", src || "srcdoc");
+‎          if (node.parentNode) node.parentNode.removeChild(node);
+‎          return;
+‎        }
+‎      }
+‎
+‎      // Neutralize javascript:/vbscript: href/src on newly injected links & media
+‎      if (tag === "A") {
+‎        const href = node.getAttribute("href");
+‎        if (href && isDangerousUrl(href)) {
+‎          node.setAttribute("href", "#");
+‎          recordBlock("url", href);
+‎        }
+‎        if (node.getAttribute("target") === "_blank") {
+‎          node.setAttribute("rel", "noopener noreferrer");
+‎        }
+‎      }
+‎
+‎      // Neutralize common XSS event payloads on injected <img> / <svg> elements
+‎      if (tag === "IMG" || tag === "SVG") {
+‎        const src = node.getAttribute("src");
+‎        if (src && isDangerousUrl(src)) {
+‎          node.removeAttribute("src");
+‎          recordBlock("url", src);
+‎        }
+‎        for (let i = 0; i < ROGUE_EVENT_ATTRS.length; i++) {
+‎          const evAttr = ROGUE_EVENT_ATTRS[i];
+‎          if (node.hasAttribute(evAttr)) {
+‎            node.removeAttribute(evAttr);
+‎            recordBlock("event", `${tag}:${evAttr}`);
+‎          }
+‎        }
+‎      }
+‎
+‎      // Fast targeted scan of dangerous descendants inside newly inserted containers
+‎      if (node.querySelectorAll && node.children && node.children.length > 0) {
+‎        node.querySelectorAll("script[src], iframe, object, embed, base, a[href], img[onerror], img[onload], svg[onload]").forEach(inspectAndNeutralizeNode);
+‎      }
+‎    }
+‎
+‎    function startDomSentinel() {
+‎      if (typeof MutationObserver === "undefined") return;
+‎      const obs = new MutationObserver(mutations => {
+‎        for (let i = 0; i < mutations.length; i++) {
+‎          const added = mutations[i].addedNodes;
+‎          for (let j = 0; j < added.length; j++) {
+‎            if (added[j] && added[j].nodeType === 1) {
+‎              inspectAndNeutralizeNode(added[j]);
+‎            }
+‎          }
+‎        }
+‎      });
+‎      obs.observe(document.documentElement, { childList: true, subtree: true });
+‎    }
+‎
+‎    // =========================================================================
+‎    // 6. URL QUERY XSS & PROTOTYPE POLLUTION HYGIENE
+‎    // =========================================================================
+‎    function sanitizeAddressBarQueryOnLoad() {
+‎      try {
+‎        const rawSearch = window.location.search || "";
+‎        if (!rawSearch) return;
+‎        const decoded = decodeURIComponent(rawSearch);
+‎        if (/<script|javascript:|vbscript:|onerror\s*=|onload\s*=|__proto__|constructor\.prototype/i.test(decoded)) {
+‎          recordBlock("url", "malicious_query_param");
+‎          if (window.history && typeof window.history.replaceState === "function") {
+‎            window.history.replaceState(null, "", window.location.pathname);
+‎          }
+‎        }
+‎      } catch (e) {}
+‎    }
+‎
+‎    // Boot all protection layers immediately
+‎    enforceAntiClickjacking();
+‎    sanitizeAddressBarQueryOnLoad();
+‎    installNavigationAndLinkShield();
+‎    startDomSentinel();
+‎
+‎    // Freeze public Security API so no external script can tamper with it
+‎    window.SN_SECURITY_SHIELD = Object.freeze({
+‎      sanitizeHtml,
+‎      sanitizePlainText,
+‎      sanitizeUrl,
+‎      sanitizePostRecord,
+‎      isDangerousUrl,
+‎      getDiagnostics: () => Object.assign({}, telemetry)
+‎    });
+‎  })();
+‎  </script>
+‎<!-- ==================== END OF ZERO-CONFLICT RUNTIME SECURITY PROTECTION SHIELD ==================== -->
