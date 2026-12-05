@@ -33,7 +33,7 @@ jobs:
 
     env:
       PORTAL_BRAND_NAME: "SARKARI NAUKAR BANEGA"
-      PORTAL_SITE_URL: "https://sarkarinaukarbanega.in"
+      PORTAL_SITE_URL: "https://creatorwebsite-dotcom.github.io/SARKARI-NAUKAR-BANEGA"
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       FORCE_PURGE_OLDEST_2_DAYS: ${{ github.event.inputs.purge_oldest_2_days || 'false' }}
       PRUNE_DAYS_COUNT: ${{ github.event.inputs.prune_days_count || '2' }}
