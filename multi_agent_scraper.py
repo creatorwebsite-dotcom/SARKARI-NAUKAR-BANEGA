@@ -38,7 +38,7 @@ except ImportError:
 # GLOBAL CONFIGURATION & DYNAMIC IST CLOCK
 # ==============================================================================
 PORTAL_BRAND_NAME = os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA").strip() or "SARKARI NAUKAR BANEGA"
-PUBLIC_SITE_URL = (os.environ.get("PORTAL_SITE_URL", "").strip() or "https://sarkarinaukarbanega.in").rstrip("/")
+PUBLIC_SITE_URL = (os.environ.get("PORTAL_SITE_URL", "").strip() or "https://creatorwebsite-dotcom.github.io/SARKARI-NAUKAR-BANEGA").rstrip("/")
 
 DATABASE_FILE = "jobs_database.json"
 ADMIN_BOXES_FILE = "admin_boxes.json"
