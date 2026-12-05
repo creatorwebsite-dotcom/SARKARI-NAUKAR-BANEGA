@@ -1,13 +1,403 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
-  "updatedAt": "05 Dec 2026, 01:31:14 PM IST",
-  "lastUpdatedIst": "05 Dec 2026, 01:31:14 PM IST",
+  "updatedAt": "05 Dec 2026, 03:31:18 PM IST",
+  "lastUpdatedIst": "05 Dec 2026, 03:31:18 PM IST",
   "currentDateIso": "2026-12-05",
   "currentDateDisplay": "05 Dec 2026",
   "totalQuestions": 35,
   "questions": [
     {
       "id": "gk_2026-12-05_1",
+      "date": "2026-12-05",
+      "cat": "Science, Tech & Environment",
+      "category": "Science, Tech & Environment",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "Railway",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the Science, Tech & Environment passage on \"Keralam govt sanctions additional ₹44.16 crore for cancer patients’ enhanced monthly aid\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"केरल सरकार ने कैंसर रोगियों की बढ़ी हुई मासिक सहायता के लिए अतिरिक्त ₹44.16 करोड़ की मंजूरी दी\" पर विज्ञान, तकनीक और पर्यावरण अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"केरळम सरकारने कॅन्सर रुग्णांच्या वर्धित मासिक सहाय्यासाठी अतिरिक्त ₹44.16 कोटी मंजूर केले\" या विज्ञान, तंत्रज्ञान आणि पर्यावरण उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले मुख्य निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The report concludes that developments around \"Keralam govt sanctions additional ₹44.16 crore for canc\" have no policy, economic, or administrative relevance.",
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Keralam govt sanctions additional ₹44.16 crore for canc\".",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Keralam govt sanctions additional ₹44.16 crore for canc\".",
+        "Additional allocation will facilitate distribution of financial assistance at enhanced rate of ₹2,000 per month for the period from August 2026 to..."
+      ],
+      "optsHi": [
+        "रिपोर्ट का निष्कर्ष है कि \"केरल सरकार ने कैंसर के लिए अतिरिक्त ₹44.16 करोड़ की मंजूरी दी\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"केरल सरकार ने कैन्स के लिए अतिरिक्त ₹44.16 करोड़ की मंजूरी दी\"।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"केरल सरकार ने कैंसर के लिए अतिरिक्त ₹44.16 करोड़ की मंजूरी\" का कोई उल्लेख नहीं किया है।",
+        "अतिरिक्त आवंटन अगस्त 2026 से अवधि के लिए प्रति माह ₹2,000 की बढ़ी हुई दर पर वित्तीय सहायता के वितरण की सुविधा प्रदान करेगा..."
+      ],
+      "optsMr": [
+        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"केरळम सरकारने कॅन्ससाठी अतिरिक्त ₹44.16 कोटी मंजूर केले\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "\"केरळम सरकारने कॅन्ससाठी अतिरिक्त ₹ 44.16 कोटी मंजूर केले\" ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि मित्रपक्षांवर\" हा उतारा केवळ संबोधित करतो.",
+        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"केरळम सरकारने कॅन्ससाठी अतिरिक्त ₹44.16 कोटी मंजूर केले आहेत\" असा उल्लेख नाही.",
+        "अतिरिक्त वाटपामुळे ऑगस्ट 2026 ते..."
+      ],
+      "ans": 3,
+      "answerIndex": 3,
+      "exp": "Correct Option (D): Passage directly states — \"Additional allocation will facilitate distribution of financial assistance at enhanced rate of ₹2,000 per month for the period from August 2026 to...\" | Hindi Arth: सीएमओ के एक बयान में कहा गया है कि अतिरिक्त आवंटन से अगस्त 2026 से मार्च 2027 की अवधि के लिए प्रति माह ₹2,000 की बढ़ी हुई दर पर वित्तीय सहायता के वितरण में सुविधा होगी।",
+      "expEn": "Correct Option (D): Passage directly states — \"Additional allocation will facilitate distribution of financial assistance at enhanced rate of ₹2,000 per month for the period from August 2026 to...\" | Hindi Arth: सीएमओ के एक बयान में कहा गया है कि अतिरिक्त आवंटन से अगस्त 2026 से मार्च 2027 की अवधि के लिए प्रति माह ₹2,000 की बढ़ी हुई दर पर वित्तीय सहायता के वितरण में सुविधा होगी।",
+      "expHi": "सही विकल्प (डी): परिच्छेद में सीधे कहा गया है - \"अतिरिक्त आवंटन अगस्त 2026 से अवधि के लिए प्रति माह ₹2,000 की बढ़ी हुई दर पर वित्तीय सहायता के वितरण की सुविधा प्रदान करेगा...\" | हिंदी अर्थ: आयरलैंड के एक बयान में कहा गया है कि अगस्त 2026 से मार्च 2027 तक की अवधि के लिए प्रति माह ₹2,000 की शानदार बढ़ोतरी के लिए वित्तीय सहायता के वितरण में सुविधा होगी।",
+      "expMr": "योग्य पर्याय (D): पॅसेज थेट सांगतो — \"अतिरिक्त वाटप ऑगस्ट 2026 ते... या कालावधीसाठी दरमहा ₹2,000 च्या वाढीव दराने आर्थिक सहाय्य वितरण सुलभ करेल\" | हिंदी अर्थ: सीएमओच्या एका कथनात नमूद केले आहे की अतिरिक्त आवंटन से अगस्त 2026 ते मार्च 2027 च्या कालावधीसाठी प्रति महिना ₹2,000 की वाढीव दरावर वित्तीय सहाय्य वितरण सुविधा मिळेल.",
+      "explanation": "Correct Option (D): Passage directly states — \"Additional allocation will facilitate distribution of financial assistance at enhanced rate of ₹2,000 per month for the period from August 2026 to...\" | Hindi Arth: सीएमओ के एक बयान में कहा गया है कि अतिरिक्त आवंटन से अगस्त 2026 से मार्च 2027 की अवधि के लिए प्रति माह ₹2,000 की बढ़ी हुई दर पर वित्तीय सहायता के वितरण में सुविधा होगी।",
+      "recallTrick": "Recall Hook [Science, Tech & Environment]: 'Science' dikhte hi seedha 'Additional allocation will facilitate distribution of financial a' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_2",
+      "date": "2026-12-05",
+      "cat": "Science, Tech & Environment",
+      "category": "Science, Tech & Environment",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "Railway",
+        "SSC"
+      ],
+      "qEn": "Based on the Science, Tech & Environment passage on \"Vivo X500 Pro Max Review | Takes photography to ambitious new heights\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"वीवो एक्स500 प्रो मैक्स रिव्यू | फोटोग्राफी को महत्वाकांक्षी नई ऊंचाइयों पर ले जाता है\" पर विज्ञान, तकनीक और पर्यावरण अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"Vivo X500 Pro Max Review | फोटोग्राफीला महत्वाकांक्षी नवीन उंचीवर नेते\" वरील विज्ञान, तंत्रज्ञान आणि पर्यावरण उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Vivo X500 Pro Max Review | Takes photography to ambitio\".",
+        "The report concludes that developments around \"Vivo X500 Pro Max Review | Takes photography to ambitio\" have no policy, economic, or administrative relevance.",
+        "Vivo’s X series has consistently raised the bar for smartphone imaging.",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Vivo X500 Pro Max Review | Takes photography to ambitio\"."
+      ],
+      "optsHi": [
+        "यह परिच्छेद विशेष रूप से \"वीवो एक्स500 प्रो मैक्स रिव्यू | फोटोग्राफी को महत्वाकांक्षा की ओर ले जाता है\" के बजाय \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" को संबोधित करता है।",
+        "रिपोर्ट का निष्कर्ष है कि \"वीवो एक्स500 प्रो मैक्स रिव्यू | फोटोग्राफी को महत्वाकांक्षी बनाता है\" के आसपास के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "वीवो की एक्स सीरीज़ ने स्मार्टफोन इमेजिंग के स्तर को लगातार ऊपर उठाया है।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"वीवो एक्स500 प्रो मैक्स रिव्यू | फोटोग्राफी को महत्वाकांक्षा में ले जाता है\" का कोई उल्लेख नहीं है।"
+      ],
+      "optsMr": [
+        "\"विवो X500 प्रो मॅक्स रिव्ह्यू | फोटोग्राफीला महत्त्वाकांक्षेकडे नेते\" ऐवजी \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" या उताऱ्यामध्ये विशेषत: संबोधित केले आहे.",
+        "अहवालात असा निष्कर्ष काढला आहे की \"Vivo X500 Pro Max Review | फोटोग्राफीला महत्त्वाकांक्षेपर्यंत नेते\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "Vivo च्या X मालिकेने स्मार्टफोन इमेजिंगसाठी सातत्याने वाढ केली आहे.",
+        "मजकूर \"विवो X500 प्रो मॅक्स रिव्ह्यू | फोटोग्राफीला महत्त्वाकांक्षेकडे नेतो\" असा उल्लेख न करता केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" लक्ष केंद्रित करतो."
+      ],
+      "ans": 2,
+      "answerIndex": 2,
+      "exp": "Correct Option (C): Passage directly states — \"Vivo’s X series has consistently raised the bar for smartphone imaging.\" | Hindi Arth: वीवो की एक्स सीरीज़ ने स्मार्टफोन इमेजिंग के स्तर को लगातार ऊपर उठाया है।",
+      "expEn": "Correct Option (C): Passage directly states — \"Vivo’s X series has consistently raised the bar for smartphone imaging.\" | Hindi Arth: वीवो की एक्स सीरीज़ ने स्मार्टफोन इमेजिंग के स्तर को लगातार ऊपर उठाया है।",
+      "expHi": "सही विकल्प (सी): परिच्छेद में सीधे कहा गया है - \"वीवो की एक्स श्रृंखला ने स्मार्टफोन इमेजिंग के स्तर को लगातार बढ़ाया है।\" | हिंदी अर्थ: वीवो की एक्स सीरीज़ नेटवर्क इमेजिंग का स्तर लगातार ऊपर उठा हुआ है।",
+      "expMr": "योग्य पर्याय (C): पॅसेज थेट सांगतो - \"Vivo's X मालिकेने स्मार्टफोन इमेजिंगसाठी सातत्याने बार वाढवला आहे.\" | हिंदी अर्थ: वीवो की एक्स सीरीज़ ने स्मार्टफोन इमेजिंग के लेवल सतत वरती आहे.",
+      "explanation": "Correct Option (C): Passage directly states — \"Vivo’s X series has consistently raised the bar for smartphone imaging.\" | Hindi Arth: वीवो की एक्स सीरीज़ ने स्मार्टफोन इमेजिंग के स्तर को लगातार ऊपर उठाया है।",
+      "recallTrick": "Recall Hook [Science, Tech & Environment]: 'Science' dikhte hi seedha 'Vivo’s X series has consistently raised the bar for smartphone im' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_3",
+      "date": "2026-12-05",
+      "cat": "International Relations",
+      "category": "International Relations",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the International Relations passage on \"F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"एफ-16 होर्मुज जलडमरूमध्य के ऊपर गिरा; पायलट 'शानदार स्थिति' में, ट्रम्प कहते हैं\" पर अंतर्राष्ट्रीय संबंध अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक महत्वपूर्ण अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"F-16 होर्मुझच्या सामुद्रधुनीवरून खाली जात आहे; पायलट 'उत्तम आकारात', ट्रम्प म्हणतात\" या आंतरराष्ट्रीय संबंधांच्या उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"F-16 goes down over Strait of Hormuz; pilot in ‘great s\".",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"F-16 goes down over Strait of Hormuz; pilot in ‘great s\".",
+        "The report concludes that developments around \"F-16 goes down over Strait of Hormuz; pilot in ‘great s\" have no policy, economic, or administrative relevance.",
+        "The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war..."
+      ],
+      "optsHi": [
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"एफ-16 होर्मुज जलडमरूमध्य के ऊपर गिरा; 'महान एस' में पायलट\"।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"एफ-16 होर्मुज जलडमरूमध्य के ऊपर गिरा; 'महान एस' में पायलट\" का कोई उल्लेख नहीं है।",
+        "रिपोर्ट का निष्कर्ष है कि \"एफ-16 होर्मुज जलडमरूमध्य के ऊपर से नीचे चला जाता है; 'महान' में पायलट की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "हालाँकि, राष्ट्रपति ने कहा कि यह स्पष्ट नहीं है कि विमान के साथ क्या हुआ, क्या इसे मार गिराया गया था या इसमें ईरान युद्ध जैसी कोई यांत्रिक समस्या थी..."
+      ],
+      "optsMr": [
+        "हा उतारा केवळ \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" ऐवजी \"F-16 होर्मुझच्या सामुद्रधुनीवरून खाली जातो; 'महान' मध्ये पायलट\" ऐवजी संबोधित करतो.",
+        "मजकूर केवळ \"भयानक उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे, \"F-16 होर्मुझच्या सामुद्रधुनीवरून खाली जातो; 'महान' मध्ये पायलट\" असा उल्लेख नाही.",
+        "अहवालात असा निष्कर्ष काढला आहे की \"F-16 च्या आसपासच्या घडामोडी होर्मुझच्या सामुद्रधुनीतून खाली जातात; \"महान\" मधील पायलटला कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "तथापि, राष्ट्रपती म्हणाले की, विमानाचे नेमके काय झाले, ते खाली पाडण्यात आले की इराण युद्धाप्रमाणे यांत्रिक समस्या होत्या हे अस्पष्ट आहे..."
+      ],
+      "ans": 3,
+      "answerIndex": 3,
+      "exp": "Correct Option (D): Passage directly states — \"The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war...\" | Hindi Arth: हालाँकि, राष्ट्रपति ने कहा कि यह स्पष्ट नहीं है कि विमान के साथ क्या हुआ, क्या इसे मार गिराया गया था या इसमें कोई यांत्रिक समस्या थी क्योंकि ईरान युद्ध नौ महीने तक चला।",
+      "expEn": "Correct Option (D): Passage directly states — \"The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war...\" | Hindi Arth: हालाँकि, राष्ट्रपति ने कहा कि यह स्पष्ट नहीं है कि विमान के साथ क्या हुआ, क्या इसे मार गिराया गया था या इसमें कोई यांत्रिक समस्या थी क्योंकि ईरान युद्ध नौ महीने तक चला।",
+      "expHi": "सही विकल्प (डी): परिच्छेद में सीधे तौर पर कहा गया है - \"हालांकि, राष्ट्रपति ने कहा कि यह स्पष्ट नहीं है कि विमान के साथ वास्तव में क्या हुआ, क्या इसे मार गिराया गया था या इसमें ईरान युद्ध जैसी कोई यांत्रिक समस्या थी...\" | हिंदी अर्थ: हालाँकि, राष्ट्रपति ने कहा कि यह स्पष्ट नहीं है कि विमान के साथ क्या हुआ, इसे क्या स्थापित किया गया था या इसमें कोई यांत्रिक समस्या थी क्योंकि ईरान युद्ध नौ महीने तक चला था।",
+      "expMr": "योग्य पर्याय (डी): पॅसेज थेट सांगतो - \"अध्यक्षांनी, तथापि, विमानाचे नेमके काय झाले हे अस्पष्ट असल्याचे सांगितले, ते खाली पाडले गेले की इराण युद्धाप्रमाणे यांत्रिक समस्या होत्या...\" | हिंदी अर्थ: हालाँकी, अध्यक्ष ने कहा कि हे स्पष्ट नाही कि विमान के साथ क्या हुआ, क्या हुआ मार गिराया गया था या समस्या थी कि ईरान युद्ध नौ महिने चला.",
+      "explanation": "Correct Option (D): Passage directly states — \"The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war...\" | Hindi Arth: हालाँकि, राष्ट्रपति ने कहा कि यह स्पष्ट नहीं है कि विमान के साथ क्या हुआ, क्या इसे मार गिराया गया था या इसमें कोई यांत्रिक समस्या थी क्योंकि ईरान युद्ध नौ महीने तक चला।",
+      "recallTrick": "Recall Hook [International Relations]: 'International' dikhte hi seedha 'The President, however, said it’s unclear exactly what happened t' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_4",
+      "date": "2026-12-05",
+      "cat": "International Relations",
+      "category": "International Relations",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the International Relations passage on \"Growing erasure of Afghan women’s identity and autonomy under Taliban\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"तालिबान के तहत अफगान महिलाओं की पहचान और स्वायत्तता का बढ़ता ह्रास\" पर अंतर्राष्ट्रीय संबंध अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक महत्वपूर्ण अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"तालिबान अंतर्गत अफगाण महिलांची ओळख आणि स्वायत्तता\" यावरील आंतरराष्ट्रीय संबंध उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेल्या मुख्य निरीक्षणाचे अचूक प्रतिबिंबित करते?",
+      "optsEn": [
+        "The report concludes that developments around \"Growing erasure of Afghan women’s identity and autonomy\" have no policy, economic, or administrative relevance.",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Growing erasure of Afghan women’s identity and autonomy\".",
+        "As per a media report in Nov., women’s names in hospital documents in Balkh province have been replaced with Bibi; the Balkh public health body...",
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Growing erasure of Afghan women’s identity and autonomy\"."
+      ],
+      "optsHi": [
+        "रिपोर्ट का निष्कर्ष है कि \"अफगान महिलाओं की पहचान और स्वायत्तता के बढ़ते उन्मूलन\" के आसपास के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"अफगान महिलाओं की पहचान और स्वायत्तता के बढ़ते क्षरण\" का कोई उल्लेख नहीं है।",
+        "नवंबर में एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांत में अस्पताल के दस्तावेजों में महिलाओं के नाम को बीबी से बदल दिया गया है; बल्ख सार्वजनिक स्वास्थ्य निकाय...",
+        "यह परिच्छेद विशेष रूप से \"अफगान महिलाओं की पहचान और स्वायत्तता के बढ़ते क्षरण\" के बजाय \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" को संबोधित करता है।"
+      ],
+      "optsMr": [
+        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"अफगाण महिलांची ओळख आणि स्वायत्ततेची वाढती पुसून टाकणे\" ची कोणतीही धोरणे, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "मजकूर केवळ \"भयंकर उन्हाळा: भारत आणि एल निनो प्रभावावर\" यावर लक्ष केंद्रित करतो आणि \"अफगाण महिलांची ओळख आणि स्वायत्तता मिटवणे\" असा कोणताही उल्लेख नाही.",
+        "नोव्हेंबरमधील एका मीडिया रिपोर्टनुसार, बाल्ख प्रांतातील रुग्णालयातील कागदपत्रांमध्ये महिलांची नावे बीबीने बदलली आहेत; बाल्ख सार्वजनिक आरोग्य संस्था...",
+        "\"अफगाण महिलांची ओळख आणि स्वायत्ततेची वाढती पुसून टाकणे\" ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयक, काँग्रेस आणि सहयोगी\" या परिच्छेदात विशेषत: संबोधित केले आहे."
+      ],
+      "ans": 2,
+      "answerIndex": 2,
+      "exp": "Correct Option (C): Passage directly states — \"As per a media report in Nov., women’s names in hospital documents in Balkh province have been replaced with Bibi; the Balkh public health body...\" | Hindi Arth: नवंबर में एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांत में अस्पताल के दस्तावेजों में महिलाओं के नाम को बीबी से बदल दिया गया है; बल्ख सार्वजनिक स्वास्थ्य निकाय ने ऐसे निर्देश जारी करने से इनकार किया; यह विवाद संस्थान के जोखिमों को उजागर करता है",
+      "expEn": "Correct Option (C): Passage directly states — \"As per a media report in Nov., women’s names in hospital documents in Balkh province have been replaced with Bibi; the Balkh public health body...\" | Hindi Arth: नवंबर में एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांत में अस्पताल के दस्तावेजों में महिलाओं के नाम को बीबी से बदल दिया गया है; बल्ख सार्वजनिक स्वास्थ्य निकाय ने ऐसे निर्देश जारी करने से इनकार किया; यह विवाद संस्थान के जोखिमों को उजागर करता है",
+      "expHi": "सही विकल्प (सी): परिच्छेद में सीधे कहा गया है - \"नवंबर में एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांत में अस्पताल के दस्तावेजों में महिलाओं के नाम को बीबी के साथ बदल दिया गया है; बल्ख सार्वजनिक स्वास्थ्य निकाय...\" | हिंदी अर्थ: नवंबर में एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांत में अस्पताल के दस्तावेजों में महिला का नाम बीबी से बदल दिया गया है; बल्ख सार्वजनिक स्वास्थ्य निकाय ने ऐसे निर्देश जारी करने से मना कर दिया; यह विवाद संस्थान के खतरों को उजागर करता है",
+      "expMr": "योग्य पर्याय (C): पॅसेज थेट सांगतो - \"नोव्हेंबरमधील मीडिया रिपोर्टनुसार, बाल्ख प्रांतातील रुग्णालयातील कागदपत्रांमध्ये महिलांची नावे बीबीने बदलली गेली आहेत; बल्ख सार्वजनिक आरोग्य संस्था...\" | हिंदी अर्थ: नवंबर मध्ये एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांतात हॉस्पिटलच्या दस्तऐवजात महिलांचे नाव बीबी से बदलले आहे; बल्ख सार्वजनिक आरोग्य ने असे निर्देश जारी केले; हे संस्थानाचे जोखिम उघड करते",
+      "explanation": "Correct Option (C): Passage directly states — \"As per a media report in Nov., women’s names in hospital documents in Balkh province have been replaced with Bibi; the Balkh public health body...\" | Hindi Arth: नवंबर में एक मीडिया रिपोर्ट के अनुसार, बल्ख प्रांत में अस्पताल के दस्तावेजों में महिलाओं के नाम को बीबी से बदल दिया गया है; बल्ख सार्वजनिक स्वास्थ्य निकाय ने ऐसे निर्देश जारी करने से इनकार किया; यह विवाद संस्थान के जोखिमों को उजागर करता है",
+      "recallTrick": "Recall Hook [International Relations]: 'International' dikhte hi seedha 'As per a media report in Nov., women’s names in hospital document' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_5",
+      "date": "2026-12-05",
+      "cat": "Economy & Banking",
+      "category": "Economy & Banking",
+      "exam": "Banking",
+      "exams": [
+        "All_Exams",
+        "Banking",
+        "Railway",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the Economy & Banking passage on \"Loans to turn costlier as RBI raises repo rate to 6%\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"RBI द्वारा रेपो रेट बढ़ाकर 6% करने से ऋण महंगे हो जाएंगे\" विषय पर अर्थव्यवस्था और बैंकिंग परिच्छेद के आधार पर कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"RBI ने रेपो रेट 6% वर वाढवल्यामुळे कर्ज महाग होईल\" या इकॉनॉमी आणि बँकिंग उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Loans to turn costlier as RBI raises repo rate to 6%\".",
+        "The report concludes that developments around \"Loans to turn costlier as RBI raises repo rate to 6%\" have no policy, economic, or administrative relevance.",
+        "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Loans to turn costlier as RBI raises repo rate to 6%\"."
+      ],
+      "optsHi": [
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"आरबीआई द्वारा रेपो दर को 6% तक बढ़ाने से ऋण महंगे हो जाएंगे\"।",
+        "रिपोर्ट का निष्कर्ष है कि \"आरबीआई द्वारा रेपो दर 6% तक बढ़ाने से ऋण महंगे हो जाएंगे\" के आसपास के घटनाक्रमों की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी ऋण दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर...",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"आरबीआई द्वारा रेपो दर 6% तक बढ़ाने के कारण ऋण महंगे हो जाएंगे\" का कोई उल्लेख नहीं है।"
+      ],
+      "optsMr": [
+        "\"आरबीआयने रेपो रेट 6% ने वाढवल्यामुळे कर्जे महाग होतील\" या ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि सहयोगी\" या परिच्छेदात विशेष लक्ष दिले आहे.",
+        "अहवालात असा निष्कर्ष काढला आहे की \"RBI ने रेपो दर 6% ने वाढवल्यामुळे कर्जे महाग होतील\" या घटनांमध्ये कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "चलनवाढ रोखण्यासाठी सेंट्रल बँकेने कर्जदरात 50 bps ने वाढ केली; तीन महिन्यांतील ही दुसरी दरवाढ आहे; ईएमआय वाढण्याची शक्यता; आरबीआय गव्हर्नर...",
+        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"RBI ने रेपो दर 6% वर नेल्याने कर्ज महाग होईल\" असा उल्लेख नाही."
+      ],
+      "ans": 2,
+      "answerIndex": 2,
+      "exp": "Correct Option (C): Passage directly states — \"Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...\" | Hindi Arth: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी ऋण दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
+      "expEn": "Correct Option (C): Passage directly states — \"Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...\" | Hindi Arth: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी ऋण दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
+      "expHi": "सही विकल्प (सी): परिच्छेद में सीधे तौर पर कहा गया है - \"केंद्रीय बैंक ने मुद्रास्फीति पर काबू पाने के लिए अपनी उधार दर में 50 बीपीएस की बढ़ोतरी की है; यह तीन महीने में दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना है; आरबीआई गवर्नर...\" | हिंदी अर्थ: अर्थशास्त्र पर सेंट्रल बैंक ने अपने ऋण दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह अलग से चलता है; निगमित विकास की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
+      "expMr": "योग्य पर्याय (C): पॅसेज थेट सांगतो - \"केंद्रीय बँकेने चलनवाढ रोखण्यासाठी कर्जदरात 50 bps ने वाढ केली; तीन महिन्यांतील ही दुसरी वाढ आहे; EMI वाढण्याची शक्यता आहे; RBI गव्हर्नर...\" | हिंदी अर्थ: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बँक ने आपले कर्ज दर ५० बीपीएस की बढ़ोतरी की; तीन महिन्यांत ही दुसरी वाढती आहे; ईएमआय वाढण्याची शक्यता; आरबीआई गवर्नरने म्हटले आहे की सकल घरगुती उत्पादनांचा दर 7.5% वर 'उज्ज्वल' आहे.",
+      "explanation": "Correct Option (C): Passage directly states — \"Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...\" | Hindi Arth: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी ऋण दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
+      "recallTrick": "Recall Hook [Economy & Banking]: 'Economy' dikhte hi seedha 'Central bank hikes its lending rate by 50 bps to tame inflation;' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_6",
+      "date": "2026-12-05",
+      "cat": "National & Polity",
+      "category": "National & Polity",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the National & Polity passage on \"Meghalaya tribal body sniffs discriminatory land compensation in PM-initiated high-speed corridor project\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"मेघालय आदिवासी निकाय को पीएम द्वारा शुरू की गई हाई-स्पीड कॉरिडोर परियोजना में भेदभावपूर्ण भूमि मुआवजे की आशंका\" पर राष्ट्रीय और राजनीति अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"PM-इनिशिएटेड हाय-स्पीड कॉरिडॉर प्रकल्पात मेघालय आदिवासी संस्था भेदभावपूर्ण जमीन मोबदला घेते\" या राष्ट्रीय आणि राजकीय उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Meghalaya tribal body sniffs discriminatory land compen\".",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Meghalaya tribal body sniffs discriminatory land compen\".",
+        "The report concludes that developments around \"Meghalaya tribal body sniffs discriminatory land compen\" have no policy, economic, or administrative relevance.",
+        "The Shillong-Silchar High-Speed Corridor from Mawlyngkhung in Meghalaya to Panchgram in Assam is estimated to cost ₹22,864 crore."
+      ],
+      "optsHi": [
+        "यह परिच्छेद विशेष रूप से \"मेघालय आदिवासी निकाय भेदभावपूर्ण भूमि मुआवजे को सूंघता है\" के बजाय \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों\" को संबोधित करता है।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"मेघालय आदिवासी निकाय भेदभावपूर्ण भूमि मुआवजे को सूंघता है\" का कोई उल्लेख नहीं है।",
+        "रिपोर्ट का निष्कर्ष है कि \"मेघालय आदिवासी निकाय भेदभावपूर्ण भूमि मुआवजे को सूंघता है\" के आसपास के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई-स्पीड कॉरिडोर पर 22,864 करोड़ रुपये खर्च होने का अनुमान है।"
+      ],
+      "optsMr": [
+        "परिच्छेद विशेषत: \"मेघालय आदिवासी संस्था भेदभावपूर्ण जमिनीची भरपाई\" ऐवजी \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" याला संबोधित करते.",
+        "मजकूर पूर्णपणे \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"मेघालय आदिवासी शरीर भेदभावपूर्ण जमिनीची भरपाई\" असा उल्लेख नाही.",
+        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"मेघालय आदिवासी संस्था भेदभावपूर्ण जमीन मोबदला\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "मेघालयातील मावलिंगखुंग ते आसाममधील पंचग्रामपर्यंतच्या शिलाँग-सिलचर हाय-स्पीड कॉरिडॉरसाठी ₹22,864 कोटी खर्च अपेक्षित आहे."
+      ],
+      "ans": 3,
+      "answerIndex": 3,
+      "exp": "Correct Option (D): Passage directly states — \"The Shillong-Silchar High-Speed Corridor from Mawlyngkhung in Meghalaya to Panchgram in Assam is estimated to cost ₹22,864 crore.\" | Hindi Arth: मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई-स्पीड कॉरिडोर की अनुमानित लागत ₹22,864 करोड़ है।",
+      "expEn": "Correct Option (D): Passage directly states — \"The Shillong-Silchar High-Speed Corridor from Mawlyngkhung in Meghalaya to Panchgram in Assam is estimated to cost ₹22,864 crore.\" | Hindi Arth: मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई-स्पीड कॉरिडोर की अनुमानित लागत ₹22,864 करोड़ है।",
+      "expHi": "सही विकल्प (डी): परिच्छेद में सीधे तौर पर कहा गया है - \"मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई-स्पीड कॉरिडोर की अनुमानित लागत ₹22,864 करोड़ है।\" | हिंदी अर्थ: मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई- गिरिजाघर की लागत ₹22,864 करोड़ है।",
+      "expMr": "योग्य पर्याय (डी): पॅसेज थेट सांगतो - \"मेघालयातील मावलिंगखुंग ते आसाममधील पंचग्रामपर्यंत शिलाँग-सिलचर हाय-स्पीड कॉरिडॉरसाठी ₹22,864 कोटी खर्च अपेक्षित आहे.\" | हिंदी अर्थ: मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई-स्पीड कॉरिडोर की अनुमानित लागत ₹22,864 करोड है।",
+      "explanation": "Correct Option (D): Passage directly states — \"The Shillong-Silchar High-Speed Corridor from Mawlyngkhung in Meghalaya to Panchgram in Assam is estimated to cost ₹22,864 crore.\" | Hindi Arth: मेघालय के मावलिंगखुंग से असम के पंचग्राम तक शिलांग-सिलचर हाई-स्पीड कॉरिडोर की अनुमानित लागत ₹22,864 करोड़ है।",
+      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha 'The Shillong-Silchar High-Speed Corridor from Mawlyngkhung in Meg' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_7",
+      "date": "2026-12-05",
+      "cat": "National & Polity",
+      "category": "National & Polity",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the National & Polity passage on \"High Court asks Meta not to suspend World Hindu Foundation’s Insta handle till December 7\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"उच्च न्यायालय ने मेटा से वर्ल्ड हिंदू फाउंडेशन के इंस्टा हैंडल को 7 दिसंबर तक निलंबित न करने के लिए कहा\" पर राष्ट्रीय और राजनीति अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"हाय कोर्टाने मेटाला वर्ल्ड हिंदू फाउंडेशनचे इन्स्टा हँडल 7 डिसेंबरपर्यंत निलंबित न करण्यास सांगितले\" वरील नॅशनल आणि पॉलिटी उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"High Court asks Meta not to suspend World Hindu Foundat\".",
+        "The World Hindu Foundation moved the High Court claiming that Meta had deleted CM Fadnavis's video on its Instagram page four times for allegedly...",
+        "The report concludes that developments around \"High Court asks Meta not to suspend World Hindu Foundat\" have no policy, economic, or administrative relevance.",
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"High Court asks Meta not to suspend World Hindu Foundat\"."
+      ],
+      "optsHi": [
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"उच्च न्यायालय ने मेटा से विश्व हिंदू फाउंडेशन को निलंबित न करने के लिए कहा\" का कोई उल्लेख नहीं है।",
+        "वर्ल्ड हिंदू फाउंडेशन ने यह दावा करते हुए उच्च न्यायालय का रुख किया कि मेटा ने कथित तौर पर अपने इंस्टाग्राम पेज से सीएम फड़नवीस का वीडियो चार बार डिलीट किया था...",
+        "रिपोर्ट का निष्कर्ष है कि \"उच्च न्यायालय ने मेटा से विश्व हिंदू फाउंडेशन को निलंबित न करने के लिए कहा\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" को संबोधित करता है न कि \"उच्च न्यायालय ने मेटा से वर्ल्ड हिंदू फाउंडेशन को निलंबित न करने के लिए कहा\"।"
+      ],
+      "optsMr": [
+        "हा मजकूर पूर्णपणे \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"उच्च न्यायालयाने मेटाला जागतिक हिंदू फाउंडटला निलंबित करू नये\" असा उल्लेख केलेला नाही.",
+        "वर्ल्ड हिंदू फाउंडेशनने उच्च न्यायालयात दावा केला की मेटाने आपल्या इन्स्टाग्राम पेजवरून मुख्यमंत्री फडणवीस यांचा व्हिडिओ चार वेळा हटविला आहे...",
+        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"उच्च न्यायालयाने मेटाला जागतिक हिंदू फाउंडटला स्थगिती देऊ नये\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "\"उच्च न्यायालयाने मेटाला जागतिक हिंदू फाउंडटला निलंबित न करण्यास सांगितले\" ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि सहयोगी\" या परिच्छेदात विशेषत: संबोधित केले आहे."
+      ],
+      "ans": 1,
+      "answerIndex": 1,
+      "exp": "Correct Option (B): Passage directly states — \"The World Hindu Foundation moved the High Court claiming that Meta had deleted CM Fadnavis's video on its Instagram page four times for allegedly...\" | Hindi Arth: वर्ल्ड हिंदू फाउंडेशन ने यह दावा करते हुए उच्च न्यायालय का रुख किया कि मेटा ने कथित तौर पर नियमों का उल्लंघन करने के लिए अपने इंस्टाग्राम पेज से सीएम फड़नवीस के वीडियो को चार बार हटा दिया था।",
+      "expEn": "Correct Option (B): Passage directly states — \"The World Hindu Foundation moved the High Court claiming that Meta had deleted CM Fadnavis's video on its Instagram page four times for allegedly...\" | Hindi Arth: वर्ल्ड हिंदू फाउंडेशन ने यह दावा करते हुए उच्च न्यायालय का रुख किया कि मेटा ने कथित तौर पर नियमों का उल्लंघन करने के लिए अपने इंस्टाग्राम पेज से सीएम फड़नवीस के वीडियो को चार बार हटा दिया था।",
+      "expHi": "सही विकल्प (बी): परिच्छेद में सीधे तौर पर कहा गया है - \"विश्व हिंदू फाउंडेशन ने यह दावा करते हुए उच्च न्यायालय का रुख किया कि मेटा ने कथित तौर पर अपने इंस्टाग्राम पेज से सीएम फड़नवीस के वीडियो को चार बार हटा दिया था...\" | हिंदी अर्थ: विश्व हिंदू फाउंडेशन ने यह दावा करते हुए उच्च न्यायालय का रुख अपनाया कि मेटा ने कथित तौर पर अपने जनरल पेज से सीएम फड़नवीस के वीडियो को चार बार हटाने का आरोप लगाया था।",
+      "expMr": "योग्य पर्याय (बी): पॅसेज थेट सांगतो - \"वर्ल्ड हिंदू फाउंडेशनने उच्च न्यायालयात दावा केला की मेटाने आपल्या इन्स्टाग्राम पृष्ठावरील सीएम फडणवीस यांचा व्हिडिओ चार वेळा कथित आरोपासाठी हटविला आहे...\" | हिंदी अर्थ: वर्ल्ड हिंदू फाउंडेशनने हा दावा केला आहे की उच्च न्यायालयाचे रुख कि मेटा ने कथितपणे आपल्या नियमांचे उल्लंघन करण्यासाठी इंस्टाग्राम पेजवर सीएम फड़नवीसचे व्हिडिओ चार बार काढले आहेत.",
+      "explanation": "Correct Option (B): Passage directly states — \"The World Hindu Foundation moved the High Court claiming that Meta had deleted CM Fadnavis's video on its Instagram page four times for allegedly...\" | Hindi Arth: वर्ल्ड हिंदू फाउंडेशन ने यह दावा करते हुए उच्च न्यायालय का रुख किया कि मेटा ने कथित तौर पर नियमों का उल्लंघन करने के लिए अपने इंस्टाग्राम पेज से सीएम फड़नवीस के वीडियो को चार बार हटा दिया था।",
+      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha 'The World Hindu Foundation moved the High Court claiming that Met' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_8",
+      "date": "2026-12-05",
+      "cat": "National & Polity",
+      "category": "National & Polity",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "Railway",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the National & Polity passage on \"B.Tech student ends life in IIT Madras\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"बी.टेक छात्र ने आईआईटी मद्रास में जीवन समाप्त किया\" पर राष्ट्रीय और राजनीति अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"B.Tech विद्यार्थ्याने IIT मद्रासमध्ये जीवन संपवले\" या नॅशनल अँड पॉलिटी उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले महत्त्वाचे निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).",
+        "The report concludes that developments around \"B.Tech student ends life in IIT Madras\" have no policy, economic, or administrative relevance.",
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"B.Tech student ends life in IIT Madras\".",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"B.Tech student ends life in IIT Madras\"."
+      ],
+      "optsHi": [
+        "चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
+        "रिपोर्ट का निष्कर्ष है कि \"आईआईटी मद्रास में बी.टेक छात्र ने जीवन समाप्त कर लिया\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" के बजाय \"बी.टेक छात्र ने आईआईटी मद्रास में जीवन समाप्त कर लिया\" को संबोधित करता है।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"बी.टेक छात्र ने आईआईटी मद्रास में जीवन समाप्त कर लिया\" का कोई उल्लेख नहीं है।"
+      ],
+      "optsMr": [
+        "चेन्नई इंडियन इन्स्टिट्यूट ऑफ टेक्नॉलॉजी (IIT), मद्रासच्या बी.टेकच्या तृतीय वर्षाच्या विद्यार्थ्याने शुक्रवारी (4 डिसेंबर 2026) उशिरा आपले जीवन संपवले.",
+        "अहवालाचा निष्कर्ष असा आहे की \"B.Tech विद्यार्थ्याने IIT मद्रासमध्ये जीवन संपवले\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "हा उतारा विशेषत: \"आयआयटी मद्रासमध्ये बी.टेकच्या विद्यार्थ्याने जीवन संपवले\" ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि सहयोगी\" या विषयावर संबोधित केले आहे.",
+        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"बीटेक विद्यार्थ्याने आयआयटी मद्रासमध्ये जीवन संपवले\" असा उल्लेख नाही."
+      ],
+      "ans": 0,
+      "answerIndex": 0,
+      "exp": "Correct Option (A): Passage directly states — \"CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).\" | Hindi Arth: चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
+      "expEn": "Correct Option (A): Passage directly states — \"CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).\" | Hindi Arth: चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
+      "expHi": "सही विकल्प (ए): परिच्छेद में सीधे कहा गया है - \"चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपना जीवन समाप्त कर लिया।\" | हिंदी अर्थ: चेन्नई भारतीय इंस्टीट्यूट ऑफ टेक्नोलॉजी (एआईओटी), मद्रास के बी.टेक तृतीय वर्ष के छात्रों ने शुक्रवार (4 दिसंबर, 2026) देर रात अपना जीवन लीला समाप्त कर ली।",
+      "expMr": "योग्य पर्याय (A): पॅसेज थेट सांगतो - \"चेन्नई इंडियन इन्स्टिट्यूट ऑफ टेक्नॉलॉजी (IIT), मद्रासच्या तृतीय वर्षाच्या बी.टेक विद्यार्थ्याने शुक्रवारी (४ डिसेंबर २०२६) उशिरा आपले जीवन संपवले.\" | हिंदी अर्थ: चेन्नई भारतीय तंत्रज्ञान संस्था (आईआईटी), मद्रास के तृतीय वर्ष के बी. टेक छात्र ने शुक्रवार (४ डिसेंबर, २०२६) देर रात आपली जीवन लीला समाप्त कर ली.",
+      "explanation": "Correct Option (A): Passage directly states — \"CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).\" | Hindi Arth: चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
+      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha 'CHENNAI A third-year B.Tech student of the Indian Institute of Te' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_9",
+      "date": "2026-12-05",
+      "cat": "National & Polity",
+      "category": "National & Polity",
+      "exam": "Police_Defence",
+      "exams": [
+        "All_Exams",
+        "Police_Defence",
+        "SSC",
+        "State_Govt"
+      ],
+      "qEn": "Based on the National & Polity passage on \"Dayanidhi Maran calls Congress the very embodiment of betrayal\", which statement accurately reflects a key observation presented in the text?",
+      "qHi": "\"दयानिधि मारन कांग्रेस को विश्वासघात का अवतार कहते हैं\" विषय पर राष्ट्रीय एवं राजनीति परिच्छेद के आधार पर कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qMr": "\"दयानिधी मारन यांनी काँग्रेसला विश्वासघाताचे मूर्त स्वरूप म्हटले आहे\" या नॅशनल अँड पॉलिटी उताऱ्यावर आधारित, कोणते विधान मजकूरात मांडलेले महत्त्वाचे निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "optsEn": [
+        "The report concludes that developments around \"Dayanidhi Maran calls Congress the very embodiment of b\" have no policy, economic, or administrative relevance.",
+        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Dayanidhi Maran calls Congress the very embodiment of b\".",
+        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Dayanidhi Maran calls Congress the very embodiment of b\".",
+        "Hitting back at the Congress, he says the DMK took its stand supporting the delimitation Bill to protect the interests of Tamil Nadu."
+      ],
+      "optsHi": [
+        "रिपोर्ट का निष्कर्ष है कि \"दयानिधि मारन कांग्रेस को बी का अवतार कहते हैं\" के आसपास के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"दयानिधि मारन कांग्रेस को बी का अवतार कहते हैं\"।",
+        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"दयानिधि मारन कांग्रेस को बी का अवतार कहते हैं\" का कोई उल्लेख नहीं है।",
+        "कांग्रेस पर पलटवार करते हुए उन्होंने कहा कि डीएमके ने तमिलनाडु के हितों की रक्षा के लिए परिसीमन विधेयक का समर्थन किया।"
+      ],
+      "optsMr": [
+        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"दयानिधी मारन काँग्रेसला ब चे मूर्त स्वरूप म्हणतात\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
+        "\"दयानिधी मारन यांनी काँग्रेसला ब चे मूर्त स्वरूप म्हटले आहे\" या ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि मित्रपक्ष\" या परिच्छेदात केवळ संबोधित केले आहे.",
+        "मजकूर केवळ \"भयानक उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"दयानिधी मारन यांनी काँग्रेसला b चे मूर्त स्वरूप म्हटले आहे\" असा उल्लेख नाही.",
+        "काँग्रेसवर प्रहार करत ते म्हणतात की द्रमुकने तामिळनाडूच्या हिताचे रक्षण करण्यासाठी सीमांकन विधेयकाला पाठिंबा देण्याची भूमिका घेतली."
+      ],
+      "ans": 3,
+      "answerIndex": 3,
+      "exp": "Correct Option (D): Passage directly states — \"Hitting back at the Congress, he says the DMK took its stand supporting the delimitation Bill to protect the interests of Tamil Nadu.\" | Hindi Arth: कांग्रेस पर पलटवार करते हुए उन्होंने कहा कि डीएमके ने तमिलनाडु के हितों की रक्षा के लिए परिसीमन विधेयक का समर्थन किया है।",
+      "expEn": "Correct Option (D): Passage directly states — \"Hitting back at the Congress, he says the DMK took its stand supporting the delimitation Bill to protect the interests of Tamil Nadu.\" | Hindi Arth: कांग्रेस पर पलटवार करते हुए उन्होंने कहा कि डीएमके ने तमिलनाडु के हितों की रक्षा के लिए परिसीमन विधेयक का समर्थन किया है।",
+      "expHi": "सही विकल्प (डी): परिच्छेद में सीधे तौर पर कहा गया है - \"कांग्रेस पर पलटवार करते हुए, वह कहते हैं कि डीएमके ने तमिलनाडु के हितों की रक्षा के लिए परिसीमन विधेयक का समर्थन करते हुए अपना रुख अपनाया।\" | हिंदी अर्थ: कांग्रेस ने पलटवार करते हुए कहा कि तमिल के हितों की रक्षा के लिए डंके की चोट पर कांग्रेस ने कांग्रेस का समर्थन किया है।",
+      "expMr": "योग्य पर्याय (डी): पॅसेज थेट म्हणतो - \"काँग्रेसवर प्रहार करत, ते म्हणतात की तामिळनाडूच्या हितसंबंधांचे रक्षण करण्यासाठी DMK ने सीमांकन विधेयकाला पाठिंबा देण्याची भूमिका घेतली.\" | हिंदी अर्थ: काँग्रेस पर पलटवार करते ते म्हणाले की डीमके ​​ने तमिलनाडु के हितों की रक्षा के लिए परिसीमन दलाचे समर्थन केले आहे.",
+      "explanation": "Correct Option (D): Passage directly states — \"Hitting back at the Congress, he says the DMK took its stand supporting the delimitation Bill to protect the interests of Tamil Nadu.\" | Hindi Arth: कांग्रेस पर पलटवार करते हुए उन्होंने कहा कि डीएमके ने तमिलनाडु के हितों की रक्षा के लिए परिसीमन विधेयक का समर्थन किया है।",
+      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha 'Hitting back at the Congress, he says the DMK took its stand supp' se jodo — 100% exam recall pakka!",
+      "sourceType": "auto_sync"
+    },
+    {
+      "id": "gk_2026-12-05_10",
       "date": "2026-12-05",
       "cat": "Science, Tech & Environment",
       "category": "Science, Tech & Environment",
@@ -50,7 +440,7 @@
       "sourceType": "auto_sync"
     },
     {
-      "id": "gk_2026-12-05_2",
+      "id": "gk_2026-12-05_11",
       "date": "2026-12-05",
       "cat": "Science, Tech & Environment",
       "category": "Science, Tech & Environment",
@@ -93,7 +483,7 @@
       "sourceType": "auto_sync"
     },
     {
-      "id": "gk_2026-12-05_3",
+      "id": "gk_2026-12-05_12",
       "date": "2026-12-05",
       "cat": "Science, Tech & Environment",
       "category": "Science, Tech & Environment",
@@ -114,7 +504,7 @@
         "The report concludes that developments around \"Countries again delay decision on global fee for shippi\" have no policy, economic, or administrative relevance."
       ],
       "optsHi": [
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" को संबोधित करता है न कि \"देश फिर से शिप्पी के लिए वैश्विक शुल्क पर निर्णय में देरी करते हैं\"।",
+        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"देश फिर से शिप्पी के लिए वैश्विक शुल्क पर निर्णय में देरी करते हैं\"।",
         "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"देश फिर से शिप्पी के लिए वैश्विक शुल्क पर निर्णय में देरी करते हैं\" का कोई उल्लेख नहीं है।",
         "अंतर्राष्ट्रीय समुद्री संगठन की वार्ता में लंदन सरकार ने शिपिंग को साफ़ करने के लिए नए, वैश्विक नियमों पर निर्णय टाल दिया है।",
         "रिपोर्ट का निष्कर्ष है कि \"देश फिर से शिप्पी के लिए वैश्विक शुल्क पर निर्णय में देरी कर रहे हैं\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।"
@@ -136,7 +526,7 @@
       "sourceType": "auto_sync"
     },
     {
-      "id": "gk_2026-12-05_4",
+      "id": "gk_2026-12-05_13",
       "date": "2026-12-05",
       "cat": "International Relations",
       "category": "International Relations",
@@ -147,82 +537,39 @@
         "SSC",
         "State_Govt"
       ],
-      "qEn": "Based on the International Relations passage on \"'Groundbreaking' Japan court ruling recognises overseas same-sex marriage\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"'अभूतपूर्व' जापान अदालत के फैसले ने विदेशी समलैंगिक विवाह को मान्यता दी\" पर अंतर्राष्ट्रीय संबंध परिच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक महत्वपूर्ण अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"'ग्राउंडब्रेकिंग' जपान न्यायालयाचा निर्णय परदेशी समलैंगिक विवाहाला मान्यता देतो\" या आंतरराष्ट्रीय संबंधांच्या उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले मुख्य निरीक्षण अचूकपणे प्रतिबिंबित करते?",
+      "qEn": "[05 Dec 2026 • International Relations] Which recent development is directly highlighted by this report: \"The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for...\"?",
+      "qHi": "[05 दिसंबर 2026 • अंतर्राष्ट्रीय संबंध] इस रिपोर्ट में किस हालिया विकास पर सीधे प्रकाश डाला गया है: \"न्यायाधीश ने पाया कि जोड़े की शादी फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करती है और जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करती है...\"?",
+      "qMr": "[05 डिसेंबर 2026 • आंतरराष्ट्रीय संबंध] या अहवालाद्वारे कोणता अलीकडील विकास थेट हायलाइट केला आहे: \"न्यायाधीशांना आढळले की जोडप्याच्या विवाहाने फ्रेंच कायद्यानुसार कायदेशीर आवश्यकता पूर्ण केल्या आणि जपानच्या नागरी संहितेच्या आवश्यकतांचे उल्लंघन केले नाही...\"?",
       "optsEn": [
-        "The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for...",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"'Groundbreaking' Japan court ruling recognises overseas\".",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"'Groundbreaking' Japan court ruling recognises overseas\".",
-        "The report concludes that developments around \"'Groundbreaking' Japan court ruling recognises overseas\" have no policy, economic, or administrative relevance."
+        "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
+        "Keralam govt sanctions additional ₹44.16 crore for cancer patients’ enhanced monthly aid",
+        "Vivo X500 Pro Max Review | Takes photography to ambitious new heights",
+        "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump"
       ],
       "optsHi": [
-        "न्यायाधीश ने पाया कि जोड़े का विवाह फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करता है और जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करता है...",
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"'अभूतपूर्व' जापान अदालत के फैसले को विदेशों में मान्यता देता है\"।",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"'ग्राउंडब्रेकिंग' जापान अदालत के फैसले को विदेशों में मान्यता दी गई है\" का कोई उल्लेख नहीं है।",
-        "रिपोर्ट का निष्कर्ष है कि \"अभूतपूर्व' जापान अदालत के फैसले को विदेशों में मान्यता देने वाले घटनाक्रम\" की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।"
+        "'अभूतपूर्व' जापान अदालत के फैसले ने विदेशी समलैंगिक विवाह को मान्यता दी",
+        "केरल सरकार ने कैंसर रोगियों की बढ़ी हुई मासिक सहायता के लिए अतिरिक्त ₹44.16 करोड़ मंजूर किए",
+        "वीवो X500 प्रो मैक्स समीक्षा | फोटोग्राफी को महत्वाकांक्षी नई ऊंचाइयों पर ले जाता है",
+        "एफ-16 होर्मुज जलडमरूमध्य के ऊपर गिरा; ट्रंप का कहना है, पायलट 'शानदार स्थिति' में है"
       ],
       "optsMr": [
-        "न्यायाधीशांना आढळले की या जोडप्याच्या विवाहाने फ्रेंच कायद्यानुसार कायदेशीर आवश्यकता पूर्ण केल्या आहेत आणि जपानच्या नागरी संहितेच्या आवश्यकतांचे उल्लंघन केले नाही ...",
-        "परिच्छेद विशेषत: \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" ऐवजी \"'ग्राउंडब्रेकिंग' जपान न्यायालयाच्या निर्णयाला परदेशात मान्यता देते\" असे संबोधित करते.",
-        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"'ग्राउंडब्रेकिंग' जपान न्यायालयाचा निर्णय परदेशात मान्यता देतो\" असा उल्लेख नाही.",
-        "अहवालात असा निष्कर्ष काढला आहे की \"'ग्राउंडब्रेकिंग' जपान न्यायालयाच्या निर्णयाच्या आसपासच्या घडामोडींना परदेशात मान्यता मिळते\" मध्ये कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही."
+        "'ग्राउंडब्रेकिंग' जपान न्यायालयाच्या निर्णयाने परदेशी समलिंगी विवाहाला मान्यता दिली आहे",
+        "केरळम सरकारने कॅन्सर रुग्णांच्या वाढीव मासिक मदतीसाठी अतिरिक्त ₹44.16 कोटी मंजूर केले",
+        "Vivo X500 Pro Max पुनरावलोकन | फोटोग्राफीला महत्वाकांक्षी नवीन उंचीवर नेतो",
+        "F-16 होर्मुझच्या सामुद्रधुनीवरून खाली गेला; पायलट 'उत्तम आकारात', ट्रम्प म्हणतात"
       ],
       "ans": 0,
       "answerIndex": 0,
-      "exp": "Correct Option (A): Passage directly states — \"The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for...\" | Hindi Arth: न्यायाधीश ने पाया कि जोड़े का विवाह फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करता है और विवाह के लिए जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करता है, इटो ने कहा।",
-      "expEn": "Correct Option (A): Passage directly states — \"The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for...\" | Hindi Arth: न्यायाधीश ने पाया कि जोड़े का विवाह फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करता है और विवाह के लिए जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करता है, इटो ने कहा।",
-      "expHi": "सही विकल्प (ए): परिच्छेद में सीधे कहा गया है - \"न्यायाधीश ने पाया कि जोड़े की शादी फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करती है और जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करती है...\" | हिंदी अर्थ: न्यायाधीश ने पाया कि जोड़े का विवाह फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करता है और विवाह के लिए जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करता है, इटो ने कहा।",
-      "expMr": "योग्य पर्याय (A): पॅसेज थेट सांगतो - \"न्यायाधीशांना आढळले की जोडप्याच्या विवाहाने फ्रेंच कायद्यानुसार कायदेशीर आवश्यकता पूर्ण केल्या आहेत आणि जपानच्या नागरी संहितेच्या आवश्यकतांचे उल्लंघन केले नाही...\" | हिंदी अर्थ: न्यायाधीश ने पाया कि नागरिक कायदेशीर कायदेशीर फ्रान्सीसी कायद्याचे कायदेशीर सिद्धान्त पूर्ण करतात आणि विवाहासाठी पाकिस्तान संहिता की आवश्यकता का उल्लंघन करत नाही, इटो ने सांगितले.",
-      "explanation": "Correct Option (A): Passage directly states — \"The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for...\" | Hindi Arth: न्यायाधीश ने पाया कि जोड़े का विवाह फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करता है और विवाह के लिए जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करता है, इटो ने कहा।",
-      "recallTrick": "Recall Hook [International Relations]: 'International' dikhte hi seedha 'The judge found that the couple’s marriage met the legal requirem' se jodo — 100% exam recall pakka!",
+      "exp": "Correct Answer: 'Groundbreaking' Japan court ruling recognises overseas same-sex marriage. The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for ⁠marriage, Ito said",
+      "expEn": "Correct Answer: 'Groundbreaking' Japan court ruling recognises overseas same-sex marriage. The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for ⁠marriage, Ito said",
+      "expHi": "सही उत्तर: 'अभूतपूर्व' जापान अदालत के फैसले ने विदेशी समलैंगिक विवाह को मान्यता दे दी है। न्यायाधीश ने पाया कि जोड़े का विवाह फ्रांसीसी कानून के तहत कानूनी आवश्यकताओं को पूरा करता है और विवाह के लिए जापान के नागरिक संहिता की आवश्यकताओं का उल्लंघन नहीं करता है, इटो ने कहा।",
+      "expMr": "योग्य उत्तर: 'ग्राउंडब्रेकिंग' जपान न्यायालयाच्या निर्णयाने परदेशात समलिंगी विवाहाला मान्यता दिली आहे. न्यायाधीशांना आढळले की या जोडप्याच्या विवाहाने फ्रेंच कायद्यानुसार कायदेशीर आवश्यकता पूर्ण केल्या आहेत आणि ⁠विवाहासाठी जपानच्या नागरी संहितेच्या आवश्यकतांचे उल्लंघन केले नाही, इटो म्हणाले",
+      "explanation": "Correct Answer: 'Groundbreaking' Japan court ruling recognises overseas same-sex marriage. The judge found that the couple’s marriage met the legal requirements under French law and did not violate Japan’s civil code requirements for ⁠marriage, Ito said",
+      "recallTrick": "Recall Hook [International Relations]: 'Dec' dikhte hi seedha ''Groundbreaking' Japan court ruling recognises overseas same-sex' se jodo — 100% exam recall pakka!",
       "sourceType": "auto_sync"
     },
     {
-      "id": "gk_2026-12-05_5",
-      "date": "2026-12-05",
-      "cat": "International Relations",
-      "category": "International Relations",
-      "exam": "Police_Defence",
-      "exams": [
-        "All_Exams",
-        "Police_Defence",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the International Relations passage on \"From energy to smart cities, Indonesia courts investors with $194-billion pipeline\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"ऊर्जा से स्मार्ट शहरों तक, इंडोनेशिया निवेशकों को $194 बिलियन की पाइपलाइन के साथ आकर्षित करता है\" विषय पर अंतर्राष्ट्रीय संबंध परिच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"ऊर्जेपासून स्मार्ट शहरांपर्यंत, इंडोनेशियातील गुंतवणूकदारांना $194-अब्ज पाइपलाइनसह न्यायालयीन\" या आंतरराष्ट्रीय संबंधांच्या उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
-      "optsEn": [
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"From energy to smart cities, Indonesia courts investors\".",
-        "Nusa Dua, Bali The inaugural New Asia Forum in Bali saw investment interests worth $194 billion, with more than 30 Memorandums of Understanding...",
-        "The report concludes that developments around \"From energy to smart cities, Indonesia courts investors\" have no policy, economic, or administrative relevance.",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"From energy to smart cities, Indonesia courts investors\"."
-      ],
-      "optsHi": [
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"ऊर्जा से स्मार्ट शहरों तक, इंडोनेशिया निवेशकों को आकर्षित करता है\" का कोई उल्लेख नहीं है।",
-        "नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरम में 30 से अधिक समझौता ज्ञापनों के साथ 194 अरब डॉलर के निवेश हित देखे गए...",
-        "रिपोर्ट का निष्कर्ष है कि \"ऊर्जा से स्मार्ट शहरों तक, इंडोनेशिया निवेशकों को आकर्षित करता है\" के आसपास के विकास की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" के बजाय \"ऊर्जा से स्मार्ट शहरों तक, इंडोनेशिया निवेशकों को आकर्षित करता है\" को संबोधित करता है।"
-      ],
-      "optsMr": [
-        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"ऊर्जेपासून स्मार्ट शहरांपर्यंत, इंडोनेशियातील गुंतवणूकदार न्यायालये\" असा उल्लेख नाही.",
-        "नुसा दुआ, बाली, बाली येथील उद्घाटन न्यू एशिया फोरममध्ये ३० हून अधिक सामंजस्य करारांसह, १९४ अब्ज डॉलरच्या गुंतवणुकीचे हितसंबंध दिसले...",
-        "अहवालात असा निष्कर्ष काढला आहे की \"ऊर्जेपासून स्मार्ट शहरांपर्यंत, इंडोनेशियातील गुंतवणुकदारांना\" धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "हा परिच्छेद विशेषत: \"ऊर्जेपासून स्मार्ट शहरांपर्यंत, इंडोनेशियातील गुंतवणुकदारांना न्यायालये देतो\" ऐवजी \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" याला संबोधित करतो."
-      ],
-      "ans": 1,
-      "answerIndex": 1,
-      "exp": "Correct Option (B): Passage directly states — \"Nusa Dua, Bali The inaugural New Asia Forum in Bali saw investment interests worth $194 billion, with more than 30 Memorandums of Understanding...\" | Hindi Arth: नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरम में 194 अरब डॉलर के निवेश हित देखे गए, दो दिनों में 30 से अधिक समझौता ज्ञापनों (एमओयू) पर हस्ताक्षर किए गए, क्योंकि इंडोनेशिया ने निजी पूंजी आकर्षित करने की मांग की थी।",
-      "expEn": "Correct Option (B): Passage directly states — \"Nusa Dua, Bali The inaugural New Asia Forum in Bali saw investment interests worth $194 billion, with more than 30 Memorandums of Understanding...\" | Hindi Arth: नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरम में 194 अरब डॉलर के निवेश हित देखे गए, दो दिनों में 30 से अधिक समझौता ज्ञापनों (एमओयू) पर हस्ताक्षर किए गए, क्योंकि इंडोनेशिया ने निजी पूंजी आकर्षित करने की मांग की थी।",
-      "expHi": "सही विकल्प (बी): परिच्छेद में सीधे कहा गया है - \"नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरम में 30 से अधिक समझौता ज्ञापनों के साथ 194 अरब डॉलर के निवेश हित देखे गए...\" | हिंदी अर्थ: नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरम में 194 अरब डॉलर के निवेश हित देखे गए, दो दिन में 30 से अधिक समझौते पर हस्ताक्षर किए गए, क्योंकि इंडोनेशिया ने निजी निवेश आकर्षित करने की मांग की थी।",
-      "expMr": "योग्य पर्याय (B): पॅसेज थेट सांगतो - \"नुसा दुआ, बाली बाली येथील उद्घाटन न्यू एशिया फोरममध्ये 30 हून अधिक सामंजस्य करारांसह $194 अब्ज गुंतवणुकीचे हितसंबंध दिसले...\" | हिंदी अर्थ: नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरममध्ये 194 अरब डॉलर के निवेशित देखे गए, दो दिवसांमध्ये 30 से अधिक समझौता ज्ञान (एमओयू) साइन इन केले, इंडोनेशिया ने खाजगी गुंतवणूकीची मागणी केली.",
-      "explanation": "Correct Option (B): Passage directly states — \"Nusa Dua, Bali The inaugural New Asia Forum in Bali saw investment interests worth $194 billion, with more than 30 Memorandums of Understanding...\" | Hindi Arth: नुसा दुआ, बाली बाली में उद्घाटन न्यू एशिया फोरम में 194 अरब डॉलर के निवेश हित देखे गए, दो दिनों में 30 से अधिक समझौता ज्ञापनों (एमओयू) पर हस्ताक्षर किए गए, क्योंकि इंडोनेशिया ने निजी पूंजी आकर्षित करने की मांग की थी।",
-      "recallTrick": "Recall Hook [International Relations]: 'International' dikhte hi seedha 'Nusa Dua, Bali The inaugural New Asia Forum in Bali saw investmen' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_6",
+      "id": "gk_2026-12-05_14",
       "date": "2026-12-05",
       "cat": "Science, Tech & Environment",
       "category": "Science, Tech & Environment",
@@ -234,7 +581,7 @@
         "SSC"
       ],
       "qEn": "Based on the Science, Tech & Environment passage on \"Google announces Android 18 Beta 1 with faster responsiveness, easier photo sharing\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"Google ने तेज़ प्रतिक्रियाशीलता, आसान फोटो शेयरिंग के साथ एंड्रॉइड 18 बीटा 1 की घोषणा की\" पर विज्ञान, तकनीक और पर्यावरण अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
+      "qHi": "\"Google ने तेज़ प्रतिक्रियाशीलता, आसान फोटो साझाकरण के साथ एंड्रॉइड 18 बीटा 1 की घोषणा की\" पर विज्ञान, तकनीक और पर्यावरण अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
       "qMr": "\"Google ने जलद प्रतिसाद, सुलभ फोटो शेअरिंगसह Android 18 बीटा 1 ची घोषणा केली\" वरील विज्ञान, तंत्रज्ञान आणि पर्यावरण उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
       "optsEn": [
         "Google announced the launch of the Beta 1 version of its Android 18 platform, promising faster responsiveness when using apps and an easier way to...",
@@ -258,54 +605,10 @@
       "answerIndex": 0,
       "exp": "Correct Option (A): Passage directly states — \"Google announced the launch of the Beta 1 version of its Android 18 platform, promising faster responsiveness when using apps and an easier way to...\" | Hindi Arth: Google ने अपने एंड्रॉइड 18 प्लेटफ़ॉर्म के बीटा 1 संस्करण के लॉन्च की घोषणा की, जो ऐप्स का उपयोग करते समय तेज़ प्रतिक्रिया और सभी प्रारूपों में फ़ोटो साझा करने का एक आसान तरीका का वादा करता है।",
       "expEn": "Correct Option (A): Passage directly states — \"Google announced the launch of the Beta 1 version of its Android 18 platform, promising faster responsiveness when using apps and an easier way to...\" | Hindi Arth: Google ने अपने एंड्रॉइड 18 प्लेटफ़ॉर्म के बीटा 1 संस्करण के लॉन्च की घोषणा की, जो ऐप्स का उपयोग करते समय तेज़ प्रतिक्रिया और सभी प्रारूपों में फ़ोटो साझा करने का एक आसान तरीका का वादा करता है।",
-      "expHi": "सही विकल्प (ए): परिच्छेद में सीधे कहा गया है - \"Google ने अपने एंड्रॉइड 18 प्लेटफ़ॉर्म के बीटा 1 संस्करण के लॉन्च की घोषणा की है, जो ऐप्स का उपयोग करते समय तेज़ प्रतिक्रिया और एक आसान तरीका का वादा करता है...\" | हिंदी अर्थ: गूगल ने अपने स्ट्रेंथ 18 कारों के बीटा 1 संस्करण के लॉन्च की घोषणा की है, जो ऐप्स का उपयोग समय तेज प्रतिक्रिया और सभी प्रारूपों में फोटो साझा करने का एक आसान तरीका है।",
+      "expHi": "सही विकल्प (ए): परिच्छेद में सीधे कहा गया है - \"Google ने अपने एंड्रॉइड 18 प्लेटफ़ॉर्म के बीटा 1 संस्करण के लॉन्च की घोषणा की है, जो ऐप्स का उपयोग करते समय तेज़ प्रतिक्रिया और एक आसान तरीका का वादा करता है...\" | हिंदी अर्थ: Google ने अपने स्ट्रेंथ 18 कारों के बीटा 1 संस्करण के लॉन्च की घोषणा की, जो ऐप्स का उपयोग समय पर तेज प्रतिक्रिया और सभी प्रारूपों में फ़ोटो साझा करने का एक आसान तरीका का वादा करता है।",
       "expMr": "योग्य पर्याय (A): पॅसेज थेट सांगतो — \"Google ने त्याच्या Android 18 प्लॅटफॉर्मची बीटा 1 आवृत्ती लॉन्च करण्याची घोषणा केली, ॲप्स वापरताना जलद प्रतिसाद देण्याचे आश्वासन दिले आणि एक सोपा मार्ग...\" | हिंदी अर्थ: Google ने आपल्या एंड्रॉइड 18 प्लेटफॉर्मचे बीटा 1 आवृत्ती लॉन्च केले आहे की घोषणा केली आहे, ज्याचा उपयोग करते वेळ ते प्रतिक्रिया आणि सर्व स्वरूपांमध्ये फोटो सामायिक करण्याचा एक सुलभ मार्ग आहे.",
       "explanation": "Correct Option (A): Passage directly states — \"Google announced the launch of the Beta 1 version of its Android 18 platform, promising faster responsiveness when using apps and an easier way to...\" | Hindi Arth: Google ने अपने एंड्रॉइड 18 प्लेटफ़ॉर्म के बीटा 1 संस्करण के लॉन्च की घोषणा की, जो ऐप्स का उपयोग करते समय तेज़ प्रतिक्रिया और सभी प्रारूपों में फ़ोटो साझा करने का एक आसान तरीका का वादा करता है।",
       "recallTrick": "Recall Hook [Science, Tech & Environment]: 'Science' dikhte hi seedha 'Google announced the launch of the Beta 1 version of its Android' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_7",
-      "date": "2026-12-05",
-      "cat": "International Relations",
-      "category": "International Relations",
-      "exam": "Banking",
-      "exams": [
-        "All_Exams",
-        "Banking",
-        "Police_Defence",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "[05 Dec 2026 • International Relations] Which recent development is directly highlighted by this report: \"Security forces’ operation under way; Govt. statement ‌does not specify the number or nationalities of ​the hostages or whether anyone had been...\"?",
-      "qHi": "[05 दिसंबर 2026 • अंतर्राष्ट्रीय संबंध] इस रिपोर्ट में किस हालिया विकास पर सीधे तौर पर प्रकाश डाला गया है: \"सुरक्षा बलों का ऑपरेशन चल रहा है; सरकारी बयान में बंधकों की संख्या या राष्ट्रीयता या किसी को बंधक बनाए जाने की जानकारी नहीं दी गई है...\"?",
-      "qMr": "[05 डिसेंबर 2026 • आंतरराष्ट्रीय संबंध] या अहवालाद्वारे कोणता अलीकडील विकास थेट हायलाइट केला आहे: \"सुरक्षा दलांचे ऑपरेशन चालू आहे; सरकारी विधान  ओलिसांची संख्या किंवा राष्ट्रीयत्व निर्दिष्ट करत नाही किंवा कोणी होते का...\"?",
-      "optsEn": [
-        "Early study shows proof of concept for rendering older eggs viable for pregnancy",
-        "Countries again delay decision on global fee for shipping emissions",
-        "How are wearable makers experimenting with screen-less gadgets? | Explained",
-        "Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Austra..."
-      ],
-      "optsHi": [
-        "प्रारंभिक अध्ययन पुराने अंडों को गर्भावस्था के लिए व्यवहार्य बनाने की अवधारणा का प्रमाण दिखाता है",
-        "शिपिंग उत्सर्जन के लिए वैश्विक शुल्क पर निर्णय लेने में देशों ने फिर देरी की",
-        "पहनने योग्य निर्माता स्क्रीन-रहित गैजेट के साथ कैसे प्रयोग कर रहे हैं? | व्याख्या की",
-        "बंदूकधारियों ने पाकिस्तान में तांबे और सोने की खदान पर हमला किया और 2 ऑस्ट्रेलियाई सहित विदेशी बंधकों को ले लिया..."
-      ],
-      "optsMr": [
-        "प्रारंभिक अभ्यास गर्भधारणेसाठी व्यवहार्य जुनी अंडी प्रस्तुत करण्याच्या संकल्पनेचा पुरावा दर्शवितो",
-        "देशांनी पुन्हा शिपिंग उत्सर्जनासाठी जागतिक शुल्कावर निर्णय घेण्यास विलंब केला",
-        "घालण्यायोग्य निर्माते स्क्रीन-लेस गॅझेटसह कसे प्रयोग करत आहेत? | समजावले",
-        "पाकिस्तानमधील तांबे आणि सोन्याच्या खाणीवर बंदूकधाऱ्यांनी हल्ला केला आणि 2 ऑस्ट्रासहित परदेशी लोकांना ओलीस ठेवले..."
-      ],
-      "ans": 3,
-      "answerIndex": 3,
-      "exp": "Correct Answer: Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Austra.... Security forces’ operation under way; Govt. statement ‌does not specify the number or nationalities of ​the hostages or whether anyone had been killed or injured",
-      "expEn": "Correct Answer: Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Austra.... Security forces’ operation under way; Govt. statement ‌does not specify the number or nationalities of ​the hostages or whether anyone had been killed or injured",
-      "expHi": "सही उत्तर: बंदूकधारियों ने पाकिस्तान में तांबे और सोने की खदान पर हमला किया और 2 ऑस्ट्रिया सहित विदेशी बंधकों को ले लिया... सुरक्षा बलों का ऑपरेशन जारी; सरकार. बयान में बंधकों की संख्या या राष्ट्रीयता या कोई मारा गया या घायल हुआ है, इसका उल्लेख नहीं किया गया है",
-      "expMr": "बरोबर उत्तर: बंदूकधाऱ्यांनी पाकिस्तानमधील तांबे आणि सोन्याच्या खाणीवर हल्ला केला आणि 2 ऑस्ट्रासह परदेशी लोकांना ओलीस ठेवले.... सुरक्षा दलांचे ऑपरेशन चालू आहे; सरकार निवेदनात ओलिसांची संख्या किंवा राष्ट्रीयत्व किंवा कोणी मारले गेले किंवा जखमी झाले हे निर्दिष्ट करत नाही",
-      "explanation": "Correct Answer: Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Austra.... Security forces’ operation under way; Govt. statement ‌does not specify the number or nationalities of ​the hostages or whether anyone had been killed or injured",
-      "recallTrick": "Recall Hook [International Relations]: 'Dec' dikhte hi seedha 'Gunmen attack copper and gold mine in Pakistan and take foreign h' se jodo — 100% exam recall pakka!",
       "sourceType": "auto_sync"
     },
     {
@@ -911,50 +1214,6 @@
       "sourceType": "auto_sync"
     },
     {
-      "id": "gk_2026-12-05_12",
-      "date": "2026-12-05",
-      "cat": "National & Polity",
-      "category": "National & Polity",
-      "exam": "Police_Defence",
-      "exams": [
-        "All_Exams",
-        "Police_Defence",
-        "Railway",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the National & Polity passage on \"B.Tech student ends life in IIT Madras\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"बी.टेक छात्र ने आईआईटी मद्रास में जीवन समाप्त किया\" पर राष्ट्रीय और राजनीति अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"B.Tech विद्यार्थ्याने IIT मद्रासमध्ये जीवन संपवले\" या नॅशनल अँड पॉलिटी उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले महत्त्वाचे निरीक्षण अचूकपणे प्रतिबिंबित करते?",
-      "optsEn": [
-        "CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).",
-        "The report concludes that developments around \"B.Tech student ends life in IIT Madras\" have no policy, economic, or administrative relevance.",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"B.Tech student ends life in IIT Madras\".",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"B.Tech student ends life in IIT Madras\"."
-      ],
-      "optsHi": [
-        "चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
-        "रिपोर्ट का निष्कर्ष है कि \"आईआईटी मद्रास में बी.टेक छात्र ने जीवन समाप्त कर लिया\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" के बजाय \"बी.टेक छात्र ने आईआईटी मद्रास में जीवन समाप्त कर लिया\" को संबोधित करता है।",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"बी.टेक छात्र ने आईआईटी मद्रास में जीवन समाप्त कर लिया\" का कोई उल्लेख नहीं है।"
-      ],
-      "optsMr": [
-        "चेन्नई इंडियन इन्स्टिट्यूट ऑफ टेक्नॉलॉजी (IIT), मद्रासच्या बी.टेकच्या तृतीय वर्षाच्या विद्यार्थ्याने शुक्रवारी (4 डिसेंबर 2026) उशिरा आपले जीवन संपवले.",
-        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"B.Tech विद्यार्थ्याने IIT मद्रासमध्ये जीवन संपवले\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "हा उतारा विशेषत: \"आयआयटी मद्रासमध्ये बी.टेकच्या विद्यार्थ्याने जीवन संपवले\" ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि सहयोगी\" या विषयावर संबोधित केले आहे.",
-        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"बीटेक विद्यार्थ्याने आयआयटी मद्रासमध्ये जीवन संपवले\" असा उल्लेख नाही."
-      ],
-      "ans": 0,
-      "answerIndex": 0,
-      "exp": "Correct Option (A): Passage directly states — \"CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).\" | Hindi Arth: चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
-      "expEn": "Correct Option (A): Passage directly states — \"CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).\" | Hindi Arth: चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
-      "expHi": "सही विकल्प (ए): परिच्छेद में सीधे कहा गया है - \"चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपना जीवन समाप्त कर लिया।\" | हिंदी अर्थ: चेन्नई भारतीय इंस्टीट्यूट ऑफ टेक्नोलॉजी (एआईओटी), मद्रास के बी.टेक तृतीय वर्ष के छात्रों ने शुक्रवार (4 दिसंबर, 2026) देर रात अपना जीवन लीला समाप्त कर ली।",
-      "expMr": "योग्य पर्याय (A): पॅसेज थेट सांगतो - \"चेन्नई इंडियन इन्स्टिट्यूट ऑफ टेक्नॉलॉजी (IIT), मद्रासच्या तृतीय वर्षाच्या बी.टेक विद्यार्थ्याने शुक्रवारी (४ डिसेंबर २०२६) उशिरा आपले जीवन संपवले.\" | हिंदी अर्थ: चेन्नई भारतीय तंत्रज्ञान संस्था (आईआईटी), मद्रास के तृतीय वर्ष के बी. टेक छात्र ने शुक्रवार (४ डिसेंबर, २०२६) देर रात आपली जीवन लीला समाप्त कर ली.",
-      "explanation": "Correct Option (A): Passage directly states — \"CHENNAI A third-year B.Tech student of the Indian Institute of Technology (IIT), Madras, ended his life late on Friday (December 4, 2026).\" | Hindi Arth: चेन्नई भारतीय प्रौद्योगिकी संस्थान (आईआईटी), मद्रास के तीसरे वर्ष के बी.टेक छात्र ने शुक्रवार (4 दिसंबर, 2026) देर रात अपनी जीवन लीला समाप्त कर ली।",
-      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha 'CHENNAI A third-year B.Tech student of the Indian Institute of Te' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
       "id": "gk_2026-12-05_13",
       "date": "2026-12-05",
       "cat": "Science, Tech & Environment",
@@ -1171,50 +1430,6 @@
       "sourceType": "auto_sync"
     },
     {
-      "id": "gk_2026-12-05_11",
-      "date": "2026-12-05",
-      "cat": "Economy & Banking",
-      "category": "Economy & Banking",
-      "exam": "Banking",
-      "exams": [
-        "All_Exams",
-        "Banking",
-        "Railway",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the Economy & Banking passage on \"Loans to turn costlier as RBI raises repo rate to 6%\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"RBI द्वारा रेपो रेट बढ़ाकर 6% करने से ऋण महंगे हो जाएंगे\" विषय पर अर्थव्यवस्था और बैंकिंग परिच्छेद के आधार पर कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"RBI ने रेपो रेट 6% वर वाढवल्यामुळे कर्ज महाग होईल\" या इकॉनॉमी आणि बँकिंग उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
-      "optsEn": [
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Loans to turn costlier as RBI raises repo rate to 6%\".",
-        "The report concludes that developments around \"Loans to turn costlier as RBI raises repo rate to 6%\" have no policy, economic, or administrative relevance.",
-        "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Loans to turn costlier as RBI raises repo rate to 6%\"."
-      ],
-      "optsHi": [
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगियों\" को संबोधित करता है न कि \"आरबीआई द्वारा रेपो दर को 6% तक बढ़ाने से ऋण महंगे हो जाएंगे\"।",
-        "रिपोर्ट का निष्कर्ष है कि \"आरबीआई द्वारा रेपो दर 6% तक बढ़ाने से ऋण महंगे हो जाएंगे\" के आसपास के घटनाक्रमों की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी उधार दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर...",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"आरबीआई द्वारा रेपो दर 6% तक बढ़ाने के कारण ऋण महंगे हो जाएंगे\" का कोई उल्लेख नहीं है।"
-      ],
-      "optsMr": [
-        "\"आरबीआयने रेपो रेट 6% ने वाढवल्यामुळे कर्जे महाग होतील\" या ऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि सहयोगी\" या परिच्छेदात विशेष लक्ष दिले आहे.",
-        "अहवालात असा निष्कर्ष काढला आहे की \"RBI ने रेपो दर 6% ने वाढवल्यामुळे कर्जे महाग होतील\" या घटनांमध्ये कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "चलनवाढ रोखण्यासाठी सेंट्रल बँकेने कर्जदरात 50 bps ने वाढ केली; तीन महिन्यांतील ही दुसरी दरवाढ आहे; ईएमआय वाढण्याची शक्यता; आरबीआय गव्हर्नर...",
-        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"RBI ने रेपो दर 6% वर नेल्याने कर्ज महाग होईल\" असा उल्लेख नाही."
-      ],
-      "ans": 2,
-      "answerIndex": 2,
-      "exp": "Correct Option (C): Passage directly states — \"Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...\" | Hindi Arth: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी उधार दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
-      "expEn": "Correct Option (C): Passage directly states — \"Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...\" | Hindi Arth: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी उधार दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
-      "expHi": "सही विकल्प (सी): परिच्छेद में सीधे तौर पर कहा गया है - \"केंद्रीय बैंक ने मुद्रास्फीति पर काबू पाने के लिए अपनी उधार दर में 50 बीपीएस की बढ़ोतरी की है; यह तीन महीने में दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना है; आरबीआई गवर्नर...\" | हिंदी अर्थ: अर्थशास्त्र पर अर्थशास्त्री के लिए सेंट्रल बैंक ने अपना ऋण दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह अलग से चलता है; निगमित विकास की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
-      "expMr": "योग्य पर्याय (C): पॅसेज थेट सांगतो - \"केंद्रीय बँकेने चलनवाढ रोखण्यासाठी कर्जदरात 50 bps ने वाढ केली; तीन महिन्यांतील ही दुसरी वाढ आहे; EMI वाढण्याची शक्यता आहे; RBI गव्हर्नर...\" | हिंदी अर्थ: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बँक ने आपला उधार दर ५० बीपीएस की बढ़ोतरी की; तीन महिन्यांत ही दुसरी वाढती आहे; ईएमआय वाढण्याची शक्यता; आरबीआई गवर्नरने म्हटले आहे की सकल घरगुती उत्पादनांचा दर 7.5% वर 'उज्ज्वल' आहे.",
-      "explanation": "Correct Option (C): Passage directly states — \"Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor...\" | Hindi Arth: मुद्रास्फीति पर काबू पाने के लिए केंद्रीय बैंक ने अपनी उधार दर में 50 बीपीएस की बढ़ोतरी की; तीन महीने में यह दूसरी बढ़ोतरी है; ईएमआई बढ़ने की संभावना; आरबीआई गवर्नर का कहना है कि सकल घरेलू उत्पाद की वृद्धि दर 7.5% पर 'उज्ज्वल' है",
-      "recallTrick": "Recall Hook [Economy & Banking]: 'Economy' dikhte hi seedha 'Central bank hikes its lending rate by 50 bps to tame inflation;' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
       "id": "gk_2026-12-05_12",
       "date": "2026-12-05",
       "cat": "National & Polity",
@@ -1298,222 +1513,6 @@
       "expMr": "योग्य पर्याय (B): पॅसेज थेट सांगतो - \"आर्थिक अहवालावरील अंतर्गत नियंत्रणांमधील कमकुवतपणामुळे Nvidia ने त्रैमासिक अहवाल दाखल करण्याची अंतिम मुदत चुकवली आहे.\" | हिंदी अर्थ: फायनान्शियल रिपोर्टिंगवर तुमचे आंतरिक नियंत्रण कमजोर होते कारण एनव्हीडिया ट्रॅमासिक रिपोर्ट दाखविण्याची वेळ सीमा चुकली.",
       "explanation": "Correct Option (B): Passage directly states — \"Nvidia has missed a deadline for filing a quarterly report due to weaknesses in its internal controls over financial reporting.\" | Hindi Arth: वित्तीय रिपोर्टिंग पर अपने आंतरिक नियंत्रण में कमजोरियों के कारण एनवीडिया त्रैमासिक रिपोर्ट दाखिल करने की समय सीमा से चूक गया है",
       "recallTrick": "Recall Hook [Science, Tech & Environment]: 'Science' dikhte hi seedha 'Nvidia has missed a deadline for filing a quarterly report due to' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_3",
-      "date": "2026-12-05",
-      "cat": "Science, Tech & Environment",
-      "category": "Science, Tech & Environment",
-      "exam": "Police_Defence",
-      "exams": [
-        "All_Exams",
-        "Police_Defence",
-        "Railway",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the Science, Tech & Environment passage on \"India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"भारत के NVS-03 उपग्रह का संचालन; स्थिति, नेविगेशन और समय सेवाओं का सहारा लिया गया\" पर विज्ञान, तकनीक और पर्यावरण परिच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"India’s NVS-03 उपग्रह कार्यान्वित; पोझिशन, नेव्हिगेशन आणि टाइमिंग सर्व्हिसेस रिसॉर्टेड\" वरील विज्ञान, तंत्रज्ञान आणि पर्यावरण उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
-      "optsEn": [
-        "The report concludes that developments around \"India’s NVS-03 satellite operationalised; Position, Nav\" have no policy, economic, or administrative relevance.",
-        "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of...",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"India’s NVS-03 satellite operationalised; Position, Nav\".",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"India’s NVS-03 satellite operationalised; Position, Nav\"."
-      ],
-      "optsHi": [
-        "रिपोर्ट का निष्कर्ष है कि \"भारत के एनवीएस-03 उपग्रह के परिचालन; स्थिति, एनएवी\" के आसपास के विकास की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "NVS-03 के परिचालन से NavIC समूह की कार्यप्रणाली बहाल हो जाएगी, जो बार-बार विफलताओं के कारण कमजोर हो गई है...",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"भारत का एनवीएस-03 उपग्रह प्रचालित; स्थिति, नौसेना\" का कोई उल्लेख नहीं है।",
-        "यह परिच्छेद विशेष रूप से \"भारत का एनवीएस-03 उपग्रह प्रचालित; स्थिति, नौसेना\" के बजाय \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" को संबोधित करता है।"
-      ],
-      "optsMr": [
-        "अहवालाचा निष्कर्ष असा आहे की \"भारताच्या NVS-03 उपग्रहाच्या आसपासच्या घडामोडी कार्यान्वित झाल्या आहेत; स्थिती, Nav\" मध्ये कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "NVS-03 च्या कार्यान्वित झाल्यामुळे NavIC नक्षत्राचे कार्य पूर्ववत होईल, जे वारंवार अपयशी झाल्यामुळे कमकुवत झाले आहे...",
-        "मजकूर \"भारताचा NVS-03 उपग्रह कार्यान्वित; स्थिती, Nav\" असा उल्लेख न करता \"भयंकर उन्हाळा: भारतावर आणि एल निनो प्रभाव\" वर केंद्रित आहे.",
-        "\"भारताचा NVS-03 उपग्रह कार्यान्वित; स्थिती, Nav\" ऐवजी \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" या परिच्छेदात विशेषत: संबोधित केले आहे."
-      ],
-      "ans": 1,
-      "answerIndex": 1,
-      "exp": "Correct Option (B): Passage directly states — \"The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of...\" | Hindi Arth: NVS-03 के परिचालन से NavIC तारामंडल की कार्यप्रणाली बहाल हो जाएगी, जो परमाणु घड़ियों की बार-बार विफलता और NVS-02 को उसकी इच्छित कक्षा में स्थापित करने में इसरो की असमर्थता के कारण कमजोर हो गई है।",
-      "expEn": "Correct Option (B): Passage directly states — \"The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of...\" | Hindi Arth: NVS-03 के परिचालन से NavIC तारामंडल की कार्यप्रणाली बहाल हो जाएगी, जो परमाणु घड़ियों की बार-बार विफलता और NVS-02 को उसकी इच्छित कक्षा में स्थापित करने में इसरो की असमर्थता के कारण कमजोर हो गई है।",
-      "expHi": "सही विकल्प (बी): परिच्छेद में सीधे तौर पर कहा गया है - \"एनवीएस-03 के संचालन से NavIC समूह की कार्यप्रणाली बहाल हो जाएगी, जो बार-बार विफलताओं के कारण कमजोर हो गई है...\" | हिंदी अर्थ: NVS-03 के कार्यान्वयन से NavIC तारामंडल की बहाली हो जाएगी, जो परमाणु ऊर्जा संयंत्रों की बार-बार विफलता और NVS-02 को अपनी इच्छित कक्षा में स्थापित करने में इसरो की कमजोरी का कारण ख़राब हो गया है।",
-      "expMr": "योग्य पर्याय (B): पॅसेज थेट सांगतो — \"NVS-03 चे ऑपरेशनल केल्याने NavIC नक्षत्राचे कार्य पूर्ववत होईल, जे वारंवार अपयशी झाल्यामुळे कमकुवत झाले आहे...\" | हिंदी अर्थ: NVS-03 के संचालन द्वारे NavIC तारामंडल की कार्यप्रणाली बहाल हो, जो परमाणु घड़ियों की बार-बार विफलता आणि NVS-02 को आपली इच्छाशक्ति स्थापित करण्यासाठी इसरो टर्मिनल कारण कमजोर हो गया है.",
-      "explanation": "Correct Option (B): Passage directly states — \"The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of...\" | Hindi Arth: NVS-03 के परिचालन से NavIC तारामंडल की कार्यप्रणाली बहाल हो जाएगी, जो परमाणु घड़ियों की बार-बार विफलता और NVS-02 को उसकी इच्छित कक्षा में स्थापित करने में इसरो की असमर्थता के कारण कमजोर हो गई है।",
-      "recallTrick": "Recall Hook [Science, Tech & Environment]: 'Science' dikhte hi seedha 'The operationalisation of the NVS-03 will restore functioning of' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_4",
-      "date": "2026-12-05",
-      "cat": "Editorial & Policy",
-      "category": "Editorial & Policy",
-      "exam": "Banking",
-      "exams": [
-        "All_Exams",
-        "Banking",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the Editorial & Policy passage on \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" संपादकीय और नीतिगत अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" या संपादकीय आणि धोरणाच्या उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेल्या प्रमुख निरीक्षणाचे अचूक प्रतिबिंबित करते?",
-      "optsEn": [
-        "The report concludes that developments around \"Overcome the bitterness: on the Delimitation Bill, the \" have no policy, economic, or administrative relevance.",
-        "The text focuses solely on \"Long transition: On India’s cricket tour of New Zealand\" with no mention of \"Overcome the bitterness: on the Delimitation Bill, the \".",
-        "The passage exclusively addresses \"Formidable summer: on India and El Niño impact\" rather than \"Overcome the bitterness: on the Delimitation Bill, the \".",
-        "The Congress must not treat vote on delimitation Bill as a referendum."
-      ],
-      "optsHi": [
-        "रिपोर्ट का निष्कर्ष है कि \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "पाठ पूरी तरह से \"लंबे परिवर्तन: भारत के न्यूजीलैंड क्रिकेट दौरे पर\" पर केंद्रित है, जिसमें \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर\" का कोई उल्लेख नहीं है।",
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर\" के बजाय \"प्रचंड गर्मी: भारत और अल नीनो प्रभाव\" को संबोधित करता है।",
-        "कांग्रेस को परिसीमन विधेयक पर वोट को जनमत संग्रह नहीं मानना ​​चाहिए।"
-      ],
-      "optsMr": [
-        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"कडूपणावर मात करा: परिसीमन विधेयकावर\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "मजकूर केवळ \"दीर्घ संक्रमण: न्यूझीलंडच्या भारताच्या क्रिकेट दौऱ्यावर\" वर केंद्रित आहे, \"कडूपणावर मात करा: सीमांकन विधेयकावर\" असा उल्लेख नाही.",
-        "परिच्छेद विशेषत: \"कडूपणावर मात करा: सीमांकन विधेयकावर\" ऐवजी \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" संबोधित करतो.",
-        "काँग्रेसने परिसीमन विधेयकावरील मतदानाला सार्वमत मानू नये."
-      ],
-      "ans": 3,
-      "answerIndex": 3,
-      "exp": "Correct Option (D): Passage directly states — \"The Congress must not treat vote on delimitation Bill as a referendum.\" | Hindi Arth: कांग्रेस को परिसीमन विधेयक पर वोट को जनमत संग्रह नहीं मानना ​​चाहिए",
-      "expEn": "Correct Option (D): Passage directly states — \"The Congress must not treat vote on delimitation Bill as a referendum.\" | Hindi Arth: कांग्रेस को परिसीमन विधेयक पर वोट को जनमत संग्रह नहीं मानना ​​चाहिए",
-      "expHi": "सही विकल्प (डी): परिच्छेद में सीधे कहा गया है - \"कांग्रेस को परिसीमन विधेयक पर वोट को जनमत संग्रह के रूप में नहीं मानना ​​चाहिए।\" | हिंदी अर्थ: कांग्रेस को कांग्रेस को जनमत संग्रह पर वोट देना नहीं चाहिए",
-      "expMr": "योग्य पर्याय (डी): परिच्छेद थेट म्हणतो - \"काँग्रेसने सीमांकन विधेयकावरील मताला सार्वमत म्हणून मानू नये.\" | हिंदी अर्थ: काँग्रेस को परिसीमन संग्रह पर को जनमत नाही मानना ​​चाहिए",
-      "explanation": "Correct Option (D): Passage directly states — \"The Congress must not treat vote on delimitation Bill as a referendum.\" | Hindi Arth: कांग्रेस को परिसीमन विधेयक पर वोट को जनमत संग्रह नहीं मानना ​​चाहिए",
-      "recallTrick": "Recall Hook [Editorial & Policy]: 'Editorial' dikhte hi seedha 'The Congress must not treat vote on delimitation Bill as a refere' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_5",
-      "date": "2026-12-05",
-      "cat": "International Relations",
-      "category": "International Relations",
-      "exam": "Police_Defence",
-      "exams": [
-        "All_Exams",
-        "Police_Defence",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the International Relations passage on \"Pakistan PM Sharif offers to host peace talks between U.S. and Iran\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"पाकिस्तान के प्रधान मंत्री शरीफ़ ने अमेरिका और ईरान के बीच शांति वार्ता की मेजबानी करने की पेशकश की\" पर अंतर्राष्ट्रीय संबंध परिच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक महत्वपूर्ण अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"पाकिस्तानचे पीएम शरीफ अमेरिका आणि इराण यांच्यातील शांतता चर्चा आयोजित करण्याची ऑफर देतात\" या आंतरराष्ट्रीय संबंधांच्या उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेल्या मुख्य निरीक्षणाचे अचूक प्रतिबिंबित करते?",
-      "optsEn": [
-        "The report concludes that developments around \"Pakistan PM Sharif offers to host peace talks between U\" have no policy, economic, or administrative relevance.",
-        "PM Sharif also raised the issue of Kashmir and the suspension of the Indus Water Treaty (IWT) by India in his address.",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Pakistan PM Sharif offers to host peace talks between U\".",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Pakistan PM Sharif offers to host peace talks between U\"."
-      ],
-      "optsHi": [
-        "रिपोर्ट का निष्कर्ष है कि \"पाकिस्तान के प्रधानमंत्री शरीफ द्वारा यू के बीच शांति वार्ता की मेजबानी की पेशकश\" के आसपास के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "पीएम शरीफ ने अपने संबोधन में कश्मीर और भारत द्वारा सिंधु जल संधि (IWT) को निलंबित करने का मुद्दा भी उठाया।",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"पाकिस्तान के प्रधान मंत्री शरीफ द्वारा संयुक्त राज्य अमेरिका के बीच शांति वार्ता की मेजबानी की पेशकश\" का कोई उल्लेख नहीं है।",
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों पर\" को संबोधित करता है न कि \"पाकिस्तान के प्रधानमंत्री शरीफ ने अमेरिका के बीच शांति वार्ता की मेजबानी की पेशकश की\"।"
-      ],
-      "optsMr": [
-        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"पाकिस्तानचे पंतप्रधान शरीफ यांनी U मधील शांतता चर्चेचे आयोजन करण्याची ऑफर दिली आहे\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "पंतप्रधान शरीफ यांनी आपल्या भाषणात काश्मीरचा मुद्दा आणि भारताने सिंधू जल करार (IWT) स्थगित केल्याचा मुद्दाही उपस्थित केला.",
-        "मजकूर पूर्णपणे \"जबरदस्त उन्हाळा: भारत आणि अल निनो प्रभावावर\" वर केंद्रित आहे \"पाकिस्तानचे पंतप्रधान शरीफ यांनी U मधील शांतता चर्चा आयोजित करण्याची ऑफर दिली आहे\" असा उल्लेख नाही.",
-        "\"पाकिस्तानचे पंतप्रधान शरीफ यांनी U दरम्यान शांतता चर्चा आयोजित करण्याची ऑफर\" ऐवजी \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि मित्रपक्ष\" या परिच्छेदात विशेषत: संबोधित केले आहे."
-      ],
-      "ans": 1,
-      "answerIndex": 1,
-      "exp": "Correct Option (B): Passage directly states — \"PM Sharif also raised the issue of Kashmir and the suspension of the Indus Water Treaty (IWT) by India in his address.\" | Hindi Arth: पीएम शरीफ ने अपने संबोधन में कश्मीर और भारत द्वारा सिंधु जल संधि (IWT) को निलंबित करने का मुद्दा भी उठाया",
-      "expEn": "Correct Option (B): Passage directly states — \"PM Sharif also raised the issue of Kashmir and the suspension of the Indus Water Treaty (IWT) by India in his address.\" | Hindi Arth: पीएम शरीफ ने अपने संबोधन में कश्मीर और भारत द्वारा सिंधु जल संधि (IWT) को निलंबित करने का मुद्दा भी उठाया",
-      "expHi": "सही विकल्प (बी): परिच्छेद में सीधे तौर पर कहा गया है - \"पीएम शरीफ ने अपने संबोधन में कश्मीर का मुद्दा और भारत द्वारा सिंधु जल संधि (आईडब्ल्यूटी) के निलंबन का मुद्दा भी उठाया।\" | हिंदी अर्थ:एस्टेट सरफफ ने अपने तीर्थ में कश्मीर और भारत द्वारा सिंधु जल संधि (IWT) को नष्ट करने का भी आह्वान किया",
-      "expMr": "योग्य पर्याय (बी): पॅसेज थेट सांगतो - \"पंतप्रधान शरीफ यांनी त्यांच्या संबोधनात काश्मीरचा मुद्दा आणि भारताने सिंधू जल करार (IWT) निलंबित केला आहे.\" | हिंदी अर्थ: पीएम शरीफ ने आपल्या संबोधन में कश्मीर आणि सिंधु जल संधि (IWT) द्वारा",
-      "explanation": "Correct Option (B): Passage directly states — \"PM Sharif also raised the issue of Kashmir and the suspension of the Indus Water Treaty (IWT) by India in his address.\" | Hindi Arth: पीएम शरीफ ने अपने संबोधन में कश्मीर और भारत द्वारा सिंधु जल संधि (IWT) को निलंबित करने का मुद्दा भी उठाया",
-      "recallTrick": "Recall Hook [International Relations]: 'International' dikhte hi seedha 'PM Sharif also raised the issue of Kashmir and the suspension of' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_7",
-      "date": "2026-12-05",
-      "cat": "National & Polity",
-      "category": "National & Polity",
-      "exam": "Police_Defence",
-      "exams": [
-        "All_Exams",
-        "Police_Defence",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the National & Polity passage on \"Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"ओवैसी ने पूछा, भारत के गुट के साझेदारों ने परिसीमन विधेयकों के लिए वोट क्यों किया\", राष्ट्रीय एवं राजनीति परिच्छेद के आधार पर कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"भारतीय गट भागीदारांनी सीमांकन विधेयकांना मत का दिले, ओवेसीला विचारले\" या नॅशनल अँड पॉलिटी उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले प्रमुख निरीक्षण अचूकपणे प्रतिबिंबित करते?",
-      "optsEn": [
-        "“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”.",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Why did INDIA bloc partners vote for Delimitation Bills\".",
-        "The report concludes that developments around \"Why did INDIA bloc partners vote for Delimitation Bills\" have no policy, economic, or administrative relevance.",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Why did INDIA bloc partners vote for Delimitation Bills\"."
-      ],
-      "optsHi": [
-        "\"एआईएमआईएम ने एक स्वतंत्र रुख अपनाया जो कि बीजेपी के लिए वोट नहीं है, वर्तमान राजनीति के खिलाफ असंतोष व्यक्त किया।\"",
-        "यह परिच्छेद विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक पर, कांग्रेस और सहयोगी दलों\" को संबोधित करता है न कि \"इंडिया ब्लॉक के साझेदारों ने परिसीमन विधेयकों के लिए मतदान क्यों किया\"।",
-        "रिपोर्ट का निष्कर्ष है कि \"भारतीय गुट के साझेदारों ने परिसीमन विधेयकों के लिए मतदान क्यों किया\" से संबंधित घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"भारत ब्लॉक के भागीदारों ने परिसीमन विधेयकों के लिए मतदान क्यों किया\" का कोई उल्लेख नहीं है।"
-      ],
-      "optsMr": [
-        "\"एआयएमआयएमने स्वतंत्र भूमिका घेतली जी भाजपला मत नाही, सध्याच्या राजकारणावर नाराजी व्यक्त केली आहे.\"",
-        "परिच्छेद विशेषत: \"कडूपणावर मात करा: सीमांकन विधेयकावर, काँग्रेस आणि सहयोगी\" ऐवजी \"इंडिया ब्लॉकच्या भागीदारांनी सीमांकन विधेयकांना मत का दिले\" याला संबोधित केले आहे.",
-        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"इंडिया ब्लॉक भागीदारांनी सीमांकन विधेयकांना मत का दिले\" च्या आसपासच्या घडामोडींना कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"इंडिया ब्लॉक भागीदारांनी सीमांकन विधेयकांना मतदान का केले\" असा उल्लेख नाही."
-      ],
-      "ans": 0,
-      "answerIndex": 0,
-      "exp": "Correct Option (A): Passage directly states — \"“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”.\" | Hindi Arth: \"एआईएमआईएम ने स्वतंत्र रुख अपनाया जो बीजेपी के लिए वोट नहीं है, वर्तमान राजनीति के खिलाफ असहमति व्यक्त की\"",
-      "expEn": "Correct Option (A): Passage directly states — \"“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”.\" | Hindi Arth: \"एआईएमआईएम ने स्वतंत्र रुख अपनाया जो बीजेपी के लिए वोट नहीं है, वर्तमान राजनीति के खिलाफ असहमति व्यक्त की\"",
-      "expHi": "सही विकल्प (ए): परिच्छेद में सीधे कहा गया है - \"\"एआईएमआईएम ने एक स्वतंत्र रुख अपनाया जो कि भाजपा के लिए वोट नहीं है, वर्तमान राजनीति के खिलाफ असहमति व्यक्त की।\" | हिंदी अर्थ: \"एआईएमआईएम ने स्वतंत्र रुख अपनाया जो बीजेपी के लिए वोट नहीं है, मौजूदा राजनीति के खिलाफ अपंथ व्यक्तित्व की\"",
-      "expMr": "योग्य पर्याय (ए): पॅसेज थेट सांगतो - \"\"एआयएमआयएमने स्वतंत्र भूमिका घेतली जी भाजपला मत नाही, सध्याच्या राजकारणावर नाराजी व्यक्त केली\".\" | हिंदी अर्थ: \"एआईएमआईएम ने स्वतंत्र रुख अपनाया जो बीजेपी के लिए नहीं है, वर्तमान राजनीति के खिलाफ असहमति व्यक्त की\"",
-      "explanation": "Correct Option (A): Passage directly states — \"“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”.\" | Hindi Arth: \"एआईएमआईएम ने स्वतंत्र रुख अपनाया जो बीजेपी के लिए वोट नहीं है, वर्तमान राजनीति के खिलाफ असहमति व्यक्त की\"",
-      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha '“AIMIM took an independent stand which is not a vote for BJP, exp' se jodo — 100% exam recall pakka!",
-      "sourceType": "auto_sync"
-    },
-    {
-      "id": "gk_2026-12-05_8",
-      "date": "2026-12-05",
-      "cat": "National & Polity",
-      "category": "National & Polity",
-      "exam": "Police_Defence",
-      "exams": [
-        "All_Exams",
-        "Police_Defence",
-        "SSC",
-        "State_Govt"
-      ],
-      "qEn": "Based on the National & Polity passage on \"Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor\", which statement accurately reflects a key observation presented in the text?",
-      "qHi": "\"अखिलेश ने यूपी मतदाता सूचियों में बड़े पैमाने पर 'धोखाधड़ी' का आरोप लगाया, कहा कि एसपी निगरानी के लिए अलग समिति बनाएगी\" पर राष्ट्रीय और राजनीति अनुच्छेद के आधार पर, कौन सा कथन पाठ में प्रस्तुत एक प्रमुख अवलोकन को सटीक रूप से दर्शाता है?",
-      "qMr": "\"अखिलेश यांनी U.P. मतदार याद्यांमध्ये मोठ्या प्रमाणावर 'फसवणूक' केल्याचा आरोप केला आहे, असे म्हटले आहे की SP देखरेख ठेवण्यासाठी स्वतंत्र समिती स्थापन करेल\" या राष्ट्रीय आणि राजकीय उताऱ्यावर आधारित, कोणते विधान मजकूरात सादर केलेले महत्त्वाचे निरीक्षण अचूकपणे प्रतिबिंबित करते?",
-      "optsEn": [
-        "The report concludes that developments around \"Akhilesh alleges large-scale 'fraud’ in U.P. voter list\" have no policy, economic, or administrative relevance.",
-        "The text focuses solely on \"Formidable summer: on India and El Niño impact\" with no mention of \"Akhilesh alleges large-scale 'fraud’ in U.P. voter list\".",
-        "The SP chief said the BJP and its allies are attempting to re-add fake votes, which were previously deleted during the Special Intensive Revision...",
-        "The passage exclusively addresses \"Overcome the bitterness: on the Delimitation Bill, the Congress and allies\" rather than \"Akhilesh alleges large-scale 'fraud’ in U.P. voter list\"."
-      ],
-      "optsHi": [
-        "रिपोर्ट का निष्कर्ष है कि \"अखिलेश ने यूपी मतदाता सूची में बड़े पैमाने पर 'धोखाधड़ी' का आरोप लगाया है\" के घटनाक्रम की कोई नीति, आर्थिक या प्रशासनिक प्रासंगिकता नहीं है।",
-        "पाठ पूरी तरह से \"प्रचंड गर्मी: भारत पर और अल नीनो प्रभाव\" पर केंद्रित है, जिसमें \"अखिलेश ने यूपी मतदाता सूची में बड़े पैमाने पर 'धोखाधड़ी' का आरोप लगाया है\" का कोई उल्लेख नहीं है।",
-        "सपा प्रमुख ने कहा कि भाजपा और उसके सहयोगी फर्जी वोटों को फिर से जोड़ने का प्रयास कर रहे हैं, जिन्हें पहले विशेष गहन पुनरीक्षण के दौरान हटा दिया गया था...",
-        "यह परिच्छेद \"अखिलेश द्वारा यूपी मतदाता सूची में बड़े पैमाने पर 'धोखाधड़ी' का आरोप लगाने'' के बजाय विशेष रूप से \"कड़वाहट पर काबू पाएं: परिसीमन विधेयक, कांग्रेस और सहयोगियों\" को संबोधित करता है।"
-      ],
-      "optsMr": [
-        "अहवालात असा निष्कर्ष काढण्यात आला आहे की \"अखिलेश यांनी U.P. मतदार यादीत मोठ्या प्रमाणात 'फसवणूक' केल्याचा आरोप केला आहे\" या घटनांमध्ये कोणतेही धोरण, आर्थिक किंवा प्रशासकीय प्रासंगिकता नाही.",
-        "मजकूर केवळ \"जबरदस्त उन्हाळा: भारत आणि एल निनो प्रभावावर\" वर केंद्रित आहे \"अखिलेश यांनी U.P मतदार यादीत मोठ्या प्रमाणात 'फसवणूक' केल्याचा आरोप केला आहे\" असा उल्लेख नाही.",
-        "सपा प्रमुख म्हणाले की भाजप आणि त्यांचे सहयोगी बनावट मते पुन्हा जोडण्याचा प्रयत्न करीत आहेत, जी पूर्वी विशेष गहन पुनरावृत्ती दरम्यान हटविली गेली होती...",
-        "\"अखिलेश यांनी U.P. मतदार यादीत मोठ्या प्रमाणावर 'फसवणूक' केल्याचा आरोप करण्याऐवजी \"कडूपणावर मात करा: परिसीमन विधेयकावर, काँग्रेस आणि मित्रपक्षांवर\" हे परिच्छेद केवळ संबोधित करते."
-      ],
-      "ans": 2,
-      "answerIndex": 2,
-      "exp": "Correct Option (C): Passage directly states — \"The SP chief said the BJP and its allies are attempting to re-add fake votes, which were previously deleted during the Special Intensive Revision...\" | Hindi Arth: सपा प्रमुख ने कहा कि भाजपा और उसके सहयोगी फॉर्म 6 का दुरुपयोग करके फर्जी वोटों को फिर से जोड़ने का प्रयास कर रहे हैं, जिन्हें पहले मतदाता सूची के विशेष गहन पुनरीक्षण (एसआईआर) के दौरान हटा दिया गया था।",
-      "expEn": "Correct Option (C): Passage directly states — \"The SP chief said the BJP and its allies are attempting to re-add fake votes, which were previously deleted during the Special Intensive Revision...\" | Hindi Arth: सपा प्रमुख ने कहा कि भाजपा और उसके सहयोगी फॉर्म 6 का दुरुपयोग करके फर्जी वोटों को फिर से जोड़ने का प्रयास कर रहे हैं, जिन्हें पहले मतदाता सूची के विशेष गहन पुनरीक्षण (एसआईआर) के दौरान हटा दिया गया था।",
-      "expHi": "सही विकल्प (सी): गद्यांश में सीधे कहा गया है - \"सपा प्रमुख ने कहा कि भाजपा और उसके सहयोगी फर्जी वोटों को फिर से जोड़ने का प्रयास कर रहे हैं, जिन्हें पहले विशेष गहन पुनरीक्षण के दौरान हटा दिया गया था...\" | हिंदी अर्थ: सपा प्रमुखों ने कहा कि बीजेपी और उनके सहयोगी फॉर्म 6 का मिथक बनाकर फर्जीवाड़ा करने का फिर से प्रयास कर रहे हैं, जिसमें पहले धर्मगुरु के विशेष गहन पुनरीक्षण (आयुक्तआर) के दौरान हटा दिया गया था।",
-      "expMr": "योग्य पर्याय (C): पॅसेज थेट सांगतो - \"SP प्रमुख म्हणाले की भाजप आणि त्यांचे सहयोगी बनावट मते पुन्हा जोडण्याचा प्रयत्न करीत आहेत, जे पूर्वी विशेष गहन पुनरावृत्ती दरम्यान हटविले गेले होते...\" | हिंदी अर्थ: सपा प्रमुख ने कहा कि भाजपा आणि त्यांचे सहयोगी फॉर्म 6 का दुरुपयोग केल्याने फर्जी जोडून पुन्हा जोडण्याचा प्रयत्न केला जातो, प्रथम मतदाता सूची विशेष गहन पुन:क्षण (एसआईआर) के दूर केले गेले.",
-      "explanation": "Correct Option (C): Passage directly states — \"The SP chief said the BJP and its allies are attempting to re-add fake votes, which were previously deleted during the Special Intensive Revision...\" | Hindi Arth: सपा प्रमुख ने कहा कि भाजपा और उसके सहयोगी फॉर्म 6 का दुरुपयोग करके फर्जी वोटों को फिर से जोड़ने का प्रयास कर रहे हैं, जिन्हें पहले मतदाता सूची के विशेष गहन पुनरीक्षण (एसआईआर) के दौरान हटा दिया गया था।",
-      "recallTrick": "Recall Hook [National & Polity]: 'National' dikhte hi seedha 'The SP chief said the BJP and its allies are attempting to re-add' se jodo — 100% exam recall pakka!",
       "sourceType": "auto_sync"
     }
   ]
