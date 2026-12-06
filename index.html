@@ -25443,5 +25443,232 @@
   })();
   </script>
 <!-- ==================== END OF INDEX.HTML V2 PRODUCTION UPGRADE PATCH (PART 2 OF 2) ==================== -->
+<!-- ==================== INDEX.HTML V2 FINAL UNIFIED PATCH (PATCH 3 + 4 COMBINED: ZERO DUPLICATE DATES BOX, ADMIN STAGE TIMELINE + EXACT SOURCE DATES, CLEAN FEE/AGE GUARD & STAGE-ACCURATE LINKS) ==================== -->
+  <script id="snIndexV2UnifiedDatesAndGuardPatch">
+  (function () {
+    "use strict";
+
+    if (window.__SN_INDEX_V2_UNIFIED_P34__) return;
+    window.__SN_INDEX_V2_UNIFIED_P34__ = true;
+
+    const escapeHtml = window.escapeHtml || function (s) {
+      return String(s === null || s === undefined ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    };
+
+    const FEE_POLLUTION_RX = /(certificate|prescribed\s*format|grievance|cgrs\.|portal\s*:|https?:\/\/|document\s*upload|caste\s*cert)/i;
+    const DUMMY_AGE_RX = /minimum\s*18\s*years\s*\|\s*maximum\s*age\s*&\s*relaxation\s*as\s*per\s*recruitment\s*rules/i;
+
+    function detectStagePrefix(title, category) {
+      const t = String(title || "").toLowerCase();
+      if (/interview|personality\s*test|viva/.test(t)) return "Interview";
+      if (/main(?:s)?|tier[\s\-]*(?:ii|2)\b|cbt[\s\-]*2/.test(t)) return "Mains / Tier-2";
+      if (/prelim(?:s|inary)?|tier[\s\-]*(?:i|1)\b|cbt[\s\-]*1/.test(t)) return "Prelims / Tier-1";
+      if (/skill|typing|pet\b|pst\b|physical/.test(t)) return "Skill / Physical";
+      if (/final\s*(?:result|merit)/.test(t)) return "Final Merit";
+      if (category === "admit_cards") return "Admit Card";
+      if (category === "results") return "Result";
+      if (category === "answer_keys") return "Answer Key";
+      return "";
+    }
+
+    function getStatusPillHtml(dateText) {
+      if (!dateText || typeof window.parsePortalDate !== "function") return "";
+      const dt = window.parsePortalDate(dateText);
+      if (!dt) return "";
+      const istMid = typeof window.getIstClockParts === "function" ? window.getIstClockParts().midnightMs : Date.now();
+      const rowMid = Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth(), dt.getUTCDate());
+      if (rowMid < istMid) return `<span style="background:#dcfce7;color:#15803d;padding:2px 6px;border-radius:4px;font-size:0.64rem;font-weight:900;margin-left:5px;">✔ Completed</span>`;
+      if (rowMid === istMid) return `<span style="background:#dc2626;color:#ffffff;padding:2px 6px;border-radius:4px;font-size:0.64rem;font-weight:900;margin-left:5px;">⏳ Today</span>`;
+      return `<span style="background:#e0f2fe;color:#0369a1;padding:2px 6px;border-radius:4px;font-size:0.64rem;font-weight:900;margin-left:5px;">📅 Scheduled</span>`;
+    }
+
+    function collectUnifiedDeduplicatedDates(raw) {
+      if (!raw || typeof raw !== "object") return [];
+      const merged = [];
+      const seenKeys = new Set();
+
+      const pushRow = (stage, label, date, link) => {
+        const st = String(stage || "Exam Schedule").trim();
+        const lb = String(label || "").trim();
+        const dt = String(date || "").trim();
+        const lk = (link && /^https?:\/\//i.test(String(link).trim())) ? String(link).trim() : "";
+        if (!lb || (!dt && !lk)) return;
+
+        // Deduplicate cleanly so exact_dates_list & stage_timeline never repeat a row
+        const normKey = `${st.toLowerCase().slice(0, 12)}_${dt.toLowerCase()}_${lb.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 18)}`;
+        const dateStageKey = dt ? `${st.toLowerCase()}_${dt.toLowerCase()}` : "";
+        if (seenKeys.has(normKey)) return;
+
+        // If same stage+date already exists, upgrade its link instead of adding a duplicate row
+        if (dateStageKey && seenKeys.has(dateStageKey)) {
+          const hit = merged.find(x => `${x.stage.toLowerCase()}_${x.date.toLowerCase()}` === dateStageKey);
+          if (hit && lk && !hit.link) hit.link = lk;
+          return;
+        }
+
+        seenKeys.add(normKey);
+        if (dateStageKey) seenKeys.add(dateStageKey);
+        merged.push({ stage: st, label: lb, date: dt, link: lk });
+      };
+
+      // 1. Source verbatim dates from scraper (exact_dates_list)
+      if (Array.isArray(raw.exact_dates_list)) {
+        raw.exact_dates_list.forEach(x => {
+          if (x && typeof x === "object") pushRow(x.stage, x.label, x.date, x.link);
+        });
+      }
+
+      // 2. Admin Panel / multi-stage manual timeline (stage_timeline)
+      if (Array.isArray(raw.stage_timeline)) {
+        raw.stage_timeline.forEach(x => {
+          if (x && typeof x === "object") pushRow(x.stage, x.label || `${x.stage} ${x.event || ""}`, x.date, x.link);
+        });
+      }
+
+      // 3. Explicit stage keys inside important_dates (only if genuinely present)
+      const imp = raw.important_dates || {};
+      const explicitPairs = [
+        ["Prelims / Tier-1", "Prelims Admit Card",  imp.prelims_admit_card_date, raw.prelims_admit_link],
+        ["Prelims / Tier-1", "Prelims Exam Date",   imp.prelims_exam_date,       ""],
+        ["Prelims / Tier-1", "Prelims Answer Key",  imp.prelims_answer_key_date, raw.prelims_answer_key_link],
+        ["Prelims / Tier-1", "Prelims Result Date", imp.prelims_result_date,     raw.prelims_result_link],
+        ["Mains / Tier-2",   "Mains Admit Card",    imp.mains_admit_card_date,   raw.mains_admit_link],
+        ["Mains / Tier-2",   "Mains Exam Date",     imp.mains_exam_date,         ""],
+        ["Mains / Tier-2",   "Mains Answer Key",    imp.mains_answer_key_date,   raw.mains_answer_key_link],
+        ["Mains / Tier-2",   "Mains Result Date",   imp.mains_result_date,       raw.mains_result_link],
+        ["Skill / PET / PST","Skill / PET / PST",   imp.skill_test_date,         raw.skill_admit_link],
+        ["Interview / DV",   "Interview Admit Card",imp.interview_admit_date,    raw.interview_admit_link],
+        ["Interview / DV",   "Interview / DV Date", imp.interview_date,          ""],
+        ["Final Selection",  "Final Result / Merit",imp.final_result_date,       raw.final_result_link]
+      ];
+      explicitPairs.forEach(([st, lb, dt, lk]) => pushRow(st, lb, dt, lk));
+
+      return merged;
+    }
+
+    const prevOpenSarkari = window.openSarkariOpenPage;
+    if (typeof prevOpenSarkari === "function") {
+      window.openSarkariOpenPage = function (postId) {
+        const out = prevOpenSarkari.apply(this, arguments);
+        const modal = document.getElementById("snSarkariResultModal");
+        const pWrap = (window.livePublishedPosts || []).find(x => String(x.id) === String(postId));
+        if (!modal || !pWrap || !pWrap.raw) return out;
+
+        const raw = pWrap.raw;
+        const cat = String(pWrap.category || raw.category || "latest_jobs");
+        const title = String(pWrap.title || raw.title || "");
+        const stagePrefix = detectStagePrefix(title, cat);
+        const isNonFormPost = (cat === "admit_cards" || cat === "results" || cat === "answer_keys") ||
+          /\b(interview|call\s*letter|admit\s*card|result|merit|answer\s*key)\b/i.test(title);
+
+        // 1. CLEAN HARDCODED APPLY LABELS & POLLUTED FEE / DUMMY AGE CELLS
+        const pairGrid = modal.querySelector(".sn-short-pair-grid");
+        if (pairGrid) {
+          Array.from(pairGrid.querySelectorAll(".sn-pair-cell")).forEach(cell => {
+            const strong = cell.querySelector("strong");
+            const lblTxt = strong ? String(strong.textContent || "") : "";
+            const fullTxt = String(cell.textContent || "");
+
+            if (/official\s*notification\s*release\s*date/i.test(lblTxt) && isNonFormPost && stagePrefix) {
+              strong.textContent = `📜 ${stagePrefix} Notice Release Date:`;
+            }
+
+            if (/form\s*apply\s*start\s*date/i.test(lblTxt) && isNonFormPost) {
+              const dateVal = fullTxt.replace(lblTxt, "").trim();
+              if (!dateVal || /refer|check|notice/i.test(dateVal)) {
+                cell.style.display = "none";
+              } else {
+                strong.textContent = stagePrefix === "Interview"
+                  ? "🎙️ Interview Start Date:"
+                  : `📅 ${stagePrefix || "Exam"} Start / Active Date:`;
+              }
+            }
+
+            if (/form\s*apply\s*last\s*date/i.test(lblTxt) && isNonFormPost) {
+              const dateVal = fullTxt.replace(lblTxt, "").trim();
+              if (!dateVal || /check\s*notice|window\s*closed|refer\s*official/i.test(dateVal)) {
+                cell.style.display = "none";
+              }
+            }
+
+            if (/general\s*\/?\s*obc|sc\s*\/?\s*st/i.test(lblTxt) && /fee/i.test(lblTxt)) {
+              const valOnly = fullTxt.replace(lblTxt, "").trim();
+              if (!valOnly || FEE_POLLUTION_RX.test(valOnly) || (isNonFormPost && !/(₹|rs\.?|inr|free|nil|exempt|\d{2,4})/i.test(valOnly))) {
+                cell.style.display = "none";
+              }
+            }
+
+            if (/age\s*limit/i.test(lblTxt) && DUMMY_AGE_RX.test(fullTxt)) {
+              cell.style.display = "none";
+            }
+          });
+        }
+
+        // 2. RENDER SINGLE UNIFIED STAGE-WISE IMPORTANT DATES BOX (ZERO DUPLICATES!)
+        modal.querySelectorAll(".sn-exam-stage-lifecycle-box, .sn-exact-source-dates-box, .sn-unified-stage-dates-box").forEach(el => el.remove());
+
+        const allDates = collectUnifiedDeduplicatedDates(raw);
+        if (allDates.length > 0 && pairGrid && pairGrid.parentNode) {
+          const grouped = new Map();
+          allDates.forEach(item => {
+            if (!grouped.has(item.stage)) grouped.set(item.stage, []);
+            grouped.get(item.stage).push(item);
+          });
+
+          let bodyHtml = "";
+          grouped.forEach((rows, stageName) => {
+            bodyHtml += `<div style="background:#041922;color:#f8c016;padding:6px 10px;font-size:0.73rem;font-weight:900;">🪜 ${escapeHtml(stageName)}</div>`;
+            rows.forEach(r => {
+              bodyHtml += `
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding:7px 10px;border-bottom:1px solid #e2e8f0;background:#ffffff;font-size:0.76rem;">
+                  <div>
+                    <strong style="color:#094053;">${escapeHtml(r.label)}:</strong>
+                    <span style="color:#0f172a;font-weight:800;margin-left:4px;">${escapeHtml(r.date || "Official Notice Link")}</span>
+                    ${getStatusPillHtml(r.date)}
+                  </div>
+                  ${r.link ? `<a href="${escapeHtml(r.link)}" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#094053,#006975);color:#f8c016;text-decoration:none;padding:4px 9px;border-radius:6px;font-size:0.69rem;font-weight:900;white-space:nowrap;">Direct Link ↗</a>` : ""}
+                </div>`;
+            });
+          });
+
+          const card = document.createElement("div");
+          card.className = "sn-unified-stage-dates-box";
+          card.style.cssText = "margin:10px 0 12px 0;border:2px solid #094053;border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(9,64,83,0.12);";
+          card.innerHTML = `
+            <div style="background:linear-gradient(90deg,#094053,#006975);color:#ffffff;padding:8px 12px;font-size:0.8rem;font-weight:900;">
+              📅 Official Stage-Wise Important Dates &amp; Direct Links
+            </div>
+            <div>${bodyHtml}</div>`;
+          pairGrid.parentNode.insertBefore(card, pairGrid.nextSibling);
+        }
+
+        // 3. FIX CONTRADICTORY "APPLY ONLINE" & DUPLICATE "REGISTRATION CLOSED" ON NON-FORM POSTS
+        if (isNonFormPost) {
+          modal.querySelectorAll("a, button, div").forEach(el => {
+            if (el.children.length > 3) return;
+            const txt = String(el.textContent || "");
+            if (/apply\s*online\s*[—\-]\s*official\s*registration\s*link/i.test(txt)) {
+              const targetNode = Array.from(el.querySelectorAll("span, strong, div")).find(n => /apply\s*online/i.test(n.textContent || "")) || el;
+              if (stagePrefix === "Interview") {
+                targetNode.textContent = targetNode.textContent.replace(/apply\s*online\s*[—\-]\s*official\s*registration\s*link/i, "Download Interview Call Letter / Login");
+              } else {
+                targetNode.textContent = targetNode.textContent.replace(/apply\s*online\s*[—\-]\s*official\s*registration\s*link/i, `Official ${stagePrefix || "Candidate"} Portal`);
+              }
+            }
+            if (/apply\s*online\s*\/\s*registration\s*portal/i.test(txt) && /registration\s*closed/i.test(txt)) {
+              const row = el.closest("a, button, .sn-link-row, .sn-official-link-btn") || el;
+              if (row && row.parentElement && row.textContent.length < 120) row.style.display = "none";
+            }
+          });
+        }
+
+        return out;
+      };
+    }
+  })();
+  </script>
+<!-- ==================== END OF INDEX.HTML V2 FINAL UNIFIED PATCH ==================== -->    
 </body>
 </html>
