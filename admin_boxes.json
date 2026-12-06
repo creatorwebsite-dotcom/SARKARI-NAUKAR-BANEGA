@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "06 Dec 2026, 07:31:44 AM IST",
-  "last_2hr_sync_ist": "06 Dec 2026, 07:31:44 AM IST",
+  "updated_at": "06 Dec 2026, 09:13:52 AM IST",
+  "last_2hr_sync_ist": "06 Dec 2026, 09:14:36 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -165,15 +165,15 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-06T07:31:44+05:30",
+  "last_2hr_sync_iso": "2026-12-06T09:14:36+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 5,
-  "unseen_auto_published_count": 354,
+  "pruned_posts_last_run": 2,
+  "unseen_auto_published_count": 366,
   "category_counts": {
-    "latest_jobs": 72,
-    "results": 76,
-    "admit_cards": 73,
-    "answer_keys": 47,
+    "latest_jobs": 82,
+    "results": 80,
+    "admit_cards": 74,
+    "answer_keys": 52,
     "syllabus": 41,
     "admissions": 37
   },
@@ -187,10 +187,69 @@
   ],
   "last_trigger_source": "cron-job.org / Admin Dispatch",
   "sync_health": {
+    "run_mode": "full",
     "editorial_engine": "ok",
     "recruitment_engine": "ok",
-    "verified_posts": 426,
-    "restored_from_backup": [],
-    "extra_pruned": 8
+    "editorial_error": "",
+    "recruitment_error": "",
+    "rollbacks": [],
+    "oversized_warnings": [
+      "jobs_content.json:2756.9KB"
+    ],
+    "file_sizes_kb": {
+      "jobs_database.json": 550.7,
+      "jobs_part1_latest.json": 151.9,
+      "jobs_part2_results_admit.json": 208.6,
+      "jobs_part3_keys_syl_adm.json": 190.2,
+      "jobs_dates.json": 281.9,
+      "jobs_links.json": 258.7,
+      "jobs_content.json": 2756.9,
+      "exam_blueprints.json": 17.7,
+      "the_hindu_daily.json": 1.0,
+      "editorial_day1.json": 344.9,
+      "editorial_day2.json": 364.3,
+      "editorial_day3.json": 123.5,
+      "daily_gk_live.json": 306.7,
+      "cutoff_live_feed.json": 0.1,
+      "admin_boxes.json": 7.1,
+      "google_jobs_schema.json": 75.5,
+      "sitemap.xml": 24.5
+    },
+    "checked_at_ist": "06 Dec 2026, 09:14:36 AM IST"
+  },
+  "editorial_sync_ist": "06 Dec 2026, 09:13:32 AM IST",
+  "editorial_split_manifest": {
+    "splitVersion": 2,
+    "indexFile": "the_hindu_daily.json",
+    "dayFiles": [
+      "editorial_day1.json",
+      "editorial_day2.json",
+      "editorial_day3.json"
+    ],
+    "availableDates": [
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04"
+    ],
+    "totalArticles": 38
+  },
+  "daily_gk_total_questions": 35,
+  "review_queue_count": 87,
+  "split_manifest": {
+    "version": 2,
+    "master_cards": "jobs_database.json",
+    "category_parts": [
+      "jobs_part1_latest.json",
+      "jobs_part2_results_admit.json",
+      "jobs_part3_keys_syl_adm.json"
+    ],
+    "dates_file": "jobs_dates.json",
+    "links_file": "jobs_links.json",
+    "content_file": "jobs_content.json",
+    "blueprints_file": "exam_blueprints.json",
+    "cutoff_file": "cutoff_live_feed.json",
+    "total_posts": 453,
+    "published_posts": 366,
+    "review_posts": 87
   }
 }
