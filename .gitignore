@@ -1,0 +1,83 @@
+# ==============================================================================
+# SARKARI NAUKAR BANEGA — PRODUCTION .gitignore
+# (Safe for 17 Split-JSON Portal Files, GitHub Actions, Python 3.12 & Acode)
+# ==============================================================================
+
+# 1. Atomic Temporary & Backup Files (Created During Bot Writes)
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+/tmp/
+
+# 2. Secrets, API Keys & Local Credentials (NEVER Commit!)
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+github_token.txt
+pat.txt
+
+# 3. Admin Panel Manual Export Backups (Prevent Accidental Repo Bloat)
+portal_full_backup*.json
+*_backup_*.json
+
+# 4. Python Cache, Virtual Environments & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+venv/
+.venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 5. Runtime Error & Debug Logs
+*.log
+sn_ed_err.log
+sn_rec_err.log
+sn_bot_status.json
+
+# 6. OS, Android / Acode & Desktop Editor Junk
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.acode/
+*.orig
+
+# 7. Explicit Safety Whitelist (Never Ignore Core Portal Files)
+!jobs_database.json
+!jobs_part1_latest.json
+!jobs_part2_results_admit.json
+!jobs_part3_keys_syl_adm.json
+!jobs_dates.json
+!jobs_links.json
+!jobs_content.json
+!exam_blueprints.json
+!the_hindu_daily.json
+!editorial_day1.json
+!editorial_day2.json
+!editorial_day3.json
+!daily_gk_live.json
+!cutoff_live_feed.json
+!admin_boxes.json
+!google_jobs_schema.json
+!sitemap.xml
+!requirements.txt
+!robots.txt
