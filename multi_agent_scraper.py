@@ -3222,3 +3222,473 @@ def main():
 if __name__ == "__main__":
     main()
 # ==================== END OF MULTI_AGENT_SCRAPER.PY (PART 2B OF 2) ====================
+# ==================== ZERO-EDIT SELF-CONTAINED POST-PROCESSOR PLUGIN ====================
+# (Multi-Stage Exam Lifecycle + Exact Source-Label Dates + Strict Fee/Age/Link Guard +
+#  Option A Grounded Gemini + Option B DOM Table/Link Parser + Dashboard Live IST Stamps)
+
+import os as _sn_os
+import re as _sn_re
+import json as _sn_json
+import urllib.request as _sn_req
+from datetime import datetime as _sn_dt, timedelta as _sn_td, timezone as _sn_tz
+
+try:
+    from bs4 import BeautifulSoup as _SnSoup
+except Exception:
+    _SnSoup = None
+
+_SN_IST = _sn_tz(_sn_td(hours=5, minutes=30))
+
+_SN_STAGE_TIER_RULES = [
+    ("Application & Notice", _sn_re.compile(r"\b(apply|application|registration|correction|edit\s*window|notification|advt|fee\s*(?:payment|last))\b", _sn_re.I)),
+    ("Prelims / Tier-1",     _sn_re.compile(r"\b(pre(?:lim(?:s|inary)?)?|tier[\s\-]*(?:i|1)\b|cbt[\s\-]*1|phase[\s\-]*1|stage[\s\-]*1|paper[\s\-]*1)\b", _sn_re.I)),
+    ("Mains / Tier-2",       _sn_re.compile(r"\b(main(?:s)?|tier[\s\-]*(?:ii|2)\b|cbt[\s\-]*2|phase[\s\-]*2|stage[\s\-]*2|paper[\s\-]*2)\b", _sn_re.I)),
+    ("Skill / PET / PST",    _sn_re.compile(r"\b(skill\s*test|typing\s*test|pet\b|pst\b|physical\s*(?:test|exam|efficiency|standard)|trade\s*test|tier[\s\-]*(?:iii|3)\b)\b", _sn_re.I)),
+    ("Interview / DV",       _sn_re.compile(r"\b(interview|viva|personality\s*test|document\s*verification|\bdv\b|medical\s*exam)\b", _sn_re.I)),
+    ("Final Selection",      _sn_re.compile(r"\b(final\s*(?:result|merit|selection|cutoff|answer\s*key)|provisional\s*allotment|joining)\b", _sn_re.I)),
+    ("Written / Exam Stage", _sn_re.compile(r"\b(written\s*exam|exam\s*(?:date|city|admit)|cbt\s*(?:date|exam)|admit\s*card|hall\s*ticket|answer\s*key|result\s*date|score\s*card)\b", _sn_re.I)),
+]
+
+_SN_STAGE_EVENT_RULES = [
+    ("Admit Card",     _sn_re.compile(r"\b(admit\s*card|hall\s*ticket|call\s*letter|exam\s*city|intimation)\b", _sn_re.I)),
+    ("Answer Key",     _sn_re.compile(r"\b(answer\s*key|response\s*sheet|objection)\b", _sn_re.I)),
+    ("Result Date",    _sn_re.compile(r"\b(result|merit\s*list|score\s*card|scorecard|marks|cutoff|cut[\-\s]?off|shortlist)\b", _sn_re.I)),
+    ("Interview Date", _sn_re.compile(r"\b(interview|viva|personality\s*test|document\s*verif|\bdv\b|medical)\b", _sn_re.I)),
+    ("Exam Date",      _sn_re.compile(r"\b(exam\s*date|cbt\s*date|test\s*date|written\s*exam|physical|pet\b|pst\b|skill|typing)\b", _sn_re.I)),
+    ("Notice / Form",  _sn_re.compile(r"\b(apply|application|registration|correction|fee|notification|advt)\b", _sn_re.I)),
+]
+
+_SN_STAGE_ORDER = {
+    "Application & Notice": 1,
+    "Prelims / Tier-1": 2,
+    "Written / Exam Stage": 3,
+    "Mains / Tier-2": 4,
+    "Skill / PET / PST": 5,
+    "Interview / DV": 6,
+    "Final Selection": 7,
+    "Exam Schedule": 8,
+}
+
+_SN_EVENT_ORDER = {
+    "Notice / Form": 1,
+    "Admit Card": 2,
+    "Exam Date": 3,
+    "Answer Key": 4,
+    "Result Date": 5,
+    "Interview Date": 6,
+}
+
+_SN_EXACT_DATE_RX = _sn_re.compile(
+    r"\b(\d{1,2}[\s\/\-\.]+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[\s\/\-\.,]+20[23]\d|"
+    r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}[,\s]+20[23]\d|"
+    r"\d{1,2}[\/\-\.]\d{1,2}[\/\-\.]20[23]\d|"
+    r"\d{1,2}\s*(?:to|\-|–)\s*\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+20[23]\d|"
+    r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+20[23]\d)\b",
+    _sn_re.I,
+)
+
+_SN_NON_APPLY_RX = _sn_re.compile(
+    r"\b(interview|viva|personality\s*test|call\s*letter|admit\s*card|hall\s*ticket|"
+    r"exam\s*(?:date|city|start|commenc)|cbt|written\s*test|prelim(?:s|inary)?|tier[\s\-]*[123iv]+|"
+    r"main(?:s)?|result|merit|score\s*card|answer\s*key|objection|document\s*verif|\bdv\b|"
+    r"physical|pet\b|pst\b|skill\s*test|typing|medical|counselling|allotment|joining)\b",
+    _sn_re.I,
+)
+
+_SN_TRUE_APPLY_START_RX = _sn_re.compile(
+    r"\b(application\s*(?:begin|start|open)|apply\s*(?:online\s*)?(?:start|from|begin)|"
+    r"registration\s*(?:start|begin|open)|online\s*form\s*start|opening\s*date\s*(?:of|for)\s*(?:online\s*)?(?:application|registration))\b",
+    _sn_re.I,
+)
+
+_SN_TRUE_APPLY_LAST_RX = _sn_re.compile(
+    r"\b(last\s*date\s*(?:for|to|of)\s*(?:apply|online|registration|submission|form)|"
+    r"closing\s*date\s*(?:of|for)\s*(?:online\s*)?(?:application|registration)|"
+    r"apply\s*online\s*last\s*date|registration\s*last\s*date)\b",
+    _sn_re.I,
+)
+
+_SN_TRUE_FEE_LAST_RX = _sn_re.compile(
+    r"\b(pay\s*exam\s*fee\s*last\s*date|fee\s*(?:payment\s*)?last\s*date|last\s*date\s*(?:for|to)\s*pay\s*fee)\b",
+    _sn_re.I,
+)
+
+_SN_FEE_JUNK_RX = _sn_re.compile(
+    r"(certificate|prescribed\s*format|grievance|cgrs\.|portal|https?:\/\/|\.gov\.in|\.ibps\.in|\.nic\.in|"
+    r"document\s*upload|affidavit|caste\s*cert|non[\-\s]?creamy|income\s*cert|photograph|signature)",
+    _sn_re.I,
+)
+
+_SN_FEE_VALID_RX = _sn_re.compile(r"(₹|\brs\.?\s*\d+|\binr\s*\d+|\b\d{2,4}\s*\/\-|\bfree\b|\bnil\b|\bexempt(?:ed)?\b|\bno\s*fee\b)", _sn_re.I)
+
+_SN_REAL_AGE_RX = _sn_re.compile(
+    r"(?:minimum\s*age\s*[:\-]?\s*(\d{2})\s*years?|maximum\s*age\s*[:\-]?\s*(\d{2})\s*years?|"
+    r"age\s*limit\s*[:\-]?\s*(\d{2})\s*(?:to|\-|–)\s*(\d{2})\s*years?)",
+    _sn_re.I,
+)
+
+_SN_AGG_DOMAIN_RX = _sn_re.compile(r"(sarkariresult\.com|freejobalert\.com|rojgarresult\.com|sarkariexam\.com)", _sn_re.I)
+
+
+def _sn_load_json(path, default):
+    if not _sn_os.path.exists(path):
+        return default
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return _sn_json.load(fh)
+    except Exception:
+        return default
+
+
+def _sn_save_json_atomic(path, obj, compact=True):
+    txt = _sn_json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else _sn_json.dumps(obj, ensure_ascii=False, indent=2)
+    _sn_json.loads(txt)
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(txt)
+    _sn_os.replace(tmp, path)
+
+
+def _sn_detect_stage_and_event(label_txt):
+    stage = next((nm for nm, rx in _SN_STAGE_TIER_RULES if rx.search(label_txt)), "Exam Schedule")
+    event = next((nm for nm, rx in _SN_STAGE_EVENT_RULES if rx.search(label_txt)), "Exam Date")
+    return stage, event
+
+
+def _sn_clean_link(url):
+    u = str(url or "").strip()
+    if not u.startswith("http"):
+        return ""
+    if _SN_AGG_DOMAIN_RX.search(u) and not u.lower().split("?")[0].endswith(".pdf"):
+        return ""
+    return u
+
+
+def _sn_fetch_source_soup(url):
+    if not url or not str(url).startswith("http") or _SnSoup is None:
+        return None, ""
+    try:
+        req = _sn_req.Request(
+            str(url),
+            headers={"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36"},
+        )
+        with _sn_req.urlopen(req, timeout=10) as resp:
+            html = resp.read().decode("utf-8", errors="ignore")
+        soup = _SnSoup(html, "lxml") if html else None
+        text = soup.get_text("\n", strip=True) if soup else ""
+        return soup, text
+    except Exception:
+        return None, ""
+
+
+def extract_exam_stage_timeline_ab(title, soup, raw_text, candidate_links=None):
+    """Option B (DOM Table/List + Text) exact verbatim source dates & stage-wise direct links."""
+    exact_items = []
+    seen = set()
+
+    def _add(raw_label, raw_date, raw_link=""):
+        lbl = _sn_re.sub(r"[\s:–\-]+$", "", _sn_re.sub(r"\s+", " ", str(raw_label or ""))).strip()
+        lbl = _sn_re.sub(r"^[\•\*\-\d\.\)\s]+", "", lbl).strip()
+        dt = _sn_re.sub(r"\s+", " ", str(raw_date or "")).strip()[:45]
+        lk = _sn_clean_link(raw_link)
+        if not lbl or len(lbl) < 4 or len(lbl) > 85 or (not dt and not lk):
+            return
+        if _sn_re.search(r"(age\s*as\s*on|born\s*between|helpline|date\s*of\s*birth|\bdob\b)", lbl, _sn_re.I):
+            return
+        stage, event = _sn_detect_stage_and_event(lbl)
+        key = f"{lbl.lower()}_{dt.lower()}"
+        if key in seen:
+            return
+        seen.add(key)
+        is_apply = bool(_SN_TRUE_APPLY_START_RX.search(lbl) or _SN_TRUE_APPLY_LAST_RX.search(lbl)) and not bool(_SN_NON_APPLY_RX.search(lbl))
+        exact_items.append({
+            "label": lbl,
+            "date": dt,
+            "stage": stage,
+            "event": event,
+            "is_apply_date": is_apply,
+            "link": lk,
+        })
+
+    if soup is not None:
+        for tr in soup.find_all("tr"):
+            cells = [c.get_text(" ", strip=True) for c in tr.find_all(["th", "td"])]
+            a_tag = tr.find("a", href=True)
+            href = a_tag["href"] if a_tag else ""
+            if len(cells) >= 2 and len(cells[0]) <= 85:
+                dm = _SN_EXACT_DATE_RX.search(cells[1])
+                if dm:
+                    _add(cells[0], dm.group(1), href)
+                    continue
+            row_txt = tr.get_text(" ", strip=True)
+            if ":" in row_txt and len(row_txt) <= 190:
+                p1, p2 = row_txt.split(":", 1)
+                dm = _SN_EXACT_DATE_RX.search(p2)
+                if dm:
+                    _add(p1, dm.group(1), href)
+
+        for li in soup.find_all("li"):
+            txt = li.get_text(" ", strip=True)
+            if 10 <= len(txt) <= 190 and ":" in txt:
+                p1, p2 = txt.split(":", 1)
+                dm = _SN_EXACT_DATE_RX.search(p2)
+                if dm:
+                    a_tag = li.find("a", href=True)
+                    _add(p1, dm.group(1), a_tag["href"] if a_tag else "")
+
+    for line in str(raw_text or "").splitlines():
+        lc = line.strip()
+        if 10 <= len(lc) <= 190 and ":" in lc:
+            p1, p2 = lc.split(":", 1)
+            dm = _SN_EXACT_DATE_RX.search(p2)
+            if dm:
+                _add(p1, dm.group(1), "")
+
+    # Attach matching stage links from candidate_links if not already paired
+    for item in exact_items:
+        if item["link"] or not candidate_links:
+            continue
+        stage_tok = item["stage"].split(" / ")[0].lower()
+        ev_tok = item["event"].split(" ")[0].lower()
+        for cl in candidate_links:
+            if not isinstance(cl, dict):
+                continue
+            cl_lbl = str(cl.get("label") or "").lower()
+            cl_url = _sn_clean_link(cl.get("url"))
+            if cl_url and stage_tok in cl_lbl and ev_tok in cl_lbl:
+                item["link"] = cl_url
+                break
+
+    exact_items.sort(key=lambda x: (_SN_STAGE_ORDER.get(x["stage"], 9), _SN_EVENT_ORDER.get(x["event"], 9)))
+    return exact_items
+
+
+def _sn_refine_dates_gemini_option_a(title, category, raw_text, base_items):
+    """Option A: Grounded Gemini stage-specific date verifier (zero invented dates)."""
+    api_key = _sn_os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or len(str(raw_text or "")) < 140:
+        return base_items
+    prompt = (
+        "Extract ONLY explicitly written exam dates from the notice text below with their EXACT stage-specific names.\n"
+        "RULES:\n"
+        "1. NEVER label an Interview Start Date, Exam Date, or Admit Card Date as 'Apply Start Date'.\n"
+        "2. Preserve exact stage names (e.g., 'Interview Notice Release Date', 'Interview Start Date', 'Prelims Exam Date', "
+        "'Prelims Result Date', 'Mains Admit Card Date', 'Mains Result Date', 'PET / PST Date', 'Online Apply Start Date').\n"
+        "3. Return ONLY JSON array: [{\"label\":\"Exact Date Name\",\"date\":\"Exact Date\",\"stage\":\"Application & Notice | Prelims / Tier-1 | Written / Exam Stage | Mains / Tier-2 | Skill / PET / PST | Interview / DV | Final Selection\",\"is_apply_date\":false}]\n\n"
+        f"Title: {title}\nCategory: {category}\nNotice:\n{str(raw_text)[:3000]}"
+    )
+    try:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.05, "responseMimeType": "application/json"},
+        }
+        req = _sn_req.Request(endpoint, data=_sn_json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
+        with _sn_req.urlopen(req, timeout=12) as resp:
+            body = _sn_json.loads(resp.read().decode("utf-8", errors="ignore"))
+        txt = body["candidates"][0]["content"]["parts"][0]["text"]
+        arr = _sn_json.loads(_sn_re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip(), flags=_sn_re.I))
+        if isinstance(arr, list) and arr:
+            merged = list(base_items)
+            seen_d = {(x["date"].lower(), x["stage"].lower()) for x in merged}
+            for it in arr:
+                if not isinstance(it, dict):
+                    continue
+                lbl = str(it.get("label") or "").strip()[:85]
+                dt = str(it.get("date") or "").strip()[:45]
+                if not lbl or not dt:
+                    continue
+                # Anti-hallucination verification: day number must exist in source text
+                dnum = _sn_re.search(r"\b\d{1,2}\b", dt)
+                if dnum and dnum.group(0) not in str(raw_text):
+                    continue
+                st, ev = _sn_detect_stage_and_event(lbl)
+                st_final = str(it.get("stage") or st).strip()
+                if (dt.lower(), st_final.lower()) not in seen_d:
+                    seen_d.add((dt.lower(), st_final.lower()))
+                    is_ap = bool(it.get("is_apply_date")) and not bool(_SN_NON_APPLY_RX.search(lbl))
+                    merged.append({"label": lbl, "date": dt, "stage": st_final, "event": ev, "is_apply_date": is_ap, "link": ""})
+            merged.sort(key=lambda x: (_SN_STAGE_ORDER.get(x["stage"], 9), _SN_EVENT_ORDER.get(x["event"], 9)))
+            return merged
+    except Exception:
+        pass
+    return base_items
+
+
+def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, soup=None, raw_text="", allow_gemini=False):
+    """Applies Option B + Option A exact dates, Fee guard, Age guard, and stage-accurate link labels."""
+    title = str(card.get("title") or "")
+    cat = str(card.get("category") or "latest_jobs")
+    combined_text = "\n".join([
+        str(raw_text or ""),
+        str(content_entry.get("plain_full_description") or ""),
+        str(content_entry.get("overview") or ""),
+        str(content_entry.get("summary") or ""),
+    ]).strip()
+
+    cand_links = link_entry.get("all_links") if isinstance(link_entry.get("all_links"), list) else []
+    exact_dates = extract_exam_stage_timeline_ab(title, soup, combined_text, cand_links)
+    if allow_gemini:
+        exact_dates = _sn_refine_dates_gemini_option_a(title, cat, combined_text, exact_dates)
+
+    if exact_dates:
+        date_entry["exact_dates_list"] = exact_dates
+        date_entry["stage_timeline"] = [x for x in exact_dates if x.get("stage") != "Application & Notice"]
+
+    # 1. Prevent Interview/Admit/Result start dates from polluting Apply Start / Last Date
+    is_non_apply = cat in ("admit_cards", "results", "answer_keys") or bool(
+        _sn_re.search(r"\b(interview|call\s*letter|admit\s*card|result|merit|score\s*card|answer\s*key)\b", title, _sn_re.I)
+    )
+    imp = date_entry.get("important_dates") if isinstance(date_entry.get("important_dates"), dict) else {}
+    real_apply_start = next((x["date"] for x in exact_dates if _SN_TRUE_APPLY_START_RX.search(x["label"]) and not _SN_NON_APPLY_RX.search(x["label"])), "")
+    real_apply_last  = next((x["date"] for x in exact_dates if _SN_TRUE_APPLY_LAST_RX.search(x["label"]) and not _SN_NON_APPLY_RX.search(x["label"])), "")
+    real_fee_last    = next((x["date"] for x in exact_dates if _SN_TRUE_FEE_LAST_RX.search(x["label"])), "")
+
+    if is_non_apply:
+        imp["apply_start_date"] = real_apply_start
+        imp["last_date"] = real_apply_last
+        card["applyStartDate"] = real_apply_start
+        card["lastDate"] = real_apply_last
+        date_entry["applyStartDate"] = real_apply_start
+        date_entry["lastDate"] = real_apply_last
+    else:
+        if real_apply_start:
+            imp["apply_start_date"] = real_apply_start
+            card["applyStartDate"] = real_apply_start
+            date_entry["applyStartDate"] = real_apply_start
+        if real_apply_last:
+            imp["last_date"] = real_apply_last
+            card["lastDate"] = real_apply_last
+            date_entry["lastDate"] = real_apply_last
+
+    if real_fee_last:
+        imp["fee_last_date"] = real_fee_last
+        card["feeLastDate"] = real_fee_last
+        date_entry["feeLastDate"] = real_fee_last
+    date_entry["important_dates"] = imp
+
+    # 2. Strict Fee Guard (removes Caste Certificate / Grievance Portal junk)
+    def _clean_fee(val):
+        s = str(val or "").strip()
+        if not s or _SN_FEE_JUNK_RX.search(s) or not _SN_FEE_VALID_RX.search(s):
+            return ""
+        return s
+
+    content_entry["feeGen"] = _clean_fee(content_entry.get("feeGen"))
+    content_entry["feeSc"] = _clean_fee(content_entry.get("feeSc"))
+    if isinstance(content_entry.get("application_fee"), list):
+        content_entry["application_fee"] = [_clean_fee(f) for f in content_entry["application_fee"] if _clean_fee(f)]
+
+    # 3. Strict Age Guard (removes dummy "Minimum 18 Years" fallback when notice has no age)
+    if not _SN_REAL_AGE_RX.search(combined_text):
+        age_txt = str(content_entry.get("ageLimitText") or "")
+        if "18" in str(content_entry.get("ageMin") or "") and "as per" in age_txt.lower():
+            content_entry["ageMin"] = ""
+            content_entry["ageMax"] = ""
+            content_entry["ageLimitText"] = ""
+            content_entry["age_criteria"] = []
+
+    # 4. Stage-Accurate Link Labels on Interview / Admit Card / Result / Answer Key posts
+    if is_non_apply and isinstance(link_entry.get("all_links"), list):
+        fixed_links = []
+        for lk in link_entry["all_links"]:
+            if not isinstance(lk, dict):
+                continue
+            lbl = str(lk.get("label") or "").strip()
+            url = str(lk.get("url") or "").strip()
+            if _sn_re.search(r"apply\s*online|registration\s*link", lbl, _sn_re.I):
+                if _sn_re.search(r"interview", title, _sn_re.I):
+                    lbl = "Download Interview Call Letter / Candidate Login"
+                elif cat == "admit_cards":
+                    lbl = "Download Official Admit Card / Login Portal"
+                elif cat == "results":
+                    lbl = "Check Official Result / Scorecard Portal"
+                elif cat == "answer_keys":
+                    lbl = "Check Official Answer Key / Objection Portal"
+            fixed_links.append({"label": lbl, "url": url})
+        link_entry["all_links"] = fixed_links
+
+
+def run_exact_stage_and_date_postprocessor():
+    """Post-processes all Split-JSON files cleanly right after multi_agent_scraper completes."""
+    cards = _sn_load_json("jobs_database.json", [])
+    if not isinstance(cards, list) or not cards:
+        return
+
+    now_ist_str = _sn_dt.now(_SN_IST).strftime("%d %b %Y, %I:%M:%S %p IST")
+    dates_doc   = _sn_load_json("jobs_dates.json", {"updated_at": now_ist_str, "count": 0, "items": {}})
+    links_doc   = _sn_load_json("jobs_links.json", {"updated_at": now_ist_str, "count": 0, "items": {}})
+    content_doc = _sn_load_json("jobs_content.json", {"updated_at": now_ist_str, "count": 0, "items": {}})
+
+    dates_items   = dates_doc.get("items") if isinstance(dates_doc.get("items"), dict) else {}
+    links_items   = links_doc.get("items") if isinstance(links_doc.get("items"), dict) else {}
+    content_items = content_doc.get("items") if isinstance(content_doc.get("items"), dict) else {}
+
+    fetched_count = 0
+    gemini_count = 0
+
+    for card in cards:
+        if not isinstance(card, dict) or not card.get("id"):
+            continue
+        pid = str(card["id"])
+        d_ent = dates_items.setdefault(pid, {})
+        l_ent = links_items.setdefault(pid, {})
+        c_ent = content_items.setdefault(pid, {})
+
+        # Fetch source page HTML for up to 15 newest posts that don't have exact_dates_list yet
+        soup, page_text = None, ""
+        src_url = card.get("source_url") or card.get("detail_url") or card.get("post_url") or ""
+        if src_url and not d_ent.get("exact_dates_list") and fetched_count < 15:
+            soup, page_text = _sn_fetch_source_soup(src_url)
+            fetched_count += 1
+
+        use_ai = False
+        if not d_ent.get("exact_dates_list") and gemini_count < 10:
+            is_complex = card.get("category") in ("admit_cards", "results", "answer_keys") or bool(
+                _sn_re.search(r"\b(prelim|mains|tier|interview|phase|cbt)\b", str(card.get("title") or ""), _sn_re.I)
+            )
+            if is_complex:
+                use_ai = True
+                gemini_count += 1
+
+        sanitize_post_exact_fields_ab(card, d_ent, l_ent, c_ent, soup=soup, raw_text=page_text, allow_gemini=use_ai)
+
+    # Rebuild 3 category partitions from updated master cards
+    p1 = [c for c in cards if c.get("category") == "latest_jobs"]
+    p2 = [c for c in cards if c.get("category") in ("results", "admit_cards")]
+    p3 = [c for c in cards if c.get("category") not in ("latest_jobs", "results", "admit_cards")]
+
+    dates_doc["updated_at"] = now_ist_str
+    dates_doc["count"] = len(dates_items)
+    dates_doc["items"] = dates_items
+
+    links_doc["updated_at"] = now_ist_str
+    links_doc["count"] = len(links_items)
+    links_doc["items"] = links_items
+
+    content_doc["updated_at"] = now_ist_str
+    content_doc["count"] = len(content_items)
+    content_doc["items"] = content_items
+
+    _sn_save_json_atomic("jobs_database.json", cards, compact=True)
+    _sn_save_json_atomic("jobs_part1_latest.json", p1, compact=True)
+    _sn_save_json_atomic("jobs_part2_results_admit.json", p2, compact=True)
+    _sn_save_json_atomic("jobs_part3_keys_syl_adm.json", p3, compact=True)
+    _sn_save_json_atomic("jobs_dates.json", dates_doc, compact=True)
+    _sn_save_json_atomic("jobs_links.json", links_doc, compact=True)
+    _sn_save_json_atomic("jobs_content.json", content_doc, compact=True)
+
+    # Stamp separate Live Auto-Published IST timestamps for Admin Dashboard Box
+    adm = _sn_load_json("admin_boxes.json", {})
+    if isinstance(adm, dict):
+        adm["posts_last_auto_ist"] = now_ist_str
+        if _sn_os.path.exists("cutoff_live_feed.json"):
+            adm["cutoff_last_auto_ist"] = now_ist_str
+        _sn_save_json_atomic("admin_boxes.json", adm, compact=False)
+
+    print(f"[Exact Dates & Stage Guard] Verified {len(cards)} posts (DOM fetched: {fetched_count}, Gemini refined: {gemini_count}).")
+
+
+if __name__ == "__main__":
+    run_exact_stage_and_date_postprocessor()
+# ==================== END OF ZERO-EDIT POST-PROCESSOR PLUGIN ====================
