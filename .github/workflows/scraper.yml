@@ -1,0 +1,467 @@
+# ==================== .GITHUB/WORKFLOWS/SCRAPER.YML — PART 1 OF 2 ====================
+name: Sarkari Naukar Banega — Automated 2-Hour Split-JSON Portal & Digest Sync
+
+on:
+  # Primary Exact-Time Trigger (cron-job.org & Admin Panel Live Sync Button)
+  repository_dispatch:
+    types: [cron_2hr_live_sync]
+  # Backup Schedule (Every 6 hours — in case external cron ever misses)
+  schedule:
+    - cron: "0 */6 * * *"
+  # Manual Trigger from GitHub Actions Tab
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        description: "Which engines should run in this sync?"
+        required: false
+        type: choice
+        options:
+          - "full"
+          - "jobs_only"
+          - "editorial_only"
+        default: "full"
+      purge_oldest_2_days:
+        description: "Prune oldest days from automated portal archive?"
+        required: false
+        type: choice
+        options:
+          - "false"
+          - "true"
+        default: "false"
+      prune_days_count:
+        description: "Number of oldest IST days to prune when storage guard activates"
+        required: false
+        type: string
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sarkari-naukar-banega-2hr-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-verify-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      PORTAL_BRAND_NAME: "SARKARI NAUKAR BANEGA"
+      PORTAL_SITE_URL: "https://creatorwebsite-dotcom.github.io/SARKARI-NAUKAR-BANEGA"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      RUN_MODE: ${{ github.event.inputs.run_mode || 'full' }}
+      FORCE_PURGE_OLDEST_2_DAYS: ${{ github.event.inputs.purge_oldest_2_days || 'false' }}
+      PRUNE_DAYS_COUNT: ${{ github.event.inputs.prune_days_count || '2' }}
+      TZ: "Asia/Kolkata"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Ensure Python Dependency Manifest Exists
+        run: |
+          if [ ! -f requirements.txt ]; then
+            printf "beautifulsoup4>=4.12.3\nlxml>=5.2.0\nrequests>=2.32.3\ncurl_cffi>=0.7.1\nurllib3>=2.2.2\nhtml5lib>=1.1\n" > requirements.txt
+          fi
+
+      - name: Set up Python 3.12 with Pip Cache
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install Runtime Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Snapshot Pre-Run Valid Databases (17-File Rollback Vault)
+        run: |
+          mkdir -p /tmp/sn_backup
+          BACKUP_FILES=(
+            jobs_database.json
+            jobs_part1_latest.json
+            jobs_part2_results_admit.json
+            jobs_part3_keys_syl_adm.json
+            jobs_dates.json
+            jobs_links.json
+            jobs_content.json
+            exam_blueprints.json
+            the_hindu_daily.json
+            editorial_day1.json
+            editorial_day2.json
+            editorial_day3.json
+            daily_gk_live.json
+            cutoff_live_feed.json
+            admin_boxes.json
+            google_jobs_schema.json
+            sitemap.xml
+          )
+          for f in "${BACKUP_FILES[@]}"; do
+            if [ -f "$f" ]; then
+              cp "$f" "/tmp/sn_backup/$f"
+            fi
+          done
+          printf '{"editorial_bot":"skipped","recruitment_bot":"skipped","editorial_error":"","recruitment_error":""}' > /tmp/sn_bot_status.json
+
+      - name: Verify & Run Daily Editorial Digest (3-Day Split) & Trilingual GK Engine
+        run: |
+          STATUS="skipped"
+          ERR_MSG=""
+          if [ "$RUN_MODE" = "jobs_only" ]; then
+            echo "ℹ️ Skipping Editorial Digest engine (run_mode=jobs_only)."
+          elif [ ! -f the_hindu_bot.py ]; then
+            STATUS="missing"
+            ERR_MSG="the_hindu_bot.py not found"
+          else
+            if python -m py_compile the_hindu_bot.py && python the_hindu_bot.py 2> /tmp/sn_ed_err.log; then
+              STATUS="ok"
+            else
+              STATUS="error"
+              ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log | tr '\n' ' ' | cut -c 1-220)
+              echo "⚠️ Editorial digest engine exited with error; rollback guard will protect 3-day archive."
+              cat /tmp/sn_ed_err.log || true
+            fi
+          fi
+          python - "$STATUS" "$ERR_MSG" << 'PYEOF'
+          import json, sys
+          p = "/tmp/sn_bot_status.json"
+          d = json.load(open(p, encoding="utf-8"))
+          d["editorial_bot"] = sys.argv[1]
+          d["editorial_error"] = sys.argv[2]
+          json.dump(d, open(p, "w", encoding="utf-8"))
+          PYEOF
+
+      - name: Verify & Run Multi-Engine Recruitment (Split-JSON) & Cut-Off Sync
+        run: |
+          STATUS="skipped"
+          ERR_MSG=""
+          if [ "$RUN_MODE" = "editorial_only" ]; then
+            echo "ℹ️ Skipping Recruitment engine (run_mode=editorial_only)."
+          elif [ ! -f multi_agent_scraper.py ]; then
+            STATUS="missing"
+            ERR_MSG="multi_agent_scraper.py not found"
+          else
+            if python -m py_compile multi_agent_scraper.py && python multi_agent_scraper.py 2> /tmp/sn_rec_err.log; then
+              STATUS="ok"
+            else
+              STATUS="error"
+              ERR_MSG=$(tail -n 3 /tmp/sn_rec_err.log | tr '\n' ' ' | cut -c 1-220)
+              echo "⚠️ Recruitment sync engine exited with error; rollback guard will protect split databases."
+              cat /tmp/sn_rec_err.log || true
+            fi
+          fi
+          python - "$STATUS" "$ERR_MSG" << 'PYEOF'
+          import json, sys
+          p = "/tmp/sn_bot_status.json"
+          d = json.load(open(p, encoding="utf-8"))
+          d["recruitment_bot"] = sys.argv[1]
+          d["recruitment_error"] = sys.argv[2]
+          json.dump(d, open(p, "w", encoding="utf-8"))
+          PYEOF
+# ==================== END OF PART 1 OF 2 — PASTE PART 2 DIRECTLY BELOW ====================
+- name: 6-Stage Autonomous Integrity, Orphan Cleanup & Rollback Guard
+        run: |
+          python - << 'PYEOF'
+          import json
+          import os
+          import shutil
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timedelta, timezone
+
+          IST_TZ = timezone(timedelta(hours=5, minutes=30))
+          now_ist = datetime.now(IST_TZ)
+          now_ist_str = now_ist.strftime("%d %b %Y, %I:%M:%S %p IST")
+          now_ist_iso = now_ist.strftime("%Y-%m-%dT%H:%M:%S+05:30")
+          brand = os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA").strip() or "SARKARI NAUKAR BANEGA"
+          run_mode = os.environ.get("RUN_MODE", "full").strip()
+          force_purge = os.environ.get("FORCE_PURGE_OLDEST_2_DAYS", "false").lower() == "true"
+
+          BACKUP_DIR = "/tmp/sn_backup"
+          status_info = {}
+          try:
+              with open("/tmp/sn_bot_status.json", "r", encoding="utf-8") as sf:
+                  status_info = json.load(sf)
+          except Exception:
+              status_info = {"editorial_bot": "unknown", "recruitment_bot": "unknown", "editorial_error": "", "recruitment_error": ""}
+
+          COMPACT_FILES = {
+              "jobs_database.json",
+              "jobs_part1_latest.json",
+              "jobs_part2_results_admit.json",
+              "jobs_part3_keys_syl_adm.json",
+              "jobs_dates.json",
+              "jobs_links.json",
+              "jobs_content.json",
+              "exam_blueprints.json",
+              "editorial_day1.json",
+              "editorial_day2.json",
+              "editorial_day3.json",
+              "daily_gk_live.json",
+              "google_jobs_schema.json",
+          }
+
+          DEFAULTS = {
+              "jobs_database.json": [],
+              "jobs_part1_latest.json": [],
+              "jobs_part2_results_admit.json": [],
+              "jobs_part3_keys_syl_adm.json": [],
+              "jobs_dates.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
+              "jobs_links.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
+              "jobs_content.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
+              "exam_blueprints.json": {"portal_brand": brand, "updated_at": now_ist_str, "domains": {}, "strategies": {}},
+              "the_hindu_daily.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "splitVersion": 2, "updatedAt": now_ist_str, "availableDates": [], "dateToFile": {}, "daySlots": [], "totalArticles": 0},
+              "editorial_day1.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 1, "file": "editorial_day1.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
+              "editorial_day2.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 2, "file": "editorial_day2.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
+              "editorial_day3.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 3, "file": "editorial_day3.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
+              "daily_gk_live.json": {"portalBrand": brand, "updatedAt": now_ist_str, "totalQuestions": 0, "questions": []},
+              "cutoff_live_feed.json": {"portalBrand": brand, "updatedAt": now_ist_iso, "totalExams": 0, "exams": []},
+              "admin_boxes.json": {"portal_brand": brand, "updated_at": now_ist_str},
+              "google_jobs_schema.json": {"@context": "https://schema.org", "@graph": []},
+          }
+
+          RECRUITMENT_FILES = [
+              "jobs_database.json",
+              "jobs_part1_latest.json",
+              "jobs_part2_results_admit.json",
+              "jobs_part3_keys_syl_adm.json",
+              "jobs_dates.json",
+              "jobs_links.json",
+              "jobs_content.json",
+              "exam_blueprints.json",
+              "cutoff_live_feed.json",
+              "google_jobs_schema.json",
+          ]
+          EDITORIAL_FILES = [
+              "the_hindu_daily.json",
+              "editorial_day1.json",
+              "editorial_day2.json",
+              "editorial_day3.json",
+              "daily_gk_live.json",
+          ]
+
+          def atomic_write(path, obj):
+              compact = path in COMPACT_FILES
+              txt = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2)
+              json.loads(txt)
+              tmp = f"{path}.tmp"
+              with open(tmp, "w", encoding="utf-8") as fh:
+                  fh.write(txt)
+              os.replace(tmp, path)
+
+          def load_json_strict(path):
+              if not os.path.exists(path):
+                  return None
+              try:
+                  with open(path, "r", encoding="utf-8") as fh:
+                      return json.load(fh)
+              except Exception:
+                  return None
+
+          def restore_from_backup(fname, reason):
+              bpath = os.path.join(BACKUP_DIR, fname)
+              if os.path.exists(bpath):
+                  shutil.copy2(bpath, fname)
+                  print(f"🛡️ [Rollback] Restored {fname} from backup ({reason})")
+                  return True
+              if fname in DEFAULTS:
+                  atomic_write(fname, DEFAULTS[fname])
+                  print(f"🧩 [Init] Created clean default {fname} ({reason})")
+                  return True
+              return False
+
+          rollbacks = []
+
+          # STAGE 1: If a bot crashed, restore its entire file group atomically to prevent partial skew
+          if status_info.get("recruitment_bot") == "error":
+              for rf in RECRUITMENT_FILES + ["sitemap.xml"]:
+                  if restore_from_backup(rf, "recruitment_bot error"):
+                      rollbacks.append(rf)
+
+          if status_info.get("editorial_bot") == "error":
+              for ef in EDITORIAL_FILES:
+                  if restore_from_backup(ef, "editorial_bot error"):
+                      rollbacks.append(ef)
+
+          # STAGE 2: Strict JSON Syntax, Type & Anti-Wipe Guard across all 16 JSON files
+          for fname, default_val in DEFAULTS.items():
+              cur = load_json_strict(fname)
+              bpath = os.path.join(BACKUP_DIR, fname)
+              prev = load_json_strict(bpath)
+
+              if cur is None or type(cur) is not type(default_val):
+                  restore_from_backup(fname, "corrupt or missing JSON")
+                  rollbacks.append(fname)
+                  continue
+
+              # Anti-accidental-wipe check (skipped when manual purge was explicitly requested)
+              if not force_purge and prev is not None:
+                  if fname == "jobs_database.json" and len(prev) >= 5 and len(cur) == 0:
+                      restore_from_backup(fname, "unexpected zero-post wipe")
+                      rollbacks.append(fname)
+                  elif fname == "daily_gk_live.json" and len(prev.get("questions", [])) >= 5 and len(cur.get("questions", [])) == 0:
+                      restore_from_backup(fname, "unexpected zero-GK wipe")
+                      rollbacks.append(fname)
+                  elif fname == "the_hindu_daily.json" and int(prev.get("totalArticles", 0)) >= 3 and int(cur.get("totalArticles", 0)) == 0:
+                      restore_from_backup(fname, "unexpected zero-editorial wipe")
+                      rollbacks.append(fname)
+
+          # Validate sitemap.xml syntax
+          if os.path.exists("sitemap.xml"):
+              try:
+                  ET.parse("sitemap.xml")
+              except Exception:
+                  restore_from_backup("sitemap.xml", "invalid XML")
+                  rollbacks.append("sitemap.xml")
+
+          # STAGE 3: Split-JSON Orphan Consistency Guard (Zero Dead IDs in dates/links/content)
+          master_jobs = load_json_strict("jobs_database.json")
+          if isinstance(master_jobs, list):
+              valid_ids = {str(p.get("id")) for p in master_jobs if isinstance(p, dict) and p.get("id")}
+              for map_file in ("jobs_dates.json", "jobs_links.json", "jobs_content.json"):
+                  m_obj = load_json_strict(map_file)
+                  if isinstance(m_obj, dict) and isinstance(m_obj.get("items"), dict):
+                      items = m_obj["items"]
+                      orphans = [k for k in items.keys() if k not in valid_ids]
+                      if orphans:
+                          for ok in orphans:
+                              items.pop(ok, None)
+                          m_obj["count"] = len(items)
+                          m_obj["updated_at"] = now_ist_str
+                          atomic_write(map_file, m_obj)
+                          print(f"🧹 [Orphan Guard] Cleaned {len(orphans)} orphan record(s) from {map_file}")
+
+          # STAGE 4: Measure Exact KB File Sizes (Monitor GitHub 1 MB REST API Ceiling)
+          all_monitored = list(DEFAULTS.keys()) + ["sitemap.xml"]
+          file_sizes_kb = {}
+          oversized_warnings = []
+          for mf in all_monitored:
+              if os.path.exists(mf):
+                  kb = round(os.path.getsize(mf) / 1024.0, 1)
+                  file_sizes_kb[mf] = kb
+                  if kb >= 900.0:
+                      oversized_warnings.append(f"{mf}:{kb}KB")
+
+          # STAGE 5: Stamp Transparent Sync Health & File Telemetry into admin_boxes.json (Zero Silent Failures!)
+          adm = load_json_strict("admin_boxes.json")
+          if not isinstance(adm, dict):
+              adm = dict(DEFAULTS["admin_boxes"])
+          adm["portal_brand"] = brand
+          adm["last_2hr_sync_ist"] = now_ist_str
+          adm["last_2hr_sync_iso"] = now_ist_iso
+          adm["sync_health"] = {
+              "run_mode": run_mode,
+              "editorial_engine": status_info.get("editorial_bot", "unknown"),
+              "recruitment_engine": status_info.get("recruitment_bot", "unknown"),
+              "editorial_error": status_info.get("editorial_error", ""),
+              "recruitment_error": status_info.get("recruitment_error", ""),
+              "rollbacks": sorted(set(rollbacks)),
+              "oversized_warnings": oversized_warnings,
+              "file_sizes_kb": file_sizes_kb,
+              "checked_at_ist": now_ist_str,
+          }
+          atomic_write("admin_boxes.json", adm)
+
+          # Write GitHub Actions Step Summary Table
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as sm:
+                  sm.write(f"## 🚀 {brand} — 2-Hour Split-JSON Sync Report\n\n")
+                  sm.write(f"- **Timestamp (IST):** `{now_ist_str}`\n")
+                  sm.write(f"- **Run Mode:** `{run_mode}` | **Manual Purge:** `{force_purge}`\n")
+                  sm.write(f"- **Editorial Engine:** `{status_info.get('editorial_bot')}` {status_info.get('editorial_error', '')}\n")
+                  sm.write(f"- **Recruitment Engine:** `{status_info.get('recruitment_bot')}` {status_info.get('recruitment_error', '')}\n")
+                  sm.write(f"- **Rollbacks Triggered:** `{sorted(set(rollbacks)) or 'None'}`\n\n")
+                  sm.write("| File | Size (KB) | API 1MB Guard |\n| :--- | :---: | :---: |\n")
+                  for k, v in file_sizes_kb.items():
+                      flag = "⚠️ Near 1MB" if v >= 850 else "✅ Safe"
+                      sm.write(f"| `{k}` | {v} KB | {flag} |\n")
+
+          print(f"✅ [Integrity Gate] All 17 files verified. Largest file: {max(file_sizes_kb.values()) if file_sizes_kb else 0} KB.")
+          PYEOF
+
+      - name: Conflict-Proof Commit & Push All 17 Split-JSON Portal Files
+        run: |
+          git config user.name "Sarkari Naukar Banega Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_FILES=(
+            jobs_database.json
+            jobs_part1_latest.json
+            jobs_part2_results_admit.json
+            jobs_part3_keys_syl_adm.json
+            jobs_dates.json
+            jobs_links.json
+            jobs_content.json
+            exam_blueprints.json
+            the_hindu_daily.json
+            editorial_day1.json
+            editorial_day2.json
+            editorial_day3.json
+            daily_gk_live.json
+            cutoff_live_feed.json
+            admin_boxes.json
+            google_jobs_schema.json
+            sitemap.xml
+            requirements.txt
+          )
+
+          EXISTING_TARGETS=()
+          for f in "${TARGET_FILES[@]}"; do
+            if [ -f "$f" ]; then
+              EXISTING_TARGETS+=("$f")
+            fi
+          done
+
+          if [ ${#EXISTING_TARGETS[@]} -eq 0 ]; then
+            echo "ℹ️ No target files found to commit."
+            exit 0
+          fi
+
+          git add -- "${EXISTING_TARGETS[@]}"
+
+          if git diff --cached --quiet; then
+            echo "ℹ️ No data changes since last sync — skipping empty commit."
+            exit 0
+          fi
+
+          STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+          git commit -m "Auto 2-Hr Split-JSON Live Sync [${STAMP}]"
+
+          # Conflict-Proof Push Loop (Safely merges concurrent Admin Panel pushes)
+          PUSHED=0
+          for attempt in 1 2 3; do
+            if git push origin HEAD; then
+              PUSHED=1
+              echo "✅ Pushed all updated Split-JSON files on attempt ${attempt}."
+              break
+            fi
+            echo "⚠️ Push rejected on attempt ${attempt} — rebasing remote Admin changes..."
+            git pull --rebase --autostash origin HEAD || true
+            sleep 3
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "❌ Failed to push after 3 attempts."
+            exit 1
+          fi
+
+      - name: Final Non-Silent Health Gate (Alert Only If Bot Crashed)
+        run: |
+          python - << 'PYEOF'
+          import json, sys
+          with open("/tmp/sn_bot_status.json", "r", encoding="utf-8") as fh:
+              st = json.load(fh)
+          ed = st.get("editorial_bot")
+          rec = st.get("recruitment_bot")
+          print(f"Final Bot Health -> Editorial: {ed} | Recruitment: {rec}")
+          if ed == "error" or rec == "error":
+              print("❌ One or more bots failed (rollback data + error telemetry were safely committed to admin_boxes.json).")
+              sys.exit(1)
+          print("🟢 All scheduled engines passed cleanly!")
+          PYEOF
+# ==================== END OF .GITHUB/WORKFLOWS/SCRAPER.YML (PART 2 OF 2) ====================
