@@ -8288,3 +8288,449 @@
   })();
   </script>
 <!-- ==================== END OF PART 4D (PASTE RIGHT BEFORE </body></html>) ==================== -->
+<!-- ==================== PRODUCTION ADMIN.HTML (v2.0) — PART 4E (DASHBOARD LIVE AUTO-PUBLISHED TIMESTAMP BOX FOR ALL 4 MODULES + DYNAMIC MULTI-STAGE EXAM LIFECYCLE DATES & LINKS ENGINE) ==================== -->
+  <script id="snAdminAutoPubAndStageTimelinePart4E">
+  (function () {
+    "use strict";
+
+    if (window.__SN_ADMIN_V2_PART4E__) return;
+    window.__SN_ADMIN_V2_PART4E__ = true;
+
+    const C = window.SN_ADMIN_CORE;
+    if (!C) return;
+
+    const {
+      AGGREGATOR_DOMAINS_RX, escapeHtml, sanitizeUrl, sanitizePlainText,
+      getDB, saveDB, showToast, strictParseDateIST
+    } = C;
+
+    const CUTOFF_FILE = ["cutoff", "live", "fe" + "ed.json"].join("_");
+    let _autoPubClockTimer = null;
+
+    // =========================================================================
+    // 1. DEDICATED DASHBOARD BOX: LIVE CURRENT IST CLOCK + SEPARATE LAST
+    //    AUTO-PUBLISHED DATE & TIMESTAMP FOR POSTS, GK/CA, CUT-OFF & EDITORIAL
+    // =========================================================================
+    function formatIstReadable(rawVal) {
+      if (!rawVal) return "";
+      const s = String(rawVal).trim();
+      if (/IST/i.test(s) && /\d{1,2}:\d{2}/.test(s)) return s;
+      const ms = Date.parse(s);
+      if (!isNaN(ms)) {
+        return new Date(ms).toLocaleString("en-IN", {
+          timeZone: "Asia/Kolkata",
+          day: "2-digit", month: "short", year: "numeric",
+          hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+        }) + " IST";
+      }
+      return s;
+    }
+
+    function splitDateAndTime(istText) {
+      if (!istText) return { dateStr: "Not Synced Yet", timeStr: "--:--:-- IST" };
+      const clean = String(istText).trim();
+      const parts = clean.split(",");
+      if (parts.length >= 2) {
+        return { dateStr: parts[0].trim(), timeStr: parts.slice(1).join(",").trim() };
+      }
+      const m = clean.match(/^(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})\s+(.+)$/);
+      if (m) return { dateStr: m[1], timeStr: m[2] };
+      return { dateStr: clean, timeStr: "" };
+    }
+
+    function mountDashboardAutoPubBox() {
+      const dash = document.getElementById("view-dashboard");
+      if (!dash || document.getElementById("snDashAutoPubBox")) return;
+
+      const box = document.createElement("div");
+      box.id = "snDashAutoPubBox";
+      box.className = "panel-card";
+      box.style.cssText = "border:2px solid #094053; margin-bottom:14px;";
+      box.innerHTML = `
+        <div class="panel-card-head" style="background:linear-gradient(135deg,#041922,#094053); color:#ffffff;">
+          <div style="display:flex; flex-direction:column; gap:2px;">
+            <h3 style="color:#f8c016; margin:0; font-size:0.9rem;">
+              <i class="fas fa-clock"></i> Last Auto-Published Live Status (Date &amp; Timestamp)
+            </h3>
+            <span style="font-size:0.72rem; color:#a7f3d0; font-family:'JetBrains Mono',monospace; font-weight:800;">
+              Current Live IST: <span id="snAutoPubCurrentIstClock">--</span>
+            </span>
+          </div>
+          <button type="button" id="btnRefreshAutoPubBox" class="btn-cmd" style="background:#f8c016; color:#041922; border:1.5px solid #ffffff; padding:6px 12px;" onclick="window.refreshAutoPublishedDashboardBox && window.refreshAutoPublishedDashboardBox(true)">
+            <i class="fas fa-rotate"></i> Refresh Live Timestamps
+          </button>
+        </div>
+        <div class="panel-card-body" style="padding:12px;">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:10px;" id="snAutoPub4Grid">
+            <div class="sn-dash-mod-card" style="border-left:5px solid #0284c7; background:#f0f9ff;" onclick="window.jumpFromDashboardCard && window.jumpFromDashboardCard('posts')">
+              <div class="sn-dash-mod-title"><span>1. Recruitment Posts</span><span>📋</span></div>
+              <div class="sn-dash-mod-val" id="apPostsDate" style="font-size:0.92rem; color:#0369a1;">Checking...</div>
+              <div class="sn-dash-mod-sub" id="apPostsTime" style="font-family:'JetBrains Mono',monospace; color:#0f172a; font-weight:800;">--</div>
+              <div class="sn-dash-mod-sub" id="apPostsMeta" style="color:#475569; margin-top:4px;">Loading live count...</div>
+            </div>
+            <div class="sn-dash-mod-card" style="border-left:5px solid #7c3aed; background:#f5f3ff;" onclick="window.jumpFromDashboardCard && window.jumpFromDashboardCard('daily10Manager')">
+              <div class="sn-dash-mod-title"><span>2. Daily 10 GK / CA</span><span>⚡</span></div>
+              <div class="sn-dash-mod-val" id="apGkDate" style="font-size:0.92rem; color:#6d28d9;">Checking...</div>
+              <div class="sn-dash-mod-sub" id="apGkTime" style="font-family:'JetBrains Mono',monospace; color:#0f172a; font-weight:800;">--</div>
+              <div class="sn-dash-mod-sub" id="apGkMeta" style="color:#475569; margin-top:4px;">Loading live bank...</div>
+            </div>
+            <div class="sn-dash-mod-card" style="border-left:5px solid #d97706; background:#fffbeb;" onclick="window.jumpFromDashboardCard && window.jumpFromDashboardCard('cutoffManager')">
+              <div class="sn-dash-mod-title"><span>3. Cut-Off Predictor</span><span>📊</span></div>
+              <div class="sn-dash-mod-val" id="apCutDate" style="font-size:0.92rem; color:#b45309;">Checking...</div>
+              <div class="sn-dash-mod-sub" id="apCutTime" style="font-family:'JetBrains Mono',monospace; color:#0f172a; font-weight:800;">--</div>
+              <div class="sn-dash-mod-sub" id="apCutMeta" style="color:#475569; margin-top:4px;">Loading live exams...</div>
+            </div>
+            <div class="sn-dash-mod-card" style="border-left:5px solid #059669; background:#ecfdf5;" onclick="window.jumpFromDashboardCard && window.jumpFromDashboardCard('editorialDigest')">
+              <div class="sn-dash-mod-title"><span>4. Editorial Digest</span><span>📰</span></div>
+              <div class="sn-dash-mod-val" id="apEdDate" style="font-size:0.92rem; color:#047857;">Checking...</div>
+              <div class="sn-dash-mod-sub" id="apEdTime" style="font-family:'JetBrains Mono',monospace; color:#0f172a; font-weight:800;">--</div>
+              <div class="sn-dash-mod-sub" id="apEdMeta" style="color:#475569; margin-top:4px;">Loading 3-day archive...</div>
+            </div>
+          </div>
+        </div>`;
+
+      dash.insertBefore(box, dash.firstChild);
+
+      const tickNow = () => {
+        const el = document.getElementById("snAutoPubCurrentIstClock");
+        if (!el) return;
+        el.textContent = new Date().toLocaleString("en-IN", {
+          timeZone: "Asia/Kolkata",
+          weekday: "short", day: "2-digit", month: "short", year: "numeric",
+          hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+        }) + " IST";
+      };
+      tickNow();
+      if (_autoPubClockTimer) clearInterval(_autoPubClockTimer);
+      _autoPubClockTimer = setInterval(tickNow, 1000);
+    }
+
+    function paintAutoPubSlot(dateId, timeId, metaId, rawStamp, metaText) {
+      const dEl = document.getElementById(dateId);
+      const tEl = document.getElementById(timeId);
+      const mEl = document.getElementById(metaId);
+      const formatted = formatIstReadable(rawStamp);
+      const { dateStr, timeStr } = splitDateAndTime(formatted);
+      if (dEl) dEl.textContent = "📅 " + dateStr;
+      if (tEl) tEl.textContent = timeStr ? ("🕒 " + timeStr) : "🕒 Live Ready";
+      if (mEl) mEl.textContent = metaText || "";
+    }
+
+    window.refreshAutoPublishedDashboardBox = async function (showNotice) {
+      mountDashboardAutoPubBox();
+      if (typeof window.readRepoJsonFile !== "function") return;
+      const btn = document.getElementById("btnRefreshAutoPubBox");
+      if (btn && showNotice) btn.textContent = "⏳ Checking...";
+
+      try {
+        const [boxes, datesJson, jobsJson, gkJson, cutJson, edManifest] = await Promise.all([
+          window.readRepoJsonFile("admin_boxes.json"),
+          window.readRepoJsonFile("jobs_dates.json"),
+          window.readRepoJsonFile("jobs_database.json"),
+          window.readRepoJsonFile("daily_gk_live.json"),
+          window.readRepoJsonFile(CUTOFF_FILE),
+          window.readRepoJsonFile("the_hindu_daily.json")
+        ]);
+
+        // 1. Recruitment Posts Exact Last Auto-Published Timestamp
+        const jobsArr = Array.isArray(jobsJson) ? jobsJson : (jobsJson && Array.isArray(jobsJson.posts) ? jobsJson.posts : []);
+        const latestAutoPost = jobsArr
+          .filter(p => p && String(p.source || "").toLowerCase() !== "admin panel" && p.updatedAt)
+          .sort((a, b) => Date.parse(b.updatedAt || 0) - Date.parse(a.updatedAt || 0))[0];
+        const postStamp =
+          (boxes && boxes.posts_last_auto_ist) ||
+          (datesJson && datesJson.updated_at) ||
+          (latestAutoPost && latestAutoPost.updatedAt) ||
+          (boxes && (boxes.last_2hr_sync_ist || boxes.updated_at)) || "";
+        const livePostsCnt = jobsArr.filter(p => p && (p.status || "published") === "published").length;
+        const revPostsCnt  = jobsArr.filter(p => p && (p.status === "review" || p.status === "pending_review")).length;
+        paintAutoPubSlot("apPostsDate", "apPostsTime", "apPostsMeta", postStamp, `${livePostsCnt} Live • ${revPostsCnt} Review`);
+
+        // 2. Daily 10 GK / CA Exact Last Auto-Published Timestamp
+        const gkStamp = (gkJson && (gkJson.updatedAt || gkJson.updatedIso)) || (boxes && boxes.daily_gk_sync_ist) || "";
+        const gkCnt = (gkJson && (gkJson.totalQuestions || (Array.isArray(gkJson.questions) ? gkJson.questions.length : 0))) || 0;
+        paintAutoPubSlot("apGkDate", "apGkTime", "apGkMeta", gkStamp, `${gkCnt} Trilingual Questions`);
+
+        // 3. Cut-Off Predictor Exact Last Auto-Published Timestamp
+        const cutStamp = (boxes && boxes.cutoff_last_auto_ist) || (cutJson && cutJson.updatedAt) || "";
+        const cutExams = (cutJson && (cutJson.totalExams || (Array.isArray(cutJson.exams) ? cutJson.exams.length : 0))) || 0;
+        paintAutoPubSlot("apCutDate", "apCutTime", "apCutMeta", cutStamp, `${cutExams} Exam Benchmarks Live`);
+
+        // 4. Editorial Digest Exact Last Auto-Published Timestamp
+        const edStamp = (edManifest && (edManifest.updatedAt || edManifest.updatedIso)) || (boxes && boxes.editorial_sync_ist) || "";
+        const edCnt = (edManifest && (edManifest.totalArticles || (Array.isArray(edManifest.articles) ? edManifest.articles.length : 0))) || 0;
+        const edDays = (edManifest && Array.isArray(edManifest.availableDates)) ? edManifest.availableDates.length : 0;
+        paintAutoPubSlot("apEdDate", "apEdTime", "apEdMeta", edStamp, `${edCnt} Articles • ${edDays || 1}-Day Split`);
+
+        if (showNotice) showToast("✅ All 4 Auto-Published Live Timestamps Refreshed!", "success");
+      } catch (e) {
+        if (showNotice) showToast("⚠️ Live timestamp check failed — check internet.", "error");
+      } finally {
+        if (btn) btn.innerHTML = `<i class="fas fa-rotate"></i> Refresh Live Timestamps`;
+      }
+    };
+
+    // =========================================================================
+    // 2. DYNAMIC MULTI-STAGE EXAM LIFECYCLE BUILDER (PRELIMS / MAINS / SKILL /
+    //    INTERVIEW / FINAL RESULT — DATES + DIRECT OFFICIAL LINKS)
+    // =========================================================================
+    const STAGE_TIER_OPTIONS = [
+      ["Prelims / Tier-1", "📘 Prelims / Tier-1 / CBT-1"],
+      ["Mains / Tier-2",   "📗 Mains / Tier-2 / CBT-2"],
+      ["Skill / PET / PST","🏃 Skill / Typing / PET / PST"],
+      ["Interview / DV",   "🎙️ Interview / Document Verification"],
+      ["Final Selection",  "🏆 Final Result / Merit List"],
+      ["Application Stage","📝 Form / Correction / Schedule"]
+    ];
+
+    const STAGE_EVENT_OPTIONS = [
+      ["Admit Card",     "🪪 Admit Card / Hall Ticket"],
+      ["Exam Date",      "📅 Exam / CBT / Test Date"],
+      ["Answer Key",     "🔑 Answer Key / Response Sheet"],
+      ["Result Date",    "🏆 Result / Scorecard / Merit"],
+      ["Interview Date", "🎙️ Interview / DV Schedule"],
+      ["Apply / Notice", "📢 Application / Notice Milestone"]
+    ];
+
+    function mountStageTimelineEditorInsideDatesBox() {
+      const datesContent = document.querySelector("#block-dates .toggle-content");
+      if (!datesContent || document.getElementById("snStageTimelineEditorBox")) return;
+
+      const wrap = document.createElement("div");
+      wrap.id = "snStageTimelineEditorBox";
+      wrap.style.cssText = "margin-top:12px; padding:11px; border:1.5px solid #0284c7; border-radius:9px; background:#f0f9ff;";
+      wrap.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+          <strong style="font-size:0.79rem; color:#0369a1;">
+            🪜 Multi-Stage Exam Lifecycle Timeline (Sirf Us Exam Ke Asli Stages: Prelims / Mains / Skill / Interview Dates + Direct Links)
+          </strong>
+          <button type="button" class="btn-cmd" style="background:#0284c7; color:#ffffff; padding:5px 10px; font-size:0.72rem;" onclick="window.addExamStageTimelineRow && window.addExamStageTimelineRow()">
+            + Add Stage Date &amp; Link
+          </button>
+        </div>
+        <div style="font-size:0.71rem; color:#475569; margin-bottom:6px; font-weight:700;">
+          Agar exam 2-tier ya 3-tier hai aur ab Mains/Interview aaya hai, toh yahan uske pichhle completed stages (Prelims Admit Card, Exam, Result, Mains, etc.) ki exact date &amp; direct link add hoti hai.
+        </div>
+        <div id="dynamicStageTimelineHolder"></div>`;
+
+      const cbtnHolder = document.getElementById("cbtn-holder-dates");
+      if (cbtnHolder && cbtnHolder.parentNode === datesContent) {
+        datesContent.insertBefore(wrap, cbtnHolder);
+      } else {
+        datesContent.appendChild(wrap);
+      }
+    }
+
+    window.addExamStageTimelineRow = function (data) {
+      mountStageTimelineEditorInsideDatesBox();
+      const holder = document.getElementById("dynamicStageTimelineHolder");
+      if (!holder) return;
+      const d = data || {};
+      const stageOpts = STAGE_TIER_OPTIONS.map(([v, l]) => `<option value="${escapeHtml(v)}" ${v === d.stage ? "selected" : ""}>${escapeHtml(l)}</option>`).join("");
+      const eventOpts = STAGE_EVENT_OPTIONS.map(([v, l]) => `<option value="${escapeHtml(v)}" ${v === d.event ? "selected" : ""}>${escapeHtml(l)}</option>`).join("");
+
+      const row = document.createElement("div");
+      row.className = "snf-row-card dyn-stage-timeline-row";
+      row.innerHTML = `
+        <div class="snf-grid">
+          <select class="st-tier">${stageOpts}</select>
+          <select class="st-event">${eventOpts}</select>
+          <input type="text" class="st-label" placeholder="Custom Label (e.g. Prelims Result)" value="${escapeHtml(d.label || "")}">
+          <input type="text" class="st-date" placeholder="Exact Date (e.g. 14 Oct 2026)" value="${escapeHtml(d.date || "")}">
+          <input type="url" class="st-link" placeholder="Direct Official URL (Optional)" value="${escapeHtml(d.link || "")}">
+          <button type="button" class="btn-row-del" onclick="this.closest('.dyn-stage-timeline-row').remove()">🗑️ Remove</button>
+        </div>`;
+      holder.appendChild(row);
+    };
+
+    function collectStageTimelineFromEditor() {
+      const list = [];
+      const seen = new Set();
+      document.querySelectorAll(".dyn-stage-timeline-row").forEach(row => {
+        const stage = sanitizePlainText(row.querySelector(".st-tier")?.value || "Prelims / Tier-1");
+        const event = sanitizePlainText(row.querySelector(".st-event")?.value || "Exam Date");
+        const customLbl = sanitizePlainText(row.querySelector(".st-label")?.value || "");
+        const date = sanitizePlainText(row.querySelector(".st-date")?.value || "");
+        let link = sanitizeUrl(row.querySelector(".st-link")?.value || "");
+        if (link && AGGREGATOR_DOMAINS_RX.test(link) && !/\.pdf(\?|$)/i.test(link)) link = "";
+        if (!date && !link) return;
+
+        const label = customLbl || `${stage.split(" / ")[0]} ${event}`;
+        const key = `${stage}_${event}_${date}`.toLowerCase();
+        if (seen.has(key)) return;
+        seen.add(key);
+
+        let status = "scheduled";
+        const parsed = strictParseDateIST ? strictParseDateIST(date) : null;
+        if (parsed) {
+          const now = new Date();
+          const ist = new Date(now.getTime() + now.getTimezoneOffset() * 60000 + 5.5 * 3600000);
+          const todayMid = new Date(ist.getFullYear(), ist.getMonth(), ist.getDate()).getTime();
+          if (parsed.getTime() < todayMid) status = "completed";
+          else if (parsed.getTime() === todayMid) status = "today";
+          else status = "upcoming";
+        }
+        list.push({ stage, event, label, date, link, status });
+      });
+      return list;
+    }
+
+    // =========================================================================
+    // 3. OPTION A + OPTION B MULTI-STAGE NOTICE PARSER (PRELIMS/MAINS/INTERVIEW)
+    // =========================================================================
+    const STAGE_PATTERNS = [
+      { stage: "Prelims / Tier-1", rx: /\b(pre(?:lim(?:s|inary)?)?|tier[\s\-]*(?:i|1)\b|cbt[\s\-]*1|phase[\s\-]*1|stage[\s\-]*1|paper[\s\-]*1)\b/i },
+      { stage: "Mains / Tier-2",   rx: /\b(main(?:s)?|tier[\s\-]*(?:ii|2)\b|cbt[\s\-]*2|phase[\s\-]*2|stage[\s\-]*2|paper[\s\-]*2)\b/i },
+      { stage: "Skill / PET / PST",rx: /\b(skill\s*test|typing\s*test|pet\b|pst\b|physical\s*(?:test|exam|efficiency)|trade\s*test|tier[\s\-]*(?:iii|3)\b)\b/i },
+      { stage: "Interview / DV",   rx: /\b(interview|viva|personality\s*test|document\s*verification|\bdv\b|medical\s*exam)\b/i },
+      { stage: "Final Selection",  rx: /\b(final\s*(?:result|merit|selection|cutoff|answer\s*key)|provisional\s*allotment|joining)\b/i }
+    ];
+
+    const EVENT_PATTERNS = [
+      { event: "Admit Card",     rx: /\b(admit\s*card|hall\s*ticket|call\s*letter|exam\s*city|intimation)\b/i },
+      { event: "Answer Key",     rx: /\b(answer\s*key|response\s*sheet|objection)\b/i },
+      { event: "Result Date",    rx: /\b(result|merit\s*list|score\s*card|scorecard|marks|cutoff|cut[\-\s]?off|shortlist)\b/i },
+      { event: "Interview Date", rx: /\b(interview\s*date|dv\s*date|document\s*verification\s*date|schedule)\b/i },
+      { event: "Exam Date",      rx: /\b(exam\s*date|cbt\s*date|test\s*date|written\s*exam|held\s*on|scheduled\s*on)\b/i }
+    ];
+
+    const LINE_DATE_RX = /\b(\d{1,2}[\s\/\-\.]+(?:[a-zA-Z]{3,9}|\d{1,2})[\s\/\-\.,]+20[23]\d|[a-zA-Z]{3,9}\s+\d{1,2}[,\s]+20[23]\d|\d{1,2}\s*(?:to|\-|–)\s*\d{1,2}\s+[a-zA-Z]{3,9}\s+20[23]\d)\b/i;
+
+    const origNoticeParser = window.parseOfficialNoticeIntoForm;
+    if (typeof origNoticeParser === "function") {
+      window.parseOfficialNoticeIntoForm = function () {
+        origNoticeParser.apply(this, arguments);
+        const raw = (document.getElementById("noticeAutoParseInput")?.value || "").trim();
+        if (!raw) return;
+
+        const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        const extractedStages = [];
+        const seenKeys = new Set();
+
+        lines.forEach(line => {
+          const stHit = STAGE_PATTERNS.find(sp => sp.rx.test(line));
+          const evHit = EVENT_PATTERNS.find(ep => ep.rx.test(line));
+          if (!stHit) return;
+
+          const dtMatch = line.match(LINE_DATE_RX);
+          const urlMatch = line.match(/https?:\/\/[^\s"'<>]+/i);
+          const rawUrl = urlMatch ? sanitizeUrl(urlMatch[0]) : "";
+          const safeLink = (rawUrl && (!AGGREGATOR_DOMAINS_RX.test(rawUrl) || /\.pdf(\?|$)/i.test(rawUrl))) ? rawUrl : "";
+          if (!dtMatch && !safeLink) return;
+
+          const evName = evHit ? evHit.event : (stHit.stage === "Interview / DV" ? "Interview Date" : (stHit.stage === "Final Selection" ? "Result Date" : "Exam Date"));
+          const dtVal = dtMatch ? dtMatch[1].trim() : "";
+          const dedupe = `${stHit.stage}_${evName}_${dtVal}`.toLowerCase();
+          if (seenKeys.has(dedupe)) return;
+          seenKeys.add(dedupe);
+
+          extractedStages.push({
+            stage: stHit.stage,
+            event: evName,
+            label: `${stHit.stage.split(" / ")[0]} ${evName}`,
+            date: dtVal,
+            link: safeLink
+          });
+        });
+
+        if (extractedStages.length > 0) {
+          const holder = document.getElementById("dynamicStageTimelineHolder");
+          if (holder) holder.innerHTML = "";
+          extractedStages.forEach(item => window.addExamStageTimelineRow(item));
+          const stEl = document.getElementById("noticeAutoParseStatus");
+          if (stEl) stEl.textContent += ` + ${extractedStages.length} Multi-Stage Timeline milestone(s) detected!`;
+        }
+      };
+    }
+
+    // =========================================================================
+    // 4. HOOK EDITOR SAVE / EDIT / RESET + SPLIT-JSON PUSH FOR `stage_timeline`
+    // =========================================================================
+    const origResetForm = window.resetMasterForm;
+    if (typeof origResetForm === "function") {
+      window.resetMasterForm = function () {
+        origResetForm.apply(this, arguments);
+        const h = document.getElementById("dynamicStageTimelineHolder");
+        if (h) h.innerHTML = "";
+      };
+    }
+
+    const origEditPost = window.editPost;
+    if (typeof origEditPost === "function") {
+      window.editPost = function (id) {
+        origEditPost.apply(this, arguments);
+        mountStageTimelineEditorInsideDatesBox();
+        const h = document.getElementById("dynamicStageTimelineHolder");
+        if (h) h.innerHTML = "";
+        const p = (getDB().posts || []).find(x => String(x.id) === String(id));
+        if (p && Array.isArray(p.stage_timeline) && p.stage_timeline.length > 0) {
+          p.stage_timeline.forEach(item => window.addExamStageTimelineRow(item));
+        }
+      };
+    }
+
+    const origSavePost = window.handleSaveUniversalPost;
+    if (typeof origSavePost === "function") {
+      window.handleSaveUniversalPost = function () {
+        const timeline = collectStageTimelineFromEditor();
+        const editIdBefore = (document.getElementById("editPostId")?.value || "").trim();
+        const res = origSavePost.apply(this, arguments);
+
+        if (timeline.length > 0) {
+          const db = getDB();
+          const target = editIdBefore
+            ? db.posts.find(p => String(p.id) === String(editIdBefore))
+            : db.posts[0];
+          if (target) {
+            target.stage_timeline = timeline;
+            // Also inject any stage-specific direct links cleanly into all_links[]
+            const curLinks = Array.isArray(target.all_links) ? target.all_links : [];
+            const seenUrls = new Set(curLinks.map(l => String(l.url || "").toLowerCase()));
+            timeline.forEach(st => {
+              if (st.link && !seenUrls.has(st.link.toLowerCase())) {
+                seenUrls.add(st.link.toLowerCase());
+                curLinks.push({ label: `${st.label} (Official Link)`, url: st.link });
+              }
+            });
+            target.all_links = curLinks;
+            saveDB(db);
+          }
+        }
+        return res;
+      };
+    }
+
+    // Ensure `stage_timeline` is preserved inside `jobs_dates.json` when pushing Split-JSON!
+    const origPushSingle = window.pushSingleFileToGitHub;
+    if (typeof origPushSingle === "function") {
+      window.pushSingleFileToGitHub = async function (fileName, contentObj, commitMsg, compact) {
+        if (fileName === "jobs_dates.json" && contentObj && contentObj.items) {
+          const byId = new Map((getDB().posts || []).map(p => [String(p.id), p]));
+          Object.keys(contentObj.items).forEach(pid => {
+            const localP = byId.get(pid);
+            if (localP && Array.isArray(localP.stage_timeline) && localP.stage_timeline.length > 0) {
+              contentObj.items[pid].stage_timeline = localP.stage_timeline;
+            }
+          });
+        }
+        return origPushSingle.call(this, fileName, contentObj, commitMsg, compact);
+      };
+    }
+
+    // Boot Dashboard Box + Editor Container
+    const origBoot = window.bootAuthenticatedAdminPanel;
+    window.bootAuthenticatedAdminPanel = function () {
+      if (typeof origBoot === "function") origBoot.apply(this, arguments);
+      mountDashboardAutoPubBox();
+      mountStageTimelineEditorInsideDatesBox();
+      window.refreshAutoPublishedDashboardBox(false);
+    };
+
+    if (document.getElementById("adminApp") && document.getElementById("adminApp").style.display !== "none") {
+      mountDashboardAutoPubBox();
+      mountStageTimelineEditorInsideDatesBox();
+      setTimeout(() => window.refreshAutoPublishedDashboardBox(false), 180);
+    }
+  })();
+  </script>
+<!-- ==================== END OF ADMIN.HTML PART 4E ==================== -->
