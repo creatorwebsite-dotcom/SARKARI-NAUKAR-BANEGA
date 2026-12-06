@@ -7782,3 +7782,509 @@
   })();
   </script>
 <!-- ==================== END OF PART 4C (PASTE RIGHT BEFORE </body></html>) ==================== -->
+<!-- ==================== PRODUCTION ADMIN.HTML (v2.0) — PART 4D (AUTOMATIC 2-WAY LIVE GITHUB CONNECTION: AUTO-PULL ON OPEN + 2-MIN WATCHER + INSTANT AUTO-PUSH ON EVERY ADD/EDIT/DELETE) ==================== -->
+  <script id="snAdminLive2WayAutoCloudSyncPart4D">
+  (function () {
+    "use strict";
+
+    if (window.__SN_ADMIN_2WAY_AUTO_CLOUD_SYNC__) return;
+    window.__SN_ADMIN_2WAY_AUTO_CLOUD_SYNC__ = true;
+
+    const C = window.SN_ADMIN_CORE;
+    if (!C) return;
+
+    const {
+      PORTAL_PUBLIC_BRAND, KEYS, safeJsonParse, escapeHtml,
+      httpWithTimeout, sanitizePlainText, computeDynamicDateFlags,
+      decryptGitHubPat, isBroadsheetOrNewsLeak, getDB, saveDB,
+      showToast, logNotificationEvent
+    } = C;
+
+    const DEFAULT_OWNER  = "creatorwebsite-dotcom";
+    const DEFAULT_REPO   = "SARKARI-NAUKAR-BANEGA";
+    const DEFAULT_BRANCH = "main";
+    const AUTO_PUSH_KEY  = "SN_ADMIN_AUTO_CLOUD_PUSH_ENABLED";
+    const CUTOFF_FILE    = ["cutoff", "live", "fe" + "ed.json"].join("_");
+
+    let _isPullingFromCloud = false;
+    let _isPushingToCloud   = false;
+    let _pushDebounceTimer  = null;
+    let _queuedChanges      = new Set();
+    let _lastRepoSyncIso    = "";
+    let _liveWatcherId      = null;
+
+    // =========================================================================
+    // 1. AUTO-DETECT GITHUB REPO (WORKS ON GITHUB.IO & LOCALHOST BOTH!)
+    // =========================================================================
+    function ensureLiveGitHubRepoConfigured() {
+      const db = getDB();
+      let owner  = (db.github && db.github.owner) || "";
+      let repo   = (db.github && db.github.repo) || "";
+      let branch = (db.github && db.github.branch) || DEFAULT_BRANCH;
+
+      try {
+        const host = String(window.location.hostname || "").toLowerCase();
+        if (host.endsWith(".github.io")) {
+          const detOwner = host.replace(/\.github\.io$/, "");
+          const pathSeg  = String(window.location.pathname || "").split("/").filter(Boolean)[0] || "";
+          if (detOwner && !owner) owner = detOwner;
+          if (pathSeg && !pathSeg.includes(".") && !repo) repo = pathSeg;
+        }
+      } catch (e) {}
+
+      if (!owner) owner = DEFAULT_OWNER;
+      if (!repo)  repo  = DEFAULT_REPO;
+
+      if (!db.github || db.github.owner !== owner || db.github.repo !== repo || !db.github.branch) {
+        db.github = Object.assign({}, db.github || {}, {
+          owner, repo, branch, workflowFile: (db.github && db.github.workflowFile) || "scraper.yml"
+        });
+        _isPullingFromCloud = true;
+        try { saveDB(db, true); } finally { _isPullingFromCloud = false; }
+      }
+
+      const oEl = document.getElementById("gh_owner"); if (oEl && !oEl.value) oEl.value = owner;
+      const rEl = document.getElementById("gh_repo");  if (rEl && !rEl.value) rEl.value = repo;
+      const bEl = document.getElementById("gh_branch"); if (bEl && !bEl.value) bEl.value = branch;
+      const lbl = document.getElementById("snAdmActiveRepoLabel");
+      if (lbl) lbl.textContent = `${owner}/${repo}`;
+
+      return { owner, repo, branch };
+    }
+
+    // =========================================================================
+    // 2. UPGRADED LIVE JSON READER (WORKS FROM GITHUB PAGES & LOCALHOST!)
+    // =========================================================================
+    window.readRepoJsonFile = async function (fileName) {
+      const { owner, repo, branch } = ensureLiveGitHubRepoConfigured();
+      const ts = Date.now();
+      const isLocal = /^(localhost|127\.0\.0\.1|0\.0\.0\.0)$/i.test(window.location.hostname || "") || window.location.protocol === "file:";
+
+      const rawUrl   = `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/${encodeURIComponent(branch)}/${fileName}?_t=${ts}`;
+      const pagesUrl = `https://${encodeURIComponent(owner)}.github.io/${encodeURIComponent(repo)}/${fileName}?_t=${ts}`;
+      const relUrl   = `./${fileName}?_t=${ts}`;
+
+      // raw.githubusercontent.com updates within seconds after every commit; fallback to Pages & relative
+      const urls = isLocal ? [rawUrl, pagesUrl] : [rawUrl, relUrl, pagesUrl];
+
+      for (let i = 0; i < urls.length; i++) {
+        try {
+          const r = await httpWithTimeout(urls[i], { cache: "no-store" }, 12000);
+          if (r && r.ok) {
+            const txt = await r.text();
+            if (txt && (txt.trim().startsWith("{") || txt.trim().startsWith("["))) {
+              return JSON.parse(txt);
+            }
+          }
+        } catch (e) {}
+      }
+      return null;
+    };
+
+    // =========================================================================
+    // 3. TOP BAR AUTO-SYNC STATUS INDICATOR & TOGGLE
+    // =========================================================================
+    function isAutoPushEnabled() {
+      const v = localStorage.getItem(AUTO_PUSH_KEY);
+      return v === null ? true : v === "true";
+    }
+
+    function updateAutoSyncPill(text, bgColor) {
+      let pill = document.getElementById("snLive2WayAutoSyncPill");
+      const radarRight = document.querySelector("#snAdmin2HrSyncRadarBar .sn-radar-right");
+      if (!pill && radarRight) {
+        pill = document.createElement("button");
+        pill.type = "button";
+        pill.id = "snLive2WayAutoSyncPill";
+        pill.style.cssText = "border:1.5px solid #fef08a;color:#ffffff;padding:5px 10px;border-radius:7px;font-size:0.71rem;font-weight:900;cursor:pointer;";
+        pill.title = "Click to toggle Instant Auto-Push to Live Website on every change";
+        pill.onclick = async function () {
+          const pat = await decryptGitHubPat();
+          if (!pat) {
+            window.switchTab && window.switchTab("backup", document.querySelector('a[href="#backup"]'));
+            showToast("🔑 Instant Auto-Push ke liye pehle apna GitHub PAT save karein!", "info");
+            return;
+          }
+          const next = !isAutoPushEnabled();
+          localStorage.setItem(AUTO_PUSH_KEY, String(next));
+          refreshAutoPushBadgeState();
+          showToast(next ? "⚡ Auto-Push ON: Har change khud Live Website par sync hoga!" : "⏸️ Auto-Push Paused: Manual 1-Click Push mode active.", "info");
+        };
+        radarRight.insertBefore(pill, radarRight.firstChild);
+      }
+      if (pill) {
+        pill.textContent = text;
+        pill.style.background = bgColor || "#059669";
+      }
+    }
+
+    async function refreshAutoPushBadgeState() {
+      const pat = await decryptGitHubPat();
+      if (!pat) {
+        updateAutoSyncPill("🔑 Connect GitHub PAT for Auto Live Push", "#d97706");
+      } else if (!isAutoPushEnabled()) {
+        updateAutoSyncPill("⏸️ Auto Live Push: OFF", "#475569");
+      } else {
+        updateAutoSyncPill("⚡ 2-Way Live Auto-Sync: ON", "#059669");
+      }
+    }
+
+    // =========================================================================
+    // 4. AUTOMATIC FULL PULL FROM LIVE GITHUB ON PANEL OPEN & EVERY 2 MINUTES
+    // =========================================================================
+    function buildHashFingerprints(db) {
+      const str = obj => {
+        const s = JSON.stringify(obj || "");
+        let h = 2166136261;
+        for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+        return (h >>> 0).toString(16) + "_" + s.length;
+      };
+      return {
+        posts: str(db.posts || []),
+        boxes: str({
+          t: db.ticker, s: db.socialLinks, sm: db.socialPlacementMode, a: db.ads,
+          tr: db.trendingCards, dc: db.dynamicCategories, sb: db.sidebarCustomButtons,
+          bm: db.booksModule, vh: db.vipHub, ui: db.portalUi, lg: db.legalPages, del: db.deletedPostIds
+        }),
+        daily10: str(db.daily10Vault || []),
+        editorial: str(db.editorialDigest || {}),
+        cutoff: str(db.cutoffBenchmarks || [])
+      };
+    }
+
+    let _lastCommittedFps = buildHashFingerprints(getDB());
+
+    async function autoPullLivePortalDataFromGitHub(silent) {
+      if (_isPullingFromCloud || _isPushingToCloud) return false;
+      _isPullingFromCloud = true;
+      const syncEl = document.getElementById("snAdmLastSyncText");
+      if (!silent && syncEl) syncEl.innerHTML = `⏳ Connecting to live GitHub repository...`;
+
+      try {
+        ensureLiveGitHubRepoConfigured();
+
+        // Parallel read of Live Split-JSON Jobs + Admin Boxes + Daily 10 + Editorial Manifest + Cut-Off
+        const [masterRaw, datesObj, linksObj, contentObj, remoteBoxes, gkJson, edManifest, cutJson] = await Promise.all([
+          window.readRepoJsonFile("jobs_database.json"),
+          window.readRepoJsonFile("jobs_dates.json"),
+          window.readRepoJsonFile("jobs_links.json"),
+          window.readRepoJsonFile("jobs_content.json"),
+          window.readRepoJsonFile("admin_boxes.json"),
+          window.readRepoJsonFile("daily_gk_live.json"),
+          window.readRepoJsonFile("the_hindu_daily.json"),
+          window.readRepoJsonFile(CUTOFF_FILE)
+        ]);
+
+        const db = getDB();
+        const remoteDeleted = (remoteBoxes && Array.isArray(remoteBoxes.deletedPostIds)) ? remoteBoxes.deletedPostIds : [];
+        const mergedDeletedSet = new Set([...(db.deletedPostIds || []), ...remoteDeleted].map(String));
+        db.deletedPostIds = Array.from(mergedDeletedSet).slice(-350);
+
+        // 1. Hydrate & Live-Merge All Recruitment Posts (Remote Live + Local Manual)
+        let remoteCards = Array.isArray(masterRaw) ? masterRaw : (masterRaw && Array.isArray(masterRaw.posts) ? masterRaw.posts : []);
+        if (remoteCards.length === 0) {
+          const [p1, p2, p3] = await Promise.all([
+            window.readRepoJsonFile("jobs_part1_latest.json"),
+            window.readRepoJsonFile("jobs_part2_results_admit.json"),
+            window.readRepoJsonFile("jobs_part3_keys_syl_adm.json")
+          ]);
+          remoteCards = [...(Array.isArray(p1) ? p1 : []), ...(Array.isArray(p2) ? p2 : []), ...(Array.isArray(p3) ? p3 : [])];
+        }
+
+        if (remoteCards.length > 0) {
+          localStorage.removeItem(KEYS.PURGED_FLAG);
+          const dMap = (datesObj && datesObj.items) ? datesObj.items : (datesObj || {});
+          const lMap = (linksObj && linksObj.items) ? linksObj.items : (linksObj || {});
+          const cMap = (contentObj && contentObj.items) ? contentObj.items : (contentObj || {});
+
+          const existingById = new Map();
+          (db.posts || []).forEach(p => { if (p && p.id) existingById.set(String(p.id), p); });
+
+          const mergedPosts = [];
+          const seenIds = new Set();
+
+          // Keep Manual Admin Panel posts first if not deleted
+          (db.posts || []).forEach(lp => {
+            if (!lp || !lp.id || mergedDeletedSet.has(String(lp.id))) return;
+            if (String(lp.source || "").toLowerCase() === "admin panel") {
+              seenIds.add(String(lp.id));
+              mergedPosts.push(lp);
+            }
+          });
+
+          // Merge EVERY Live Auto-Published & Review Post from GitHub Split-JSON
+          remoteCards.forEach(card => {
+            if (!card || !card.title || isBroadsheetOrNewsLeak(card)) return;
+            const pid = String(card.id || "");
+            if (!pid || mergedDeletedSet.has(pid) || seenIds.has(pid)) return;
+            seenIds.add(pid);
+
+            const hydrated = Object.assign({}, cMap[pid] || {}, lMap[pid] || {}, dMap[pid] || {}, card);
+            const prevLocal = existingById.get(pid);
+            if (prevLocal && prevLocal.adminSeen) hydrated.adminSeen = true;
+            if (prevLocal && prevLocal.adminApproved) {
+              hydrated.adminApproved = true;
+              hydrated.status = "published";
+            }
+            if (hydrated.isAutoPublished === undefined) {
+              hydrated.isAutoPublished = String(hydrated.source || "").toLowerCase() !== "admin panel";
+            }
+            computeDynamicDateFlags(hydrated, prevLocal);
+            mergedPosts.push(hydrated);
+          });
+
+          db.posts = mergedPosts;
+        }
+
+        // 2. Sync Remote admin_boxes.json Settings (Trending, Ticker, Social, Ads, UI, Legal)
+        if (remoteBoxes && typeof remoteBoxes === "object") {
+          _lastRepoSyncIso = String(remoteBoxes.last_2hr_sync_iso || remoteBoxes.last_2hr_sync_ist || remoteBoxes.updated_at || "");
+          if (syncEl) {
+            syncEl.innerHTML = `✔ Live Connected (${db.posts.length} Posts) • Last Repo Sync: <strong>${escapeHtml(remoteBoxes.last_2hr_sync_ist || remoteBoxes.updated_at || "Live")}</strong>`;
+          }
+          if ((!db.trendingCards || db.trendingCards.length === 0) && Array.isArray(remoteBoxes.trending_top_6)) {
+            db.trendingCards = remoteBoxes.trending_top_6;
+          } else if (Array.isArray(remoteBoxes.trendingCards) && remoteBoxes.trendingCards.length && (!db.trendingCards || db.trendingCards.length === 0)) {
+            db.trendingCards = remoteBoxes.trendingCards;
+          }
+          if (remoteBoxes.ticker && !db.ticker.text) db.ticker = Object.assign(db.ticker, remoteBoxes.ticker);
+          const rSoc = remoteBoxes.socialLinks || remoteBoxes.social_links;
+          const localHasSoc = Object.values(db.socialLinks || {}).some(v => typeof v === "string" && v.trim());
+          if (rSoc && !localHasSoc) db.socialLinks = Object.assign(db.socialLinks, rSoc);
+          if (remoteBoxes.ads && (!db.ads.campaigns || db.ads.campaigns.length === 0) && !db.ads.blur24hAd?.enabled) {
+            db.ads = Object.assign(db.ads, remoteBoxes.ads);
+          }
+        }
+
+        // 3. Sync Daily 10 Trilingual GK Bank (Protect Admin Qs!)
+        const gkArr = Array.isArray(gkJson) ? gkJson : (gkJson && Array.isArray(gkJson.questions) ? gkJson.questions : []);
+        if (gkArr.length > 0) {
+          const seenQ = new Set((db.daily10Vault || []).map(x => String(x.qEn || x.q || "").toLowerCase().trim()));
+          gkArr.forEach((it, idx) => {
+            const qTxt = sanitizePlainText(it.qEn || it.q || "");
+            if (!qTxt || seenQ.has(qTxt.toLowerCase())) return;
+            seenQ.add(qTxt.toLowerCase());
+            db.daily10Vault.push(Object.assign({ id: it.id || ("d10_live_" + idx), exam: "All_Exams", topic: "Current Affairs", ans: 0 }, it, { qEn: qTxt }));
+          });
+        }
+
+        // 4. Sync 3-Day Split Editorial Digest (`editorial_day1/2/3.json`)
+        if (edManifest && typeof edManifest === "object") {
+          const edList = [];
+          if (edManifest.splitVersion >= 2 && edManifest.dateToFile) {
+            const files = Array.from(new Set(Object.values(edManifest.dateToFile))).slice(0, 3);
+            const dayPayloads = await Promise.all(files.map(f => window.readRepoJsonFile(f)));
+            dayPayloads.forEach(dp => {
+              if (dp && Array.isArray(dp.articles)) dp.articles.forEach(a => edList.push(Object.assign({ date: dp.date }, a)));
+            });
+          } else if (Array.isArray(edManifest.articles)) {
+            edList.push(...edManifest.articles);
+          }
+          if (edList.length > 0) {
+            if (!Array.isArray(db.editorialDigest.articles)) db.editorialDigest.articles = [];
+            const seenEd = new Set(db.editorialDigest.articles.map(a => String(a.title || a.headline || "").toLowerCase().trim()));
+            edList.forEach((raw, idx) => {
+              const hl = sanitizePlainText(raw.title || raw.headline || "");
+              if (!hl || seenEd.has(hl.toLowerCase())) return;
+              seenEd.add(hl.toLowerCase());
+              db.editorialDigest.articles.push(Object.assign({
+                id: raw.id || ("ed_live_" + idx), isBroadsheet: true, forbid_category_injection: true,
+                scope_lock: "BROADSHEET_MODAL_ONLY", title: hl, headline: hl
+              }, raw));
+            });
+          }
+        }
+
+        // 5. Sync Live Cut-Off Predictor Benchmarks
+        const cutExams = Array.isArray(cutJson) ? cutJson : (cutJson && Array.isArray(cutJson.exams) ? cutJson.exams : []);
+        if (cutExams.length > 0 && (!db.cutoffBenchmarks || db.cutoffBenchmarks.length === 0)) {
+          cutExams.forEach((ex, i) => {
+            if (Array.isArray(ex.stages)) {
+              ex.stages.forEach((st, j) => {
+                db.cutoffBenchmarks.push({
+                  id: st.key || `cut_live_${i}_${j}`, exam: ex.exam, stage: st.label || "Stage",
+                  totalMarks: Number(st.total || 100), difficulty: st.difficulty || "Moderate",
+                  cutoffs: st.cutoffs || {}, actionNote: st.nextStage || ""
+                });
+              });
+            }
+          });
+        }
+
+        // Persist cleanly WITHOUT triggering an Auto-Push back!
+        saveDB(db, false);
+        _lastCommittedFps = buildHashFingerprints(getDB());
+
+        if (typeof window.renderDaily10ManagerTable === "function") window.renderDaily10ManagerTable();
+        if (typeof window.renderEditorialArchiveTable === "function") window.renderEditorialArchiveTable();
+        if (typeof window.renderCutoffManagerTable === "function") window.renderCutoffManagerTable();
+        if (typeof window.renderTop6TrendingEditor === "function") window.renderTop6TrendingEditor();
+        if (typeof window.loadAdsSettings === "function") window.loadAdsSettings();
+        if (typeof window.loadSocialMediaLinksUI === "function") window.loadSocialMediaLinksUI();
+        if (typeof window.renderRealAnalytics === "function") window.renderRealAnalytics();
+
+        const liveCount = db.posts.filter(p => (p.status || "published") === "published").length;
+        const revCount  = db.posts.filter(p => p.status === "review" || p.status === "pending_review").length;
+        const stBadge = document.getElementById("syncLiveStatusBadge");
+        if (stBadge) stBadge.textContent = `🟢 Live Connected (${liveCount} Live • ${revCount} Review)`;
+
+        if (!silent) showToast(`🟢 Live GitHub Connected: ${liveCount} Live + ${revCount} Review Posts Loaded!`, "success");
+        return true;
+      } catch (err) {
+        if (!silent) showToast("⚠️ Could not pull live GitHub files — check internet.", "error");
+        return false;
+      } finally {
+        _isPullingFromCloud = false;
+      }
+    }
+
+    // =========================================================================
+    // 5. INSTANT AUTO-PUSH TO LIVE GITHUB ON EVERY ADMIN ADD / EDIT / DELETE!
+    // =========================================================================
+    async function flushQueuedChangesToGitHub() {
+      if (_isPushingToCloud || _isPullingFromCloud || _queuedChanges.size === 0) return;
+      if (!isAutoPushEnabled()) { _queuedChanges.clear(); return; }
+
+      const pat = await decryptGitHubPat();
+      if (!pat) {
+        _queuedChanges.clear();
+        updateAutoSyncPill("🔑 Save GitHub PAT to Sync Live", "#d97706");
+        return;
+      }
+
+      const toPush = Array.from(_queuedChanges);
+      _queuedChanges.clear();
+      _isPushingToCloud = true;
+      updateAutoSyncPill(`☁️ Auto-Syncing (${toPush.join(", ")})...`, "#0284c7");
+
+      try {
+        const db = getDB(), ts = new Date().toLocaleString("en-IN"), iso = new Date().toISOString();
+        let allOk = true;
+
+        if (toPush.includes("posts") && typeof window.pushSplitJobsBundleToGitHub === "function") {
+          const ok = await window.pushSplitJobsBundleToGitHub(db.posts, `Admin Live Auto-Sync [${ts}]`);
+          if (!ok) allOk = false;
+        }
+        if ((toPush.includes("boxes") || toPush.includes("posts")) && typeof window.pushSingleFileToGitHub === "function") {
+          const remoteBoxes = (await window.readRepoJsonFile("admin_boxes.json")) || {};
+          const mergedDeleted = Array.from(new Set([...(remoteBoxes.deletedPostIds || []), ...(db.deletedPostIds || [])].map(String))).slice(-350);
+          const soc = Object.assign({}, db.socialLinks || {});
+          if (soc.xtwitter && !soc.x) soc.x = soc.xtwitter;
+          const boxesPayload = Object.assign({}, remoteBoxes, {
+            portal_brand: PORTAL_PUBLIC_BRAND, updated_at: ts, last_2hr_sync_ist: ts, last_2hr_sync_iso: iso,
+            ticker: db.ticker, tickerText: db.ticker?.enabled !== false ? (db.ticker?.text || "") : "",
+            socialPlacementMode: db.socialPlacementMode || "auto", socialLinks: soc, social_links: soc,
+            trendingCards: db.trendingCards, trending_top_6: db.trendingCards,
+            dynamicCategories: db.dynamicCategories,
+            custom_boxes: (db.dynamicCategories || []).map(c => ({ title: c.label, keyword: c.key, icon: "✨" })),
+            sidebarCustomButtons: db.sidebarCustomButtons, ads: db.ads, blur24hAd: db.ads?.blur24hAd,
+            booksModule: db.booksModule, vipHub: db.vipHub, portalUi: db.portalUi, legalPages: db.legalPages,
+            deletedPostIds: mergedDeleted
+          });
+          const ok = await window.pushSingleFileToGitHub("admin_boxes.json", boxesPayload, `Admin Live Auto-Sync: admin_boxes.json [${ts}]`, false);
+          if (!ok) allOk = false;
+        }
+        if (toPush.includes("daily10") && typeof window.pushSingleFileToGitHub === "function") {
+          const ok = await window.pushSingleFileToGitHub("daily_gk_live.json", {
+            portalBrand: PORTAL_PUBLIC_BRAND, updatedAt: ts, updatedIso: iso,
+            totalQuestions: db.daily10Vault.length, questions: db.daily10Vault
+          }, `Admin Live Auto-Sync: daily_gk_live.json`, true);
+          if (!ok) allOk = false;
+        }
+        if (toPush.includes("editorial") && typeof window.pushEditorialDigestToGitHubLive === "function") {
+          const ok = await window.pushEditorialDigestToGitHubLive();
+          if (!ok) allOk = false;
+        }
+        if (toPush.includes("cutoff") && typeof window.pushSingleFileToGitHub === "function") {
+          const cutPayload = typeof window.buildNestedCutoffPayload === "function"
+            ? window.buildNestedCutoffPayload(db.cutoffBenchmarks)
+            : { portalBrand: PORTAL_PUBLIC_BRAND, updatedAt: iso, exams: [] };
+          const ok = await window.pushSingleFileToGitHub(CUTOFF_FILE, cutPayload, `Admin Live Auto-Sync: Cut-Offs`, false);
+          if (!ok) allOk = false;
+        }
+
+        if (allOk) {
+          _lastRepoSyncIso = iso;
+          updateAutoSyncPill(`✅ Live Website Synced (${new Date().toLocaleTimeString("en-IN")})`, "#059669");
+          logNotificationEvent(`Auto-Pushed Live: ${toPush.join(", ")}`, "Live 🚀");
+          showToast(`🚀 Live Website Updated (${toPush.join(", ")})!`, "success");
+        } else {
+          updateAutoSyncPill("⚠️ Auto-Push Retry Needed (Check PAT)", "#dc2626");
+        }
+      } catch (e) {
+        updateAutoSyncPill("⚠️ Auto-Push Network Error", "#dc2626");
+      } finally {
+        _isPushingToCloud = false;
+        if (_queuedChanges.size > 0) {
+          clearTimeout(_pushDebounceTimer);
+          _pushDebounceTimer = setTimeout(flushQueuedChangesToGitHub, 1800);
+        }
+      }
+    }
+
+    // Intercept EVERY saveDB write across Parts 3, 4A, 4B & 4C (zero missed closure calls!)
+    try {
+      const prevSetItem = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (key, value) {
+        const res = prevSetItem.apply(this, arguments);
+        if (this === window.localStorage && key === KEYS.DB && !_isPullingFromCloud) {
+          try {
+            const nextDb = JSON.parse(String(value));
+            const nextFps = buildHashFingerprints(nextDb);
+            ["posts", "boxes", "daily10", "editorial", "cutoff"].forEach(k => {
+              if (nextFps[k] !== _lastCommittedFps[k]) _queuedChanges.add(k);
+            });
+            _lastCommittedFps = nextFps;
+
+            if (_queuedChanges.size > 0) {
+              clearTimeout(_pushDebounceTimer);
+              _pushDebounceTimer = setTimeout(flushQueuedChangesToGitHub, 1800);
+            }
+          } catch (e) {}
+        }
+        return res;
+      };
+    } catch (e) {}
+
+    // =========================================================================
+    // 6. HOOK BOOT SEQUENCE + 2-MINUTE LIVE GITHUB WATCHER
+    // =========================================================================
+    function startLive2WayWatcher() {
+      refreshAutoPushBadgeState();
+      autoPullLivePortalDataFromGitHub(false);
+
+      if (_liveWatcherId) clearInterval(_liveWatcherId);
+      _liveWatcherId = setInterval(async () => {
+        if (document.hidden || _isPullingFromCloud || _isPushingToCloud) return;
+        const boxes = await window.readRepoJsonFile("admin_boxes.json");
+        const freshIso = String((boxes && (boxes.last_2hr_sync_iso || boxes.last_2hr_sync_ist || boxes.updated_at)) || "");
+        if (freshIso && _lastRepoSyncIso && freshIso !== _lastRepoSyncIso) {
+          await autoPullLivePortalDataFromGitHub(true);
+        }
+      }, 120000);
+    }
+
+    const origBoot = window.bootAuthenticatedAdminPanel;
+    window.bootAuthenticatedAdminPanel = function () {
+      if (typeof origBoot === "function") origBoot.apply(this, arguments);
+      startLive2WayWatcher();
+    };
+
+    const origSavePat = window.saveGitHubTokenInAdminVault;
+    if (typeof origSavePat === "function") {
+      window.saveGitHubTokenInAdminVault = async function () {
+        await origSavePat.apply(this, arguments);
+        refreshAutoPushBadgeState();
+      };
+    }
+
+    window.syncAdminWithLiveGitHubNow = () => autoPullLivePortalDataFromGitHub(false);
+
+    // If Admin Panel is ALREADY unlocked right now, connect immediately!
+    const appEl = document.getElementById("adminApp");
+    if (appEl && appEl.style.display !== "none") {
+      setTimeout(startLive2WayWatcher, 120);
+    }
+  })();
+  </script>
+<!-- ==================== END OF PART 4D (PASTE RIGHT BEFORE </body></html>) ==================== -->
