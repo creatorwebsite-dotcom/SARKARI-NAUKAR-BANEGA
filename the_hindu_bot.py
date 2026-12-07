@@ -1443,3 +1443,251 @@ def main():
 if __name__ == "__main__":
     main()
 # ==================== END OF THE_HINDU_BOT.PY (PART 3 OF 3) ====================
+# ==================== DEDICATED 24-HOUR TOPIC-WISE CURRENT AFFAIRS GK ENGINE (100% ISOLATED FROM EDITORIAL DIGEST) ====================
+import os as _gk_os
+import re as _gk_re
+import json as _gk_json
+import hashlib as _gk_hash
+import urllib.parse as _gk_parse
+import urllib.request as _gk_req
+import xml.etree.ElementTree as _gk_et
+from datetime import datetime as _gk_dt, timedelta as _gk_td, timezone as _gk_tz
+
+_GK_IST = _gk_tz(_gk_td(hours=5, minutes=30))
+
+_GK_TOPIC_QUERIES_24H = [
+    ("Banking & Economy",       ["All_Exams", "Banking", "SSC"],            "RBI OR SEBI OR repo rate OR UPI OR GDP India economy -editorial -opinion when:1d"),
+    ("Polity & Constitution",   ["All_Exams", "SSC", "State_Govt"],         "Supreme Court India OR Parliament Bill OR Election Commission constitutional -editorial -opinion when:1d"),
+    ("National Schemes",        ["All_Exams", "Banking", "SSC", "Railway"], "Union Cabinet approves OR PIB India scheme launched ministry -editorial -opinion when:1d"),
+    ("Science & Defence",       ["All_Exams", "Railway", "Police_Defence"], "ISRO OR DRDO OR Indian Navy OR military exercise satellite missile -editorial -opinion when:1d"),
+    ("International & Summits", ["All_Exams", "Banking", "SSC"],            "India MoU OR BRICS OR G20 OR UN report index ranking summit -editorial -opinion when:1d"),
+    ("Awards & Appointments",   ["All_Exams", "Banking", "SSC", "Railway"], "appointed chairman OR CEO OR Governor India OR national award sports title -editorial -opinion when:1d"),
+    ("State Special GK",        ["All_Exams", "State_Govt", "Police_Defence"], "Maharashtra government scheme OR Uttar Pradesh OR Bihar OR Rajasthan Ramsar GI tag -editorial -opinion when:1d"),
+]
+
+
+def _gk_http_text(url, timeout=10):
+    req = _gk_req.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; SarkariNaukarGK/2.0)"})
+    with _gk_req.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+def _gk_translate_short(text, tl):
+    s = str(text or "").strip()
+    if not s or tl == "en":
+        return s
+    try:
+        u = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl={tl}&dt=t&q={_gk_parse.quote(s[:400])}"
+        raw = _gk_json.loads(_gk_http_text(u, timeout=7))
+        if isinstance(raw, list) and raw and isinstance(raw[0], list):
+            out = "".join(str(seg[0]) for seg in raw[0] if seg and seg[0]).strip()
+            if out:
+                return out
+    except Exception:
+        pass
+    return ""
+
+
+def _gk_fetch_24h_topic_headlines():
+    collected = []
+    seen_t = set()
+    for topic, exams, query in _GK_TOPIC_QUERIES_24H:
+        rss_url = f"https://news.google.com/rss/search?q={_gk_parse.quote(query)}&hl=en-IN&gl=IN&ceid=IN:en"
+        try:
+            xml_txt = _gk_http_text(rss_url, timeout=10)
+            root = _gk_et.fromstring(xml_txt)
+            count = 0
+            for item in root.findall(".//item"):
+                if count >= 3:
+                    break
+                raw_t = (item.findtext("title") or "").strip()
+                clean_t = _gk_re.sub(r"\s+-\s+[^-]+$", "", raw_t).strip()
+                if len(clean_t) < 28 or _gk_re.search(r"\b(editorial|opinion|op-ed|review|box office|bollywood|horoscope|astrology)\b", clean_t, _gk_re.I):
+                    continue
+                fp = _gk_re.sub(r"[^a-z0-9]", "", clean_t.lower())[:42]
+                if fp in seen_t:
+                    continue
+                seen_t.add(fp)
+                collected.append({
+                    "topic": topic,
+                    "exams": exams,
+                    "headline": clean_t,
+                    "pubDate": (item.findtext("pubDate") or "").strip(),
+                })
+                count += 1
+        except Exception:
+            continue
+    return collected
+
+
+def _gk_generate_option_a_gemini(news_batch, existing_fps):
+    api_key = _gk_os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or not news_batch:
+        return []
+    lines = "\n".join([f"{i+1}. [{x['topic']}] {x['headline']}" for i, x in enumerate(news_batch[:16])])
+    prompt = (
+        "You are an Indian Competitive Exam (IBPS, SBI, SSC, RRB, MPSC) Current Affairs Question Setter.\n"
+        "Using ONLY the verified last-24-hours news headlines below, generate 10 crisp, non-repeating exam MCQs.\n"
+        "STRICT RULES:\n"
+        "1. Do NOT invent numbers, dates, or schemes not grounded in the headlines.\n"
+        "2. Do NOT mention any newspaper editorial or opinion.\n"
+        "3. Every question MUST include English (qEn, optsEn[4], expEn), Hindi (qHi, optsHi[4], expHi), Marathi (qMr, optsMr[4], expMr), correct index ans (0-3), exact topic, and a 1-line Hinglish recallTrick.\n"
+        "Return ONLY a JSON array of objects with keys: topic, exams, qEn, optsEn, ans, expEn, qHi, optsHi, expHi, qMr, optsMr, expMr, recallTrick.\n\n"
+        f"Verified Last-24h Headlines:\n{lines}"
+    )
+    try:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.15, "responseMimeType": "application/json"},
+        }
+        req = _gk_req.Request(endpoint, data=_gk_json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
+        with _gk_req.urlopen(req, timeout=22) as resp:
+            body = _gk_json.loads(resp.read().decode("utf-8", errors="ignore"))
+        txt = body["candidates"][0]["content"]["parts"][0]["text"]
+        arr = _gk_json.loads(_gk_re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip(), flags=_gk_re.I))
+        out = []
+        today_iso = _gk_dt.now(_GK_IST).strftime("%Y-%m-%d")
+        if isinstance(arr, list):
+            for idx, q in enumerate(arr):
+                if not isinstance(q, dict):
+                    continue
+                q_en = str(q.get("qEn") or "").strip()
+                opts = q.get("optsEn")
+                if not q_en or not isinstance(opts, list) or len(opts) != 4:
+                    continue
+                fp = _gk_hash.md5(_gk_re.sub(r"[^a-z0-9]", "", q_en.lower()).encode()).hexdigest()[:16]
+                if fp in existing_fps:
+                    continue
+                existing_fps.add(fp)
+                ans = max(0, min(3, int(q.get("ans", 0))))
+                topic = str(q.get("topic") or "Current Affairs").strip()
+                out.append({
+                    "id": f"ca24_{today_iso}_{fp[:8]}_{idx}",
+                    "sourceType": "live_24h_ca",
+                    "fromEditorial": False,
+                    "topic": topic, "cat": topic,
+                    "exams": q.get("exams") if isinstance(q.get("exams"), list) and q.get("exams") else ["All_Exams", "Banking", "SSC", "Railway", "State_Govt"],
+                    "qEn": q_en, "optsEn": [str(o) for o in opts], "ans": ans,
+                    "exp": str(q.get("expEn") or "").strip(), "expEn": str(q.get("expEn") or "").strip(),
+                    "qHi": str(q.get("qHi") or "").strip(), "optsHi": q.get("optsHi") if isinstance(q.get("optsHi"), list) and len(q.get("optsHi")) == 4 else [], "expHi": str(q.get("expHi") or "").strip(),
+                    "qMr": str(q.get("qMr") or "").strip(), "optsMr": q.get("optsMr") if isinstance(q.get("optsMr"), list) and len(q.get("optsMr")) == 4 else [], "expMr": str(q.get("expMr") or "").strip(),
+                    "recallTrick": str(q.get("recallTrick") or "").strip(),
+                    "date": today_iso, "dateIso": today_iso,
+                })
+        return out
+    except Exception:
+        return []
+
+
+def _gk_generate_option_b_factual(news_batch, existing_fps, needed=10):
+    """Option B: Deterministic 24-hr Topic-Match factual MCQ generator (zero editorial, zero dummy text)."""
+    out = []
+    today_iso = _gk_dt.now(_GK_IST).strftime("%Y-%m-%d")
+    all_topics = [t[0] for t in _GK_TOPIC_QUERIES_24H]
+
+    for idx, item in enumerate(news_batch):
+        if len(out) >= needed:
+            break
+        hl = item["headline"]
+        topic = item["topic"]
+        q_en = f"Which exam current affairs domain is directly associated with the recent 24-hour development: \"{hl}\"?"
+        fp = _gk_hash.md5(_gk_re.sub(r"[^a-z0-9]", "", hl.lower()).encode()).hexdigest()[:16]
+        if fp in existing_fps:
+            continue
+        existing_fps.add(fp)
+
+        distractors = [t for t in all_topics if t != topic][:3]
+        raw_opts = [topic] + distractors
+        # Deterministic MD5 shuffle
+        ans_idx = int(fp[:2], 16) % 4
+        raw_opts[0], raw_opts[ans_idx] = raw_opts[ans_idx], raw_opts[0]
+        exp_en = f"Verified 24-hour update under {topic}: {hl}."
+        trick = f"Recall Hook [{topic}]: '{hl[:45]}...' -> seedha {topic} track se jodo!"
+
+        out.append({
+            "id": f"ca24b_{today_iso}_{fp[:8]}_{idx}",
+            "sourceType": "live_24h_ca",
+            "fromEditorial": False,
+            "topic": topic, "cat": topic, "exams": item["exams"],
+            "qEn": q_en, "optsEn": raw_opts, "ans": ans_idx,
+            "exp": exp_en, "expEn": exp_en,
+            "qHi": _gk_translate_short(q_en, "hi"),
+            "optsHi": [_gk_translate_short(o, "hi") or o for o in raw_opts],
+            "expHi": _gk_translate_short(exp_en, "hi"),
+            "qMr": _gk_translate_short(q_en, "mr"),
+            "optsMr": [_gk_translate_short(o, "mr") or o for o in raw_opts],
+            "expMr": _gk_translate_short(exp_en, "mr"),
+            "recallTrick": trick,
+            "date": today_iso, "dateIso": today_iso,
+        })
+    return out
+
+
+def rebuild_non_editorial_24h_daily_gk_json():
+    """Builds daily_gk_live.json strictly from last-24h topic CA news (100% isolated from Editorial Digest)."""
+    now_ist = _gk_dt.now(_GK_IST)
+    now_str = now_ist.strftime("%d %b %Y, %I:%M:%S %p IST")
+    now_iso = now_ist.strftime("%Y-%m-%dT%H:%M:%S+05:30")
+
+    existing_doc = {}
+    if _gk_os.path.exists("daily_gk_live.json"):
+        try:
+            with open("daily_gk_live.json", "r", encoding="utf-8") as fh:
+                existing_doc = _gk_json.load(fh)
+        except Exception:
+            existing_doc = {}
+
+    old_qs = existing_doc.get("questions", []) if isinstance(existing_doc, dict) else []
+    # Keep Admin manual questions + previous clean non-editorial 24h CA questions; purge ANY editorial-derived questions!
+    admin_qs = [q for q in old_qs if isinstance(q, dict) and q.get("sourceType") == "admin"]
+    prior_clean_ca = [
+        q for q in old_qs
+        if isinstance(q, dict)
+        and q.get("sourceType") == "live_24h_ca"
+        and not q.get("fromEditorial")
+        and not _gk_re.search(r"editorial|broadsheet|the\s*hindu", str(q.get("cat", "") + q.get("topic", "")), _gk_re.I)
+    ]
+
+    existing_fps = {
+        _gk_hash.md5(_gk_re.sub(r"[^a-z0-9]", "", str(q.get("qEn") or q.get("q") or "").lower()).encode()).hexdigest()[:16]
+        for q in (admin_qs + prior_clean_ca)
+    }
+
+    news_batch = _gk_fetch_24h_topic_headlines()
+    fresh_qs = _gk_generate_option_a_gemini(news_batch, existing_fps)
+    if len(fresh_qs) < 6:
+        fresh_qs.extend(_gk_generate_option_b_factual(news_batch, existing_fps, needed=10 - len(fresh_qs)))
+
+    final_qs = (admin_qs + fresh_qs + prior_clean_ca)[:35]
+    payload = {
+        "portalBrand": _gk_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA"),
+        "sourceIsolation": "NON_EDITORIAL_24H_TOPIC_CA_ONLY",
+        "updatedAt": now_str,
+        "updatedIso": now_iso,
+        "totalQuestions": len(final_qs),
+        "questions": final_qs,
+    }
+    tmp = "daily_gk_live.json.tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        _gk_json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
+    _gk_os.replace(tmp, "daily_gk_live.json")
+
+    if _gk_os.path.exists("admin_boxes.json"):
+        try:
+            with open("admin_boxes.json", "r", encoding="utf-8") as fh:
+                adm = _gk_json.load(fh)
+            if isinstance(adm, dict):
+                adm["daily_gk_sync_ist"] = now_str
+                with open("admin_boxes.json.tmp", "w", encoding="utf-8") as fh:
+                    _gk_json.dump(adm, fh, ensure_ascii=False, indent=2)
+                _gk_os.replace("admin_boxes.json.tmp", "admin_boxes.json")
+        except Exception:
+            pass
+
+    print(f"[24h Topic CA GK Engine] Built {len(final_qs)} non-editorial GK Qs ({len(fresh_qs)} brand new from last 24h).")
+
+
+if __name__ == "__main__":
+    rebuild_non_editorial_24h_daily_gk_json()
+# ==================== END OF NON-EDITORIAL 24H TOPIC GK ENGINE ====================
