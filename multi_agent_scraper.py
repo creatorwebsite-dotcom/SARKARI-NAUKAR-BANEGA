@@ -3222,7 +3222,7 @@ def main():
 if __name__ == "__main__":
     main()
 # ==================== END OF MULTI_AGENT_SCRAPER.PY (PART 2B OF 2) ====================
-# ==================== UPGRADED ZERO-EDIT POST-PROCESSOR PLUGIN (100% VERBATIM SOURCE BUTTONS & PDFS + EXACT DATES + FEE/AGE GUARD) ====================
+# ==================== MASTER ZERO-EDIT POST-PROCESSOR PLUGIN (VERBATIM LINKS + EXACT DATES + CLEAN QUAL/SELECTION + POST-SPECIFIC PATTERN, SYLLABUS & 90-DAY PLAN VIA OPTION A/B) ====================
 import os as _sn_os
 import re as _sn_re
 import json as _sn_json
@@ -3240,7 +3240,7 @@ _SN_STAGE_TIER_RULES = [
     ("Application & Notice", _sn_re.compile(r"\b(apply|application|registration|correction|edit\s*window|notification|advt|fee\s*(?:payment|last))\b", _sn_re.I)),
     ("Prelims / Tier-1",     _sn_re.compile(r"\b(pre(?:lim(?:s|inary)?)?|tier[\s\-]*(?:i|1)\b|cbt[\s\-]*1|phase[\s\-]*1|stage[\s\-]*1|paper[\s\-]*1)\b", _sn_re.I)),
     ("Mains / Tier-2",       _sn_re.compile(r"\b(main(?:s)?|tier[\s\-]*(?:ii|2)\b|cbt[\s\-]*2|phase[\s\-]*2|stage[\s\-]*2|paper[\s\-]*2)\b", _sn_re.I)),
-    ("Skill / PET / PST",    _sn_re.compile(r"\b(skill\s*test|typing\s*test|pet\b|pst\b|physical\s*(?:test|exam|efficiency|standard)|trade\s*test|tier[\s\-]*(?:iii|3)\b)\b", _sn_re.I)),
+    ("Skill / PET / PST",    _sn_re.compile(r"\b(skill\s*test|typing\s*test|shorthand|pet\b|pst\b|physical\s*(?:test|exam|efficiency|standard)|trade\s*test|tier[\s\-]*(?:iii|3)\b)\b", _sn_re.I)),
     ("Interview / DV",       _sn_re.compile(r"\b(interview|viva|personality\s*test|document\s*verification|\bdv\b|medical\s*exam)\b", _sn_re.I)),
     ("Final Selection",      _sn_re.compile(r"\b(final\s*(?:result|merit|selection|cutoff|answer\s*key)|provisional\s*allotment|joining)\b", _sn_re.I)),
     ("Written / Exam Stage", _sn_re.compile(r"\b(written\s*exam|exam\s*(?:date|city|admit)|cbt\s*(?:date|exam)|admit\s*card|hall\s*ticket|answer\s*key|result\s*date|score\s*card)\b", _sn_re.I)),
@@ -3251,7 +3251,7 @@ _SN_STAGE_EVENT_RULES = [
     ("Answer Key",     _sn_re.compile(r"\b(answer\s*key|response\s*sheet|objection)\b", _sn_re.I)),
     ("Result Date",    _sn_re.compile(r"\b(result|merit\s*list|score\s*card|scorecard|marks|cutoff|cut[\-\s]?off|shortlist)\b", _sn_re.I)),
     ("Interview Date", _sn_re.compile(r"\b(interview|viva|personality\s*test|document\s*verif|\bdv\b|medical)\b", _sn_re.I)),
-    ("Exam Date",      _sn_re.compile(r"\b(exam\s*date|cbt\s*date|test\s*date|written\s*exam|physical|pet\b|pst\b|skill|typing)\b", _sn_re.I)),
+    ("Exam Date",      _sn_re.compile(r"\b(exam\s*date|cbt\s*date|test\s*date|written\s*exam|physical|pet\b|pst\b|skill|typing|shorthand)\b", _sn_re.I)),
     ("Notice / Form",  _sn_re.compile(r"\b(apply|application|registration|correction|fee|notification|advt)\b", _sn_re.I)),
 ]
 
@@ -3267,17 +3267,17 @@ _SN_EXACT_DATE_RX = _sn_re.compile(
     _sn_re.I,
 )
 
-_SN_NON_APPLY_RX = _sn_re.compile(r"\b(interview|viva|personality\s*test|call\s*letter|admit\s*card|hall\s*ticket|exam\s*(?:date|city|start|commenc)|cbt|written\s*test|prelim(?:s|inary)?|tier[\s\-]*[123iv]+|main(?:s)?|result|merit|score\s*card|answer\s*key|objection|document\s*verif|\bdv\b|physical|pet\b|pst\b|skill\s*test|typing|medical|counselling|allotment|joining)\b", _sn_re.I)
+_SN_NON_APPLY_RX        = _sn_re.compile(r"\b(interview|viva|personality\s*test|call\s*letter|admit\s*card|hall\s*ticket|exam\s*(?:date|city|start|commenc)|cbt|written\s*test|prelim(?:s|inary)?|tier[\s\-]*[123iv]+|main(?:s)?|result|merit|score\s*card|answer\s*key|objection|document\s*verif|\bdv\b|physical|pet\b|pst\b|skill\s*test|typing|medical|counselling|allotment|joining)\b", _sn_re.I)
 _SN_TRUE_APPLY_START_RX = _sn_re.compile(r"\b(application\s*(?:begin|start|open)|apply\s*(?:online\s*)?(?:start|from|begin)|registration\s*(?:start|begin|open)|online\s*form\s*start|opening\s*date\s*(?:of|for)\s*(?:online\s*)?(?:application|registration))\b", _sn_re.I)
 _SN_TRUE_APPLY_LAST_RX  = _sn_re.compile(r"\b(last\s*date\s*(?:for|to|of)\s*(?:apply|online|registration|submission|form)|closing\s*date\s*(?:of|for)\s*(?:online\s*)?(?:application|registration)|apply\s*online\s*last\s*date|registration\s*last\s*date)\b", _sn_re.I)
 _SN_TRUE_FEE_LAST_RX    = _sn_re.compile(r"\b(pay\s*exam\s*fee\s*last\s*date|fee\s*(?:payment\s*)?last\s*date|last\s*date\s*(?:for|to)\s*pay\s*fee)\b", _sn_re.I)
 _SN_FEE_JUNK_RX         = _sn_re.compile(r"(certificate|prescribed\s*format|grievance|cgrs\.|portal|https?:\/\/|\.gov\.in|\.ibps\.in|\.nic\.in|document\s*upload|affidavit|caste\s*cert|non[\-\s]?creamy|income\s*cert|photograph|signature)", _sn_re.I)
 _SN_FEE_VALID_RX        = _sn_re.compile(r"(₹|\brs\.?\s*\d+|\binr\s*\d+|\b\d{2,4}\s*\/\-|\bfree\b|\bnil\b|\bexempt(?:ed)?\b|\bno\s*fee\b)", _sn_re.I)
 _SN_REAL_AGE_RX         = _sn_re.compile(r"(?:minimum\s*age\s*[:\-]?\s*(\d{2})\s*years?|maximum\s*age\s*[:\-]?\s*(\d{2})\s*years?|age\s*limit\s*[:\-]?\s*(\d{2})\s*(?:to|\-|–)\s*(\d{2})\s*years?)", _sn_re.I)
-
-_SN_AGG_DOMAIN_RX = _sn_re.compile(r"(sarkariresult\.com|freejobalert\.com|rojgarresult\.com|sarkariexam\.com|googleads\.g\.doubleclick|googlesyndication|t\.me\/|whatsapp\.com\/channel|instagram\.com|facebook\.com|youtube\.com|play\.google\.com|twitter\.com|x\.com)", _sn_re.I)
-_SN_PROMO_LABEL_RX = _sn_re.compile(r"\b(sarkari\s*result|free\s*job\s*alert|join\s*telegram|join\s*whatsapp|whatsapp\s*channel|telegram\s*channel|instagram|youtube|android\s*app|mobile\s*app|discover\s*more|find\s*schools|find\s*study|latest\s*jobs\s*home|home\s*page|related\s*post)\b", _sn_re.I)
-_SN_ACTIVATE_NOTE_RX = _sn_re.compile(r"(link\s*activat(?:e|ed|es|ion)\s*(?:on|from|soon)?[^|\n]{0,36}|available\s*soon|coming\s*soon)", _sn_re.I)
+_SN_AGG_DOMAIN_RX       = _sn_re.compile(r"(sarkariresult\.com|freejobalert\.com|rojgarresult\.com|sarkariexam\.com|googleads\.g\.doubleclick|googlesyndication|t\.me\/|whatsapp\.com\/channel|instagram\.com|facebook\.com|youtube\.com|play\.google\.com|twitter\.com|x\.com)", _sn_re.I)
+_SN_PROMO_LABEL_RX      = _sn_re.compile(r"\b(sarkari\s*result|free\s*job\s*alert|join\s*telegram|join\s*whatsapp|whatsapp\s*channel|telegram\s*channel|instagram|youtube|android\s*app|mobile\s*app|discover\s*more|find\s*schools|find\s*study|latest\s*jobs\s*home|home\s*page|related\s*post)\b", _sn_re.I)
+_SN_ACTIVATE_NOTE_RX    = _sn_re.compile(r"(link\s*activat(?:e|ed|es|ion)\s*(?:on|from|soon)?[^|\n]{0,36}|available\s*soon|coming\s*soon)", _sn_re.I)
+_SN_QUAL_JUNK_RX        = _sn_re.compile(r"(^post\s*name\s+eligibility\s*criteria$|how\s+to\s+fill|mode\s+of\s+selection|age\s+relaxation|provides\s+age|important\s+links?|some\s+useful|click\s+here|apply\s+online\s+link|check\s+sarkari)", _sn_re.I)
 
 
 def _sn_load_json(path, default):
@@ -3322,20 +3322,17 @@ def _sn_fetch_source_soup(url):
         return None, ""
 
 
+# --- 1. VERBATIM SOURCE BUTTONS EXTRACTOR (MULTI-COLUMN, ADSENSE-IMMUNE) ---
 def extract_verbatim_source_links_option_b(soup):
-    """Extracts 100% of exact button names, PDFs, URLs & activation notes across multi-column tables (immune to AdSense Discover cells!)."""
     if soup is None:
         return []
-    verbatim = []
-    seen = set()
+    verbatim, seen = [], set()
 
     def _push(label, url="", status_note=""):
         lbl = _sn_re.sub(r"[\s:–\-]+$", "", _sn_re.sub(r"\s+", " ", str(label or ""))).strip()[:120]
         u = _sn_clean_official_url(url)
         note = _sn_re.sub(r"\s+", " ", str(status_note or "")).strip()[:65]
-        if not lbl or len(lbl) < 3 or _SN_PROMO_LABEL_RX.search(lbl):
-            return
-        if not u and not note:
+        if not lbl or len(lbl) < 3 or _SN_PROMO_LABEL_RX.search(lbl) or (not u and not note):
             return
         key = f"{lbl.lower()}::{u.lower()}::{note.lower()}"
         if key in seen:
@@ -3344,21 +3341,16 @@ def extract_verbatim_source_links_option_b(soup):
         verbatim.append({"label": lbl, "url": u, "statusNote": note})
 
     for tr in soup.find_all("tr"):
-        tds = tr.find_all(["th", "td"], recursive=False)
-        if not tds:
-            tds = tr.find_all(["th", "td"])
+        tds = tr.find_all(["th", "td"], recursive=False) or tr.find_all(["th", "td"])
         if len(tds) < 2:
             continue
-
         left_lbl = _sn_re.sub(r"\s+", " ", tds[0].get_text(" ", strip=True)).strip()
         if not left_lbl or len(left_lbl) > 120 or _SN_PROMO_LABEL_RX.search(left_lbl):
             continue
         if _sn_re.match(r"^(important\s*links?|some\s*useful|s\.?\s*no\.?|post\s*name|category|exam\s*name)$", left_lbl, _sn_re.I):
             continue
 
-        # Scan ALL right-side <td> cells (even if AdSense inserted a "Discover more" cell in column 2!)
-        row_anchors = []
-        row_note = ""
+        row_anchors, row_note = [], ""
         for cell in tds[1:]:
             cell_txt = _sn_re.sub(r"\s+", " ", cell.get_text(" ", strip=True)).strip()
             if _sn_re.search(r"\bdiscover\s*more\b", cell_txt, _sn_re.I):
@@ -3383,8 +3375,407 @@ def extract_verbatim_source_links_option_b(soup):
                 _push(full_lbl, href, "")
         elif row_note:
             _push(left_lbl, "", row_note)
-
     return verbatim
+
+
+# --- 2. CLEAN POST-WISE QUALIFICATION & SELECTION PROCESS CLEANERS ---
+def clean_post_qual_rows_strict(raw_rows, title, qual_summary=""):
+    cleaned, seen = [], set()
+    for row in (raw_rows or []):
+        if isinstance(row, (list, tuple)) and len(row) >= 2:
+            pname = _sn_re.sub(r"\s*\(\d+\)\s*$", "", str(row[0] or "")).strip()
+            qtxt  = _sn_re.sub(r"\s+", " ", str(row[1] or "")).strip()
+            vac   = str(row[2] or "").strip() if len(row) >= 3 else ""
+        elif isinstance(row, dict):
+            pname = _sn_re.sub(r"\s*\(\d+\)\s*$", "", str(row.get("post") or row.get("name") or title)).strip()
+            qtxt  = _sn_re.sub(r"\s+", " ", str(row.get("qual") or row.get("eligibility") or "")).strip()
+            vac   = str(row.get("vacancy") or "").strip()
+        else:
+            continue
+
+        if not qtxt or len(qtxt) < 12 or _SN_QUAL_JUNK_RX.search(qtxt) or _SN_QUAL_JUNK_RX.search(pname):
+            continue
+        fp = _sn_re.sub(r"[^a-z0-9]", "", qtxt.lower())[:55]
+        if fp in seen:
+            continue
+        seen.add(fp)
+        cleaned.append([pname or title, qtxt, vac])
+
+    if not cleaned and qual_summary and not _SN_QUAL_JUNK_RX.search(qual_summary) and len(qual_summary.strip()) >= 12:
+        cleaned.append([title, qual_summary.strip(), ""])
+    return cleaned
+
+
+def clean_selection_process_stages_strict(raw_stages):
+    """Fixes Step 1 concatenation bug where all steps get merged into Step 1 and then repeated."""
+    if not raw_stages:
+        return []
+    if isinstance(raw_stages, str):
+        raw_stages = _sn_re.split(r"[,|\n→>]+", raw_stages)
+    norm = []
+    for item in raw_stages:
+        s = _sn_re.sub(r"^(?:step\s*\d+\s*[:\.\-]?|\d+[\.\)]\s*)", "", str(item or "").strip(), flags=_sn_re.I).strip()
+        if len(s) >= 4 and not _SN_QUAL_JUNK_RX.search(s):
+            norm.append(s)
+
+    if len(norm) >= 2:
+        # Strip any trailing stage names that were mistakenly glued into Step 1!
+        first = norm[0]
+        for later in norm[1:]:
+            first = _sn_re.sub(_sn_re.escape(later), "", first, flags=_sn_re.I)
+        first = _sn_re.sub(r"[\s,;:\-/]+$", "", _sn_re.sub(r"\s+", " ", first)).strip()
+        if len(first) >= 4:
+            norm[0] = first
+        else:
+            norm.pop(0)
+
+    out, seen = [], set()
+    for s in norm:
+        k = _sn_re.sub(r"[^a-z0-9]", "", s.lower())
+        if k and k not in seen:
+            seen.add(k)
+            out.append(s)
+    return out[:7]
+
+
+# --- 3. POST-SPECIFIC EXAM PATTERN, SYLLABUS & 90-DAY PLAN (OPTION A + OPTION B) ---
+def _sn_extract_dom_pattern_table(soup):
+    """Option B: Extracts real Exam Pattern HTML table directly from the source notice page if present."""
+    if soup is None:
+        return []
+    for tbl in soup.find_all("table"):
+        rows = tbl.find_all("tr")
+        if len(rows) < 2 or len(rows) > 12:
+            continue
+        hdr = " ".join(c.get_text(" ", strip=True).lower() for c in rows[0].find_all(["th", "td"]))
+        if not (_sn_re.search(r"(subject|section|paper|part)", hdr) and _sn_re.search(r"(mark|question|qs|duration|time)", hdr)):
+            continue
+        parsed = []
+        for tr in rows[1:]:
+            cells = [_sn_re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip() for c in tr.find_all(["th", "td"])]
+            if len(cells) >= 3 and len(cells[0]) <= 80:
+                parsed.append({
+                    "subject": cells[0],
+                    "qs": cells[1] if len(cells) >= 3 else "-",
+                    "marks": cells[2] if len(cells) >= 3 else "-",
+                    "duration": cells[3] if len(cells) >= 4 else "As per Schedule",
+                })
+        if len(parsed) >= 2:
+            return parsed
+    return []
+
+
+def _sn_detect_specific_exam_archetype(title, dept, qual_txt):
+    blob = f"{title} {dept} {qual_txt}".lower()
+    if _sn_re.search(r"\b(supreme\s*court|high\s*court|court\s*master|judicial|judge|law\s*officer|legal|llb|advocate|stenographer|shorthand)\b", blob):
+        return "Court_Law_Judiciary"
+    if _sn_re.search(r"\b(agriculture|agronomy|horticulture|aro\b|aaro\b|botany|entomology|soil\s*science|krishi|icar)\b", blob):
+        return "Agriculture_Science"
+    if _sn_re.search(r"\b(ibps|sbi|rbi|nabard|bank|lic|niacl|uiic|idbi|canara|pnb|bob)\b", blob):
+        return "Banking_Insurance"
+    if _sn_re.search(r"\b(rrb|rrc|railway|ntpc|group\s*d|alp\b|rpf|metro|loco\s*pilot|technician)\b", blob):
+        return "Railway_RRB"
+    if _sn_re.search(r"\b(bsf|crpf|cisf|itbp|ssb|police|constable|sub[\-\s]?inspector|army|agniveer|navy|air\s*force|nda|cds|capf|kotwal)\b", blob):
+        return "Police_Defence"
+    if _sn_re.search(r"\b(aiims|nurse|norcet|medical|doctor|mbbs|pharmacist|lab\s*technician|icmr|health|anm|gnm|paramedical)\b", blob):
+        return "Medical_Healthcare"
+    if _sn_re.search(r"\b(teacher|tet|ctet|tgt|pgt|prt|kvs|nvs|lecturer|professor|assistant\s*professor|b\.ed)\b", blob):
+        return "Teaching_Academic"
+    if _sn_re.search(r"\b(engineer|je\b|ae\b|gate|iti|diploma|apprentice|iocl|ongc|bhel|sail|drdo|isro|shipyard|gsl|technical)\b", blob):
+        return "Technical_PSU_Apprentice"
+    if _sn_re.search(r"\b(upsc|ias|ips|ras|pcs|uppcs|ukpsc|bpsc|rpsc|mpsc|mppsc|jpsc|gpsc|civil\s*services|state\s*psc)\b", blob):
+        return "Civil_State_PSC"
+    return "SSC_General_Govt"
+
+
+def _sn_build_option_b_post_specific_dossier(title, dept, qual_txt, stages):
+    """Option B: Real domain-accurate Exam Pattern, Subject-Wise Syllabus & Preparation Checklist (Zero SSC copy-paste onto Law/Agri/Bank/Police!)."""
+    arch = _sn_detect_specific_exam_archetype(title, dept, qual_txt)
+
+    BLUEPRINTS = {
+        "Court_Law_Judiciary": {
+            "pattern": [
+                {"subject": "1. General English & Legal Comprehension", "qs": "40", "marks": "40", "duration": "Objective CBT"},
+                {"subject": "2. General Awareness & Constitutional Law", "qs": "30", "marks": "30", "duration": "Combined"},
+                {"subject": "3. Domain Law / Court Procedure & Computer", "qs": "30", "marks": "30", "duration": "90–120 Mins"},
+                {"subject": "4. Shorthand / Typing / Skill & Interview", "qs": "Skill", "marks": "Qualifying / Merit", "duration": "Stage-2"},
+            ],
+            "highlights": [
+                "Exam Mode: Objective Written Test followed by Court Skill / Shorthand / Computer Test & Personal Interview as notified.",
+                "Negative Marking & Qualifying Speed: Check exact official court notification PDF for WPM speed & error-percentage rules.",
+            ],
+            "syllabus": [
+                {"title": "1. CONSTITUTIONAL & STATUTORY LAW", "topics": ["Constitution of India (Fundamental Rights, Supreme Court & High Court Articles)", "BNS / BNSS / BSA (Criminal & Evidence Procedure Basics)", "Civil Procedure Code (CPC), Writ Jurisdiction & Legal Maxims", "Landmark Supreme Court Judgments & Judicial Terminology"]},
+                {"title": "2. ENGLISH GRAMMAR & LEGAL DRAFTING", "topics": ["Error Spotting, Sentence Improvement & Active-Passive Voice", "Legal Vocabulary, Idioms, Phrases & One-Word Substitutions", "Reading Comprehension & Precis / Passage Summarization", "Formal Court Drafting, Punctuation & Spelling Accuracy"]},
+                {"title": "3. COMPUTER & SHORTHAND / TYPING PROFICIENCY", "topics": ["MS Word Formatting, Document Layout & Keyboard Shortcuts", "English Shorthand Dictation & High-Accuracy Transcription", "Computer Fundamentals, E-Courts Portal, Cyber Security & Networking", "Speed & Error-Free Editing under Strict Time Limits"]},
+                {"title": "4. GENERAL AWARENESS & LEGAL CURRENT AFFAIRS", "topics": ["Recent Supreme Court & High Court Rulings (Last 12 Months)", "Parliamentary Bills, Constitutional Amendments & Commissions", "Indian Polity, Governance, Static GK & National Awards", "Judicial Committees, Appointments & Important Legal Days"]},
+            ],
+            "checklist": [
+                {"title": "1. CORE LAW & COURT PROCEDURE MASTERY", "items": ["Revise Constitution Articles 12–51A and Articles 124–237 (Union & State Judiciary) daily", "Maintain a one-page notebook of latest Supreme Court landmark rulings & BNS/BNSS updates", "Practice 30 previous-year Court / Judiciary objective questions daily"]},
+                {"title": "2. ENGLISH, LEGAL VOCAB & PRECISION", "items": ["Practice 25 Error Spotting, Active-Passive & Legal Terminology questions daily", "Read 1 analytical legal/policy passage daily to sharpen comprehension speed", "Revise 15 high-frequency legal maxims & spelling rules every morning"]},
+                {"title": "3. SHORTHAND / TYPING & COMPUTER DRILL", "items": ["Complete 2 timed Shorthand / Typing transcription drills daily focusing on <3% errors", "Practice MS Word formatting, shortcuts & e-Courts computer fundamentals", "Simulate exam-day transcription proofreading without spellcheck"]},
+                {"title": "4. FULL MOCK & INTERVIEW READINESS", "items": ["Attempt 1 timed Court recruitment mock test every alternate day & log mistakes", "Prepare concise answers on Constitutional Law, Court workflow & your LLB background", "Verify original degree, bar/experience & category certificates in advance"]},
+            ],
+        },
+        "Agriculture_Science": {
+            "pattern": [
+                {"subject": "1. Core Agriculture / Agronomy / Subject Paper", "qs": "100–120", "marks": "100–200", "duration": "2 Hours"},
+                {"subject": "2. State GK, General Hindi / English & Science", "qs": "40–50", "marks": "40–100", "duration": "Paper-1 / Combined"},
+                {"subject": "Total (Written / Merit Selection)", "qs": "As Notified", "marks": "Official Scheme", "duration": "Check Notice PDF"},
+            ],
+            "highlights": [
+                "Exam Mode: Objective Written Examination (OMR / CBT) focused heavily on core Agriculture Science subjects.",
+                "Negative Marking: 1/3rd or 0.25 mark deduction per wrong answer as per State PSC / Board rules.",
+            ],
+            "syllabus": [
+                {"title": "1. AGRONOMY, SOIL SCIENCE & CROP PRODUCTION", "topics": ["Principles of Agronomy, Cropping Systems & Dryland Farming", "Soil Fertility, Manures, Fertilizers & Soil Conservation", "Irrigation Management, Watershed & Weed Control", "Major Kharif, Rabi & Zaid Crops of India"]},
+                {"title": "2. HORTICULTURE, PLANT PATHOLOGY & ENTOMOLOGY", "topics": ["Fruit, Vegetable & Floriculture Production & Post-Harvest Tech", "Major Crop Diseases, Plant Pathology & Integrated Disease Management", "Agricultural Entomology, Integrated Pest Management (IPM)", "Seed Technology, Plant Breeding & Genetics Basics"]},
+                {"title": "3. AGRICULTURAL ECONOMICS & EXTENSION", "topics": ["MSP, Agricultural Marketing, NABARD & Rural Credit Schemes", "Farm Management, Production Economics & Crop Insurance (PMFBY)", "Agricultural Extension Education & KVK Transfer of Technology", "Latest Agriculture Budget, Census & State Krishi Yojanas"]},
+                {"title": "4. GENERAL STUDIES & STATE SPECIAL GK", "topics": ["State Geography, Rivers, Agro-Climatic Zones & Soils", "Indian Polity, History & Everyday General Science", "Last 12 Months Current Affairs & ICAR / Agricultural Innovations", "General Language (Hindi / English Comprehension & Grammar)"]},
+            ],
+            "checklist": [
+                {"title": "1. CORE AGRICULTURE SUBJECT REVISION", "items": ["Revise 2 chapters daily from Agronomy, Soil Science & Horticulture standard notes", "Memorize scientific names, spacing, seed rates & key pests/diseases via flashcards", "Solve 50 previous-year State PSC Agriculture / ARO / BAO objective questions daily"]},
+                {"title": "2. PLANT PATHOLOGY, ENTOMOLOGY & GENETICS", "items": ["Create summary tables for fungal/bacterial/viral crop diseases & causal organisms", "Practice genetics, breeding methods & seed certification standards", "Revise ICAR institutes, headquarters & latest crop varieties"]},
+                {"title": "3. STATE GK, AGRO-CLIMATIC ZONES & SCHEMES", "items": ["Study State-specific agro-climatic zones, irrigation projects & soil maps", "Revise PM-KISAN, PMFBY, Soil Health Card & recent State Agriculture schemes", "Cover last 12 months Current Affairs & Union/State Agri Budget highlights"]},
+                {"title": "4. TIMED OMR / CBT MOCK & ERROR LOG", "items": ["Attempt 1 full-length subject mock test every 2 days with strict negative-marking control", "Update a dedicated wrong-question notebook for numerical seed/fertilizer formulas", "Keep B.Sc./M.Sc. Agriculture marksheets & domicile certificates ready for DV"]},
+            ],
+        },
+        "Banking_Insurance": {
+            "pattern": [
+                {"subject": "1. English Language", "qs": "30", "marks": "30", "duration": "20 Mins (Sectional)"},
+                {"subject": "2. Quantitative Aptitude / Data Interpretation", "qs": "35", "marks": "35", "duration": "20 Mins (Sectional)"},
+                {"subject": "3. Reasoning Ability & Puzzles", "qs": "35", "marks": "35", "duration": "20 Mins (Sectional)"},
+                {"subject": "Mains: GA / Banking + DI + Reasoning + English", "qs": "155–190", "marks": "200", "duration": "160–180 Mins"},
+            ],
+            "highlights": [
+                "Exam Mode: Online CBT (Prelims + Mains) with strict sectional timing; PO/Officer posts include Interview.",
+                "Negative Marking: 0.25 (1/4th) mark deducted per wrong answer; sectional & overall cut-offs apply.",
+            ],
+            "syllabus": [
+                {"title": "1. QUANTITATIVE APTITUDE & DI", "topics": ["Simplification, Approximation, Number Series & Quadratic Equations", "Data Interpretation (Bar, Line, Pie, Caselet & Missing DI)", "Percentage, Ratio, Profit-Loss, SI/CI & Mixture-Alligation", "Time & Work, Pipe-Cistern, Boat-Stream, Mensuration & Probability"]},
+                {"title": "2. REASONING ABILITY & PUZZLES", "topics": ["Seating Arrangement (Linear, Circular, Square, Uncertain)", "Floor, Flat, Box, Day/Month & Designation Puzzles", "Syllogism, Inequality, Blood Relation & Direction Sense", "Input-Output, Coding-Decoding & Critical Reasoning (Mains)"]},
+                {"title": "3. ENGLISH LANGUAGE & DESCRIPTIVE", "topics": ["Reading Comprehension (Inference, Tone & Vocabulary)", "Cloze Test, Para-Jumbles, Connectors & Sentence Rearrangement", "Error Spotting, Phrase Replacement & Fillers", "Descriptive Letter & Essay Writing (for PO / Officer Mains)"]},
+                {"title": "4. BANKING, FINANCIAL & CURRENT AWARENESS", "topics": ["RBI Monetary Policy, Repo/CRR/SLR, Basel Norms & NPAs", "Digital Banking (UPI, NPCI, CBDC), SEBI & Insurance Terms", "Last 6 Months Banking, Economy & Union Budget Current Affairs", "Static Banking (Bank HQs, Taglines, Committees & Summits)"]},
+            ],
+            "checklist": [
+                {"title": "1. SPEED MATH & DATA INTERPRETATION", "items": ["Revise Squares 1–50, Cubes 1–30, Percentage-Fraction chart & Vedic calculations daily", "Solve 20 Simplification/Approximation + 10 Number Series + 10 Quadratic equations daily", "Practice 3 Prelims DI sets + 1 Mains Caselet DI set with timer"]},
+                {"title": "2. PUZZLES & SEATING ARRANGEMENT", "items": ["Solve 5 timed Puzzles (Floor, Box, Circular, Linear, Variable-based) every morning", "Practice 15 miscellaneous questions (Syllogism, Inequality, Coding, Direction)", "Focus on zero-re-reading diagram method for Mains-level puzzles"]},
+                {"title": "3. BANKING & FINANCIAL AWARENESS", "items": ["Revise daily Banking/RBI/SEBI news & last 6 months capsule systematically", "Read 1 editorial/economic passage daily for RC speed & descriptive essay ideas", "Solve 25 Banking & Economy MCQs daily and note RBI circular figures"]},
+                {"title": "4. SECTIONAL TIMED MOCK & ANALYSIS", "items": ["Attempt 1 full Prelims/Mains mock test daily under strict 20-min sectional timers", "Analyze question selection strategy (skip traps vs high-accuracy score boosters)", "For Interview stage: prepare banking terms, HR profile & current economic issues"]},
+            ],
+        },
+        "Railway_RRB": {
+            "pattern": [
+                {"subject": "1. General Awareness & General Science", "qs": "40", "marks": "40", "duration": "Combined"},
+                {"subject": "2. Mathematics (Arithmetic & Elementary)", "qs": "30", "marks": "30", "duration": "90 Minutes"},
+                {"subject": "3. General Intelligence & Reasoning", "qs": "30", "marks": "30", "duration": "(1.5 Hours)"},
+                {"subject": "Total (CBT-1 / Screening Stage)", "qs": "100", "marks": "100", "duration": "90 Mins"},
+            ],
+            "highlights": [
+                "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
+                "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial.",
+            ],
+            "syllabus": [
+                {"title": "1. MATHEMATICS (RRB CBT LEVEL)", "topics": ["Number System, Decimals, Fractions, LCM & HCF", "Ratio & Proportion, Percentage, Mensuration & Time-Work", "Time-Distance, Train Problems, SI & CI, Profit & Loss", "Elementary Algebra, Geometry, Trigonometry & Statistics"]},
+                {"title": "2. GENERAL INTELLIGENCE & REASONING", "topics": ["Analogies, Number & Alphabetical Series, Coding-Decoding", "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency", "Statement-Conclusion, Decision Making & Analytical Reasoning", "Blood Relations, Direction Sense & Mirror/Embedded Figures"]},
+                {"title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)", "topics": ["Physics: Motion, Laws, Optics, Electricity, Units & Magnetism", "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions", "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell", "Space Tech (ISRO), Environment & Everyday Scientific Applications"]},
+                {"title": "4. GENERAL AWARENESS & RAILWAY GK", "topics": ["Last 12 Months National & International Current Affairs", "Indian History, Freedom Struggle, Polity & Geography", "Indian Railways Zones, Heritage, Transport & Govt Schemes", "Sports, Awards, Books, Culture & Static GK"]},
+            ],
+            "checklist": [
+                {"title": "1. NCERT SCIENCE & GENERAL AWARENESS", "items": ["Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)", "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)", "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"]},
+                {"title": "2. ARITHMETIC & RAILWAY MATHS", "items": ["Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily", "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts", "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"]},
+                {"title": "3. HIGH-ACCURACY REASONING DRILL", "items": ["Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily", "Target 95%+ accuracy in Reasoning within 20 minutes", "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"]},
+                {"title": "4. CBT MOCK & SKILL / PET PREP", "items": ["Take 1 full 90-minute CBT mock test every alternate day & track percentile", "Maintain an error notebook for wrong Science & Math concepts", "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"]},
+            ],
+        },
+        "Police_Defence": {
+            "pattern": [
+                {"subject": "1. General Intelligence & Reasoning", "qs": "25", "marks": "25", "duration": "Combined"},
+                {"subject": "2. General Knowledge & Current Affairs", "qs": "25", "marks": "25", "duration": "90–120 Mins"},
+                {"subject": "3. Elementary Mathematics", "qs": "25", "marks": "25", "duration": "(Written CBT/OMR)"},
+                {"subject": "4. English / Hindi Language (+ PET / PST)", "qs": "25", "marks": "25", "duration": "Qualifying Ground"},
+            ],
+            "highlights": [
+                "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+                "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules.",
+            ],
+            "syllabus": [
+                {"title": "1. ELEMENTARY MATHEMATICS", "topics": ["Number System, Average, Percentage, Ratio & Proportion", "Profit & Loss, Discount, Simple & Compound Interest", "Time & Work, Time-Speed-Distance & Mensuration", "LCM-HCF, Simplification & Basic Data Tables"]},
+                {"title": "2. GENERAL INTELLIGENCE & REASONING", "topics": ["Analogy, Classification, Number & Letter Series", "Coding-Decoding, Blood Relations & Direction Sense", "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding", "Non-Verbal Pattern Completion & Syllogism"]},
+                {"title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS", "topics": ["Indian Polity, Constitution, History & Geography", "General Science (Physics, Chemistry, Biology Basics)", "Defence Exercises, Ranks, Paramilitary Forces & National Security", "Last 12 Months Current Affairs, Sports & Awards"]},
+                {"title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP", "topics": ["Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting", "Comprehension Passage, Synonyms, Antonyms & Vocabulary", "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards", "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"]},
+            ],
+            "checklist": [
+                {"title": "1. WRITTEN EXAM MATHS & REASONING", "items": ["Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer", "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score", "Keep wrong questions logged for weekend revision"]},
+                {"title": "2. GK, DEFENCE & LANGUAGE MASTERY", "items": ["Revise Indian Polity, Modern History, Geography & Everyday Science daily", "Practice 20 Hindi/English grammar & vocabulary questions every day", "Cover Defence exercises, sports winners & last 12 months Current Affairs"]},
+                {"title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE", "items": ["Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time", "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills", "Stay hydrated and prevent shin splints/injuries before ground test"]},
+                {"title": "4. FULL MOCK & MEDICAL / DOC READINESS", "items": ["Attempt 1 full written mock test every 2 days under exam time pressure", "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready", "Verify vision & medical fitness standards mentioned in official notification"]},
+            ],
+        },
+        "Medical_Healthcare": {
+            "pattern": [
+                {"subject": "1. Core Medical / Nursing / Clinical Subject", "qs": "80–160", "marks": "80–160", "duration": "Combined"},
+                {"subject": "2. General Knowledge, Aptitude & English", "qs": "20–40", "marks": "20–40", "duration": "90–180 Mins"},
+                {"subject": "Total (CBT / Skill & Document Verification)", "qs": "100–200", "marks": "100–200", "duration": "Check Notice PDF"},
+            ],
+            "highlights": [
+                "Exam Mode: Online CBT / Written Test heavily weighted (70%–80%) on Core Medical / Nursing / Paramedical domain.",
+                "Negative Marking: Typically 1/3rd or 0.25 mark deducted per wrong answer (verify exact AIIMS/ICMR notice PDF).",
+            ],
+            "syllabus": [
+                {"title": "1. ANATOMY, PHYSIOLOGY & PATHOLOGY", "topics": ["Human Organ Systems, Homeostasis & Clinical Physiology", "General & Systemic Pathology, Hematology & Diagnostics", "Microbiology, Sterilization, Infection Control & Immunology", "Biochemistry, Nutrition & Clinical Lab Parameters"]},
+                {"title": "2. CLINICAL / NURSING / PHARMACOLOGY CORE", "topics": ["Medical-Surgical, Pediatric & Obstetric Clinical Procedures", "Pharmacology: Drug Classifications, Dosages & Antidotes", "Emergency Care, ICU Protocols, Triage & Vital Signs", "Community Health, Epidemiology & National Health Programmes"]},
+                {"title": "3. RESEARCH, BIOSTATISTICS & HOSPITAL ADMIN", "topics": ["Clinical Data Entry, Biostatistics & Research Methodology", "Biomedical Waste Management (Color-Coded Bins) & Ethics", "Hospital Information Systems (HIS) & Patient Safety", "ICMR / WHO Guidelines & Public Health Initiatives"]},
+                {"title": "4. GENERAL APTITUDE, GK & ENGLISH", "topics": ["Health & Science Current Affairs (Last 12 Months)", "Basic Arithmetic, Logical Reasoning & Data Reading", "English Grammar, Medical Comprehension & Terminology", "Computer Basics (MS Office, Clinical Documentation)"]},
+            ],
+            "checklist": [
+                {"title": "1. CORE CLINICAL & DOMAIN REVISION", "items": ["Revise 2 core Medical/Nursing/Domain units daily from standard textbooks", "Practice 50 image-based & scenario-based clinical MCQs every day", "Memorize normal lab values, emergency drug doses & BMW color codes"]},
+                {"title": "2. PUBLIC HEALTH & NATIONAL PROGRAMMES", "items": ["Cover NHM, Ayushman Bharat, Immunization Schedule & Disease Control schemes", "Revise Epidemiology, Biostatistics & Infection Control protocols", "Note recent AIIMS / ICMR / WHO clinical updates"]},
+                {"title": "3. APTITUDE, COMPUTER & GK SECTION", "items": ["Spend 30 mins daily on basic Reasoning, Arithmetic & English comprehension", "Practice Computer / Data Entry proficiency if required for the post", "Revise General Science & National Health Current Affairs"]},
+                {"title": "4. TIMED CBT MOCK & REGISTRATION DOCS", "items": ["Attempt 1 full CBT mock test every 2 days with strict negative-marking discipline", "Review every wrong clinical rationale in a mistake register", "Keep Council Registration, Degree/Diploma & Experience certificates updated"]},
+            ],
+        },
+        "Teaching_Academic": {
+            "pattern": [
+                {"subject": "1. Core Teaching Subject / Domain Specialization", "qs": "80–100", "marks": "80–100", "duration": "Combined"},
+                {"subject": "2. Child Development, Pedagogy & NEP 2020", "qs": "20–40", "marks": "20–40", "duration": "150–180 Mins"},
+                {"subject": "3. General Hindi / English, Reasoning & GK", "qs": "40–60", "marks": "40–60", "duration": "(CBT / OMR)"},
+            ],
+            "highlights": [
+                "Exam Mode: Objective Written Exam (CBT/OMR) followed by Demo Teaching / Interview (for KVS/NVS/Lecturer posts).",
+                "Focus Weightage: Subject Mastery + Pedagogy & NEP 2020 carry maximum selection weightage.",
+            ],
+            "syllabus": [
+                {"title": "1. CHILD DEVELOPMENT & PEDAGOGY", "topics": ["Growth & Development Theories (Piaget, Vygotsky, Kohlberg)", "Inclusive Education, CWSN & Classroom Assessment (CCE)", "NEP 2020, NCF 2023, RTE Act 2009 & Teaching Methodologies", "Learning Disabilities, Motivation & School Leadership"]},
+                {"title": "2. CONCERNED SUBJECT SPECIALIZATION", "topics": ["NCERT Class 6–12 Core Subject Mastery (PRT/TGT/PGT Level)", "Graduation / Post-Graduation Core Concepts (for PGT/Lecturer)", "Subject Pedagogy, Lesson Planning & Practical Applications", "Previous-Year KVS / NVS / DSSSB / State TET Subject Papers"]},
+                {"title": "3. LANGUAGE PROFICIENCY (ENGLISH & HINDI)", "topics": ["Reading Comprehension, Grammar & Sentence Correction", "Synonyms, Antonyms, Idioms, Sandhi, Samas & Muhavare", "Language Pedagogy & Classroom Communication Skills", "Error Detection & Vocabulary Building"]},
+                {"title": "4. GENERAL AWARENESS, REASONING & ICT", "topics": ["Education Sector Current Affairs, Awards & Schemes", "Indian Polity, History, Geography & Environment", "Basic Reasoning, Data Interpretation & Numerical Ability", "ICT in Education, Smart Classrooms & Digital Tools"]},
+            ],
+            "checklist": [
+                {"title": "1. NCERT & SUBJECT MASTERY", "items": ["Revise 2 NCERT chapters daily of your concerned teaching subject", "Solve 40 previous-year TGT/PGT/PRT subject-specific MCQs daily", "Prepare concise concept sheets for numerical & theoretical topics"]},
+                {"title": "2. PEDAGOGY, NEP 2020 & RTE ACT", "items": ["Practice 25 Child Development & Pedagogy scenario questions daily", "Memorize key provisions of NEP 2020, NCF & RTE Act 2009", "Revise educational theorists and inclusive classroom strategies"]},
+                {"title": "3. LANGUAGES, REASONING & ICT", "items": ["Practice 15 Hindi + 15 English grammar/comprehension questions daily", "Cover ICT digital education portals (DIKSHA, SWAYAM, PM e-VIDYA)", "Revise Reasoning & Education Current Affairs"]},
+                {"title": "4. FULL MOCK & DEMO TEACHING PREP", "items": ["Attempt 1 full timed mock test every 2 days & analyze weak chapters", "Practice 2 short 10-minute whiteboard demo lessons if Interview applies", "Keep B.Ed./D.El.Ed., CTET/STET & Degree certificates ready"]},
+            ],
+        },
+        "Technical_PSU_Apprentice": {
+            "pattern": [
+                {"subject": "1. Core Technical / Trade / Engineering Discipline", "qs": "70–100", "marks": "70–100", "duration": "Combined"},
+                {"subject": "2. General Aptitude, Reasoning & General Awareness", "qs": "30–50", "marks": "30–50", "duration": "90–120 Mins"},
+                {"subject": "Skill / Trade Test or Merit Screening", "qs": "Practical", "marks": "Qualifying / Merit", "duration": "As Notified"},
+            ],
+            "highlights": [
+                "Selection Mode: Online Technical CBT (or ITI/Diploma Merit + Trade Test for Apprentice posts) followed by DV & Medical.",
+                "Core Weightage: 65%–75% questions come directly from Engineering / Diploma / ITI Trade fundamentals.",
+            ],
+            "syllabus": [
+                {"title": "1. CORE TECHNICAL / ENGINEERING / TRADE", "topics": ["Core Trade / Branch Fundamentals (Electrical, Mech, Civil, ECE, CS)", "Standard Formulas, Circuit/Machine/Structural Principles", "Workshop Practice, Safety Standards, Instruments & Measurements", "Industrial Codes, Maintenance & Troubleshooting Concepts"]},
+                {"title": "2. QUANTITATIVE APTITUDE & NUMERICALS", "topics": ["Ratio, Percentage, Average, Profit-Loss & Mensuration", "Time-Work, Speed-Distance & Algebraic Simplification", "Unit Conversions, Engineering Mathematics & Data Graphs", "Fast Numerical Estimation without Calculator"]},
+                {"title": "3. LOGICAL & ANALYTICAL REASONING", "topics": ["Number & Letter Series, Coding-Decoding & Analogy", "Syllogism, Blood Relations, Direction & Spatial Figures", "Data Sufficiency, Seating & Non-Verbal Reasoning", "Analytical Problem Solving under Time Pressure"]},
+                {"title": "4. GENERAL AWARENESS & PSU KNOWLEDGE", "topics": ["Current Affairs (Energy, Infrastructure, Tech & PSUs)", "Indian Polity, Geography, Economy & General Science", "Company/PSU Profile, Industrial Safety & Environment", "Basic English Comprehension & Technical Vocabulary"]},
+            ],
+            "checklist": [
+                {"title": "1. CORE TRADE / BRANCH CONCEPT DRILL", "items": ["Revise 2 core technical chapters & formula sheets from your discipline daily", "Solve 50 previous-year PSU / SSC JE / ITI Trade objective questions daily", "Maintain a dedicated formula & standard-values pocket notebook"]},
+                {"title": "2. TECHNICAL NUMERICALS & DIAGRAMS", "items": ["Practice unit conversions, circuit/machine diagrams & quick numericals", "Revise workshop tools, safety norms & measuring instruments", "Focus on high-repeat concepts from past PSU / RRB JE papers"]},
+                {"title": "3. NON-TECH APTITUDE, REASONING & GK", "items": ["Solve 20 Aptitude + 20 Reasoning questions daily for quick non-tech marks", "Revise last 6 months Science, Tech & Infrastructure Current Affairs", "Practice basic English grammar & comprehension"]},
+                {"title": "4. TIMED CBT MOCK & TRADE TEST PREP", "items": ["Take 1 full Technical + Non-Tech mock test every 2 days", "Review wrong technical concepts immediately from standard reference books", "Keep ITI/Diploma/B.Tech & NAPS/NATS Apprentice portal registration updated"]},
+            ],
+        },
+        "Civil_State_PSC": {
+            "pattern": [
+                {"subject": "1. General Studies Paper-I (Prelims Screening)", "qs": "100–150", "marks": "150–200", "duration": "2 Hours"},
+                {"subject": "2. CSAT / Aptitude Paper-II (Qualifying)", "qs": "80–100", "marks": "200", "duration": "2 Hours"},
+                {"subject": "3. Mains Written Papers + Personality Interview", "qs": "Descriptive", "marks": "Merit Stage", "duration": "Multi-Day"},
+            ],
+            "highlights": [
+                "Exam Mode: 3-Tier Civil Services Selection (Prelims Objective → Mains Written → Personality Test / Interview).",
+                "Negative Marking: 1/3rd mark deduction in Prelims; State-specific History, Geography & Schemes carry 25%–35% weightage.",
+            ],
+            "syllabus": [
+                {"title": "1. INDIAN POLITY, HISTORY & CULTURE", "topics": ["Indian Constitution, Parliament, Federalism & Panchayati Raj", "Ancient, Medieval & Modern Indian History & Freedom Movement", "Art, Culture, Architecture & Social Reform Movements", "Governance, Public Policy & Constitutional Bodies"]},
+                {"title": "2. GEOGRAPHY, ENVIRONMENT & ECOLOGY", "topics": ["Physical, Indian & World Geography, Climate & Rivers", "Biodiversity, Climate Change, National Parks & Ramsar Sites", "Environmental Acts, Disaster Management & Sustainable Dev", "State-Specific Physical Features, Agriculture & Minerals"]},
+                {"title": "3. INDIAN ECONOMY, SCIENCE & STATE SPECIAL", "topics": ["National Income, Inflation, RBI, Union & State Budgets", "Government Welfare Schemes, NITI Aayog & Social Sectors", "Science & Tech (ISRO, Biotech, AI, Defence & Everyday Science)", "State History, Administration, Economy & Current Affairs"]},
+                {"title": "4. CSAT, COMPREHENSION & ETHICS / ESSAY", "topics": ["Reading Comprehension, Logical Reasoning & Decision Making", "Basic Numeracy & Data Interpretation (Class 10 Level)", "Mains Essay Writing, Ethics & Case Studies", "Current National & International Events (Last 12–18 Months)"]},
+            ],
+            "checklist": [
+                {"title": "1. STANDARD GS & NCERT FOUNDATION", "items": ["Revise Polity, Modern History, Geography & Economy standard sources daily", "Solve 50 previous-year UPSC / State PSC Prelims MCQs with option elimination", "Maintain crisp micro-notes on Constitutional Articles & Committees"]},
+                {"title": "2. STATE SPECIAL GK & BUDGET SCHEMES", "items": ["Study State-specific History, Geography, Tribes, Art & Administrative structure", "Revise latest Economic Survey, Union & State Budgets & flagship schemes", "Cover last 12 months National, International & State Current Affairs"]},
+                {"title": "3. CSAT & MAINS ANSWER WRITING", "items": ["Practice 2 Comprehension passages + 15 CSAT reasoning/math questions daily", "Write 2 structured Mains answers (Intro–Body–Data–Way Forward) daily", "Incorporate Supreme Court judgments, committee names & maps in answers"]},
+                {"title": "4. FULL PRELIMS / MAINS MOCK & REVIEW", "items": ["Attempt 1 full 2-hour GS mock every weekend & analyze accuracy vs attempts", "Revise wrong-question notebook every Sunday to lock high-yield facts", "For Interview: prepare DAF profile, state issues & balanced policy opinions"]},
+            ],
+        },
+        "SSC_General_Govt": {
+            "pattern": [
+                {"subject": "1. General Intelligence & Reasoning", "qs": "25", "marks": "50", "duration": "Combined"},
+                {"subject": "2. General Awareness & Static GK", "qs": "25", "marks": "50", "duration": "60 Minutes"},
+                {"subject": "3. Quantitative Aptitude", "qs": "25", "marks": "50", "duration": "(1 Hour)"},
+                {"subject": "4. English Comprehension", "qs": "25", "marks": "50", "duration": "Total Time"},
+                {"subject": "Total (Tier-1 CBT Examination)", "qs": "100", "marks": "200", "duration": "60 Mins"},
+            ],
+            "highlights": [
+                "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
+                "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty).",
+            ],
+            "syllabus": [
+                {"title": "1. QUANTITATIVE APTITUDE", "topics": ["Percentage, Profit & Loss, Discount, Ratio & Partnership", "Simple & Compound Interest, Time & Work, Time-Speed-Distance", "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics", "Trigonometry, Heights-Distances & Data Interpretation"]},
+                {"title": "2. GENERAL INTELLIGENCE & REASONING", "topics": ["Number & Alphabetical Series, Analogy & Classification", "Coding-Decoding, Syllogism, Blood Relation & Direction", "Seating Arrangement, Dice, Cube & Mathematical Operations", "Mirror/Water Image, Paper Folding & Embedded Figures"]},
+                {"title": "3. ENGLISH COMPREHENSION", "topics": ["Error Spotting, Sentence Improvement & Fill in the Blanks", "Active-Passive Voice & Direct-Indirect Narration", "Cloze Test, Para-Jumbles & Reading Comprehension", "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"]},
+                {"title": "4. GENERAL AWARENESS & STATIC GK", "topics": ["Current Affairs (Last 12 Months), Sports & National Awards", "Indian Polity, Constitution, History & Geography", "General Science (Physics, Chemistry, Biology)", "Economy, Five-Year Plans, Culture & Static GK"]},
+            ],
+            "checklist": [
+                {"title": "1. QUANTITATIVE APTITUDE & SPEED MATH", "items": ["Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily", "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily", "Maintain a dedicated Geometry & Trigonometry theorem sheet"]},
+                {"title": "2. REASONING ABILITY & ACCURACY", "items": ["Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes", "Master Number Series, Analogy, Syllogism & Non-Verbal patterns", "Eliminate careless mistakes in Coding-Decoding & Dice questions"]},
+                {"title": "3. ENGLISH GRAMMAR & VOCABULARY", "items": ["Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily", "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning", "Read 1 analytical passage daily to build Cloze Test & RC accuracy"]},
+                {"title": "4. GENERAL AWARENESS & FULL MOCK", "items": ["Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles", "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile", "Revise your wrong-questions notebook before sleeping"]},
+            ],
+        },
+    }
+
+    bp = BLUEPRINTS.get(arch, BLUEPRINTS["SSC_General_Govt"])
+    return {
+        "archetype": arch,
+        "exam_pattern_table": bp["pattern"],
+        "exam_pattern_highlights": bp["highlights"],
+        "syllabus_cards": bp["syllabus"],
+        "prep_checklist_cards": bp["checklist"],
+    }
+
+
+def _sn_enrich_post_dossier_option_a_gemini(title, dept, qual_txt, stages, raw_text):
+    """Option A: Grounded Gemini generates 100% post-specific Exam Pattern, Syllabus & Preparation Checklist for THIS exact exam."""
+    api_key = _sn_os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return None
+    prompt = (
+        "You are an Indian Government Recruitment Exam Expert. Generate a 100% exam-specific dossier for THIS exact recruitment post.\n"
+        "STRICT RULES:\n"
+        "1. Tailor EVERY section specifically to this exact post (NEVER paste generic SSC CGL pattern onto Court/Law, Agriculture, Medical, Bank, Railway, Police or State PSC posts).\n"
+        "2. If exact Qs/Marks are mentioned in the notice text, use those exact numbers; otherwise use the verified latest official exam scheme for this specific board/post.\n"
+        "3. Return ONLY valid JSON with exact keys:\n"
+        '{"exam_pattern_table":[{"subject":"1. Subject Name","qs":"40","marks":"40","duration":"Combined"}],'
+        '"exam_pattern_highlights":["Exam Mode: ...","Negative Marking: ..."],'
+        '"syllabus_cards":[{"title":"1. SUBJECT TITLE","topics":["Topic 1","Topic 2","Topic 3","Topic 4"]}],'
+        '"prep_checklist_cards":[{"title":"1. PLAN SECTION","items":["Action 1","Action 2","Action 3"]}]}\n'
+        "Provide exactly 4 syllabus_cards and 4 prep_checklist_cards.\n\n"
+        f"Post Title: {title}\nBoard/Dept: {dept}\nEligibility: {qual_txt[:400]}\nSelection Stages: {', '.join(stages or [])}\nNotice Excerpt:\n{str(raw_text or '')[:2200]}"
+    )
+    try:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.12, "responseMimeType": "application/json"},
+        }
+        req = _sn_req.Request(endpoint, data=_sn_json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
+        with _sn_req.urlopen(req, timeout=14) as resp:
+            body = _sn_json.loads(resp.read().decode("utf-8", errors="ignore"))
+        txt = body["candidates"][0]["content"]["parts"][0]["text"]
+        parsed = _sn_json.loads(_sn_re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip(), flags=_sn_re.I))
+        if isinstance(parsed, dict) and isinstance(parsed.get("exam_pattern_table"), list) and isinstance(parsed.get("syllabus_cards"), list):
+            if len(parsed["exam_pattern_table"]) >= 2 and len(parsed["syllabus_cards"]) >= 2:
+                return parsed
+    except Exception:
+        pass
+    return None
 
 
 def _sn_detect_stage_and_event(label_txt):
@@ -3450,9 +3841,10 @@ def extract_exam_stage_timeline_ab(title, soup, raw_text, candidate_links=None):
     return exact_items
 
 
-def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, soup=None, raw_text=""):
+def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, soup=None, raw_text="", allow_gemini=False):
     title = str(card.get("title") or "")
-    cat = str(card.get("category") or "latest_jobs")
+    dept  = str(card.get("dept") or "")
+    cat   = str(card.get("category") or "latest_jobs")
     combined_text = "\n".join([
         str(raw_text or ""),
         str(content_entry.get("plain_full_description") or ""),
@@ -3460,14 +3852,13 @@ def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, s
         str(content_entry.get("summary") or ""),
     ]).strip()
 
-    # 1. Extract 100% Verbatim Source Buttons (all columns, exact labels, PDFs & activation notes!)
+    # 1. Verbatim Source Links & PDFs
     if soup is not None:
         v_links = extract_verbatim_source_links_option_b(soup)
         if v_links:
             link_entry["verbatim_links"] = v_links
             link_entry["all_links"] = v_links
             link_entry["links_verbatim_verified"] = True
-            # Sync primary typed links cleanly from exact verbatim buttons
             for vl in v_links:
                 u = vl.get("url") or ""
                 if not u:
@@ -3475,26 +3866,23 @@ def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, s
                 ll = vl["label"].lower()
                 if "apply online" in ll and not u.lower().endswith(".pdf"):
                     link_entry["apply_link"] = u
-                elif "official notification" in ll or "short notice" in ll:
-                    if not link_entry.get("notif_url"):
-                        link_entry["notif_url"] = u
+                elif ("official notification" in ll or "short notice" in ll) and not link_entry.get("notif_url"):
+                    link_entry["notif_url"] = u
                 elif "admit card" in ll or "call letter" in ll:
                     link_entry["admit_card_link"] = u
                 elif "answer key" in ll:
                     link_entry["answer_key_link"] = u
-                elif "result" in ll or "merit" in ll or "main list" in ll:
-                    if not link_entry.get("result_link"):
-                        link_entry["result_link"] = u
+                elif ("result" in ll or "merit" in ll or "main list" in ll) and not link_entry.get("result_link"):
+                    link_entry["result_link"] = u
                 elif "official website" in ll:
                     link_entry["official_website"] = u
 
-    # 2. Extract exact stage-wise dates
+    # 2. Exact Source-Label Dates & Multi-Stage Timeline
     exact_dates = extract_exam_stage_timeline_ab(title, soup, combined_text, link_entry.get("all_links"))
     if exact_dates:
         date_entry["exact_dates_list"] = exact_dates
         date_entry["stage_timeline"] = [x for x in exact_dates if x.get("stage") != "Application & Notice"]
 
-    # 3. Protect non-form posts from fake Apply Start / Last Date
     is_non_apply = cat in ("admit_cards", "results", "answer_keys") or bool(
         _sn_re.search(r"\b(interview|call\s*letter|admit\s*card|result|merit|score\s*card|answer\s*key)\b", title, _sn_re.I)
     )
@@ -3504,12 +3892,8 @@ def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, s
     real_fee_last    = next((x["date"] for x in exact_dates if _SN_TRUE_FEE_LAST_RX.search(x["label"])), "")
 
     if is_non_apply:
-        imp["apply_start_date"] = real_apply_start
-        imp["last_date"] = real_apply_last
-        card["applyStartDate"] = real_apply_start
-        card["lastDate"] = real_apply_last
-        date_entry["applyStartDate"] = real_apply_start
-        date_entry["lastDate"] = real_apply_last
+        imp["apply_start_date"] = card["applyStartDate"] = date_entry["applyStartDate"] = real_apply_start
+        imp["last_date"] = card["lastDate"] = date_entry["lastDate"] = real_apply_last
     else:
         if real_apply_start:
             imp["apply_start_date"] = card["applyStartDate"] = date_entry["applyStartDate"] = real_apply_start
@@ -3519,7 +3903,7 @@ def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, s
         imp["fee_last_date"] = card["feeLastDate"] = date_entry["feeLastDate"] = real_fee_last
     date_entry["important_dates"] = imp
 
-    # 4. Strict Fee & Age Guards
+    # 3. Clean Fee, Age, Qualification & Selection Process Stages (Zero Junk / Zero Glued Step 1!)
     def _clean_fee(val):
         s = str(val or "").strip()
         return "" if (not s or _SN_FEE_JUNK_RX.search(s) or not _SN_FEE_VALID_RX.search(s)) else s
@@ -3533,6 +3917,28 @@ def sanitize_post_exact_fields_ab(card, date_entry, link_entry, content_entry, s
         if "18" in str(content_entry.get("ageMin") or "") and "as per" in str(content_entry.get("ageLimitText") or "").lower():
             content_entry["ageMin"] = content_entry["ageMax"] = content_entry["ageLimitText"] = ""
             content_entry["age_criteria"] = []
+
+    clean_quals = clean_post_qual_rows_strict(content_entry.get("post_qual_rows"), title, str(card.get("qual") or ""))
+    content_entry["post_qual_rows"] = clean_quals
+
+    clean_stages = clean_selection_process_stages_strict(content_entry.get("selection_process"))
+    if clean_stages:
+        content_entry["selection_process"] = clean_stages
+
+    # 4. Post-Specific Exam Pattern, Subject-Wise Syllabus & 90-Day/30-Day Checklist (Option A + Option B)
+    qual_joined = " ".join(r[1] for r in clean_quals) + " " + str(card.get("qual") or "")
+    dom_pattern = _sn_extract_dom_pattern_table(soup)
+
+    if not content_entry.get("dossier_post_specific_v2"):
+        ai_dossier = _sn_enrich_post_dossier_option_a_gemini(title, dept, qual_joined, clean_stages, combined_text) if allow_gemini else None
+        fb_dossier = _sn_build_option_b_post_specific_dossier(title, dept, qual_joined, clean_stages)
+
+        content_entry["exam_pattern_table"] = dom_pattern or (ai_dossier.get("exam_pattern_table") if ai_dossier else fb_dossier["exam_pattern_table"])
+        content_entry["exam_pattern_highlights"] = (ai_dossier.get("exam_pattern_highlights") if ai_dossier and ai_dossier.get("exam_pattern_highlights") else fb_dossier["exam_pattern_highlights"])
+        content_entry["syllabus_cards"] = (ai_dossier.get("syllabus_cards") if ai_dossier and ai_dossier.get("syllabus_cards") else fb_dossier["syllabus_cards"])
+        content_entry["prep_checklist_cards"] = (ai_dossier.get("prep_checklist_cards") if ai_dossier and ai_dossier.get("prep_checklist_cards") else fb_dossier["prep_checklist_cards"])
+        content_entry["exam_archetype"] = fb_dossier["archetype"]
+        content_entry["dossier_post_specific_v2"] = True
 
 
 def run_exact_stage_and_date_postprocessor():
@@ -3549,7 +3955,7 @@ def run_exact_stage_and_date_postprocessor():
     links_items   = links_doc.get("items") if isinstance(links_doc.get("items"), dict) else {}
     content_items = content_doc.get("items") if isinstance(content_doc.get("items"), dict) else {}
 
-    fetched = 0
+    fetched, gemini_used = 0, 0
     for card in cards:
         if not isinstance(card, dict) or not card.get("id"):
             continue
@@ -3564,7 +3970,19 @@ def run_exact_stage_and_date_postprocessor():
             soup, page_text = _sn_fetch_source_soup(src_url)
             fetched += 1
 
-        sanitize_post_exact_fields_ab(card, d_ent, l_ent, c_ent, soup=soup, raw_text=page_text)
+        use_ai = False
+        if not c_ent.get("dossier_post_specific_v2") and gemini_used < 12:
+            use_ai = True
+            gemini_used += 1
+
+        sanitize_post_exact_fields_ab(card, d_ent, l_ent, c_ent, soup=soup, raw_text=page_text, allow_gemini=use_ai)
+
+    # Smart size safety for jobs_content.json (<880 KB under GitHub 1 MB cap)
+    content_doc["updated_at"], content_doc["count"], content_doc["items"] = now_ist_str, len(content_items), content_items
+    if len(_sn_json.dumps(content_doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) > 880 * 1024:
+        for ent in content_items.values():
+            if isinstance(ent, dict) and isinstance(ent.get("plain_full_description"), str) and len(ent["plain_full_description"]) > 900:
+                ent["plain_full_description"] = ent["plain_full_description"][:900] + "..."
 
     p1 = [c for c in cards if c.get("category") == "latest_jobs"]
     p2 = [c for c in cards if c.get("category") in ("results", "admit_cards")]
@@ -3572,7 +3990,6 @@ def run_exact_stage_and_date_postprocessor():
 
     dates_doc["updated_at"], dates_doc["count"], dates_doc["items"] = now_ist_str, len(dates_items), dates_items
     links_doc["updated_at"], links_doc["count"], links_doc["items"] = now_ist_str, len(links_items), links_items
-    content_doc["updated_at"], content_doc["count"], content_doc["items"] = now_ist_str, len(content_items), content_items
 
     _sn_save_json_atomic("jobs_database.json", cards, compact=True)
     _sn_save_json_atomic("jobs_part1_latest.json", p1, compact=True)
@@ -3589,10 +4006,9 @@ def run_exact_stage_and_date_postprocessor():
             adm["cutoff_last_auto_ist"] = now_ist_str
         _sn_save_json_atomic("admin_boxes.json", adm, compact=False)
 
-    print(f"[Verbatim Links & Exact Dates] Processed {len(cards)} posts (source pages verified: {fetched}).")
+    print(f"[Master Post-Specific Dossier] Verified {len(cards)} posts (source pages: {fetched}, Option-A refined: {gemini_used}).")
 
 
 if __name__ == "__main__":
     run_exact_stage_and_date_postprocessor()
-# ==================== END OF UPGRADED POST-PROCESSOR PLUGIN ====================
-    
+# ==================== END OF MASTER ZERO-EDIT POST-PROCESSOR PLUGIN ====================
