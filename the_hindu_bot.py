@@ -1443,7 +1443,7 @@ def main():
 if __name__ == "__main__":
     main()
 # ==================== END OF THE_HINDU_BOT.PY (PART 3 OF 3) ====================
-# ==================== HIGH-VOLUME 30-80 DAILY EDITORIAL & FULL-PARAGRAPH ENGINE (3-DAY SPLIT + OPTION A/B + ZERO GK LEAK) ====================
+# ==================== DAILY 10-20 EDITORIAL & FULL-PARAGRAPH ENGINE (3-DAY SPLIT + OPTION A/B + ZERO GK LEAK) ====================
 import os as _ed_os
 import re as _ed_re
 import json as _ed_json
@@ -1464,22 +1464,22 @@ except Exception:
     _ed_cffi = None
 
 _ED_IST = _ed_tz(_ed_td(hours=5, minutes=30))
-_ED_MIN_DAILY_TARGET = 30
-_ED_MAX_DAILY_TARGET = 80
-_ED_MAX_PARAS_PER_ARTICLE = 20
-_ED_MAX_FILE_BYTES = 870 * 1024  # Safe under GitHub 1 MB API cap
+_ED_MIN_DAILY_TARGET = 10
+_ED_MAX_DAILY_TARGET = 20
+_ED_MAX_PARAS_PER_ARTICLE = 15
+_ED_MAX_FILE_BYTES = 850 * 1024  # Safe under GitHub 1 MB API cap
 
 _ED_SOURCES = [
-    ("Editorial & Policy",      "https://www.thehindu.com/opinion/editorial/feeder/default.rss",      25),
-    ("Editorial & Policy",      "https://www.thehindu.com/opinion/lead/feeder/default.rss",           20),
-    ("Editorial & Policy",      "https://www.thehindu.com/opinion/op-ed/feeder/default.rss",          20),
-    ("National & Polity",       "https://www.thehindu.com/news/national/feeder/default.rss",          25),
-    ("Economy & Banking",       "https://www.thehindu.com/business/Economy/feeder/default.rss",       20),
-    ("International Relations", "https://www.thehindu.com/news/international/feeder/default.rss",     18),
-    ("Science & Environment",   "https://www.thehindu.com/sci-tech/science/feeder/default.rss",       15),
-    ("Editorial & Policy",      "https://indianexpress.com/section/opinion/editorials/feed/",         20),
-    ("National & Polity",       "https://indianexpress.com/section/explained/feed/",                  20),
-    ("Economy & Banking",       "https://www.livemint.com/rss/opinion",                               18),
+    ("Editorial & Policy",      "https://www.thehindu.com/opinion/editorial/feeder/default.rss",      10),
+    ("Editorial & Policy",      "https://www.thehindu.com/opinion/lead/feeder/default.rss",            8),
+    ("Editorial & Policy",      "https://www.thehindu.com/opinion/op-ed/feeder/default.rss",           8),
+    ("Editorial & Policy",      "https://indianexpress.com/section/opinion/editorials/feed/",          8),
+    ("National & Polity",       "https://indianexpress.com/section/explained/feed/",                   8),
+    ("National & Polity",       "https://www.thehindu.com/news/national/feeder/default.rss",           8),
+    ("Economy & Banking",       "https://www.thehindu.com/business/Economy/feeder/default.rss",        6),
+    ("Economy & Banking",       "https://www.livemint.com/rss/opinion",                                6),
+    ("International Relations", "https://www.thehindu.com/news/international/feeder/default.rss",      6),
+    ("Science & Environment",   "https://www.thehindu.com/sci-tech/science/feeder/default.rss",        6),
 ]
 
 _ED_JUNK_TITLE_RX = _ed_re.compile(
@@ -1496,13 +1496,12 @@ _ED_PARA_NOISE_RX = _ed_re.compile(
     _ed_re.I,
 )
 
-# High-frequency UPSC/Banking/SSC exam vocabulary lexicon (ONLY matched if word actually appears in the article!)
 _ED_EXAM_VOCAB_LEXICON = {
     "resilience": ("Capacity to recover quickly from difficulties", "Toughness, Adaptability"),
     "fiscal": ("Relating to government revenue, taxation and public spending", "Financial, Budgetary"),
     "inflation": ("Sustained rise in general price levels reducing purchasing power", "Price Rise, Escalation"),
     "sovereignty": ("Supreme and independent authority of a state to govern itself", "Autonomy, Independence"),
-    "consensus": ("General agreement reached among a group", "Harmony, Unanimity"),
+    "consensus": ("Broad agreement achieved across stakeholders", "Accord, Unanimity"),
     "mitigate": ("To make something severe or harmful less intense", "Alleviate, Reduce"),
     "pragmatic": ("Dealing with issues sensibly and realistically rather than theoretically", "Practical, Realistic"),
     "trajectory": ("Path or course followed by a policy, economy or trend", "Course, Path"),
@@ -1567,7 +1566,6 @@ _ED_EXAM_VOCAB_LEXICON = {
     "recession": ("Temporary economic decline marked by falling trade and output", "Downturn, Slump"),
     "moratorium": ("Temporary official suspension of a debt, law or activity", "Freeze, Pause"),
     "ratification": ("Formal approval making a treaty or agreement legally valid", "Confirmation, Endorsement"),
-    "consensus": ("Broad agreement achieved across stakeholders", "Accord, Agreement"),
     "scrutiny": ("Critical observation and close examination of records or bills", "Inspection, Review"),
 }
 
@@ -1605,7 +1603,6 @@ def _ed_strip_html(raw):
 
 
 def _ed_extract_full_paragraphs(article_url, fallback_desc):
-    """Extracts ALL genuine body paragraphs from the article URL (up to 20 clean paragraphs; zero artificial 3-para cut)."""
     paras = []
     seen = set()
 
@@ -1626,7 +1623,6 @@ def _ed_extract_full_paragraphs(article_url, fallback_desc):
             if soup is not None:
                 for bad in soup.find_all(["script", "style", "noscript", "nav", "footer", "aside", "form", "iframe"]):
                     bad.decompose()
-                # Prefer primary article container if available
                 container = (
                     soup.select_one("div.articlebodycontent")
                     or soup.select_one("div[id^='content-body-']")
@@ -1653,7 +1649,6 @@ def _ed_extract_full_paragraphs(article_url, fallback_desc):
 
 
 def _ed_extract_4_vocab(full_text):
-    """Extracts 4 real exam vocabulary words ACTUALLY present inside this article's paragraphs."""
     words_in_text = _ed_re.findall(r"\b[a-zA-Z]{6,18}\b", full_text)
     seen = set()
     vocab = []
@@ -1674,7 +1669,6 @@ def _ed_extract_4_vocab(full_text):
             if len(vocab) >= 4:
                 return vocab
 
-    # Contextual fallback: extract substantive domain words actually occurring in the article
     stop = {"because", "through", "between", "against", "without", "however", "another", "million", "billion", "country", "government", "percent", "during", "several", "including", "according", "national", "minister", "official", "report", "should", "within", "before", "around"}
     for w in words_in_text:
         wl = w.lower()
@@ -1682,7 +1676,6 @@ def _ed_extract_4_vocab(full_text):
             continue
         if any(wl.endswith(sfx) for sfx in ("tion", "ment", "ity", "ance", "ence", "ism", "ive", "ary", "ory")):
             seen.add(wl)
-            # Pull the exact snippet context where the word appears
             m = _ed_re.search(rf"[^.!?]*\b{_ed_re.escape(w)}\b[^.!?]*[.!?]?", full_text, _ed_re.I)
             ctx = _ed_clean_text(m.group(0))[:110] if m else "Key analytical term used in this passage."
             vocab.append({
@@ -1697,7 +1690,6 @@ def _ed_extract_4_vocab(full_text):
 
 
 def _ed_build_2_passage_mcqs(title, section, paras):
-    """Option B: Builds 2 passage-grounded comprehension MCQs from actual sentences in the article."""
     if not paras:
         return []
     first_sent = _ed_re.split(r"(?<=[.!?])\s+", paras[0])[0][:145]
@@ -1737,7 +1729,6 @@ def _ed_build_2_passage_mcqs(title, section, paras):
 
 
 def _ed_build_hinglish_lines(title, section, paras):
-    """Builds clean audio-friendly Hinglish study cues for the voice reader without inventing facts."""
     lines = [f"Aaj ka {section} vishleshan: {title}."]
     for idx, p in enumerate(paras[:6]):
         sent = _ed_re.split(r"(?<=[.!?])\s+", p)[0][:185]
@@ -1746,7 +1737,6 @@ def _ed_build_hinglish_lines(title, section, paras):
 
 
 def _ed_enrich_top_with_gemini_option_a(articles):
-    """Option A: Uses Gemini 2.5 Flash on top 6 fresh articles for deep Hinglish story & exam takeaways."""
     api_key = _ed_os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key or not articles:
         return
@@ -1784,7 +1774,6 @@ def _ed_enrich_top_with_gemini_option_a(articles):
 
 
 def _ed_collect_rss_candidates():
-    """Collects high-volume real editorial & policy candidates from all 10 official feeds."""
     candidates = []
     seen = set()
 
@@ -1834,15 +1823,14 @@ def _ed_save_atomic(path, obj, compact=True):
     _ed_os.replace(tmp, path)
 
 
-def expand_daily_editorial_30_to_80_engine():
-    """Ensures Today's Editorial Digest holds 30-80 full multi-paragraph articles in 3-Day Split Files (100% isolated from GK)."""
+def expand_daily_editorial_10_to_20_engine():
+    """Ensures Today's Editorial Digest holds Min 10 to Max 20 full editorials in 3-Day Split Files (100% isolated from GK)."""
     now_ist = _ed_dt.now(_ED_IST)
     today_iso = now_ist.strftime("%Y-%m-%d")
     now_str = now_ist.strftime("%d %b %Y, %I:%M:%S %p IST")
     now_iso = now_ist.strftime("%Y-%m-%dT%H:%M:%S+05:30")
     brand = _ed_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA")
 
-    # 1. Load existing 3-day split slots so Admin articles and yesterday's / 2-days-ago archives are preserved!
     by_date = {}
     for slot_file in ("editorial_day1.json", "editorial_day2.json", "editorial_day3.json"):
         doc = _ed_load_json(slot_file, {})
@@ -1859,7 +1847,6 @@ def expand_daily_editorial_30_to_80_engine():
         for arts in by_date.values() for a in arts
     }
 
-    # 2. Collect fresh candidates and expand Today up to 30-80 full multi-paragraph articles
     candidates = _ed_collect_rss_candidates()
     fresh_candidates = [
         c for c in candidates
@@ -1902,7 +1889,7 @@ def expand_daily_editorial_30_to_80_engine():
 
     newly_built = []
     if to_process:
-        with _EdPool(max_workers=10) as pool:
+        with _EdPool(max_workers=8) as pool:
             futs = [pool.submit(_build_full_article, c) for c in to_process]
             for f in _ed_as_done(futs):
                 try:
@@ -1912,15 +1899,12 @@ def expand_daily_editorial_30_to_80_engine():
                 except Exception:
                     continue
 
-    # Option A Gemini deep enrichment for top 6 new lead editorials
     _ed_enrich_top_with_gemini_option_a(newly_built)
 
-    # Keep Admin manual articles at top, then newly built + existing today articles (up to 80 per day!)
     admin_today = [a for a in today_list if a.get("sourceType") == "admin"]
     auto_today  = [a for a in today_list if a.get("sourceType") != "admin"]
     by_date[today_iso] = (admin_today + newly_built + auto_today)[:_ED_MAX_DAILY_TARGET]
 
-    # 3. Rotate 3-Day Split Files (Latest 3 IST dates; rescue any older Admin articles into Day 3)
     all_dates_desc = sorted([d for d in by_date.keys() if d], reverse=True)
     kept_3_dates = all_dates_desc[:3]
     if len(all_dates_desc) > 3 and kept_3_dates:
@@ -1942,7 +1926,6 @@ def expand_daily_editorial_30_to_80_engine():
         d_iso = kept_3_dates[idx] if idx < len(kept_3_dates) else ""
         day_arts = list(by_date.get(d_iso, []))[:_ED_MAX_DAILY_TARGET] if d_iso else []
 
-        # Smart size guard: keep each split file safely under 870 KB without dropping below 30 articles
         day_payload = {
             "portalBrand": brand,
             "scope_lock": "BROADSHEET_MODAL_ONLY",
@@ -1983,7 +1966,7 @@ def expand_daily_editorial_30_to_80_engine():
         "updatedAt": now_str,
         "updatedIso": now_iso,
         "maxDays": 3,
-        "dailyRange": "30-80",
+        "dailyRange": "10-20",
         "availableDates": kept_3_dates,
         "dateToFile": date_to_file,
         "daySlots": day_slots,
@@ -1991,21 +1974,20 @@ def expand_daily_editorial_30_to_80_engine():
     }
     _ed_save_atomic("the_hindu_daily.json", manifest, compact=False)
 
-    # Stamp Admin Dashboard Live Timestamp for Editorial Digest
     adm = _ed_load_json("admin_boxes.json", {})
     if isinstance(adm, dict):
         adm["editorial_sync_ist"] = now_str
         _ed_save_atomic("admin_boxes.json", adm, compact=False)
 
     print(
-        f"[High-Volume Editorial 30-80] Today ({today_iso}): {len(by_date.get(today_iso, []))} articles "
+        f"[Daily Editorial 10-20] Today ({today_iso}): {len(by_date.get(today_iso, []))} editorials "
         f"({total_paragraphs_today} paragraphs, +{len(newly_built)} new). 3-Day Total: {total_articles}."
     )
 
 
 if __name__ == "__main__":
-    expand_daily_editorial_30_to_80_engine()
-# ==================== END OF HIGH-VOLUME 30-80 DAILY EDITORIAL ENGINE ====================
+    expand_daily_editorial_10_to_20_engine()
+# ==================== END OF DAILY 10-20 EDITORIAL ENGINE ====================
 # ==================== DEDICATED 24-HOUR TOPIC-WISE CURRENT AFFAIRS GK ENGINE (100% ISOLATED FROM EDITORIAL DIGEST) ====================
 import os as _gk_os
 import re as _gk_re
