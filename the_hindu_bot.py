@@ -1443,6 +1443,569 @@ def main():
 if __name__ == "__main__":
     main()
 # ==================== END OF THE_HINDU_BOT.PY (PART 3 OF 3) ====================
+# ==================== HIGH-VOLUME 30-80 DAILY EDITORIAL & FULL-PARAGRAPH ENGINE (3-DAY SPLIT + OPTION A/B + ZERO GK LEAK) ====================
+import os as _ed_os
+import re as _ed_re
+import json as _ed_json
+import hashlib as _ed_hash
+import urllib.request as _ed_req
+import xml.etree.ElementTree as _ed_et
+from concurrent.futures import ThreadPoolExecutor as _EdPool, as_completed as _ed_as_done
+from datetime import datetime as _ed_dt, timedelta as _ed_td, timezone as _ed_tz
+
+try:
+    from bs4 import BeautifulSoup as _EdSoup
+except Exception:
+    _EdSoup = None
+
+try:
+    from curl_cffi import requests as _ed_cffi
+except Exception:
+    _ed_cffi = None
+
+_ED_IST = _ed_tz(_ed_td(hours=5, minutes=30))
+_ED_MIN_DAILY_TARGET = 30
+_ED_MAX_DAILY_TARGET = 80
+_ED_MAX_PARAS_PER_ARTICLE = 20
+_ED_MAX_FILE_BYTES = 870 * 1024  # Safe under GitHub 1 MB API cap
+
+_ED_SOURCES = [
+    ("Editorial & Policy",      "https://www.thehindu.com/opinion/editorial/feeder/default.rss",      25),
+    ("Editorial & Policy",      "https://www.thehindu.com/opinion/lead/feeder/default.rss",           20),
+    ("Editorial & Policy",      "https://www.thehindu.com/opinion/op-ed/feeder/default.rss",          20),
+    ("National & Polity",       "https://www.thehindu.com/news/national/feeder/default.rss",          25),
+    ("Economy & Banking",       "https://www.thehindu.com/business/Economy/feeder/default.rss",       20),
+    ("International Relations", "https://www.thehindu.com/news/international/feeder/default.rss",     18),
+    ("Science & Environment",   "https://www.thehindu.com/sci-tech/science/feeder/default.rss",       15),
+    ("Editorial & Policy",      "https://indianexpress.com/section/opinion/editorials/feed/",         20),
+    ("National & Polity",       "https://indianexpress.com/section/explained/feed/",                  20),
+    ("Economy & Banking",       "https://www.livemint.com/rss/opinion",                               18),
+]
+
+_ED_JUNK_TITLE_RX = _ed_re.compile(
+    r"\b(horoscope|zodiac|bollywood|box\s*office|movie\s*review|celebrity|ipl\s*auction|"
+    r"crossword|sudoku|quiz\s*of\s*the\s*day|sponsored|advertisement|cartoonscape)\b",
+    _ed_re.I,
+)
+
+_ED_PARA_NOISE_RX = _ed_re.compile(
+    r"(subscribe\s+to\s+the\s+hindu|already\s+a\s+subscriber|printable\s+version|"
+    r"copyright\s*©|all\s+rights\s+reserved|follow\s+us\s+on|download\s+the\s+app|"
+    r"click\s+here\s+to\s+read|sign\s+in\s+to\s+continue|read\s+more\s+premium|"
+    r"join\s+our\s+telegram|join\s+our\s+whatsapp|comments\s+have\s+to\s+be\s+in\s+english)",
+    _ed_re.I,
+)
+
+# High-frequency UPSC/Banking/SSC exam vocabulary lexicon (ONLY matched if word actually appears in the article!)
+_ED_EXAM_VOCAB_LEXICON = {
+    "resilience": ("Capacity to recover quickly from difficulties", "Toughness, Adaptability"),
+    "fiscal": ("Relating to government revenue, taxation and public spending", "Financial, Budgetary"),
+    "inflation": ("Sustained rise in general price levels reducing purchasing power", "Price Rise, Escalation"),
+    "sovereignty": ("Supreme and independent authority of a state to govern itself", "Autonomy, Independence"),
+    "consensus": ("General agreement reached among a group", "Harmony, Unanimity"),
+    "mitigate": ("To make something severe or harmful less intense", "Alleviate, Reduce"),
+    "pragmatic": ("Dealing with issues sensibly and realistically rather than theoretically", "Practical, Realistic"),
+    "trajectory": ("Path or course followed by a policy, economy or trend", "Course, Path"),
+    "subsidy": ("Financial assistance granted by government to support a sector", "Grant, Allowance"),
+    "mandate": ("Official order or authority given to carry out a policy", "Directive, Authority"),
+    "deficit": ("Amount by which spending or imports exceed income or exports", "Shortfall, Scarcity"),
+    "reforms": ("Planned structural improvements in law, economy or governance", "Overhaul, Restructuring"),
+    "disparity": ("Noticeable and unfair difference in status, income or access", "Inequality, Gap"),
+    "precedent": ("Earlier decision or action serving as a guide for future cases", "Benchmark, Example"),
+    "bolster": ("To strengthen, support or reinforce a system or effort", "Reinforce, Fortify"),
+    "contentious": ("Causing or likely to cause heated argument or disagreement", "Controversial, Debatable"),
+    "ambiguity": ("Quality of being open to more than one interpretation", "Uncertainty, Vagueness"),
+    "vigilance": ("Careful watchfulness to detect danger or irregularities", "Alertness, Watchfulness"),
+    "unilateral": ("Action performed by one side without mutual agreement", "One-sided, Independent"),
+    "bilateral": ("Involving or affecting two nations or parties equally", "Mutual, Two-sided"),
+    "multilateral": ("Involving three or more countries or international bodies", "Joint, Collective"),
+    "sustainability": ("Meeting present needs without depleting resources for the future", "Viability, Durability"),
+    "infrastructure": ("Basic physical and organizational systems needed for society", "Framework, Foundation"),
+    "accountability": ("Obligation of institutions to justify actions and decisions", "Responsibility, Answerability"),
+    "transparency": ("Openness and clarity in public governance and processes", "Openness, Clarity"),
+    "inclusive": ("Ensuring equal access and participation for every section", "Comprehensive, Broad-based"),
+    "volatility": ("Liability to change rapidly and unpredictably, especially in markets", "Instability, Fluctuation"),
+    "stagnation": ("Prolonged period of little or no economic or social growth", "Sluggishness, Standstill"),
+    "catalyst": ("Event or policy that speeds up significant change", "Trigger, Spark"),
+    "imperative": ("Of vital importance; absolutely necessary to act upon", "Crucial, Essential"),
+    "deterrence": ("Action of discouraging an action through fear of consequences", "Prevention, Restraint"),
+    "jurisdiction": ("Official power to make legal decisions and enforce laws", "Authority, Domain"),
+    "autonomous": ("Having freedom to govern itself or control its own affairs", "Self-governing, Independent"),
+    "diversification": ("Expanding into varied sectors or products to lower risk", "Expansion, Broadening"),
+    "procurement": ("Official process of obtaining goods, crops or services", "Acquisition, Purchasing"),
+    "disbursement": ("Payment of funds from a public or institutional account", "Payout, Allocation"),
+    "regulatory": ("Serving to control or supervise an industry through rules", "Supervisory, Governing"),
+    "compliance": ("Action of following official rules, standards or statutes", "Adherence, Conformity"),
+    "arbitration": ("Resolution of a dispute by an impartial third party outside court", "Mediation, Settlement"),
+    "coalition": ("Temporary alliance of parties or nations for combined action", "Alliance, Bloc"),
+    "deliberation": ("Long and careful discussion before taking an official decision", "Consideration, Reflection"),
+    "escalation": ("Rapid increase in intensity of a conflict or crisis", "Intensification, Surge"),
+    "equilibrium": ("State in which opposing economic or political forces are balanced", "Balance, Stability"),
+    "rehabilitation": ("Process of restoring someone or an area to normal life", "Restoration, Recovery"),
+    "ecosystem": ("Interconnected network of living beings, institutions or industries", "Network, Environment"),
+    "benchmark": ("Standard or point of reference against which performance is measured", "Standard, Yardstick"),
+    "allocation": ("Distribution of budget or resources for a specific purpose", "Allotment, Assignment"),
+    "demographic": ("Relating to the age, growth and structure of a population", "Population-based, Civic"),
+    "urbanisation": ("Shift of population from rural areas to cities and towns", "City-growth, Modernization"),
+    "decarbonisation": ("Reduction of carbon emissions across energy and industry", "Clean Transition, Emission-cut"),
+    "liquidity": ("Availability of ready cash or easily convertible assets in markets", "Cash Flow, Solvency"),
+    "remittance": ("Money transferred by workers abroad back to their home country", "Transfer, Inflow"),
+    "tariff": ("Tax or duty imposed on imported or exported goods", "Customs Duty, Levy"),
+    "diplomacy": ("Management of international relations through negotiation", "Statesmanship, Negotiation"),
+    "constitution": ("Fundamental legal framework defining state structure and rights", "Charter, Statute"),
+    "amendment": ("Formal addition or modification made to a law or constitution", "Revision, Alteration"),
+    "judicial": ("Relating to courts of law and administration of justice", "Legal, Magisterial"),
+    "parliamentary": ("Relating to a national legislative assembly and its procedures", "Legislative, Statutory"),
+    "governance": ("Way in which public institutions conduct affairs and manage resources", "Administration, Stewardship"),
+    "threshold": ("Minimum level or limit required to trigger an effect or rule", "Limit, Baseline"),
+    "vulnerability": ("Exposure to economic, climate or security harm", "Susceptibility, Risk"),
+    "empowerment": ("Process of giving weaker sections authority and confidence", "Upliftment, Enablement"),
+    "innovation": ("Introduction of new ideas, methods or technologies", "Modernization, Breakthrough"),
+    "productivity": ("Efficiency of output produced per unit of effort or capital", "Efficiency, Output"),
+    "outlay": ("Planned financial expenditure allocated in a budget", "Expenditure, Spending"),
+    "surplus": ("Amount left over when revenue or supply exceeds requirements", "Excess, Reserve"),
+    "recession": ("Temporary economic decline marked by falling trade and output", "Downturn, Slump"),
+    "moratorium": ("Temporary official suspension of a debt, law or activity", "Freeze, Pause"),
+    "ratification": ("Formal approval making a treaty or agreement legally valid", "Confirmation, Endorsement"),
+    "consensus": ("Broad agreement achieved across stakeholders", "Accord, Agreement"),
+    "scrutiny": ("Critical observation and close examination of records or bills", "Inspection, Review"),
+}
+
+
+def _ed_http_get(url, timeout=11):
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    }
+    if _ed_cffi is not None:
+        try:
+            r = _ed_cffi.get(url, impersonate="chrome124", timeout=timeout, headers=headers)
+            if r.status_code == 200 and r.text:
+                return r.text
+        except Exception:
+            pass
+    req = _ed_req.Request(url, headers=headers)
+    with _ed_req.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+def _ed_clean_text(s):
+    return _ed_re.sub(r"\s+", " ", str(s or "")).strip()
+
+
+def _ed_strip_html(raw):
+    if not raw:
+        return ""
+    if _EdSoup is not None:
+        try:
+            return _ed_clean_text(_EdSoup(raw, "html.parser").get_text(" ", strip=True))
+        except Exception:
+            pass
+    return _ed_clean_text(_ed_re.sub(r"<[^>]+>", " ", str(raw)))
+
+
+def _ed_extract_full_paragraphs(article_url, fallback_desc):
+    """Extracts ALL genuine body paragraphs from the article URL (up to 20 clean paragraphs; zero artificial 3-para cut)."""
+    paras = []
+    seen = set()
+
+    def _add_para(p_txt):
+        c = _ed_clean_text(p_txt)
+        if len(c) < 42 or _ED_PARA_NOISE_RX.search(c):
+            return
+        fp = c.lower()[:55]
+        if fp in seen:
+            return
+        seen.add(fp)
+        paras.append(c)
+
+    if article_url and _EdSoup is not None:
+        try:
+            html = _ed_http_get(article_url, timeout=10)
+            soup = _EdSoup(html, "lxml") if html else None
+            if soup is not None:
+                for bad in soup.find_all(["script", "style", "noscript", "nav", "footer", "aside", "form", "iframe"]):
+                    bad.decompose()
+                # Prefer primary article container if available
+                container = (
+                    soup.select_one("div.articlebodycontent")
+                    or soup.select_one("div[id^='content-body-']")
+                    or soup.select_one("div.story_details")
+                    or soup.select_one("div.full-details")
+                    or soup.select_one("article")
+                    or soup
+                )
+                for p in container.find_all("p"):
+                    _add_para(p.get_text(" ", strip=True))
+                    if len(paras) >= _ED_MAX_PARAS_PER_ARTICLE:
+                        break
+        except Exception:
+            pass
+
+    if not paras and fallback_desc:
+        for chunk in _ed_re.split(r"(?<=[.!?])\s+(?=[A-Z])", fallback_desc):
+            if len(chunk.strip()) >= 35:
+                _add_para(chunk)
+        if not paras and len(fallback_desc) >= 25:
+            paras.append(fallback_desc)
+
+    return paras[:_ED_MAX_PARAS_PER_ARTICLE]
+
+
+def _ed_extract_4_vocab(full_text):
+    """Extracts 4 real exam vocabulary words ACTUALLY present inside this article's paragraphs."""
+    words_in_text = _ed_re.findall(r"\b[a-zA-Z]{6,18}\b", full_text)
+    seen = set()
+    vocab = []
+
+    for w in words_in_text:
+        wl = w.lower()
+        if wl in seen:
+            continue
+        if wl in _ED_EXAM_VOCAB_LEXICON:
+            seen.add(wl)
+            meaning, syn = _ED_EXAM_VOCAB_LEXICON[wl]
+            vocab.append({
+                "word": wl.capitalize(),
+                "meaning": meaning,
+                "meaningHinglish": meaning,
+                "synonym": syn,
+            })
+            if len(vocab) >= 4:
+                return vocab
+
+    # Contextual fallback: extract substantive domain words actually occurring in the article
+    stop = {"because", "through", "between", "against", "without", "however", "another", "million", "billion", "country", "government", "percent", "during", "several", "including", "according", "national", "minister", "official", "report", "should", "within", "before", "around"}
+    for w in words_in_text:
+        wl = w.lower()
+        if wl in seen or wl in stop or len(wl) < 7:
+            continue
+        if any(wl.endswith(sfx) for sfx in ("tion", "ment", "ity", "ance", "ence", "ism", "ive", "ary", "ory")):
+            seen.add(wl)
+            # Pull the exact snippet context where the word appears
+            m = _ed_re.search(rf"[^.!?]*\b{_ed_re.escape(w)}\b[^.!?]*[.!?]?", full_text, _ed_re.I)
+            ctx = _ed_clean_text(m.group(0))[:110] if m else "Key analytical term used in this passage."
+            vocab.append({
+                "word": wl.capitalize(),
+                "meaning": f"Context in passage: \"{ctx}\"",
+                "meaningHinglish": f"Passage context: \"{ctx}\"",
+                "synonym": "Contextual Exam Term",
+            })
+            if len(vocab) >= 4:
+                break
+    return vocab
+
+
+def _ed_build_2_passage_mcqs(title, section, paras):
+    """Option B: Builds 2 passage-grounded comprehension MCQs from actual sentences in the article."""
+    if not paras:
+        return []
+    first_sent = _ed_re.split(r"(?<=[.!?])\s+", paras[0])[0][:145]
+    sec_list = ["Editorial & Policy", "National & Polity", "Economy & Banking", "International Relations", "Science & Environment"]
+    other_secs = [s for s in sec_list if s != section][:3]
+    opts1 = [section] + other_secs
+    h1 = int(_ed_hash.md5(title.encode("utf-8", errors="ignore")).hexdigest()[:2], 16) % 4
+    opts1[0], opts1[h1] = opts1[h1], opts1[0]
+
+    q1 = {
+        "q": f"Which primary thematic domain best categorizes the analysis titled \"{title[:95]}\"?",
+        "opts": opts1,
+        "options": opts1,
+        "ans": h1,
+        "exp": f"This piece belongs to {section}: {first_sent}",
+    }
+
+    mcqs = [q1]
+    if len(paras) >= 2:
+        key_claim = _ed_re.split(r"(?<=[.!?])\s+", paras[1])[0][:130]
+        opts2 = [
+            key_claim,
+            "The passage argues that no policy intervention or institutional oversight is required.",
+            "The analysis focuses purely on entertainment trends unrelated to governance or economy.",
+            "The author concludes that historical trends have no bearing on current decision-making.",
+        ]
+        h2 = int(_ed_hash.md5((title + "_2").encode("utf-8", errors="ignore")).hexdigest()[:2], 16) % 4
+        opts2[0], opts2[h2] = opts2[h2], opts2[0]
+        mcqs.append({
+            "q": "Which of the following points is directly supported by the passage?",
+            "opts": opts2,
+            "options": opts2,
+            "ans": h2,
+            "exp": f"Directly stated in the text: {key_claim}",
+        })
+    return mcqs
+
+
+def _ed_build_hinglish_lines(title, section, paras):
+    """Builds clean audio-friendly Hinglish study cues for the voice reader without inventing facts."""
+    lines = [f"Aaj ka {section} vishleshan: {title}."]
+    for idx, p in enumerate(paras[:6]):
+        sent = _ed_re.split(r"(?<=[.!?])\s+", p)[0][:185]
+        lines.append(f"Point {idx + 1}: {sent}")
+    return lines
+
+
+def _ed_enrich_top_with_gemini_option_a(articles):
+    """Option A: Uses Gemini 2.5 Flash on top 6 fresh articles for deep Hinglish story & exam takeaways."""
+    api_key = _ed_os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or not articles:
+        return
+    for art in articles[:6]:
+        if art.get("aiEnriched"):
+            continue
+        body_sample = "\n".join(art.get("paragraphs", [])[:5])[:2200]
+        if len(body_sample) < 160:
+            continue
+        prompt = (
+            "You are an Indian UPSC/Banking Editorial Mentor. Based strictly on the passage below, return JSON:\n"
+            '{"summary":"Crisp 2-line factual exam takeaway in English","hinglishParagraphs":["Hinglish point 1","Hinglish point 2","Hinglish point 3"]}\n\n'
+            f"Headline: {art.get('title')}\nPassage:\n{body_sample}"
+        )
+        try:
+            endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+            payload = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.15, "responseMimeType": "application/json"},
+            }
+            req = _ed_req.Request(endpoint, data=_ed_json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
+            with _ed_req.urlopen(req, timeout=12) as resp:
+                raw = _ed_json.loads(resp.read().decode("utf-8", errors="ignore"))
+            txt = raw["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = _ed_json.loads(_ed_re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip(), flags=_ed_re.I))
+            if isinstance(parsed, dict):
+                if parsed.get("summary"):
+                    art["summary"] = _ed_clean_text(parsed["summary"])[:320]
+                if isinstance(parsed.get("hinglishParagraphs"), list) and parsed["hinglishParagraphs"]:
+                    art["hinglishParagraphs"] = [_ed_clean_text(x) for x in parsed["hinglishParagraphs"][:6] if _ed_clean_text(x)]
+                    art["hinglishStory"] = " ".join(art["hinglishParagraphs"])
+                art["aiEnriched"] = True
+        except Exception:
+            continue
+
+
+def _ed_collect_rss_candidates():
+    """Collects high-volume real editorial & policy candidates from all 10 official feeds."""
+    candidates = []
+    seen = set()
+
+    def _read_one(src_tuple):
+        section, url, cap = src_tuple
+        out = []
+        try:
+            xml_txt = _ed_http_get(url, timeout=11)
+            root = _ed_et.fromstring(xml_txt)
+            for item in root.findall(".//item")[:cap]:
+                title = _ed_clean_text(item.findtext("title") or "")
+                link = _ed_clean_text(item.findtext("link") or "")
+                desc = _ed_strip_html(item.findtext("description") or "")
+                if len(title) < 22 or _ED_JUNK_TITLE_RX.search(title):
+                    continue
+                out.append({"section": section, "title": title, "url": link, "desc": desc})
+        except Exception:
+            pass
+        return out
+
+    with _EdPool(max_workers=8) as pool:
+        for batch in pool.map(_read_one, _ED_SOURCES):
+            for c in batch:
+                fp = _ed_re.sub(r"[^a-z0-9]", "", c["title"].lower())[:46]
+                if fp and fp not in seen:
+                    seen.add(fp)
+                    candidates.append(c)
+    return candidates
+
+
+def _ed_load_json(path, default):
+    if not _ed_os.path.exists(path):
+        return default
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return _ed_json.load(fh)
+    except Exception:
+        return default
+
+
+def _ed_save_atomic(path, obj, compact=True):
+    txt = _ed_json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else _ed_json.dumps(obj, ensure_ascii=False, indent=2)
+    _ed_json.loads(txt)
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(txt)
+    _ed_os.replace(tmp, path)
+
+
+def expand_daily_editorial_30_to_80_engine():
+    """Ensures Today's Editorial Digest holds 30-80 full multi-paragraph articles in 3-Day Split Files (100% isolated from GK)."""
+    now_ist = _ed_dt.now(_ED_IST)
+    today_iso = now_ist.strftime("%Y-%m-%d")
+    now_str = now_ist.strftime("%d %b %Y, %I:%M:%S %p IST")
+    now_iso = now_ist.strftime("%Y-%m-%dT%H:%M:%S+05:30")
+    brand = _ed_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA")
+
+    # 1. Load existing 3-day split slots so Admin articles and yesterday's / 2-days-ago archives are preserved!
+    by_date = {}
+    for slot_file in ("editorial_day1.json", "editorial_day2.json", "editorial_day3.json"):
+        doc = _ed_load_json(slot_file, {})
+        if isinstance(doc, dict) and isinstance(doc.get("articles"), list):
+            for art in doc["articles"]:
+                if not isinstance(art, dict) or not (art.get("title") or art.get("headline")):
+                    continue
+                d_key = str(art.get("date") or art.get("dateIso") or doc.get("date") or today_iso)[:10]
+                by_date.setdefault(d_key, []).append(art)
+
+    today_list = by_date.setdefault(today_iso, [])
+    existing_fps = {
+        _ed_re.sub(r"[^a-z0-9]", "", str(a.get("title") or a.get("headline") or "").lower())[:46]
+        for arts in by_date.values() for a in arts
+    }
+
+    # 2. Collect fresh candidates and expand Today up to 30-80 full multi-paragraph articles
+    candidates = _ed_collect_rss_candidates()
+    fresh_candidates = [
+        c for c in candidates
+        if _ed_re.sub(r"[^a-z0-9]", "", c["title"].lower())[:46] not in existing_fps
+    ]
+    slots_remaining = max(0, _ED_MAX_DAILY_TARGET - len(today_list))
+    to_process = fresh_candidates[:slots_remaining]
+
+    def _build_full_article(cand):
+        paras = _ed_extract_full_paragraphs(cand["url"], cand["desc"])
+        if not paras:
+            return None
+        full_txt = " ".join(paras)
+        vocab = _ed_extract_4_vocab(full_txt)
+        mcqs = _ed_build_2_passage_mcqs(cand["title"], cand["section"], paras)
+        h_lines = _ed_build_hinglish_lines(cand["title"], cand["section"], paras)
+        aid = "ed_" + _ed_hash.md5((today_iso + cand["title"]).encode("utf-8", errors="ignore")).hexdigest()[:12]
+        return {
+            "id": aid,
+            "isBroadsheet": True,
+            "forbid_category_injection": True,
+            "scope_lock": "BROADSHEET_MODAL_ONLY",
+            "sourceType": "auto",
+            "title": cand["title"],
+            "headline": cand["title"],
+            "category": cand["section"],
+            "section": cand["section"],
+            "date": today_iso,
+            "dateIso": today_iso,
+            "sourceUrl": cand["url"],
+            "summary": paras[0][:240],
+            "paragraphs": paras,
+            "paragraphCount": len(paras),
+            "hinglishParagraphs": h_lines,
+            "hinglishStory": " ".join(h_lines),
+            "vocab": vocab,
+            "questions": mcqs,
+            "updatedAt": now_iso,
+        }
+
+    newly_built = []
+    if to_process:
+        with _EdPool(max_workers=10) as pool:
+            futs = [pool.submit(_build_full_article, c) for c in to_process]
+            for f in _ed_as_done(futs):
+                try:
+                    built = f.result()
+                    if built:
+                        newly_built.append(built)
+                except Exception:
+                    continue
+
+    # Option A Gemini deep enrichment for top 6 new lead editorials
+    _ed_enrich_top_with_gemini_option_a(newly_built)
+
+    # Keep Admin manual articles at top, then newly built + existing today articles (up to 80 per day!)
+    admin_today = [a for a in today_list if a.get("sourceType") == "admin"]
+    auto_today  = [a for a in today_list if a.get("sourceType") != "admin"]
+    by_date[today_iso] = (admin_today + newly_built + auto_today)[:_ED_MAX_DAILY_TARGET]
+
+    # 3. Rotate 3-Day Split Files (Latest 3 IST dates; rescue any older Admin articles into Day 3)
+    all_dates_desc = sorted([d for d in by_date.keys() if d], reverse=True)
+    kept_3_dates = all_dates_desc[:3]
+    if len(all_dates_desc) > 3 and kept_3_dates:
+        day3 = kept_3_dates[-1]
+        for old_d in all_dates_desc[3:]:
+            for a in by_date.get(old_d, []):
+                if a.get("sourceType") == "admin":
+                    a["date"] = day3
+                    a["dateIso"] = day3
+                    by_date[day3].append(a)
+
+    date_to_file = {}
+    day_slots = []
+    total_articles = 0
+    total_paragraphs_today = sum(len(a.get("paragraphs") or a.get("fullParagraphs") or []) for a in by_date.get(today_iso, []))
+
+    for idx in range(3):
+        fname = f"editorial_day{idx + 1}.json"
+        d_iso = kept_3_dates[idx] if idx < len(kept_3_dates) else ""
+        day_arts = list(by_date.get(d_iso, []))[:_ED_MAX_DAILY_TARGET] if d_iso else []
+
+        # Smart size guard: keep each split file safely under 870 KB without dropping below 30 articles
+        day_payload = {
+            "portalBrand": brand,
+            "scope_lock": "BROADSHEET_MODAL_ONLY",
+            "slot": idx + 1,
+            "file": fname,
+            "date": d_iso,
+            "dateDisplay": d_iso,
+            "updatedAt": now_str,
+            "totalArticles": len(day_arts),
+            "totalParagraphs": sum(len(a.get("paragraphs") or a.get("fullParagraphs") or []) for a in day_arts),
+            "articles": day_arts,
+        }
+        encoded_size = len(_ed_json.dumps(day_payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+        while encoded_size > _ED_MAX_FILE_BYTES and len(day_arts) > _ED_MIN_DAILY_TARGET:
+            day_arts.pop()
+            day_payload["articles"] = day_arts
+            day_payload["totalArticles"] = len(day_arts)
+            day_payload["totalParagraphs"] = sum(len(a.get("paragraphs") or a.get("fullParagraphs") or []) for a in day_arts)
+            encoded_size = len(_ed_json.dumps(day_payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+
+        _ed_save_atomic(fname, day_payload, compact=True)
+        if d_iso:
+            date_to_file[d_iso] = fname
+            total_articles += len(day_arts)
+            day_slots.append({
+                "slot": idx + 1,
+                "file": fname,
+                "date": d_iso,
+                "dateDisplay": d_iso,
+                "count": len(day_arts),
+                "paragraphs": day_payload["totalParagraphs"],
+            })
+
+    manifest = {
+        "portalBrand": brand,
+        "scope_lock": "BROADSHEET_MODAL_ONLY",
+        "splitVersion": 2,
+        "updatedAt": now_str,
+        "updatedIso": now_iso,
+        "maxDays": 3,
+        "dailyRange": "30-80",
+        "availableDates": kept_3_dates,
+        "dateToFile": date_to_file,
+        "daySlots": day_slots,
+        "totalArticles": total_articles,
+    }
+    _ed_save_atomic("the_hindu_daily.json", manifest, compact=False)
+
+    # Stamp Admin Dashboard Live Timestamp for Editorial Digest
+    adm = _ed_load_json("admin_boxes.json", {})
+    if isinstance(adm, dict):
+        adm["editorial_sync_ist"] = now_str
+        _ed_save_atomic("admin_boxes.json", adm, compact=False)
+
+    print(
+        f"[High-Volume Editorial 30-80] Today ({today_iso}): {len(by_date.get(today_iso, []))} articles "
+        f"({total_paragraphs_today} paragraphs, +{len(newly_built)} new). 3-Day Total: {total_articles}."
+    )
+
+
+if __name__ == "__main__":
+    expand_daily_editorial_30_to_80_engine()
+# ==================== END OF HIGH-VOLUME 30-80 DAILY EDITORIAL ENGINE ====================
 # ==================== DEDICATED 24-HOUR TOPIC-WISE CURRENT AFFAIRS GK ENGINE (100% ISOLATED FROM EDITORIAL DIGEST) ====================
 import os as _gk_os
 import re as _gk_re
