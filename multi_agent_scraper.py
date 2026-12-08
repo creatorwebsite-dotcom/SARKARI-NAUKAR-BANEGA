@@ -4012,7 +4012,7 @@ def run_exact_stage_and_date_postprocessor():
 if __name__ == "__main__":
     run_exact_stage_and_date_postprocessor()
 # ==================== END OF MASTER ZERO-EDIT POST-PROCESSOR PLUGIN ====================
-# ==================== SEARCH-GROUNDED BACKFILL LIVE SHIFT CUT-OFF ENGINE (OPTION A GOOGLE-SEARCH GEMINI + OPTION B MULTI-FEED + 100% BRAND-FREE) ====================
+# ==================== SELF-WIPE-PROOF 4-LAYER LIVE SHIFT CUT-OFF ENGINE (BACKUP RECOVERY + GOOGLE NEWS + DIRECT FEEDS + GEMINI SEARCH GROUNDING + BRAND-FREE) ====================
 import os as _co_os
 import re as _co_re
 import json as _co_json
@@ -4036,8 +4036,18 @@ except Exception:
 
 _CO_IST = _co_tz(_co_td(hours=5, minutes=30))
 _CO_FILE = "cutoff_live_feed.json"
+_CO_BACKUP_FILE = "/tmp/sn_backup/cutoff_live_feed.json"
 _CO_RETENTION_DAYS = 20
 
+# Layer 1: Google News RSS Discovery Queries (Never Cloudflare-blocked on GitHub Actions!)
+_CO_GNEWS_QUERIES = [
+    ("g1", '("IBPS RRB" OR "IBPS Clerk" OR "IBPS PO" OR "SBI Clerk" OR "SBI PO") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
+    ("g2", '("SSC CGL" OR "SSC CHSL" OR "SSC MTS" OR "SSC GD" OR "SSC CPO") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
+    ("g3", '("RRB NTPC" OR "RRB ALP" OR "RRB Group D" OR "RPF") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
+    ("g4", '("BPSC" OR "UPPSC" OR "RPSC" OR "MPSC" OR "UKPSC" OR "CTET") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
+]
+
+# Layer 2: Direct Full-Content Blog RSS Feeds (Internal-Only)
 _CO_DIRECT_FEEDS = [
     ("f1", "https://www.bankersadda.com/feed/"),
     ("f2", "https://www.sscadda.com/feed/"),
@@ -4048,11 +4058,10 @@ _CO_DIRECT_FEEDS = [
     ("f7", "https://testbook.com/blog/feed/"),
 ]
 
+# Layer 3: Bing News Direct-URL RSS
 _CO_BING_QUERIES = [
-    ("b1", '("IBPS RRB" OR "IBPS Clerk" OR "IBPS PO" OR "SBI Clerk" OR "SBI PO") ("exam analysis" OR "expected cut off" OR "good attempts")'),
-    ("b2", '("SSC CGL" OR "SSC CHSL" OR "SSC MTS" OR "SSC GD" OR "SSC CPO") ("exam analysis" OR "expected cut off" OR "good attempts")'),
-    ("b3", '("RRB NTPC" OR "RRB ALP" OR "RRB Group D" OR "RPF") ("exam analysis" OR "expected cut off" OR "good attempts")'),
-    ("b4", '("BPSC" OR "UPPSC" OR "RPSC" OR "MPSC" OR "UKPSC" OR "CTET") ("exam analysis" OR "expected cut off" OR "good attempts")'),
+    ("b1", '("IBPS RRB" OR "IBPS Clerk" OR "SBI Clerk") ("exam analysis" OR "expected cut off" OR "good attempts")'),
+    ("b2", '("SSC CGL" OR "SSC CHSL" OR "RRB NTPC" OR "RRB ALP") ("exam analysis" OR "expected cut off" OR "good attempts")'),
 ]
 
 _CO_DEFAULT_SHIFTS = {
@@ -4107,9 +4116,9 @@ def _co_consensus_tier_label(cnt):
     return "Awaiting Shift Analysis"
 
 
-def _co_http_get(url, timeout=10):
+def _co_http_get(url, timeout=9, use_cffi=True):
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"}
-    if _co_cffi is not None:
+    if use_cffi and _co_cffi is not None:
         try:
             r = _co_cffi.get(url, impersonate="chrome124", timeout=timeout, headers=headers)
             if r.status_code == 200 and r.text:
@@ -4127,7 +4136,7 @@ def _co_normalize_exam_name(raw_name):
     s = _co_re.sub(r"\bOfficer\s*Scale\s*1\b", "PO", s, flags=_co_re.I)
     s = _co_re.sub(r"\bScale\s*1\b", "PO", s, flags=_co_re.I)
     s = _co_re.sub(r"^RRB\s+(PO|Clerk)\b", r"IBPS RRB \1", s, flags=_co_re.I)
-    s = _co_re.sub(r"\b(Prelims|Pre|Mains)\b", "", s, flags=_co_re.I)
+    s = _co_re.sub(r"\b(Prelims|Pre)\b", "", s, flags=_co_re.I)
     return _co_re.sub(r"\s+", " ", s).strip()
 
 
@@ -4162,7 +4171,6 @@ def _co_make_shift_times(exam_date_iso, shift_label, is_mains=False):
         st_hm, en_hm = ("09:00", "12:00")
     elif is_mains and shift_label == "Shift 2":
         st_hm, en_hm = ("14:00", "17:00")
-
     start_dt = _co_dt.strptime(f"{exam_date_iso} {st_hm}", "%Y-%m-%d %H:%M").replace(tzinfo=_CO_IST)
     end_dt = _co_dt.strptime(f"{exam_date_iso} {en_hm}", "%Y-%m-%d %H:%M").replace(tzinfo=_CO_IST)
     unlock_dt = end_dt + _co_td(hours=2)
@@ -4201,11 +4209,7 @@ def _co_valid_pair(v1, v2, max_marks):
 
 
 def _co_extract_option_b_from_html(html_body, plain_text, max_marks):
-    """Option B: Extracts UR/OBC/EWS/SC/ST + Overall Expected Cut-Off + Good Attempts from HTML tables & text."""
-    cats = {}
-    overall_cut = None
-    good_att = ""
-
+    cats, overall_cut, good_att = {}, None, ""
     if html_body and _CoSoup is not None:
         try:
             soup = _CoSoup(html_body, "lxml")
@@ -4216,14 +4220,12 @@ def _co_extract_option_b_from_html(html_body, plain_text, max_marks):
                 if len(cells) < 2:
                     continue
                 left = cells[0].lower()
-                # Prefer an explicit range like "68-73" across right-side cells so Max Marks (e.g. 80) is skipped!
-                range_m = _CO_RANGE_ONLY_RX.search(" | ".join(cells[1:]))
-                if not range_m:
+                rm = _CO_RANGE_ONLY_RX.search(" | ".join(cells[1:]))
+                if not rm:
                     continue
-                pair = _co_valid_pair(range_m.group(1), range_m.group(2), max_marks)
+                pair = _co_valid_pair(rm.group(1), rm.group(2), max_marks)
                 if not pair:
                     continue
-
                 if _co_re.search(r"\b(total|overall)\b", left) and not good_att:
                     good_att = f"{int(round(pair['min']))}-{int(round(pair['max']))}"
                 elif _co_re.search(r"\b(general|unreserved|gen|ur)\b", left) and "UR" not in cats:
@@ -4236,7 +4238,6 @@ def _co_extract_option_b_from_html(html_body, plain_text, max_marks):
                     cats["SC"] = pair
                 elif _co_re.search(r"\bst\b", left) and "ST" not in cats:
                     cats["ST"] = pair
-
             if not plain_text:
                 plain_text = soup.get_text("\n", strip=True)
         except Exception:
@@ -4251,40 +4252,22 @@ def _co_extract_option_b_from_html(html_body, plain_text, max_marks):
             pair = _co_valid_pair(m.group(1), m.group(2) if m.group(2) else m.group(1), max_marks)
             if pair:
                 cats[cat_k] = pair
-
     om = _CO_OVERALL_CUTOFF_RX.search(txt)
     if om:
         overall_cut = _co_valid_pair(om.group(1), om.group(2), max_marks)
-
     if not good_att:
         gm = _CO_GOOD_ATT_RX.search(txt)
         if gm:
             pair = _co_valid_pair(gm.group(1), gm.group(2), max_marks)
             if pair:
                 good_att = f"{int(round(pair['min']))}-{int(round(pair['max']))}"
-
     return cats, overall_cut, good_att, _co_detect_difficulty(txt)
 
 
-def _co_gemini_search_grounded_backfill(exam_name, exam_date, max_marks):
-    """Option A: Calls Gemini 2.5 Flash WITH Google Search Grounding to fetch REAL published post-exam cut-offs & shift analysis!"""
+def _co_gemini_search_request(prompt, timeout=22):
     api_key = _co_os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
-        return None
-
-    prompt = (
-        f"Search recent Indian exam analysis reports for '{exam_name}' conducted around {exam_date} (Total Marks: {max_marks}).\n"
-        "Extract ONLY verified published expected cut-off ranges, shift-wise good attempts, and difficulty levels.\n"
-        "STRICT RULES:\n"
-        "1. NEVER mention any third-party website or coaching brand name anywhere in the JSON.\n"
-        "2. If exact published expected cut-off ranges exist (overall or category-wise UR/OBC/EWS/SC/ST), include them; if NOT published, use null.\n"
-        "3. Return ONLY a raw JSON object (no markdown fences) in this exact schema:\n"
-        '{"difficulty":"Easy | Easy to Moderate | Moderate | Moderate to Tough | Tough",'
-        '"overallCutoff":{"min":70,"max":75},'
-        '"cutoffs":{"UR":{"min":71,"max":75},"OBC":{"min":68,"max":72},"EWS":{"min":68,"max":72},"SC":{"min":62,"max":66},"ST":{"min":57,"max":61}},'
-        '"shifts":{"Shift 1":{"difficulty":"Easy to Moderate","goodAttempts":"69-74"},"Shift 2":{"difficulty":"Moderate","goodAttempts":"66-72"},"Shift 3":{"difficulty":"Moderate","goodAttempts":"67-72"},"Shift 4":{"difficulty":"Moderate","goodAttempts":"66-71"}},'
-        '"actionPlan":{"safe":"1-line next stage advice","borderline":"1-line normalization advice","repair":"1-line improvement plan"}}'
-    )
+        return None, []
     try:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
         payload = {
@@ -4293,18 +4276,11 @@ def _co_gemini_search_grounded_backfill(exam_name, exam_date, max_marks):
             "generationConfig": {"temperature": 0.1},
         }
         req = _co_req.Request(endpoint, data=_co_json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
-        with _co_req.urlopen(req, timeout=20) as resp:
+        with _co_req.urlopen(req, timeout=timeout) as resp:
             body = _co_json.loads(resp.read().decode("utf-8", errors="ignore"))
-
         cand = (body.get("candidates") or [{}])[0]
         parts = (cand.get("content") or {}).get("parts") or []
         full_txt = "\n".join(str(p.get("text") or "") for p in parts if isinstance(p, dict)).strip()
-        m = _co_re.search(r"\{[\s\S]*\}", full_txt)
-        if not m:
-            return None
-        parsed = _co_json.loads(m.group(0))
-
-        # Hash grounding source URIs anonymously for accurate real sourceCount (ZERO brand names saved!)
         chunks = ((cand.get("groundingMetadata") or {}).get("groundingChunks") or [])
         anon_hashes = []
         for ch in chunks:
@@ -4312,10 +4288,60 @@ def _co_gemini_search_grounded_backfill(exam_name, exam_date, max_marks):
             if uri:
                 host = _co_parse.urlparse(uri).netloc.lower() or uri[:40]
                 anon_hashes.append(_co_hash.sha256(f"sn_ground::{host}".encode("utf-8")).hexdigest()[:12])
-        parsed["_anon_hashes"] = sorted(set(anon_hashes))
-        return parsed
+        return full_txt, sorted(set(anon_hashes))
     except Exception:
+        return None, []
+
+
+def _co_gemini_discover_recent_20d_exams(today_iso):
+    """Layer 4 Safety Net: If RSS feeds return 0 exams, discovers real Indian govt exams conducted in the last 20 days via Google Search Grounding."""
+    prompt = (
+        f"Today is {today_iso}. Search and list up to 5 major Indian government recruitment exams (Banking IBPS/SBI/RRB, SSC, Railway, UPSC/State PSC, Teaching) "
+        f"that were ACTUALLY conducted between 20 days before {today_iso} and {today_iso}.\n"
+        "Return ONLY a JSON array (no markdown): "
+        '[{"examName":"IBPS RRB Clerk","examDate":"YYYY-MM-DD","totalMarks":80}]\n'
+        "Use ONLY verified real exam dates. If unsure, omit."
+    )
+    txt, _ = _co_gemini_search_request(prompt, timeout=18)
+    if not txt:
+        return []
+    try:
+        m = _co_re.search(r"\[[\s\S]*\]", txt)
+        arr = _co_json.loads(m.group(0)) if m else []
+        return arr if isinstance(arr, list) else []
+    except Exception:
+        return []
+
+
+def _co_gemini_search_grounded_backfill(exam_name, exam_date, max_marks):
+    """Option A: Grounded Gemini Search fetches REAL published expected cut-off ranges & shift good attempts."""
+    prompt = (
+        f"Search recent Indian exam analysis reports for '{exam_name}' conducted around {exam_date} (Total Marks: {max_marks}).\n"
+        "Extract ONLY verified published expected cut-off ranges, shift-wise good attempts, and difficulty levels.\n"
+        "STRICT RULES:\n"
+        "1. NEVER mention any third-party website or coaching brand name anywhere in the JSON.\n"
+        "2. If exact published expected cut-off ranges exist (overall or category-wise UR/OBC/EWS/SC/ST), include them; if NOT published, use null.\n"
+        "3. Return ONLY a raw JSON object (no markdown):\n"
+        '{"difficulty":"Easy | Easy to Moderate | Moderate | Moderate to Tough | Tough",'
+        '"overallCutoff":{"min":70,"max":75},'
+        '"cutoffs":{"UR":{"min":71,"max":75},"OBC":{"min":68,"max":72},"EWS":{"min":68,"max":72},"SC":{"min":62,"max":66},"ST":{"min":57,"max":61}},'
+        '"shifts":{"Shift 1":{"difficulty":"Easy to Moderate","goodAttempts":"69-74"},"Shift 2":{"difficulty":"Moderate","goodAttempts":"66-72"},"Shift 3":{"difficulty":"Moderate","goodAttempts":"67-72"},"Shift 4":{"difficulty":"Moderate","goodAttempts":"66-71"}},'
+        '"actionPlan":{"safe":"1-line next stage advice","borderline":"1-line normalization advice","repair":"1-line improvement plan"}}'
+    )
+    txt, anon_hashes = _co_gemini_search_request(prompt, timeout=20)
+    if not txt:
         return None
+    try:
+        m = _co_re.search(r"\{[\s\S]*\}", txt)
+        if not m:
+            return None
+        parsed = _co_json.loads(m.group(0))
+        if isinstance(parsed, dict):
+            parsed["_anon_hashes"] = anon_hashes
+            return parsed
+    except Exception:
+        pass
+    return None
 
 
 def _co_unwrap_bing_url(raw_link):
@@ -4328,20 +4354,20 @@ def _co_unwrap_bing_url(raw_link):
     return raw_link
 
 
-def _co_collect_real_analysis_articles():
+def _co_collect_all_3_feed_layers():
     now_ist = _co_dt.now(_CO_IST)
     today_iso = now_ist.strftime("%Y-%m-%d")
-    found, seen_urls = [], set()
+    found, seen_keys = [], set()
 
-    def _parse_feed(code, url, is_bing=False):
+    def _parse_feed(code, url, mode):
         items_out = []
         try:
-            xml_txt = _co_http_get(url, timeout=10)
+            xml_txt = _co_http_get(url, timeout=9, use_cffi=(mode == "direct"))
             root = _co_et.fromstring(xml_txt)
-            for item in root.findall(".//item")[:20]:
+            for item in root.findall(".//item")[:18]:
                 title = (item.findtext("title") or "").strip()
                 link = (item.findtext("link") or "").strip()
-                if is_bing:
+                if mode == "bing":
                     link = _co_unwrap_bing_url(link)
                 desc = (item.findtext("description") or "").strip()
                 content_html = ""
@@ -4375,42 +4401,44 @@ def _co_collect_real_analysis_articles():
                     "shift": shift_lbl,
                     "title": title,
                     "url": link,
+                    "mode": mode,
                     "html": content_html,
                     "snippet": _co_re.sub(r"<[^>]+>", " ", desc).strip(),
-                    "anon_hash": _co_hash.sha256(f"sn_anon::{host}".encode("utf-8")).hexdigest()[:12],
+                    "anon_hash": _co_hash.sha256(f"sn_anon::{host}::{code}".encode("utf-8")).hexdigest()[:12],
                 })
         except Exception:
             pass
         return items_out
 
-    tasks = [(c, u, False) for c, u in _CO_DIRECT_FEEDS] + [
-        (c, f"https://www.bing.com/news/search?q={_co_parse.quote(q)}&format=rss&mkt=en-IN", True)
-        for c, q in _CO_BING_QUERIES
-    ]
+    tasks = (
+        [(c, f"https://news.google.com/rss/search?q={_co_parse.quote(q)}&hl=en-IN&gl=IN&ceid=IN:en", "gnews") for c, q in _CO_GNEWS_QUERIES]
+        + [(c, u, "direct") for c, u in _CO_DIRECT_FEEDS]
+        + [(c, f"https://www.bing.com/news/search?q={_co_parse.quote(q)}&format=rss&mkt=en-IN", "bing") for c, q in _CO_BING_QUERIES]
+    )
     with _CoPool(max_workers=8) as pool:
-        futs = [pool.submit(_parse_feed, c, u, b) for c, u, b in tasks]
+        futs = [pool.submit(_parse_feed, c, u, m) for c, u, m in tasks]
         for f in futs:
             try:
                 for it in f.result():
-                    ukey = it["url"].split("?")[0].lower()
-                    if ukey and ukey not in seen_urls:
-                        seen_urls.add(ukey)
+                    k = _co_re.sub(r"[^a-z0-9]", "", it["title"].lower())[:46]
+                    if k and k not in seen_keys:
+                        seen_keys.add(k)
                         found.append(it)
             except Exception:
                 continue
 
-    need_fetch = [it for it in found if len(it["html"]) < 400 and it["url"].startswith("http")][:18]
+    # Hydrate full HTML only for direct/bing unencrypted URLs (skip encrypted news.google.com redirect URLs)
+    need_fetch = [it for it in found if it["mode"] != "gnews" and len(it["html"]) < 400 and it["url"].startswith("http")][:14]
     if need_fetch:
         def _hydrate(it):
             try:
-                p = _co_http_get(it["url"], timeout=8)
+                p = _co_http_get(it["url"], timeout=8, use_cffi=True)
                 if p and len(p) > 500:
                     it["html"] = p
             except Exception:
                 pass
         with _CoPool(max_workers=6) as pool:
             list(pool.map(_hydrate, need_fetch))
-
     return found
 
 
@@ -4424,38 +4452,47 @@ def _co_build_action_plan(exam_name, difficulty):
     }
 
 
+def _co_load_json_safe(path):
+    if not _co_os.path.exists(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            d = _co_json.load(fh)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
 def run_live_shift_cutoff_consensus_engine():
     now_ist = _co_dt.now(_CO_IST)
+    today_iso = now_ist.strftime("%Y-%m-%d")
     now_str = now_ist.strftime("%d %b %Y, %I:%M:%S %p IST")
     now_iso = now_ist.isoformat()
 
-    doc = {}
-    if _co_os.path.exists(_CO_FILE):
-        try:
-            with open(_CO_FILE, "r", encoding="utf-8") as fh:
-                doc = _co_json.load(fh)
-        except Exception:
-            doc = {}
-    if not isinstance(doc, dict):
-        doc = {}
+    # 1. SELF-WIPE PROOF RECOVERY: Merge BOTH current file AND /tmp/sn_backup/cutoff_live_feed.json!
+    cur_doc = _co_load_json_safe(_CO_FILE)
+    bak_doc = _co_load_json_safe(_CO_BACKUP_FILE)
 
-    # 1. Retain last-20-days entries & strip any old third-party names
     existing_live = {}
-    for entry in (doc.get("liveShiftExams") or []):
-        if not isinstance(entry, dict) or not entry.get("examDate"):
-            continue
-        try:
-            age_days = (now_ist.date() - _co_dt.strptime(entry["examDate"], "%Y-%m-%d").date()).days
-            if -1 <= age_days <= _CO_RETENTION_DAYS:
-                for sh_val in (entry.get("shifts") or {}).values():
-                    if isinstance(sh_val, dict):
-                        sh_val.pop("sources", None)
-                existing_live[entry["id"]] = entry
-        except Exception:
-            continue
+    for src_doc in (bak_doc, cur_doc):
+        for entry in (src_doc.get("liveShiftExams") or []):
+            if not isinstance(entry, dict) or not entry.get("examDate") or not entry.get("id"):
+                continue
+            try:
+                age_days = (now_ist.date() - _co_dt.strptime(entry["examDate"], "%Y-%m-%d").date()).days
+                if -1 <= age_days <= _CO_RETENTION_DAYS:
+                    for sh_val in (entry.get("shifts") or {}).values():
+                        if isinstance(sh_val, dict):
+                            sh_val.pop("sources", None)
+                    # Keep whichever copy has more populated cutoff data
+                    prev = existing_live.get(entry["id"])
+                    if not prev or len(str(entry.get("shifts"))) >= len(str(prev.get("shifts"))):
+                        existing_live[entry["id"]] = entry
+            except Exception:
+                continue
 
-    # 2. Option B: Scrape direct feeds & Bing News direct URLs
-    articles = _co_collect_real_analysis_articles()
+    # 2. Collect from Google News RSS + Direct Feeds + Bing News
+    articles = _co_collect_all_3_feed_layers()
     by_exam_day, exam_overall_pool = {}, {}
 
     for art in articles:
@@ -4472,25 +4509,23 @@ def run_live_shift_cutoff_consensus_engine():
         if cats or ov_cut or ga:
             exam_overall_pool.setdefault(exam_name, []).append(art)
 
-    for (exam_name, date_iso), day_arts in by_exam_day.items():
+    def _ensure_exam_record(exam_name, date_iso, max_marks=None):
         exam_id = _co_re.sub(r"[^a-z0-9]+", "_", f"{exam_name}_{date_iso}".lower()).strip("_")
-        max_marks = _co_infer_total_marks(exam_name)
+        mm = int(max_marks or _co_infer_total_marks(exam_name))
         is_mains = "mains" in exam_name.lower()
-
-        exam_rec = existing_live.setdefault(exam_id, {
+        rec = existing_live.setdefault(exam_id, {
             "id": exam_id,
             "examName": exam_name,
             "examDate": date_iso,
             "expiresOn": (_co_dt.strptime(date_iso, "%Y-%m-%d") + _co_td(days=_CO_RETENTION_DAYS)).strftime("%Y-%m-%d"),
-            "totalMarks": max_marks,
+            "totalMarks": mm,
             "shifts": {},
         })
-
         shifts_list = ["Shift 1", "Shift 2"] if is_mains else ["Shift 1", "Shift 2", "Shift 3", "Shift 4"]
         for ds in shifts_list:
-            if ds not in exam_rec["shifts"]:
+            if ds not in rec["shifts"]:
                 t_meta = _co_make_shift_times(date_iso, ds, is_mains)
-                exam_rec["shifts"][ds] = {
+                rec["shifts"][ds] = {
                     "shift": ds,
                     "startTime": t_meta["startTime"],
                     "endTime": t_meta["endTime"],
@@ -4507,7 +4542,10 @@ def run_live_shift_cutoff_consensus_engine():
                     "actionPlan": _co_build_action_plan(exam_name, "Moderate"),
                     "updatedAt": now_str,
                 }
+        return rec, shifts_list
 
+    for (exam_name, date_iso), day_arts in by_exam_day.items():
+        exam_rec, shifts_list = _ensure_exam_record(exam_name, date_iso)
         overall_arts = [a for a in day_arts if a["shift"] == "ALL_SHIFTS"] + exam_overall_pool.get(exam_name, [])
         for ds in shifts_list:
             combined_arts = [a for a in day_arts if a["shift"] == ds] + overall_arts
@@ -4515,7 +4553,6 @@ def run_live_shift_cutoff_consensus_engine():
                 continue
             per_cat_mins, per_cat_maxs, ov_mins, ov_maxs = {}, {}, [], []
             diffs, gas, hashes = [], [], []
-
             for a in combined_arts[:10]:
                 hashes.append(a["anon_hash"])
                 if a["extracted_ga"] and (a["shift"] == ds or not gas):
@@ -4554,22 +4591,34 @@ def run_live_shift_cutoff_consensus_engine():
                 sh_obj["actionPlan"] = _co_build_action_plan(exam_name, best_diff)
                 sh_obj["updatedAt"] = now_str
 
-    # 3. Option A: Search-Grounded Gemini Backfill for ANY active 20-day exam whose shifts still lack cut-offs!
+    # 3. Layer 4 Safety Net: If still 0 active exams in last 20 days, discover via Gemini Search Grounding!
+    if not existing_live:
+        for d_item in _co_gemini_discover_recent_20d_exams(today_iso):
+            if not isinstance(d_item, dict):
+                continue
+            en = _co_normalize_exam_name(d_item.get("examName"))
+            ed = str(d_item.get("examDate") or "").strip()[:10]
+            if en and _co_re.match(r"^20[23]\d-\d{2}-\d{2}$", ed):
+                try:
+                    age_d = (now_ist.date() - _co_dt.strptime(ed, "%Y-%m-%d").date()).days
+                    if -1 <= age_d <= _CO_RETENTION_DAYS:
+                        _ensure_exam_record(en, ed, d_item.get("totalMarks"))
+                except Exception:
+                    continue
+
+    # 4. Option A: Search-Grounded Gemini Backfill for EVERY active 20-day exam lacking real cut-off numbers!
     backfilled = 0
     for exam_rec in list(existing_live.values()):
         if backfilled >= 6:
             break
         shifts_dict = exam_rec.get("shifts") or {}
-        needs_data = any(
-            not (s.get("cutoffs") or s.get("overallCutoff"))
-            for s in shifts_dict.values() if isinstance(s, dict)
-        )
+        needs_data = any(not (s.get("cutoffs") or s.get("overallCutoff")) for s in shifts_dict.values() if isinstance(s, dict))
         if not needs_data:
             continue
         try:
             age_days = (now_ist.date() - _co_dt.strptime(exam_rec["examDate"], "%Y-%m-%d").date()).days
             if age_days < 0:
-                continue  # Future exam — wait until exam day
+                continue
         except Exception:
             continue
 
@@ -4623,26 +4672,26 @@ def run_live_shift_cutoff_consensus_engine():
 
     sorted_live = sorted(existing_live.values(), key=lambda x: x.get("examDate", ""), reverse=True)
 
-    doc.pop("monitoredPortals", None)
-    doc["portalBrand"] = _co_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA")
-    doc["updatedAt"] = now_iso
-    doc["updatedIst"] = now_str
-    doc["retentionDays"] = _CO_RETENTION_DAYS
-    doc["analysisMethodology"] = "Multi-Source Post-Exam Shift Normalization & Median Consensus"
-    doc["liveShiftExams"] = sorted_live
-    if not isinstance(doc.get("exams"), list):
-        doc["exams"] = []
-    doc["totalExams"] = len(doc["exams"])
-    doc["totalLiveShiftExams"] = len(sorted_live)
+    cur_doc.pop("monitoredPortals", None)
+    cur_doc["portalBrand"] = _co_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA")
+    cur_doc["updatedAt"] = now_iso
+    cur_doc["updatedIst"] = now_str
+    cur_doc["retentionDays"] = _CO_RETENTION_DAYS
+    cur_doc["analysisMethodology"] = "Multi-Source Post-Exam Shift Normalization & Median Consensus"
+    cur_doc["liveShiftExams"] = sorted_live
+    if not isinstance(cur_doc.get("exams"), list):
+        cur_doc["exams"] = bak_doc.get("exams") if isinstance(bak_doc.get("exams"), list) else []
+    cur_doc["totalExams"] = len(cur_doc["exams"])
+    cur_doc["totalLiveShiftExams"] = len(sorted_live)
 
     tmp = f"{_CO_FILE}.tmp"
     with open(tmp, "w", encoding="utf-8") as fh:
-        _co_json.dump(doc, fh, ensure_ascii=False, indent=2)
+        _co_json.dump(cur_doc, fh, ensure_ascii=False, indent=2)
     _co_os.replace(tmp, _CO_FILE)
 
-    print(f"[Search-Grounded Shift Cut-Off Engine] Articles={len(articles)} | Active 20d exams={len(sorted_live)} | Search-backfilled={backfilled}")
+    print(f"[Self-Wipe-Proof Shift Cut-Off Engine] Feeds={len(articles)} | Active 20d exams={len(sorted_live)} | Search-backfilled={backfilled}", flush=True)
 
 
 if __name__ == "__main__":
     run_live_shift_cutoff_consensus_engine()
-# ==================== END OF SEARCH-GROUNDED BACKFILL LIVE SHIFT CUT-OFF ENGINE ====================
+# ==================== END OF SELF-WIPE-PROOF LIVE SHIFT CUT-OFF ENGINE ====================
