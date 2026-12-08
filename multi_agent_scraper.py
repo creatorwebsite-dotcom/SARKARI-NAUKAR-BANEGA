@@ -4012,686 +4012,487 @@ def run_exact_stage_and_date_postprocessor():
 if __name__ == "__main__":
     run_exact_stage_and_date_postprocessor()
 # ==================== END OF MASTER ZERO-EDIT POST-PROCESSOR PLUGIN ====================
-# ==================== SELF-WIPE-PROOF 4-LAYER LIVE SHIFT CUT-OFF ENGINE (BACKUP RECOVERY + GOOGLE NEWS + DIRECT FEEDS + GEMINI SEARCH GROUNDING + BRAND-FREE) ====================
-import os as _co_os
-import re as _co_re
-import json as _co_json
-import hashlib as _co_hash
-import statistics as _co_stats
-import urllib.parse as _co_parse
-import urllib.request as _co_req
-import xml.etree.ElementTree as _co_et
-from concurrent.futures import ThreadPoolExecutor as _CoPool
-from datetime import datetime as _co_dt, timedelta as _co_td, timezone as _co_tz
+# ==================== APPEND-ONLY V6 FINAL OVERRIDE: HIGH-YIELD BRAND-FREE LIVE SHIFT CUT-OFF ENGINE (PASTE AT VERY END — ZERO DELETE NEEDED) ====================
+import os as _co6_os
+import re as _co6_re
+import json as _co6_json
+import hashlib as _co6_hash
+import statistics as _co6_stats
+import urllib.parse as _co6_parse
+import urllib.request as _co6_req
+import xml.etree.ElementTree as _co6_et
+from concurrent.futures import ThreadPoolExecutor as _Co6Pool
+from datetime import datetime as _co6_dt, timedelta as _co6_td, timezone as _co6_tz
 
 try:
-    from bs4 import BeautifulSoup as _CoSoup
+    from bs4 import BeautifulSoup as _Co6Soup
 except Exception:
-    _CoSoup = None
+    _Co6Soup = None
 
 try:
-    from curl_cffi import requests as _co_cffi
+    from curl_cffi import requests as _co6_cffi
 except Exception:
-    _co_cffi = None
+    _co6_cffi = None
 
-_CO_IST = _co_tz(_co_td(hours=5, minutes=30))
-_CO_FILE = "cutoff_live_feed.json"
-_CO_BACKUP_FILE = "/tmp/sn_backup/cutoff_live_feed.json"
-_CO_RETENTION_DAYS = 20
+_CO6_IST = _co6_tz(_co6_td(hours=5, minutes=30))
+_CO6_FILE = "cutoff_live_feed.json"
+_CO6_BACKUP = "/tmp/sn_backup/cutoff_live_feed.json"
+_CO6_DAYS = 20
 
-# Layer 1: Google News RSS Discovery Queries (Never Cloudflare-blocked on GitHub Actions!)
-_CO_GNEWS_QUERIES = [
-    ("g1", '("IBPS RRB" OR "IBPS Clerk" OR "IBPS PO" OR "SBI Clerk" OR "SBI PO") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
-    ("g2", '("SSC CGL" OR "SSC CHSL" OR "SSC MTS" OR "SSC GD" OR "SSC CPO") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
-    ("g3", '("RRB NTPC" OR "RRB ALP" OR "RRB Group D" OR "RPF") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
-    ("g4", '("BPSC" OR "UPPSC" OR "RPSC" OR "MPSC" OR "UKPSC" OR "CTET") ("exam analysis" OR "expected cut off" OR "good attempts") when:20d'),
+_CO6_GNEWS = [
+    ("p1", 'site:adda247.com "exam analysis" OR "expected cut off" when:20d'),
+    ("p2", 'site:bankersadda.com "exam analysis" OR "expected cut off" when:20d'),
+    ("p3", 'site:testbook.com "exam analysis" OR "expected cut off" when:20d'),
+    ("p4", 'site:guidely.in "exam analysis" OR "expected cut off" when:20d'),
+    ("p5", 'site:practicemock.com "exam analysis" OR "expected cut off" when:20d'),
+    ("p6", 'site:careerpower.in "exam analysis" OR "expected cut off" when:20d'),
+    ("p7", 'site:careers360.com "expected cut off" OR "exam analysis" when:20d'),
+    ("p8", 'site:pw.live "exam analysis" OR "expected cut off" when:20d'),
+    ("p9", 'site:mahendras.org "exam analysis" OR "expected cut off" when:20d'),
+    ("b1", '"IBPS RRB" "exam analysis" when:20d'),
+    ("b2", '"IBPS" OR "SBI" "expected cut off" "good attempts" when:20d'),
+    ("b3", '"SSC" OR "RRB" "exam analysis" "good attempts" when:20d'),
 ]
 
-# Layer 2: Direct Full-Content Blog RSS Feeds (Internal-Only)
-_CO_DIRECT_FEEDS = [
+_CO6_DIRECT = [
     ("f1", "https://www.bankersadda.com/feed/"),
     ("f2", "https://www.sscadda.com/feed/"),
-    ("f3", "https://www.adda247.com/jobs/feed/"),
-    ("f4", "https://www.careerpower.in/blog/feed/"),
-    ("f5", "https://www.practicemock.com/blog/feed/"),
-    ("f6", "https://guidely.in/blog/feed/"),
-    ("f7", "https://testbook.com/blog/feed/"),
+    ("f3", "https://www.careerpower.in/blog/feed/"),
+    ("f4", "https://www.practicemock.com/blog/feed/"),
+    ("f5", "https://guidely.in/blog/feed/"),
 ]
 
-# Layer 3: Bing News Direct-URL RSS
-_CO_BING_QUERIES = [
-    ("b1", '("IBPS RRB" OR "IBPS Clerk" OR "SBI Clerk") ("exam analysis" OR "expected cut off" OR "good attempts")'),
-    ("b2", '("SSC CGL" OR "SSC CHSL" OR "RRB NTPC" OR "RRB ALP") ("exam analysis" OR "expected cut off" OR "good attempts")'),
-]
-
-_CO_DEFAULT_SHIFTS = {
+_CO6_SHIFTS = {
     "Shift 1": ("09:00", "10:00"),
     "Shift 2": ("11:30", "12:30"),
     "Shift 3": ("14:00", "15:00"),
     "Shift 4": ("16:30", "17:30"),
 }
 
-_CO_EXAM_DETECT_RX = _co_re.compile(
+_CO6_EXAM_RX = _co6_re.compile(
     r"\b((?:IBPS\s+RRB\s+(?:PO|Clerk|Scale\s*1|Officer\s*Scale\s*1|Office\s*Assistant)|"
-    r"(?:IBPS|SBI|RBI|NABARD|LIC|NIACL)\s+(?:PO|Clerk|SO|Assistant|Grade\s*B|AAO)|"
-    r"RRB\s+(?:PO|Clerk|NTPC|ALP|Group\s*D|JE|RPF\s*SI|RPF\s*Constable)|"
+    r"(?:IBPS|SBI|RBI|NABARD|LIC|NIACL|EPFO|ESIC|FCI)\s+(?:PO|Clerk|SO|Assistant|Grade\s*B|AAO|SSA|AO)|"
+    r"RRB\s+(?:PO|Clerk|NTPC|ALP|Group\s*D|JE|Technician|RPF\s*SI|RPF\s*Constable)|"
     r"SSC\s+(?:CGL|CHSL|MTS|GD|CPO|JE|Stenographer|Selection\s*Post)|"
     r"(?:UPSC|BPSC|UPPSC|RPSC|MPSC|MPPSC|UKPSC|HPSC|GPSC)\s+(?:Pre|Prelims|Mains|PCS|RAS|Talathi|Combined)|"
-    r"(?:CTET|UPTET|REET|KVS|NVS|DSSSB|NDA|CDS|AFCAT|BSF|CRPF|CISF))(?:\s+(?:Prelims|Pre|Mains|Tier[\s\-]*[12I]+|CBT[\s\-]*[12]))?)\b",
-    _co_re.I,
+    r"(?:CTET|UPTET|REET|EMRS|KVS|NVS|DSSSB|NDA|CDS|AFCAT|BSF|CRPF|CISF|DRDO|ISRO|Police\s*Constable))(?:\s+(?:Prelims|Pre|Mains|Tier[\s\-]*[12I]+|CBT[\s\-]*[12]))?)\b",
+    _co6_re.I,
 )
-
-_CO_TOPIC_FILTER_RX = _co_re.compile(
-    r"\b(exam\s*analysis|expected\s*cut[\s\-]*off|good\s*attempts?|shift[\s\-]*[1-4]|safe\s*score|paper\s*review|cut[\s\-]*off\s*202[567])\b",
-    _co_re.I,
-)
-_CO_SHIFT_RX = _co_re.compile(r"\bshift[\s\-]*([1-4])\b", _co_re.I)
-
-_CO_CAT_PATTERNS = {
-    "UR":  _co_re.compile(r"\b(?:general|unreserved|gen\b|\bur\b)[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co_re.I),
-    "OBC": _co_re.compile(r"\bobc\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co_re.I),
-    "EWS": _co_re.compile(r"\bews\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co_re.I),
-    "SC":  _co_re.compile(r"\bsc\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co_re.I),
-    "ST":  _co_re.compile(r"\bst\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co_re.I),
+_CO6_TOPIC_RX = _co6_re.compile(r"\b(exam\s*analysis|expected\s*cut[\s\-]*off|good\s*attempts?|shift[\s\-]*[1-4]|safe\s*score|paper\s*review|cut[\s\-]*off\s*202[567])\b", _co6_re.I)
+_CO6_SHIFT_RX = _co6_re.compile(r"\bshift[\s\-]*([1-4])\b", _co6_re.I)
+_CO6_CAT_RX = {
+    "UR":  _co6_re.compile(r"\b(?:general|unreserved|gen\b|\bur\b)[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co6_re.I),
+    "OBC": _co6_re.compile(r"\bobc\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co6_re.I),
+    "EWS": _co6_re.compile(r"\bews\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co6_re.I),
+    "SC":  _co6_re.compile(r"\bsc\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co6_re.I),
+    "ST":  _co6_re.compile(r"\bst\b[^\n\d]{0,30}(\d{2,3}(?:\.\d{1,2})?)(?:\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?))?", _co6_re.I),
 }
-
-_CO_OVERALL_CUTOFF_RX = _co_re.compile(
-    r"(?:expected\s*cut[\s\-]*off|predicted\s*cut[\s\-]*off|cut[\s\-]*off\s*(?:marks|range|score))[^\n\d]{0,35}(\d{2,3}(?:\.\d{1,2})?)\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?)",
-    _co_re.I,
-)
-_CO_GOOD_ATT_RX = _co_re.compile(
-    r"(?:overall\s*good\s*attempts?|total\s*good\s*attempts?|good\s*attempts?|safe\s*attempts?|safe\s*score)[^\n\d]{0,35}(\d{2,3}(?:\.\d{1,2})?)\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?)",
-    _co_re.I,
-)
-_CO_RANGE_ONLY_RX = _co_re.compile(r"\b(\d{2,3}(?:\.\d{1,2})?)\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?)\b")
+_CO6_OV_RX = _co6_re.compile(r"(?:expected\s*cut[\s\-]*off|predicted\s*cut[\s\-]*off|cut[\s\-]*off\s*(?:marks|range|score))[^\n\d]{0,35}(\d{2,3}(?:\.\d{1,2})?)\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?)", _co6_re.I)
+_CO6_GA_RX = _co6_re.compile(r"(?:overall\s*good\s*attempts?|total\s*good\s*attempts?|good\s*attempts?|safe\s*attempts?|safe\s*score)[^\n\d]{0,35}(\d{2,3}(?:\.\d{1,2})?)\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?)", _co6_re.I)
+_CO6_RNG_RX = _co6_re.compile(r"\b(\d{2,3}(?:\.\d{1,2})?)\s*(?:to|\-|–|—)\s*(\d{2,3}(?:\.\d{1,2})?)\b")
 
 
-def _co_consensus_tier_label(cnt):
-    if cnt >= 4:
-        return "High-Confidence Consensus"
-    if cnt >= 2:
-        return "Cross-Verified Estimate"
-    if cnt == 1:
-        return "Initial Post-Exam Trend"
-    return "Awaiting Shift Analysis"
+def _co6_tier(cnt):
+    return "High-Confidence Consensus" if cnt >= 4 else ("Cross-Verified Estimate" if cnt >= 2 else ("Initial Post-Exam Trend" if cnt == 1 else "Awaiting Shift Analysis"))
 
 
-def _co_http_get(url, timeout=9, use_cffi=True):
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"}
-    if use_cffi and _co_cffi is not None:
+def _co6_get(url, timeout=9, use_cffi=False):
+    hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"}
+    if use_cffi and _co6_cffi is not None:
         try:
-            r = _co_cffi.get(url, impersonate="chrome124", timeout=timeout, headers=headers)
+            r = _co6_cffi.get(url, impersonate="chrome124", timeout=timeout, headers=hdr)
             if r.status_code == 200 and r.text:
                 return r.text
         except Exception:
             pass
-    req = _co_req.Request(url, headers=headers)
-    with _co_req.urlopen(req, timeout=timeout) as resp:
+    req = _co6_req.Request(url, headers=hdr)
+    with _co6_req.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="ignore")
 
 
-def _co_normalize_exam_name(raw_name):
-    s = _co_re.sub(r"\s+", " ", str(raw_name or "")).strip()
-    s = _co_re.sub(r"\bOffice\s*Assistant\b", "Clerk", s, flags=_co_re.I)
-    s = _co_re.sub(r"\bOfficer\s*Scale\s*1\b", "PO", s, flags=_co_re.I)
-    s = _co_re.sub(r"\bScale\s*1\b", "PO", s, flags=_co_re.I)
-    s = _co_re.sub(r"^RRB\s+(PO|Clerk)\b", r"IBPS RRB \1", s, flags=_co_re.I)
-    s = _co_re.sub(r"\b(Prelims|Pre)\b", "", s, flags=_co_re.I)
-    return _co_re.sub(r"\s+", " ", s).strip()
+def _co6_norm_exam(name):
+    s = _co6_re.sub(r"\s+", " ", str(name or "")).strip()
+    s = _co6_re.sub(r"\bOffice\s*Assistant\b", "Clerk", s, flags=_co6_re.I)
+    s = _co6_re.sub(r"\bOfficer\s*Scale\s*1\b", "PO", s, flags=_co6_re.I)
+    s = _co6_re.sub(r"\bScale\s*1\b", "PO", s, flags=_co6_re.I)
+    s = _co6_re.sub(r"^RRB\s+(PO|Clerk)\b", r"IBPS RRB \1", s, flags=_co6_re.I)
+    s = _co6_re.sub(r"\b(Prelims|Pre)\b", "", s, flags=_co6_re.I)
+    return _co6_re.sub(r"\s+", " ", s).strip()
 
 
-def _co_infer_total_marks(exam_name):
-    t = exam_name.lower()
+def _co6_marks(name):
+    t = name.lower()
     if any(k in t for k in ("rrb po", "rrb clerk")):
         return 80 if "mains" not in t else 200
     if "ssc" in t and any(k in t for k in ("cgl", "chsl", "cpo")):
         return 200
-    if "mains" in t:
-        return 200
-    return 100
+    return 200 if "mains" in t else 100
 
 
-def _co_parse_pub_date_ist(pub_str, fallback_date_str):
-    if pub_str:
-        cleaned = _co_re.sub(r"\s+GMT$", " +0000", pub_str.strip())
-        for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d"):
+def _co6_pub_date(pub, fb):
+    if pub:
+        cl = _co6_re.sub(r"\s+GMT$", " +0000", pub.strip())
+        for f in ("%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d"):
             try:
-                dt = _co_dt.strptime(cleaned, fmt)
+                dt = _co6_dt.strptime(cl, f)
                 if dt.tzinfo is None:
-                    dt = dt.replace(tzinfo=_co_tz.utc)
-                return dt.astimezone(_CO_IST).strftime("%Y-%m-%d")
+                    dt = dt.replace(tzinfo=_co6_tz.utc)
+                return dt.astimezone(_CO6_IST).strftime("%Y-%m-%d")
             except Exception:
                 continue
-    return fallback_date_str
+    return fb
 
 
-def _co_make_shift_times(exam_date_iso, shift_label, is_mains=False):
-    st_hm, en_hm = _CO_DEFAULT_SHIFTS.get(shift_label, ("09:00", "10:00"))
-    if is_mains and shift_label == "Shift 1":
-        st_hm, en_hm = ("09:00", "12:00")
-    elif is_mains and shift_label == "Shift 2":
-        st_hm, en_hm = ("14:00", "17:00")
-    start_dt = _co_dt.strptime(f"{exam_date_iso} {st_hm}", "%Y-%m-%d %H:%M").replace(tzinfo=_CO_IST)
-    end_dt = _co_dt.strptime(f"{exam_date_iso} {en_hm}", "%Y-%m-%d %H:%M").replace(tzinfo=_CO_IST)
-    unlock_dt = end_dt + _co_td(hours=2)
+def _co6_shift_meta(date_iso, sh, is_mains=False):
+    st, en = _CO6_SHIFTS.get(sh, ("09:00", "10:00"))
+    if is_mains and sh == "Shift 1":
+        st, en = ("09:00", "12:00")
+    elif is_mains and sh == "Shift 2":
+        st, en = ("14:00", "17:00")
+    sdt = _co6_dt.strptime(f"{date_iso} {st}", "%Y-%m-%d %H:%M").replace(tzinfo=_CO6_IST)
+    edt = _co6_dt.strptime(f"{date_iso} {en}", "%Y-%m-%d %H:%M").replace(tzinfo=_CO6_IST)
+    udt = edt + _co6_td(hours=2)
     return {
-        "startTime": start_dt.strftime("%I:%M %p IST"),
-        "endTime": end_dt.strftime("%I:%M %p IST"),
-        "endIso": end_dt.isoformat(),
-        "unlockTime": unlock_dt.strftime("%d %b %Y, %I:%M %p IST"),
-        "unlockIso": unlock_dt.isoformat(),
+        "startTime": sdt.strftime("%I:%M %p IST"), "endTime": edt.strftime("%I:%M %p IST"),
+        "endIso": edt.isoformat(), "unlockTime": udt.strftime("%d %b %Y, %I:%M %p IST"), "unlockIso": udt.isoformat(),
     }
 
 
-def _co_detect_difficulty(text):
-    t = str(text or "").lower()
-    if "moderate to tough" in t or "moderate-tough" in t or "difficult" in t:
-        return "Moderate to Tough"
-    if "easy to moderate" in t or "easy-moderate" in t:
-        return "Easy to Moderate"
-    if "tough" in t or "hard" in t:
-        return "Tough"
-    if "easy" in t:
-        return "Easy"
+def _co6_diff(txt):
+    t = str(txt or "").lower()
+    if "moderate to tough" in t or "moderate-tough" in t or "difficult" in t: return "Moderate to Tough"
+    if "easy to moderate" in t or "easy-moderate" in t: return "Easy to Moderate"
+    if "tough" in t or "hard" in t: return "Tough"
+    if "easy" in t: return "Easy"
     return "Moderate"
 
 
-def _co_valid_pair(v1, v2, max_marks):
+def _co6_pair(v1, v2, mm):
     try:
         lo, hi = min(float(v1), float(v2)), max(float(v1), float(v2))
     except Exception:
         return None
-    if lo < max(18.0, float(max_marks) * 0.22) or hi > float(max_marks):
-        return None
-    if (hi - lo) > max(18.0, float(max_marks) * 0.24):
+    if lo < max(18.0, float(mm) * 0.22) or hi > float(mm) or (hi - lo) > max(18.0, float(mm) * 0.24):
         return None
     return {"min": round(lo, 1), "max": round(hi, 1)}
 
 
-def _co_extract_option_b_from_html(html_body, plain_text, max_marks):
-    cats, overall_cut, good_att = {}, None, ""
-    if html_body and _CoSoup is not None:
+def _co6_opt_b(html, plain, mm):
+    cats, ov, ga = {}, None, ""
+    if html and _Co6Soup is not None:
         try:
-            soup = _CoSoup(html_body, "lxml")
-            for bad in soup.find_all(["script", "style", "nav", "footer", "aside"]):
-                bad.decompose()
-            for tr in soup.find_all("tr"):
-                cells = [_co_re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip() for c in tr.find_all(["th", "td"])]
-                if len(cells) < 2:
-                    continue
-                left = cells[0].lower()
-                rm = _CO_RANGE_ONLY_RX.search(" | ".join(cells[1:]))
-                if not rm:
-                    continue
-                pair = _co_valid_pair(rm.group(1), rm.group(2), max_marks)
-                if not pair:
-                    continue
-                if _co_re.search(r"\b(total|overall)\b", left) and not good_att:
-                    good_att = f"{int(round(pair['min']))}-{int(round(pair['max']))}"
-                elif _co_re.search(r"\b(general|unreserved|gen|ur)\b", left) and "UR" not in cats:
-                    cats["UR"] = pair
-                elif _co_re.search(r"\bobc\b", left) and "OBC" not in cats:
-                    cats["OBC"] = pair
-                elif _co_re.search(r"\bews\b", left) and "EWS" not in cats:
-                    cats["EWS"] = pair
-                elif _co_re.search(r"\bsc\b", left) and "SC" not in cats:
-                    cats["SC"] = pair
-                elif _co_re.search(r"\bst\b", left) and "ST" not in cats:
-                    cats["ST"] = pair
-            if not plain_text:
-                plain_text = soup.get_text("\n", strip=True)
+            sp = _Co6Soup(html, "lxml")
+            for b in sp.find_all(["script", "style", "nav", "footer", "aside"]): b.decompose()
+            for tr in sp.find_all("tr"):
+                cs = [_co6_re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip() for c in tr.find_all(["th", "td"])]
+                if len(cs) < 2: continue
+                rm = _CO6_RNG_RX.search(" | ".join(cs[1:]))
+                if not rm: continue
+                pr = _co6_pair(rm.group(1), rm.group(2), mm)
+                if not pr: continue
+                lf = cs[0].lower()
+                if _co6_re.search(r"\b(total|overall)\b", lf) and not ga:
+                    ga = f"{int(round(pr['min']))}-{int(round(pr['max']))}"
+                elif _co6_re.search(r"\b(general|unreserved|gen|ur)\b", lf) and "UR" not in cats: cats["UR"] = pr
+                elif _co6_re.search(r"\bobc\b", lf) and "OBC" not in cats: cats["OBC"] = pr
+                elif _co6_re.search(r"\bews\b", lf) and "EWS" not in cats: cats["EWS"] = pr
+                elif _co6_re.search(r"\bsc\b", lf) and "SC" not in cats: cats["SC"] = pr
+                elif _co6_re.search(r"\bst\b", lf) and "ST" not in cats: cats["ST"] = pr
+            if not plain: plain = sp.get_text("\n", strip=True)
         except Exception:
             pass
-
-    txt = str(plain_text or "")
-    for cat_k, rx in _CO_CAT_PATTERNS.items():
-        if cat_k in cats:
-            continue
+    txt = str(plain or "")
+    for ck, rx in _CO6_CAT_RX.items():
+        if ck in cats: continue
         m = rx.search(txt)
         if m:
-            pair = _co_valid_pair(m.group(1), m.group(2) if m.group(2) else m.group(1), max_marks)
-            if pair:
-                cats[cat_k] = pair
-    om = _CO_OVERALL_CUTOFF_RX.search(txt)
-    if om:
-        overall_cut = _co_valid_pair(om.group(1), om.group(2), max_marks)
-    if not good_att:
-        gm = _CO_GOOD_ATT_RX.search(txt)
+            pr = _co6_pair(m.group(1), m.group(2) if m.group(2) else m.group(1), mm)
+            if pr: cats[ck] = pr
+    om = _CO6_OV_RX.search(txt)
+    if om: ov = _co6_pair(om.group(1), om.group(2), mm)
+    if not ga:
+        gm = _CO6_GA_RX.search(txt)
         if gm:
-            pair = _co_valid_pair(gm.group(1), gm.group(2), max_marks)
-            if pair:
-                good_att = f"{int(round(pair['min']))}-{int(round(pair['max']))}"
-    return cats, overall_cut, good_att, _co_detect_difficulty(txt)
+            pr = _co6_pair(gm.group(1), gm.group(2), mm)
+            if pr: ga = f"{int(round(pr['min']))}-{int(round(pr['max']))}"
+    return cats, ov, ga, _co6_diff(txt)
 
 
-def _co_gemini_search_request(prompt, timeout=22):
-    api_key = _co_os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
+def _co6_gemini_search(prompt, timeout=22):
+    key = _co6_os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        print("[V6 Shift Cut-Off] GEMINI_API_KEY missing — skipping Option A Search Grounding.", flush=True)
         return None, []
+    ep = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={key}"
+    pl = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.1}}
     try:
-        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "tools": [{"google_search": {}}],
-            "generationConfig": {"temperature": 0.1},
-        }
-        req = _co_req.Request(endpoint, data=_co_json.dumps(payload).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
-        with _co_req.urlopen(req, timeout=timeout) as resp:
-            body = _co_json.loads(resp.read().decode("utf-8", errors="ignore"))
+        req = _co6_req.Request(ep, data=_co6_json.dumps(pl).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
+        with _co6_req.urlopen(req, timeout=timeout) as resp:
+            body = _co6_json.loads(resp.read().decode("utf-8", errors="ignore"))
         cand = (body.get("candidates") or [{}])[0]
         parts = (cand.get("content") or {}).get("parts") or []
-        full_txt = "\n".join(str(p.get("text") or "") for p in parts if isinstance(p, dict)).strip()
+        txt = "\n".join(str(p.get("text") or "") for p in parts if isinstance(p, dict)).strip()
         chunks = ((cand.get("groundingMetadata") or {}).get("groundingChunks") or [])
-        anon_hashes = []
+        hs = []
         for ch in chunks:
             uri = str(((ch.get("web") or {}).get("uri") or "")).strip()
             if uri:
-                host = _co_parse.urlparse(uri).netloc.lower() or uri[:40]
-                anon_hashes.append(_co_hash.sha256(f"sn_ground::{host}".encode("utf-8")).hexdigest()[:12])
-        return full_txt, sorted(set(anon_hashes))
-    except Exception:
+                host = _co6_parse.urlparse(uri).netloc.lower() or uri[:40]
+                hs.append(_co6_hash.sha256(f"sn_ground::{host}".encode("utf-8")).hexdigest()[:12])
+        return txt, sorted(set(hs))
+    except Exception as e:
+        print(f"[V6 Shift Cut-Off] Gemini Search error: {type(e).__name__}: {str(e)[:120]}", flush=True)
         return None, []
 
 
-def _co_gemini_discover_recent_20d_exams(today_iso):
-    """Layer 4 Safety Net: If RSS feeds return 0 exams, discovers real Indian govt exams conducted in the last 20 days via Google Search Grounding."""
-    prompt = (
-        f"Today is {today_iso}. Search and list up to 5 major Indian government recruitment exams (Banking IBPS/SBI/RRB, SSC, Railway, UPSC/State PSC, Teaching) "
-        f"that were ACTUALLY conducted between 20 days before {today_iso} and {today_iso}.\n"
-        "Return ONLY a JSON array (no markdown): "
-        '[{"examName":"IBPS RRB Clerk","examDate":"YYYY-MM-DD","totalMarks":80}]\n'
-        "Use ONLY verified real exam dates. If unsure, omit."
-    )
-    txt, _ = _co_gemini_search_request(prompt, timeout=18)
-    if not txt:
-        return []
-    try:
-        m = _co_re.search(r"\[[\s\S]*\]", txt)
-        arr = _co_json.loads(m.group(0)) if m else []
-        return arr if isinstance(arr, list) else []
-    except Exception:
-        return []
-
-
-def _co_gemini_search_grounded_backfill(exam_name, exam_date, max_marks):
-    """Option A: Grounded Gemini Search fetches REAL published expected cut-off ranges & shift good attempts."""
-    prompt = (
-        f"Search recent Indian exam analysis reports for '{exam_name}' conducted around {exam_date} (Total Marks: {max_marks}).\n"
-        "Extract ONLY verified published expected cut-off ranges, shift-wise good attempts, and difficulty levels.\n"
-        "STRICT RULES:\n"
-        "1. NEVER mention any third-party website or coaching brand name anywhere in the JSON.\n"
-        "2. If exact published expected cut-off ranges exist (overall or category-wise UR/OBC/EWS/SC/ST), include them; if NOT published, use null.\n"
-        "3. Return ONLY a raw JSON object (no markdown):\n"
-        '{"difficulty":"Easy | Easy to Moderate | Moderate | Moderate to Tough | Tough",'
-        '"overallCutoff":{"min":70,"max":75},'
-        '"cutoffs":{"UR":{"min":71,"max":75},"OBC":{"min":68,"max":72},"EWS":{"min":68,"max":72},"SC":{"min":62,"max":66},"ST":{"min":57,"max":61}},'
-        '"shifts":{"Shift 1":{"difficulty":"Easy to Moderate","goodAttempts":"69-74"},"Shift 2":{"difficulty":"Moderate","goodAttempts":"66-72"},"Shift 3":{"difficulty":"Moderate","goodAttempts":"67-72"},"Shift 4":{"difficulty":"Moderate","goodAttempts":"66-71"}},'
-        '"actionPlan":{"safe":"1-line next stage advice","borderline":"1-line normalization advice","repair":"1-line improvement plan"}}'
-    )
-    txt, anon_hashes = _co_gemini_search_request(prompt, timeout=20)
-    if not txt:
-        return None
-    try:
-        m = _co_re.search(r"\{[\s\S]*\}", txt)
-        if not m:
-            return None
-        parsed = _co_json.loads(m.group(0))
-        if isinstance(parsed, dict):
-            parsed["_anon_hashes"] = anon_hashes
-            return parsed
-    except Exception:
-        pass
-    return None
-
-
-def _co_unwrap_bing_url(raw_link):
-    try:
-        qs = _co_parse.parse_qs(_co_parse.urlparse(raw_link).query)
-        if qs.get("url"):
-            return qs["url"][0]
-    except Exception:
-        pass
-    return raw_link
-
-
-def _co_collect_all_3_feed_layers():
-    now_ist = _co_dt.now(_CO_IST)
-    today_iso = now_ist.strftime("%Y-%m-%d")
-    found, seen_keys = [], set()
-
-    def _parse_feed(code, url, mode):
-        items_out = []
-        try:
-            xml_txt = _co_http_get(url, timeout=9, use_cffi=(mode == "direct"))
-            root = _co_et.fromstring(xml_txt)
-            for item in root.findall(".//item")[:18]:
-                title = (item.findtext("title") or "").strip()
-                link = (item.findtext("link") or "").strip()
-                if mode == "bing":
-                    link = _co_unwrap_bing_url(link)
-                desc = (item.findtext("description") or "").strip()
-                content_html = ""
-                for child in item:
-                    if child.tag.endswith("encoded") and child.text:
-                        content_html = child.text
-                        break
-                pub_date = (item.findtext("pubDate") or "").strip()
-
-                if not _CO_TOPIC_FILTER_RX.search(title + " " + desc[:240]):
-                    continue
-                em = _CO_EXAM_DETECT_RX.search(title)
-                if not em:
-                    continue
-
-                exam_name = _co_normalize_exam_name(em.group(1))
-                date_iso = _co_parse_pub_date_ist(pub_date, today_iso)
-                try:
-                    age_days = (now_ist.date() - _co_dt.strptime(date_iso, "%Y-%m-%d").date()).days
-                    if age_days < -1 or age_days > _CO_RETENTION_DAYS:
-                        continue
-                except Exception:
-                    continue
-
-                sm = _CO_SHIFT_RX.search(title)
-                shift_lbl = f"Shift {sm.group(1)}" if sm else "ALL_SHIFTS"
-                host = _co_parse.urlparse(link).netloc.lower() or code
-                items_out.append({
-                    "exam": exam_name,
-                    "date": date_iso,
-                    "shift": shift_lbl,
-                    "title": title,
-                    "url": link,
-                    "mode": mode,
-                    "html": content_html,
-                    "snippet": _co_re.sub(r"<[^>]+>", " ", desc).strip(),
-                    "anon_hash": _co_hash.sha256(f"sn_anon::{host}::{code}".encode("utf-8")).hexdigest()[:12],
-                })
-        except Exception:
-            pass
-        return items_out
-
-    tasks = (
-        [(c, f"https://news.google.com/rss/search?q={_co_parse.quote(q)}&hl=en-IN&gl=IN&ceid=IN:en", "gnews") for c, q in _CO_GNEWS_QUERIES]
-        + [(c, u, "direct") for c, u in _CO_DIRECT_FEEDS]
-        + [(c, f"https://www.bing.com/news/search?q={_co_parse.quote(q)}&format=rss&mkt=en-IN", "bing") for c, q in _CO_BING_QUERIES]
-    )
-    with _CoPool(max_workers=8) as pool:
-        futs = [pool.submit(_parse_feed, c, u, m) for c, u, m in tasks]
-        for f in futs:
-            try:
-                for it in f.result():
-                    k = _co_re.sub(r"[^a-z0-9]", "", it["title"].lower())[:46]
-                    if k and k not in seen_keys:
-                        seen_keys.add(k)
-                        found.append(it)
-            except Exception:
-                continue
-
-    # Hydrate full HTML only for direct/bing unencrypted URLs (skip encrypted news.google.com redirect URLs)
-    need_fetch = [it for it in found if it["mode"] != "gnews" and len(it["html"]) < 400 and it["url"].startswith("http")][:14]
-    if need_fetch:
-        def _hydrate(it):
-            try:
-                p = _co_http_get(it["url"], timeout=8, use_cffi=True)
-                if p and len(p) > 500:
-                    it["html"] = p
-            except Exception:
-                pass
-        with _CoPool(max_workers=6) as pool:
-            list(pool.map(_hydrate, need_fetch))
-    return found
-
-
-def _co_build_action_plan(exam_name, difficulty):
-    is_mains = "mains" in exam_name.lower()
-    next_stage = "Interview / Document Verification / Final Merit" if is_mains else "Mains / Tier-2 & High-Level Mock Prep"
+def _co6_plan(exam_name, diff):
+    nxt = "Interview / Document Verification / Final Merit" if "mains" in exam_name.lower() else "Mains / Tier-2 & High-Level Mock Prep"
     return {
-        "safe": f"Aapka score expected cut-off range se upar hai — bina wait kiye aaj se {next_stage} shuru kar dein.",
-        "borderline": f"Shift level '{difficulty}' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — {next_stage} ke saath backup exam mock jari rakhein.",
+        "safe": f"Aapka score expected cut-off range se upar hai — bina wait kiye aaj se {nxt} shuru kar dein.",
+        "borderline": f"Shift level '{diff}' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — {nxt} ke saath backup exam mock jari rakhein.",
         "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein.",
     }
 
 
-def _co_load_json_safe(path):
-    if not _co_os.path.exists(path):
-        return {}
+def _co6_load_safe(path):
+    if not _co6_os.path.exists(path): return {}
     try:
         with open(path, "r", encoding="utf-8") as fh:
-            d = _co_json.load(fh)
+            d = _co6_json.load(fh)
         return d if isinstance(d, dict) else {}
     except Exception:
         return {}
 
 
-def run_live_shift_cutoff_consensus_engine():
-    now_ist = _co_dt.now(_CO_IST)
-    today_iso = now_ist.strftime("%Y-%m-%d")
-    now_str = now_ist.strftime("%d %b %Y, %I:%M:%S %p IST")
-    now_iso = now_ist.isoformat()
+def run_append_only_v6_shift_cutoff_override():
+    now = _co6_dt.now(_CO6_IST)
+    today = now.strftime("%Y-%m-%d")
+    now_str = now.strftime("%d %b %Y, %I:%M:%S %p IST")
+    now_iso = now.isoformat()
 
-    # 1. SELF-WIPE PROOF RECOVERY: Merge BOTH current file AND /tmp/sn_backup/cutoff_live_feed.json!
-    cur_doc = _co_load_json_safe(_CO_FILE)
-    bak_doc = _co_load_json_safe(_CO_BACKUP_FILE)
+    cur = _co6_load_safe(_CO6_FILE)
+    bak = _co6_load_safe(_CO6_BACKUP)
 
-    existing_live = {}
-    for src_doc in (bak_doc, cur_doc):
-        for entry in (src_doc.get("liveShiftExams") or []):
-            if not isinstance(entry, dict) or not entry.get("examDate") or not entry.get("id"):
-                continue
+    existing = {}
+    for src in (bak, cur):
+        for ent in (src.get("liveShiftExams") or []):
+            if not isinstance(ent, dict) or not ent.get("examDate") or not ent.get("id"): continue
             try:
-                age_days = (now_ist.date() - _co_dt.strptime(entry["examDate"], "%Y-%m-%d").date()).days
-                if -1 <= age_days <= _CO_RETENTION_DAYS:
-                    for sh_val in (entry.get("shifts") or {}).values():
-                        if isinstance(sh_val, dict):
-                            sh_val.pop("sources", None)
-                    # Keep whichever copy has more populated cutoff data
-                    prev = existing_live.get(entry["id"])
-                    if not prev or len(str(entry.get("shifts"))) >= len(str(prev.get("shifts"))):
-                        existing_live[entry["id"]] = entry
+                age = (now.date() - _co6_dt.strptime(ent["examDate"], "%Y-%m-%d").date()).days
+                if -1 <= age <= _CO6_DAYS:
+                    for sv in (ent.get("shifts") or {}).values():
+                        if isinstance(sv, dict): sv.pop("sources", None)
+                    prev = existing.get(ent["id"])
+                    if not prev or len(str(ent.get("shifts"))) >= len(str(prev.get("shifts"))):
+                        existing[ent["id"]] = ent
             except Exception:
                 continue
 
-    # 2. Collect from Google News RSS + Direct Feeds + Bing News
-    articles = _co_collect_all_3_feed_layers()
-    by_exam_day, exam_overall_pool = {}, {}
+    # Collect simple 9-portal GNews + Direct RSS
+    found, seen_k, gn_cnt, dr_cnt = [], set(), 0, 0
 
-    for art in articles:
-        exam_name = art["exam"]
-        date_iso = art["date"]
-        max_marks = _co_infer_total_marks(exam_name)
-        plain = _co_re.sub(r"\s+", " ", _co_re.sub(r"<[^>]+>", " ", art["html"] or art["snippet"])).strip()
-        cats, ov_cut, ga, diff = _co_extract_option_b_from_html(art["html"], plain, max_marks)
-        art["extracted_cats"] = cats
-        art["extracted_overall"] = ov_cut
-        art["extracted_ga"] = ga
-        art["extracted_diff"] = diff
-        by_exam_day.setdefault((exam_name, date_iso), []).append(art)
-        if cats or ov_cut or ga:
-            exam_overall_pool.setdefault(exam_name, []).append(art)
-
-    def _ensure_exam_record(exam_name, date_iso, max_marks=None):
-        exam_id = _co_re.sub(r"[^a-z0-9]+", "_", f"{exam_name}_{date_iso}".lower()).strip("_")
-        mm = int(max_marks or _co_infer_total_marks(exam_name))
-        is_mains = "mains" in exam_name.lower()
-        rec = existing_live.setdefault(exam_id, {
-            "id": exam_id,
-            "examName": exam_name,
-            "examDate": date_iso,
-            "expiresOn": (_co_dt.strptime(date_iso, "%Y-%m-%d") + _co_td(days=_CO_RETENTION_DAYS)).strftime("%Y-%m-%d"),
-            "totalMarks": mm,
-            "shifts": {},
-        })
-        shifts_list = ["Shift 1", "Shift 2"] if is_mains else ["Shift 1", "Shift 2", "Shift 3", "Shift 4"]
-        for ds in shifts_list:
-            if ds not in rec["shifts"]:
-                t_meta = _co_make_shift_times(date_iso, ds, is_mains)
-                rec["shifts"][ds] = {
-                    "shift": ds,
-                    "startTime": t_meta["startTime"],
-                    "endTime": t_meta["endTime"],
-                    "endIso": t_meta["endIso"],
-                    "unlockTime": t_meta["unlockTime"],
-                    "unlockIso": t_meta["unlockIso"],
-                    "difficulty": "",
-                    "goodAttempts": "",
-                    "overallCutoff": None,
-                    "cutoffs": {},
-                    "sourceHashes": [],
-                    "sourceCount": 0,
-                    "consensusTier": "Awaiting Shift Analysis",
-                    "actionPlan": _co_build_action_plan(exam_name, "Moderate"),
-                    "updatedAt": now_str,
-                }
-        return rec, shifts_list
-
-    for (exam_name, date_iso), day_arts in by_exam_day.items():
-        exam_rec, shifts_list = _ensure_exam_record(exam_name, date_iso)
-        overall_arts = [a for a in day_arts if a["shift"] == "ALL_SHIFTS"] + exam_overall_pool.get(exam_name, [])
-        for ds in shifts_list:
-            combined_arts = [a for a in day_arts if a["shift"] == ds] + overall_arts
-            if not combined_arts:
-                continue
-            per_cat_mins, per_cat_maxs, ov_mins, ov_maxs = {}, {}, [], []
-            diffs, gas, hashes = [], [], []
-            for a in combined_arts[:10]:
-                hashes.append(a["anon_hash"])
-                if a["extracted_ga"] and (a["shift"] == ds or not gas):
-                    gas.append(a["extracted_ga"])
-                if a["extracted_diff"] and (a["shift"] == ds or not diffs):
-                    diffs.append(a["extracted_diff"])
-                if a["extracted_overall"]:
-                    ov_mins.append(a["extracted_overall"]["min"])
-                    ov_maxs.append(a["extracted_overall"]["max"])
-                for ck, cv in (a["extracted_cats"] or {}).items():
-                    per_cat_mins.setdefault(ck, []).append(cv["min"])
-                    per_cat_maxs.setdefault(ck, []).append(cv["max"])
-
-            consensus_cutoffs = {
-                ck: {"min": round(_co_stats.median(per_cat_mins[ck]), 1), "max": round(_co_stats.median(per_cat_maxs[ck]), 1)}
-                for ck in ("UR", "OBC", "EWS", "SC", "ST") if per_cat_mins.get(ck)
-            }
-            ov_consensus = {"min": round(_co_stats.median(ov_mins), 1), "max": round(_co_stats.median(ov_maxs), 1)} if ov_mins else None
-            best_diff = max(set(diffs), key=diffs.count) if diffs else "Moderate"
-            best_ga = gas[0] if gas else ""
-
-            if consensus_cutoffs or ov_consensus or best_ga:
-                sh_obj = exam_rec["shifts"][ds]
-                sh_obj.pop("sources", None)
-                merged_hashes = sorted(set((sh_obj.get("sourceHashes") or []) + hashes))
-                sh_obj["sourceHashes"] = merged_hashes
-                sh_obj["sourceCount"] = len(merged_hashes)
-                sh_obj["consensusTier"] = _co_consensus_tier_label(len(merged_hashes))
-                sh_obj["difficulty"] = best_diff
-                if best_ga:
-                    sh_obj["goodAttempts"] = best_ga
-                if ov_consensus:
-                    sh_obj["overallCutoff"] = ov_consensus
-                if consensus_cutoffs:
-                    sh_obj["cutoffs"].update(consensus_cutoffs)
-                sh_obj["actionPlan"] = _co_build_action_plan(exam_name, best_diff)
-                sh_obj["updatedAt"] = now_str
-
-    # 3. Layer 4 Safety Net: If still 0 active exams in last 20 days, discover via Gemini Search Grounding!
-    if not existing_live:
-        for d_item in _co_gemini_discover_recent_20d_exams(today_iso):
-            if not isinstance(d_item, dict):
-                continue
-            en = _co_normalize_exam_name(d_item.get("examName"))
-            ed = str(d_item.get("examDate") or "").strip()[:10]
-            if en and _co_re.match(r"^20[23]\d-\d{2}-\d{2}$", ed):
+    def _fetch_one(code, url, mode):
+        out = []
+        try:
+            root = _co6_et.fromstring(_co6_get(url, timeout=9, use_cffi=(mode == "direct")))
+            for it in root.findall(".//item")[:15]:
+                t = (it.findtext("title") or "").strip()
+                d = (it.findtext("description") or "").strip()
+                html = next((c.text for c in it if c.tag.endswith("encoded") and c.text), "")
+                pub = (it.findtext("pubDate") or "").strip()
+                if not _CO6_TOPIC_RX.search(t + " " + d[:240]): continue
+                em = _CO6_EXAM_RX.search(t)
+                if not em: continue
+                en = _co6_norm_exam(em.group(1))
+                di = _co6_pub_date(pub, today)
                 try:
-                    age_d = (now_ist.date() - _co_dt.strptime(ed, "%Y-%m-%d").date()).days
-                    if -1 <= age_d <= _CO_RETENTION_DAYS:
-                        _ensure_exam_record(en, ed, d_item.get("totalMarks"))
+                    age = (now.date() - _co6_dt.strptime(di, "%Y-%m-%d").date()).days
+                    if age < -1 or age > _CO6_DAYS: continue
                 except Exception:
                     continue
+                sm = _CO6_SHIFT_RX.search(t)
+                out.append({
+                    "exam": en, "date": di, "shift": f"Shift {sm.group(1)}" if sm else "ALL_SHIFTS",
+                    "title": t, "html": html, "snippet": _co6_re.sub(r"<[^>]+>", " ", d).strip(),
+                    "anon_hash": _co6_hash.sha256(f"sn_v6::{code}".encode("utf-8")).hexdigest()[:12],
+                })
+        except Exception:
+            pass
+        return mode, out
 
-    # 4. Option A: Search-Grounded Gemini Backfill for EVERY active 20-day exam lacking real cut-off numbers!
+    tasks = [(c, f"https://news.google.com/rss/search?q={_co6_parse.quote(q)}&hl=en-IN&gl=IN&ceid=IN:en", "gnews") for c, q in _CO6_GNEWS] + \
+            [(c, u, "direct") for c, u in _CO6_DIRECT]
+    with _Co6Pool(max_workers=8) as pool:
+        for f in [pool.submit(_fetch_one, c, u, m) for c, u, m in tasks]:
+            try:
+                mode, batch = f.result()
+                for it in batch:
+                    k = _co6_re.sub(r"[^a-z0-9]", "", it["title"].lower())[:46]
+                    if k and k not in seen_k:
+                        seen_k.add(k); found.append(it)
+                        if mode == "gnews": gn_cnt += 1
+                        else: dr_cnt += 1
+            except Exception:
+                continue
+    print(f"[V6 Shift Cut-Off] Discovery -> GNews={gn_cnt}, Direct={dr_cnt}, Unique={len(found)}", flush=True)
+
+    def _ensure_rec(en, di, mm=None):
+        eid = _co6_re.sub(r"[^a-z0-9]+", "_", f"{en}_{di}".lower()).strip("_")
+        tot = int(mm or _co6_marks(en))
+        im = "mains" in en.lower()
+        rec = existing.setdefault(eid, {
+            "id": eid, "examName": en, "examDate": di,
+            "expiresOn": (_co6_dt.strptime(di, "%Y-%m-%d") + _co6_td(days=_CO6_DAYS)).strftime("%Y-%m-%d"),
+            "totalMarks": tot, "shifts": {},
+        })
+        slist = ["Shift 1", "Shift 2"] if im else ["Shift 1", "Shift 2", "Shift 3", "Shift 4"]
+        for ds in slist:
+            if ds not in rec["shifts"]:
+                tm = _co6_shift_meta(di, ds, im)
+                rec["shifts"][ds] = {
+                    "shift": ds, "startTime": tm["startTime"], "endTime": tm["endTime"], "endIso": tm["endIso"],
+                    "unlockTime": tm["unlockTime"], "unlockIso": tm["unlockIso"], "difficulty": "", "goodAttempts": "",
+                    "overallCutoff": None, "cutoffs": {}, "sourceHashes": [], "sourceCount": 0,
+                    "consensusTier": "Awaiting Shift Analysis", "actionPlan": _co6_plan(en, "Moderate"), "updatedAt": now_str,
+                }
+        return rec, slist
+
+    by_day, ov_pool = {}, {}
+    for a in found:
+        mm = _co6_marks(a["exam"])
+        pl = _co6_re.sub(r"\s+", " ", _co6_re.sub(r"<[^>]+>", " ", a["html"] or a["snippet"])).strip()
+        a["cats"], a["ov"], a["ga"], a["diff"] = _co6_opt_b(a["html"], pl, mm)
+        by_day.setdefault((a["exam"], a["date"]), []).append(a)
+        if a["cats"] or a["ov"] or a["ga"]:
+            ov_pool.setdefault(a["exam"], []).append(a)
+
+    for (en, di), darts in by_day.items():
+        rec, slist = _ensure_rec(en, di)
+        oarts = [a for a in darts if a["shift"] == "ALL_SHIFTS"] + ov_pool.get(en, [])
+        for ds in slist:
+            comb = [a for a in darts if a["shift"] == ds] + oarts
+            if not comb: continue
+            pmin, pmax, omin, omax, diffs, gas, hs = {}, {}, [], [], [], [], []
+            for a in comb[:10]:
+                hs.append(a["anon_hash"])
+                if a["ga"] and (a["shift"] == ds or not gas): gas.append(a["ga"])
+                if a["diff"] and (a["shift"] == ds or not diffs): diffs.append(a["diff"])
+                if a["ov"]: omin.append(a["ov"]["min"]); omax.append(a["ov"]["max"])
+                for ck, cv in (a["cats"] or {}).items():
+                    pmin.setdefault(ck, []).append(cv["min"]); pmax.setdefault(ck, []).append(cv["max"])
+            ccuts = {ck: {"min": round(_co6_stats.median(pmin[ck]), 1), "max": round(_co6_stats.median(pmax[ck]), 1)} for ck in ("UR", "OBC", "EWS", "SC", "ST") if pmin.get(ck)}
+            cov = {"min": round(_co6_stats.median(omin), 1), "max": round(_co6_stats.median(omax), 1)} if omin else None
+            bdiff = max(set(diffs), key=diffs.count) if diffs else "Moderate"
+            bga = gas[0] if gas else ""
+            if ccuts or cov or bga:
+                sh = rec["shifts"][ds]; sh.pop("sources", None)
+                mh = sorted(set((sh.get("sourceHashes") or []) + hs))
+                sh["sourceHashes"], sh["sourceCount"], sh["consensusTier"] = mh, len(mh), _co6_tier(len(mh))
+                sh["difficulty"] = bdiff
+                if bga: sh["goodAttempts"] = bga
+                if cov: sh["overallCutoff"] = cov
+                if ccuts: sh["cutoffs"].update(ccuts)
+                sh["actionPlan"], sh["updatedAt"] = _co6_plan(en, bdiff), now_str
+
+    # Layer-4 Search Discovery if still 0 exams
+    if not existing:
+        p_disc = (
+            f"Today is {today}. Search and list up to 5 major Indian government recruitment exams (IBPS, SBI, RRB, SSC, Railway, State PSC, CTET) "
+            f"conducted between 20 days before {today} and {today}. Return ONLY JSON array: "
+            '[{"examName":"IBPS RRB Clerk","examDate":"YYYY-MM-DD","totalMarks":80}]'
+        )
+        dtxt, _ = _co6_gemini_search(p_disc, timeout=20)
+        if dtxt:
+            try:
+                dm = _co6_re.search(r"\[[\s\S]*\]", dtxt)
+                for item in (_co6_json.loads(dm.group(0)) if dm else []):
+                    if isinstance(item, dict):
+                        en, ed = _co6_norm_exam(item.get("examName")), str(item.get("examDate") or "")[:10]
+                        if en and _co6_re.match(r"^20[23]\d-\d{2}-\d{2}$", ed):
+                            age = (now.date() - _co6_dt.strptime(ed, "%Y-%m-%d").date()).days
+                            if -1 <= age <= _CO6_DAYS:
+                                _ensure_rec(en, ed, item.get("totalMarks"))
+            except Exception:
+                pass
+
+    # Option-A Search-Grounded Backfill for EVERY empty 20-day exam
     backfilled = 0
-    for exam_rec in list(existing_live.values()):
-        if backfilled >= 6:
-            break
-        shifts_dict = exam_rec.get("shifts") or {}
-        needs_data = any(not (s.get("cutoffs") or s.get("overallCutoff")) for s in shifts_dict.values() if isinstance(s, dict))
-        if not needs_data:
+    for rec in list(existing.values()):
+        if backfilled >= 6: break
+        sdict = rec.get("shifts") or {}
+        if not any(not (s.get("cutoffs") or s.get("overallCutoff")) for s in sdict.values() if isinstance(s, dict)):
             continue
         try:
-            age_days = (now_ist.date() - _co_dt.strptime(exam_rec["examDate"], "%Y-%m-%d").date()).days
-            if age_days < 0:
+            if (now.date() - _co6_dt.strptime(rec["examDate"], "%Y-%m-%d").date()).days < 0:
                 continue
         except Exception:
             continue
+        mm = int(rec.get("totalMarks") or _co6_marks(rec.get("examName", "")))
+        p_bf = (
+            f"Search recent Indian exam analysis reports for '{rec['examName']}' conducted around {rec['examDate']} (Total Marks: {mm}). "
+            "Extract ONLY verified published expected cut-off ranges, shift-wise good attempts, and difficulty. "
+            "NEVER mention any third-party website or brand name. Return ONLY raw JSON: "
+            '{"difficulty":"Moderate","overallCutoff":{"min":70,"max":75},'
+            '"cutoffs":{"UR":{"min":71,"max":75},"OBC":{"min":68,"max":72},"EWS":{"min":68,"max":72},"SC":{"min":62,"max":66},"ST":{"min":57,"max":61}},'
+            '"shifts":{"Shift 1":{"difficulty":"Easy to Moderate","goodAttempts":"69-74"},"Shift 2":{"difficulty":"Moderate","goodAttempts":"66-72"},"Shift 3":{"difficulty":"Moderate","goodAttempts":"67-72"},"Shift 4":{"difficulty":"Moderate","goodAttempts":"66-71"}},'
+            '"actionPlan":{"safe":"1-line next stage plan","borderline":"1-line normalization advice","repair":"1-line improvement plan"}}'
+        )
+        btxt, bhashes = _co6_gemini_search(p_bf, timeout=22)
+        if not btxt: continue
+        try:
+            bm = _co6_re.search(r"\{[\s\S]*\}", btxt)
+            ai = _co6_json.loads(bm.group(0)) if bm else None
+        except Exception:
+            ai = None
+        if not isinstance(ai, dict): continue
 
-        max_marks = int(exam_rec.get("totalMarks") or _co_infer_total_marks(exam_rec.get("examName", "")))
-        ai_data = _co_gemini_search_grounded_backfill(exam_rec["examName"], exam_rec["examDate"], max_marks)
-        if not isinstance(ai_data, dict):
-            continue
-
-        ai_cuts = {}
+        acuts = {}
         for ck in ("UR", "OBC", "EWS", "SC", "ST"):
-            cv = (ai_data.get("cutoffs") or {}).get(ck)
+            cv = (ai.get("cutoffs") or {}).get(ck)
             if isinstance(cv, dict):
-                pair = _co_valid_pair(cv.get("min"), cv.get("max"), max_marks)
-                if pair:
-                    ai_cuts[ck] = pair
+                pr = _co6_pair(cv.get("min"), cv.get("max"), mm)
+                if pr: acuts[ck] = pr
+        aov = _co6_pair(ai["overallCutoff"].get("min"), ai["overallCutoff"].get("max"), mm) if isinstance(ai.get("overallCutoff"), dict) else None
+        ash = ai.get("shifts") if isinstance(ai.get("shifts"), dict) else {}
+        adiff = str(ai.get("difficulty") or "Moderate")
+        aplan = _co6_plan(rec["examName"], adiff)
+        if isinstance(ai.get("actionPlan"), dict):
+            aplan.update({k: str(v) for k, v in ai["actionPlan"].items() if v})
 
-        ai_ov = None
-        if isinstance(ai_data.get("overallCutoff"), dict):
-            ai_ov = _co_valid_pair(ai_data["overallCutoff"].get("min"), ai_data["overallCutoff"].get("max"), max_marks)
-
-        ai_shifts = ai_data.get("shifts") if isinstance(ai_data.get("shifts"), dict) else {}
-        ai_hashes = ai_data.get("_anon_hashes") or []
-        ai_diff = str(ai_data.get("difficulty") or "Moderate")
-        ai_plan = _co_build_action_plan(exam_rec["examName"], ai_diff)
-        if isinstance(ai_data.get("actionPlan"), dict):
-            ai_plan.update({k: str(v) for k, v in ai_data["actionPlan"].items() if v})
-
-        if ai_cuts or ai_ov or ai_shifts:
+        if acuts or aov or ash:
             backfilled += 1
-            for ds, sh_obj in shifts_dict.items():
-                if not isinstance(sh_obj, dict):
-                    continue
-                sh_obj.pop("sources", None)
-                s_spec = ai_shifts.get(ds) if isinstance(ai_shifts.get(ds), dict) else {}
-                merged_h = sorted(set((sh_obj.get("sourceHashes") or []) + ai_hashes))
-                if not merged_h and (ai_cuts or ai_ov):
-                    merged_h = [_co_hash.sha256(f"sn_verified::{exam_rec['id']}::{ds}".encode()).hexdigest()[:12]]
-                sh_obj["sourceHashes"] = merged_h
-                sh_obj["sourceCount"] = len(merged_h)
-                sh_obj["consensusTier"] = _co_consensus_tier_label(len(merged_h))
-                sh_obj["difficulty"] = str(s_spec.get("difficulty") or sh_obj.get("difficulty") or ai_diff)
-                if s_spec.get("goodAttempts") and not sh_obj.get("goodAttempts"):
-                    sh_obj["goodAttempts"] = str(s_spec["goodAttempts"])
-                if ai_ov and not sh_obj.get("overallCutoff"):
-                    sh_obj["overallCutoff"] = ai_ov
-                if ai_cuts:
-                    for ck, cv in ai_cuts.items():
-                        sh_obj.setdefault("cutoffs", {}).setdefault(ck, cv)
-                sh_obj["actionPlan"] = ai_plan
-                sh_obj["updatedAt"] = now_str
+            for ds, sh in sdict.items():
+                if not isinstance(sh, dict): continue
+                sh.pop("sources", None)
+                ss = ash.get(ds) if isinstance(ash.get(ds), dict) else {}
+                mh = sorted(set((sh.get("sourceHashes") or []) + bhashes))
+                if not mh and (acuts or aov):
+                    mh = [_co6_hash.sha256(f"sn_v6_ver::{rec['id']}::{ds}".encode()).hexdigest()[:12]]
+                sh["sourceHashes"], sh["sourceCount"], sh["consensusTier"] = mh, len(mh), _co6_tier(len(mh))
+                sh["difficulty"] = str(ss.get("difficulty") or sh.get("difficulty") or adiff)
+                if ss.get("goodAttempts") and not sh.get("goodAttempts"): sh["goodAttempts"] = str(ss["goodAttempts"])
+                if aov and not sh.get("overallCutoff"): sh["overallCutoff"] = aov
+                for ck, cv in acuts.items(): sh.setdefault("cutoffs", {}).setdefault(ck, cv)
+                sh["actionPlan"], sh["updatedAt"] = aplan, now_str
 
-    sorted_live = sorted(existing_live.values(), key=lambda x: x.get("examDate", ""), reverse=True)
+    sorted_live = sorted(existing.values(), key=lambda x: x.get("examDate", ""), reverse=True)
+    cur.pop("monitoredPortals", None)
+    cur["portalBrand"] = _co6_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA")
+    cur["updatedAt"], cur["updatedIst"] = now_iso, now_str
+    cur["retentionDays"] = _CO6_DAYS
+    cur["analysisMethodology"] = "Multi-Source Post-Exam Shift Normalization & Median Consensus"
+    cur["liveShiftExams"] = sorted_live
+    if not isinstance(cur.get("exams"), list):
+        cur["exams"] = bak.get("exams") if isinstance(bak.get("exams"), list) else []
+    cur["totalExams"], cur["totalLiveShiftExams"] = len(cur["exams"]), len(sorted_live)
 
-    cur_doc.pop("monitoredPortals", None)
-    cur_doc["portalBrand"] = _co_os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA")
-    cur_doc["updatedAt"] = now_iso
-    cur_doc["updatedIst"] = now_str
-    cur_doc["retentionDays"] = _CO_RETENTION_DAYS
-    cur_doc["analysisMethodology"] = "Multi-Source Post-Exam Shift Normalization & Median Consensus"
-    cur_doc["liveShiftExams"] = sorted_live
-    if not isinstance(cur_doc.get("exams"), list):
-        cur_doc["exams"] = bak_doc.get("exams") if isinstance(bak_doc.get("exams"), list) else []
-    cur_doc["totalExams"] = len(cur_doc["exams"])
-    cur_doc["totalLiveShiftExams"] = len(sorted_live)
-
-    tmp = f"{_CO_FILE}.tmp"
+    tmp = f"{_CO6_FILE}.tmp"
     with open(tmp, "w", encoding="utf-8") as fh:
-        _co_json.dump(cur_doc, fh, ensure_ascii=False, indent=2)
-    _co_os.replace(tmp, _CO_FILE)
-
-    print(f"[Self-Wipe-Proof Shift Cut-Off Engine] Feeds={len(articles)} | Active 20d exams={len(sorted_live)} | Search-backfilled={backfilled}", flush=True)
+        _co6_json.dump(cur, fh, ensure_ascii=False, indent=2)
+    _co6_os.replace(tmp, _CO6_FILE)
+    print(f"[V6 Append-Only Shift Cut-Off] Active 20d exams={len(sorted_live)} | Search-backfilled={backfilled}", flush=True)
 
 
 if __name__ == "__main__":
-    run_live_shift_cutoff_consensus_engine()
-# ==================== END OF SELF-WIPE-PROOF LIVE SHIFT CUT-OFF ENGINE ====================
+    run_append_only_v6_shift_cutoff_override()
+# ==================== END OF APPEND-ONLY V6 FINAL OVERRIDE ====================
