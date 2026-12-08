@@ -25443,13 +25443,13 @@
   })();
   </script>
 <!-- ==================== END OF INDEX.HTML V2 PRODUCTION UPGRADE PATCH (PART 2 OF 2) ==================== -->
-<!-- ==================== INDEX.HTML FINAL FIX PATCH (CLICKABLE VERBATIM LINK BUTTONS REBUILDER, CLEAN DATES/FEE/AGE GUARD & 100% EDITORIAL-TO-GK FIREWALL) ==================== -->
-  <script id="snIndexV2FinalLinksAndGkFirewall">
+<!-- ==================== INDEX.HTML MASTER VISUAL & DATA PATCH (EXACT ORIGINAL DESIGN FOR ALL 6 DOSSIER CARDS + RICH CHUNKY VERBATIM LINK BUTTONS + ZERO-JUNK POST-SPECIFIC DATA + EDITORIAL-TO-GK FIREWALL) ==================== -->
+  <script id="snIndexV2MasterDossierAndLinksPatch">
   (function () {
     "use strict";
 
-    if (window.__SN_INDEX_V2_LINKS_AND_GK_FIX__) return;
-    window.__SN_INDEX_V2_LINKS_AND_GK_FIX__ = true;
+    if (window.__SN_INDEX_V2_MASTER_DOSSIER__) return;
+    window.__SN_INDEX_V2_MASTER_DOSSIER__ = true;
 
     const escapeHtml = window.escapeHtml || function (s) {
       return String(s === null || s === undefined ? "" : s)
@@ -25460,13 +25460,14 @@
     const FEE_POLLUTION_RX = /(certificate|prescribed\s*format|grievance|cgrs\.|portal\s*:|https?:\/\/|document\s*upload|caste\s*cert)/i;
     const DUMMY_AGE_RX = /minimum\s*18\s*years\s*\|\s*maximum\s*age\s*&\s*relaxation\s*as\s*per\s*recruitment\s*rules/i;
     const AGG_BLOCK_RX = /\b(sarkariresult\.com|freejobalert\.com|rojgarresult\.com|sarkariexam\.com|t\.me\/|whatsapp\.com\/channel)\b/i;
+    const QUAL_JUNK_RX = /(^post\s*name\s+eligibility\s*criteria$|how\s+to\s+fill|mode\s+of\s+selection|age\s+relaxation|provides\s+age|important\s+links?|some\s+useful|click\s+here|apply\s+online\s+link|check\s+sarkari)/i;
 
     function detectStagePrefix(title, category) {
       const t = String(title || "").toLowerCase();
       if (/interview|personality\s*test|viva/.test(t)) return "Interview";
       if (/main(?:s)?|tier[\s\-]*(?:ii|2)\b|cbt[\s\-]*2/.test(t)) return "Mains / Tier-2";
       if (/prelim(?:s|inary)?|tier[\s\-]*(?:i|1)\b|cbt[\s\-]*1/.test(t)) return "Prelims / Tier-1";
-      if (/skill|typing|pet\b|pst\b|physical/.test(t)) return "Skill / Physical";
+      if (/skill|typing|pet\b|pst\b|physical|shorthand/.test(t)) return "Skill / Physical";
       if (/final\s*(?:result|merit)/.test(t)) return "Final Merit";
       if (category === "admit_cards") return "Admit Card";
       if (category === "results") return "Result";
@@ -25489,37 +25490,52 @@
       try { return new URL(urlStr).hostname.replace(/^www\./i, ""); } catch (e) { return ""; }
     }
 
-    function pickLinkButtonStyle(label, url, statusNote) {
+    // --- HELPER: FIND EXISTING SECTION CARD BY HEADING TEXT ---
+    function findModalSectionCardByHeading(modal, headingRx) {
+      const nodes = Array.from(modal.querySelectorAll("h2, h3, h4, div, p"));
+      const hit = nodes.find(el => {
+        if (el.children.length > 3) return false;
+        const t = String(el.textContent || "").trim();
+        return t.length <= 95 && headingRx.test(t);
+      });
+      if (!hit) return null;
+      let cur = hit.parentElement;
+      while (cur && cur !== modal) {
+        if (cur.parentElement && (cur.parentElement.classList.contains("sn-modal-body") || cur.parentElement.id === "snSarkariResultBody" || cur.parentElement.childElementCount >= 4)) {
+          return cur;
+        }
+        cur = cur.parentElement;
+      }
+      return hit.parentElement;
+    }
+
+    // --- 1. EXACT ORIGINAL CHUNKY RICH OFFICIAL DIRECT LINKS DESIGN ---
+    function pickOriginalButtonTheme(label, url, statusNote) {
       const l = String(label || "").toLowerCase();
-      const isPdf = /\.pdf(\?|$)/i.test(String(url || "")) || /\b(pdf|notice|notification|syllabus|short\s*notice)\b/.test(l);
+      const isPdf = /\.pdf(\?|$)/i.test(String(url || "")) || /\b(pdf|notification|short\s*notice|notice|syllabus|merit\s*list|main\s*list|reserve\s*list)\b/.test(l);
       if (!url && statusNote) {
-        return { bg: "linear-gradient(135deg,#b45309,#d97706)", icon: "⏳", pill: statusNote, isDisabled: true };
-      }
-      if (/\b(result|merit|shortlist|score\s*card|main\s*list|reserve\s*list)\b/.test(l)) {
-        return { bg: "linear-gradient(135deg,#047857,#059669)", icon: "🏆", pill: isPdf ? "Download PDF 📥" : "Check Result →", isDisabled: false };
-      }
-      if (/\b(admit\s*card|hall\s*ticket|call\s*letter|exam\s*city|interview)\b/.test(l)) {
-        return { bg: "linear-gradient(135deg,#6d28d9,#7c3aed)", icon: "🪪", pill: isPdf ? "Download PDF 📥" : "Open Link →", isDisabled: false };
-      }
-      if (/\b(answer\s*key|response\s*sheet|objection)\b/.test(l)) {
-        return { bg: "linear-gradient(135deg,#c2410c,#ea580c)", icon: "🔑", pill: isPdf ? "Download PDF 📥" : "Open Link →", isDisabled: false };
+        return { bg: "linear-gradient(135deg,#b45309,#d97706)", icon: "⏳", pill: statusNote, disabled: true };
       }
       if (/\b(apply\s*online|registration)\b/.test(l) && !isPdf) {
-        return { bg: "linear-gradient(135deg,#1d4ed8,#2563eb)", icon: "🚀", pill: "Apply Online →", isDisabled: false };
+        return { bg: "linear-gradient(135deg,#1d4ed8,#2563eb)", icon: "🚀", pill: "Open Link →", disabled: false };
       }
-      if (isPdf) {
-        return { bg: "linear-gradient(135deg,#0f766e,#0d9488)", icon: "📄", pill: "Download PDF 📥", isDisabled: false };
+      if (/\b(admit\s*card|hall\s*ticket|call\s*letter|exam\s*city|interview)\b/.test(l)) {
+        return { bg: "linear-gradient(135deg,#6d28d9,#7c3aed)", icon: "🪪", pill: isPdf ? "Download PDF 📥" : "Open Link →", disabled: false };
+      }
+      if (/\b(answer\s*key|response\s*sheet|objection)\b/.test(l)) {
+        return { bg: "linear-gradient(135deg,#c2410c,#ea580c)", icon: "🔑", pill: isPdf ? "Download PDF 📥" : "Open Link →", disabled: false };
+      }
+      if (isPdf || /\b(result|merit|shortlist)\b/.test(l)) {
+        return { bg: "linear-gradient(135deg,#065f46,#047857)", icon: /\b(result|merit|main\s*list|reserve\s*list)\b/.test(l) ? "🏆" : "📄", pill: isPdf ? "Download PDF 📥" : "Open Link →", disabled: false };
       }
       if (/\b(official\s*website)\b/.test(l)) {
-        return { bg: "linear-gradient(135deg,#0f172a,#1e293b)", icon: "🌐", pill: "Open Website →", isDisabled: false };
+        return { bg: "linear-gradient(135deg,#111827,#1e293b)", icon: "🌐", pill: "Open Link →", disabled: false };
       }
-      return { bg: "linear-gradient(135deg,#094053,#006975)", icon: "🔗", pill: "Open Link →", isDisabled: false };
+      return { bg: "linear-gradient(135deg,#0f766e,#0d9488)", icon: "🔗", pill: "Open Link →", disabled: false };
     }
 
     function collectAllVerbatimButtons(raw, title, cat, isNonFormPost, stagePrefix) {
-      const buttons = [];
-      const seen = new Set();
-
+      const buttons = [], seen = new Set();
       const addBtn = (label, url, statusNote) => {
         let lbl = String(label || "").replace(/\s+/g, " ").trim();
         const u = (url && /^https?:\/\//i.test(String(url).trim())) ? String(url).trim() : "";
@@ -25528,87 +25544,242 @@
         if (u && AGG_BLOCK_RX.test(u) && !/\.pdf(\?|$)/i.test(u)) return;
         if (/\b(sarkari\s*result|free\s*job\s*alert|join\s*telegram|join\s*whatsapp|discover\s*more)\b/i.test(lbl)) return;
 
-        // Clean contradictory "Apply Online" label on Interview / Admit Card / Result posts
         if (isNonFormPost && /^apply\s*online\b/i.test(lbl) && !note) {
-          lbl = stagePrefix === "Interview"
-            ? "Download Interview Call Letter / Login"
-            : `Official ${stagePrefix || "Candidate"} Portal`;
+          lbl = stagePrefix === "Interview" ? "Download Interview Call Letter / Login" : `Official ${stagePrefix || "Candidate"} Portal`;
         }
-
-        // Deduplicate by (label + url) so multiple PDFs on the same domain (like RPSC ARO/AARO) NEVER drop!
-        const key = `${lbl.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 42)}::${u.toLowerCase()}`;
+        const key = `${lbl.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 44)}::${u.toLowerCase()}`;
         if (seen.has(key)) return;
         seen.add(key);
         buttons.push({ label: lbl, url: u, statusNote: note });
       };
 
-      // 1. Primary verbatim table links from scraper (`verbatim_links` -> `all_links`)
-      const primaryList = (Array.isArray(raw.verbatim_links) && raw.verbatim_links.length > 0)
+      const primary = (Array.isArray(raw.verbatim_links) && raw.verbatim_links.length)
         ? raw.verbatim_links
         : (Array.isArray(raw.all_links) ? raw.all_links : []);
+      primary.forEach(it => it && typeof it === "object" && addBtn(it.label || it.name || it.title, it.url || it.href, it.statusNote || it.note || ""));
 
-      primaryList.forEach(item => {
-        if (item && typeof item === "object") {
-          addBtn(item.label || item.name || item.title, item.url || item.href, item.statusNote || item.note || "");
-        }
-      });
-
-      // 2. Supplement with any explicit typed links not already present
       const existingUrls = new Set(buttons.map(b => b.url.toLowerCase()).filter(Boolean));
-      const fallbackPairs = [
-        [isNonFormPost ? `Official ${stagePrefix || "Candidate"} Portal` : "Apply Online", raw.applyUrl || raw.apply_link],
-        ["Download Official Notification (PDF)", raw.notifUrl || raw.download_pdf || raw.notif_url],
-        ["Download Admit Card / Hall Ticket", raw.admit_card_link],
-        ["Download Answer Key / Response Sheet", raw.answer_key_link],
+      [
+        [isNonFormPost ? `Official ${stagePrefix || "Candidate"} Portal` : "Apply Online — Official Registration Link", raw.applyUrl || raw.apply_link],
+        ["Download Official Notification PDF", raw.notifUrl || raw.download_pdf || raw.notif_url],
+        ["Download Official Admit Card / Hall Ticket", raw.admit_card_link],
+        ["Download Official Answer Key / Response Sheet", raw.answer_key_link],
         ["Check Official Result / Merit List", raw.result_link],
-        ["Download Official Syllabus (PDF)", raw.syllabus_link],
-        [`Official Website`, raw.webUrl || raw.official_website]
-      ];
-      fallbackPairs.forEach(([lbl, u]) => {
+        ["Download Official Syllabus PDF", raw.syllabus_link],
+        [`Official Website (${title.slice(0, 32)})`, raw.webUrl || raw.official_website]
+      ].forEach(([lbl, u]) => {
         const cleanU = (u && /^https?:\/\//i.test(String(u).trim())) ? String(u).trim() : "";
         if (cleanU && !existingUrls.has(cleanU.toLowerCase())) {
           existingUrls.add(cleanU.toLowerCase());
           addBtn(lbl, cleanU, "");
         }
       });
-
       return buttons;
     }
 
-    function rebuildOfficialLinksBoxAsRealButtons(modal, raw, title, cat, isNonFormPost, stagePrefix) {
+    function renderOriginalOfficialLinksBox(modal, raw, title, cat, isNonFormPost, stagePrefix) {
       const buttons = collectAllVerbatimButtons(raw, title, cat, isNonFormPost, stagePrefix);
       if (buttons.length === 0) return;
+      const boxCard = findModalSectionCardByHeading(modal, /OFFICIAL\s+DIRECT\s+LINKS,\s*NOTIFICATION\s+PDF/i);
+      if (!boxCard) return;
 
-      // Locate the "OFFICIAL DIRECT LINKS, NOTIFICATION PDF & PORTALS" card reliably
-      const headingEl = Array.from(modal.querySelectorAll("h3, h4, div, p")).find(el =>
-        el.children.length <= 2 && /OFFICIAL\s+DIRECT\s+LINKS,\s*NOTIFICATION\s+PDF/i.test(el.textContent || "")
-      );
-      if (!headingEl || !headingEl.parentElement) return;
-      const boxCard = headingEl.parentElement;
-
-      const btnsHtml = buttons.map(b => {
-        const st = pickLinkButtonStyle(b.label, b.url, b.statusNote);
+      boxCard.style.cssText = "background:#ffffff;border:2px solid #094053;border-radius:16px;padding:16px 14px;margin:14px 0;box-shadow:0 4px 14px rgba(9,64,83,0.08);";
+      const stackHtml = buttons.map(b => {
+        const st = pickOriginalButtonTheme(b.label, b.url, b.statusNote);
         const host = b.url ? extractHostShort(b.url) : "";
-        const subHost = host ? `<span style="opacity:0.86;font-weight:700;font-size:0.71rem;display:block;margin-top:2px;">• ${escapeHtml(host)}</span>` : "";
-        const pillHtml = `<span style="background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.35);color:#ffffff;padding:5px 10px;border-radius:8px;font-size:0.72rem;font-weight:900;white-space:nowrap;flex-shrink:0;">${escapeHtml(st.pill)}</span>`;
+        const labelWithDomain = host ? `${escapeHtml(b.label)} &bull; ${escapeHtml(host)}` : escapeHtml(b.label);
+        const pill = `<span style="background:rgba(255,255,255,0.20);border:1px solid rgba(255,255,255,0.28);color:#ffffff;padding:7px 13px;border-radius:9px;font-size:0.82rem;font-weight:800;white-space:nowrap;flex-shrink:0;">${escapeHtml(st.pill)}</span>`;
 
-        if (st.isDisabled) {
-          return `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 13px;border-radius:11px;background:${st.bg};color:#ffffff;margin-bottom:9px;box-shadow:0 3px 10px rgba(0,0,0,0.12);">
-            <div style="font-size:0.8rem;font-weight:900;line-height:1.35;">${st.icon} ${escapeHtml(b.label)}</div>
-            ${pillHtml}
+        if (st.disabled) {
+          return `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 15px;border-radius:13px;background:${st.bg};color:#ffffff;margin-bottom:12px;box-shadow:0 5px 14px rgba(0,0,0,0.16);">
+            <div style="font-size:0.94rem;font-weight:800;line-height:1.38;min-width:0;word-break:break-word;">${st.icon} ${labelWithDomain}</div>
+            ${pill}
           </div>`;
         }
-        return `<a href="${escapeHtml(b.url)}" target="_blank" rel="noopener noreferrer" style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 13px;border-radius:11px;background:${st.bg};color:#ffffff;text-decoration:none;margin-bottom:9px;box-shadow:0 4px 12px rgba(0,0,0,0.16);transition:transform 0.14s ease;">
-          <div style="font-size:0.8rem;font-weight:900;line-height:1.35;min-width:0;word-break:break-word;">${st.icon} ${escapeHtml(b.label)}${subHost}</div>
-          ${pillHtml}
+        return `<a href="${escapeHtml(b.url)}" target="_blank" rel="noopener noreferrer" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 15px;border-radius:13px;background:${st.bg};color:#ffffff;text-decoration:none;margin-bottom:12px;box-shadow:0 5px 14px rgba(0,0,0,0.18);">
+          <div style="font-size:0.94rem;font-weight:800;line-height:1.38;min-width:0;word-break:break-word;">${st.icon} ${labelWithDomain}</div>
+          ${pill}
         </a>`;
       }).join("");
 
       boxCard.innerHTML = `
-        <div style="text-align:center;font-size:0.84rem;font-weight:900;color:#094053;letter-spacing:0.3px;margin-bottom:12px;">
-          🔗 OFFICIAL DIRECT LINKS, NOTIFICATION PDF &amp; PORTALS (${buttons.length})
+        <div style="text-align:center;font-size:0.94rem;font-weight:900;color:#094053;letter-spacing:0.35px;margin-bottom:14px;line-height:1.35;">
+          🔗 OFFICIAL DIRECT LINKS,<br>NOTIFICATION PDF &amp; PORTALS
         </div>
-        <div class="sn-rebuilt-verbatim-links-stack">${btnsHtml}</div>`;
+        <div class="sn-original-verbatim-links-stack">${stackHtml}</div>`;
+    }
+
+    // --- 2. EXACT ORIGINAL 5 DOSSIER CARDS (100% POST-SPECIFIC, ZERO JUNK!) ---
+    function cleanQualificationRowsClient(rawRows, title, qualStr) {
+      const out = [], seen = new Set();
+      (Array.isArray(rawRows) ? rawRows : []).forEach(r => {
+        const pn = String(Array.isArray(r) ? r[0] : (r?.post || title)).replace(/\s*\(\d+\)\s*$/, "").trim();
+        const qt = String(Array.isArray(r) ? r[1] : (r?.qual || r?.eligibility || "")).replace(/\s+/g, " ").trim();
+        const vc = String(Array.isArray(r) ? (r[2] || "") : (r?.vacancy || "")).trim();
+        if (!qt || qt.length < 12 || QUAL_JUNK_RX.test(qt) || QUAL_JUNK_RX.test(pn)) return;
+        const fp = qt.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 52);
+        if (seen.has(fp)) return;
+        seen.add(fp);
+        out.push([pn || title, qt, vc]);
+      });
+      if (out.length === 0 && qualStr && !QUAL_JUNK_RX.test(qualStr) && qualStr.trim().length >= 12) {
+        out.push([title, qualStr.trim(), ""]);
+      }
+      return out;
+    }
+
+    function cleanSelectionStagesClient(rawStages) {
+      const arr = Array.isArray(rawStages) ? rawStages : (typeof rawStages === "string" ? rawStages.split(/[,|\n→>]+/) : []);
+      const norm = arr.map(s => String(s || "").replace(/^(?:step\s*\d+\s*[:\.\-]?|\d+[\.\)]\s*)/i, "").trim())
+        .filter(s => s.length >= 4 && !QUAL_JUNK_RX.test(s));
+      if (norm.length >= 2) {
+        let first = norm[0];
+        norm.slice(1).forEach(later => {
+          const esc = later.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          first = first.replace(new RegExp(esc, "gi"), "");
+        });
+        first = first.replace(/\s+/g, " ").replace(/[\s,;:\-/]+$/, "").trim();
+        if (first.length >= 4) norm[0] = first; else norm.shift();
+      }
+      const out = [], seen = new Set();
+      norm.forEach(s => { const k = s.toLowerCase().replace(/[^a-z0-9]/g, ""); if (k && !seen.has(k)) { seen.add(k); out.push(s); } });
+      return out.slice(0, 7);
+    }
+
+    function upgradePostWiseQualificationCard(modal, raw, title) {
+      const card = findModalSectionCardByHeading(modal, /POST[\-\s]?WISE\s+QUALIFICATION/i);
+      const rows = cleanQualificationRowsClient(raw.post_qual_rows, title, raw.qual || "");
+      if (!card || rows.length === 0) return;
+
+      card.style.cssText = "background:#ffffff;border:2px solid #0284c7;border-radius:16px;padding:15px 13px;margin:14px 0;";
+      card.innerHTML = `
+        <div style="font-size:0.94rem;font-weight:900;color:#0369a1;text-transform:uppercase;margin-bottom:12px;letter-spacing:0.2px;">
+          🎓 POST-WISE QUALIFICATION &amp; ELIGIBILITY
+        </div>
+        ${rows.map(([pn, qt, vc]) => `
+          <div style="margin-bottom:11px;">
+            <div style="background:#eff6ff;border:1px solid #bfdbfe;border-left:5px solid #2563eb;border-radius:10px;padding:10px 13px;font-size:0.88rem;font-weight:900;color:#1e3a8a;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span>📌 ${escapeHtml(pn)}</span>
+              ${vc && !/various/i.test(vc) ? `<span style="background:#dbeafe;color:#1d4ed8;padding:2px 8px;border-radius:6px;font-size:0.74rem;font-weight:900;">${escapeHtml(vc)}</span>` : ""}
+            </div>
+            <div style="background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:11px 13px;font-size:0.86rem;font-weight:700;color:#1e293b;line-height:1.5;">
+              ${escapeHtml(qt)}
+            </div>
+          </div>`).join("")}`;
+    }
+
+    function upgradeSelectionProcessCard(modal, raw) {
+      const card = findModalSectionCardByHeading(modal, /SELECTION\s+PROCESS\s+STAGES/i);
+      const stages = cleanSelectionStagesClient(raw.selection_process || raw.selectionProcess);
+      if (!card || stages.length === 0) return;
+
+      card.style.cssText = "background:#f5f3ff;border:2px solid #7c3aed;border-radius:16px;padding:15px 13px;margin:14px 0;";
+      card.innerHTML = `
+        <div style="font-size:0.94rem;font-weight:900;color:#5b21b6;text-transform:uppercase;margin-bottom:12px;letter-spacing:0.2px;">
+          ⚙️ SELECTION PROCESS STAGES
+        </div>
+        ${stages.map((st, idx) => `
+          <div style="background:#ffffff;border:1px solid #ddd6fe;border-left:5px solid #7c3aed;border-radius:12px;padding:13px 14px;margin-bottom:10px;font-size:0.9rem;font-weight:800;color:#1e293b;line-height:1.45;">
+            <span style="color:#7c3aed;font-weight:900;">Step ${idx + 1}:</span> ${escapeHtml(st)}
+          </div>`).join("")}`;
+    }
+
+    function upgradeExamPatternCard(modal, raw) {
+      const rows = Array.isArray(raw.exam_pattern_table) ? raw.exam_pattern_table : [];
+      if (rows.length === 0) return;
+      const card = findModalSectionCardByHeading(modal, /EXAM\s+PATTERN\s*&\s*MARKING/i);
+      if (!card) return;
+      const highlights = Array.isArray(raw.exam_pattern_highlights) ? raw.exam_pattern_highlights : [];
+
+      card.style.cssText = "background:#ffffff;border:2px solid #1e3a8a;border-radius:16px;overflow:hidden;margin:14px 0;";
+      card.innerHTML = `
+        <div style="background:#1e3a8a;border-bottom:3px solid #facc15;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;">
+          <div style="color:#ffffff;font-size:0.92rem;font-weight:900;text-transform:uppercase;line-height:1.3;">📝 EXAM PATTERN &amp;<br>MARKING SCHEME</div>
+          <span style="background:#facc15;color:#1e3a8a;font-size:0.72rem;font-weight:900;padding:5px 10px;border-radius:7px;text-align:center;line-height:1.2;flex-shrink:0;">OFFICIAL<br>PATTERN</span>
+        </div>
+        <div style="padding:12px;">
+          <div style="overflow-x:auto;border:1px solid #cbd5e1;border-radius:10px;">
+            <table style="width:100%;border-collapse:collapse;font-size:0.84rem;">
+              <thead>
+                <tr style="background:#eff6ff;color:#1e3a8a;">
+                  <th style="padding:10px 8px;text-align:left;border:1px solid #dbeafe;font-weight:900;">Section / Subject</th>
+                  <th style="padding:10px 6px;text-align:center;border:1px solid #dbeafe;font-weight:900;">Qs</th>
+                  <th style="padding:10px 6px;text-align:center;border:1px solid #dbeafe;font-weight:900;">Marks</th>
+                  <th style="padding:10px 8px;text-align:center;border:1px solid #dbeafe;font-weight:900;">Duration</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.map((r, i) => {
+                  const isTot = /^total/i.test(String(r.subject || "")) || (i === rows.length - 1 && /total/i.test(String(r.subject || "")));
+                  const bg = isTot ? "#e0f2fe" : "#ffffff";
+                  const col = isTot ? "#1e3a8a" : "#1e293b";
+                  return `<tr style="background:${bg};color:${col};font-weight:${isTot ? "900" : "700"};">
+                    <td style="padding:10px 8px;border:1px solid #dbeafe;">${escapeHtml(r.subject || r[0] || "")}</td>
+                    <td style="padding:10px 6px;text-align:center;border:1px solid #dbeafe;">${escapeHtml(r.qs || r[1] || "-")}</td>
+                    <td style="padding:10px 6px;text-align:center;border:1px solid #dbeafe;">${escapeHtml(r.marks || r[2] || "-")}</td>
+                    <td style="padding:10px 8px;text-align:center;border:1px solid #dbeafe;">${escapeHtml(r.duration || r[3] || "-")}</td>
+                  </tr>`;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+          ${highlights.length > 0 ? `
+            <div style="margin-top:12px;background:#f8fbff;border:1.5px solid #3b82f6;border-radius:12px;padding:12px 13px;">
+              <div style="font-size:0.84rem;font-weight:900;color:#1e3a8a;margin-bottom:7px;">⚡ KEY MARKING &amp; EXAM HIGHLIGHTS</div>
+              ${highlights.map(h => `<div style="font-size:0.84rem;font-weight:700;color:#1e293b;line-height:1.5;margin-bottom:4px;">• ${escapeHtml(h)}</div>`).join("")}
+            </div>` : ""}
+        </div>`;
+    }
+
+    function upgradeSyllabusCard(modal, raw) {
+      const sCards = Array.isArray(raw.syllabus_cards) ? raw.syllabus_cards : [];
+      if (sCards.length === 0) return;
+      const card = findModalSectionCardByHeading(modal, /DETAILED\s+SUBJECT[\-\s]?WISE\s+SYLLABUS/i);
+      if (!card) return;
+      const hdrColors = ["#15803d", "#ea580c", "#1d4ed8", "#7c3aed"];
+
+      card.style.cssText = "background:#ffffff;border:2px solid #094053;border-radius:16px;overflow:hidden;margin:14px 0;";
+      card.innerHTML = `
+        <div style="background:#094053;border-bottom:3px solid #f8c016;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;">
+          <div style="color:#ffffff;font-size:0.92rem;font-weight:900;text-transform:uppercase;line-height:1.3;">📚 DETAILED SUBJECT-WISE<br>SYLLABUS</div>
+          <span style="background:#fef08a;color:#094053;font-size:0.72rem;font-weight:900;padding:5px 10px;border-radius:7px;text-align:center;line-height:1.2;flex-shrink:0;">TOPIC-<br>WISE</span>
+        </div>
+        <div style="padding:12px;">
+          ${sCards.map((sc, idx) => {
+            const bg = hdrColors[idx % hdrColors.length];
+            const topics = Array.isArray(sc.topics) ? sc.topics : [];
+            return `<div style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:12px;overflow:hidden;margin-bottom:12px;">
+              <div style="background:${bg};color:#ffffff;padding:9px 13px;font-size:0.84rem;font-weight:900;text-transform:uppercase;">${escapeHtml(sc.title || `SECTION ${idx + 1}`)}</div>
+              <div style="padding:11px 13px;">
+                ${topics.map(tp => `<div style="font-size:0.85rem;font-weight:700;color:#1e293b;line-height:1.55;margin-bottom:4px;"><span style="color:${bg};font-weight:900;">•</span> ${escapeHtml(tp)}</div>`).join("")}
+              </div>
+            </div>`;
+          }).join("")}
+        </div>`;
+    }
+
+    function upgradePrepChecklistCard(modal, raw) {
+      const pCards = Array.isArray(raw.prep_checklist_cards) ? raw.prep_checklist_cards : [];
+      if (pCards.length === 0) return;
+      const card = findModalSectionCardByHeading(modal, /90[\-\s]?DAY\s*\/\s*30[\-\s]?DAY\s+MASTER\s+PREPARATION/i);
+      if (!card) return;
+      const hdrColors = ["#1d4ed8", "#15803d", "#be123c", "#ea580c"];
+
+      card.style.cssText = "background:#f5f3ff;border:2px solid #6366f1;border-radius:16px;padding:15px 13px;margin:14px 0;";
+      card.innerHTML = `
+        <div style="font-size:0.94rem;font-weight:900;color:#312e81;text-transform:uppercase;margin-bottom:12px;line-height:1.35;">
+          🎯 90-DAY / 30-DAY MASTER<br>PREPARATION TO-DO CHECKLIST
+        </div>
+        ${pCards.map((pc, idx) => {
+          const bg = hdrColors[idx % hdrColors.length];
+          const items = Array.isArray(pc.items) ? pc.items : [];
+          return `<div style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:12px;overflow:hidden;margin-bottom:12px;">
+            <div style="background:${bg};color:#ffffff;padding:9px 13px;font-size:0.83rem;font-weight:900;text-transform:uppercase;">${escapeHtml(pc.title || `PHASE ${idx + 1}`)}</div>
+            <div style="padding:11px 13px;">
+              ${items.map(it => `<div style="font-size:0.85rem;font-weight:700;color:#1e293b;line-height:1.52;margin-bottom:7px;">☑ ${escapeHtml(it)}</div>`).join("")}
+            </div>
+          </div>`;
+        }).join("")}`;
     }
 
     function collectUnifiedDeduplicatedDates(raw) {
@@ -25635,7 +25806,7 @@
     }
 
     // =========================================================================
-    // 1. HOOK POST MODAL: REBUILD 100% CLICKABLE BUTTONS + CLEAN DATES/FEE/AGE
+    // HOOK POST MODAL: HYDRATE ALL 6 ORIGINAL-DESIGN CARDS WITH REAL POST DATA
     // =========================================================================
     const prevOpenSarkari = window.openSarkariOpenPage;
     if (typeof prevOpenSarkari === "function") {
@@ -25652,7 +25823,7 @@
         const isNonFormPost = (cat === "admit_cards" || cat === "results" || cat === "answer_keys") ||
           /\b(interview|call\s*letter|admit\s*card|result|merit|answer\s*key)\b/i.test(title);
 
-        // A. Clean Pair Grid Labels, Fee Pollution & Dummy 18-Year Age
+        // 1. Clean Top Pair Grid Labels, Polluted Fee & Dummy 18-Year Age
         const pairGrid = modal.querySelector(".sn-short-pair-grid");
         if (pairGrid) {
           Array.from(pairGrid.querySelectorAll(".sn-pair-cell")).forEach(cell => {
@@ -25680,7 +25851,7 @@
           });
         }
 
-        // B. Single Deduplicated Stage-Wise Dates Box
+        // 2. Stage-Wise Exact Dates Box
         modal.querySelectorAll(".sn-exam-stage-lifecycle-box, .sn-exact-source-dates-box, .sn-unified-stage-dates-box").forEach(el => el.remove());
         const allDates = collectUnifiedDeduplicatedDates(raw);
         if (allDates.length > 0 && pairGrid && pairGrid.parentNode) {
@@ -25688,51 +25859,50 @@
           allDates.forEach(item => { if (!grouped.has(item.stage)) grouped.set(item.stage, []); grouped.get(item.stage).push(item); });
           let bodyHtml = "";
           grouped.forEach((rows, stageName) => {
-            bodyHtml += `<div style="background:#041922;color:#f8c016;padding:6px 10px;font-size:0.73rem;font-weight:900;">🪜 ${escapeHtml(stageName)}</div>`;
+            bodyHtml += `<div style="background:#041922;color:#f8c016;padding:6px 10px;font-size:0.74rem;font-weight:900;">🪜 ${escapeHtml(stageName)}</div>`;
             rows.forEach(r => {
-              bodyHtml += `<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding:7px 10px;border-bottom:1px solid #e2e8f0;background:#ffffff;font-size:0.76rem;">
+              bodyHtml += `<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding:7px 10px;border-bottom:1px solid #e2e8f0;background:#ffffff;font-size:0.78rem;">
                 <div><strong style="color:#094053;">${escapeHtml(r.label)}:</strong> <span style="color:#0f172a;font-weight:800;margin-left:4px;">${escapeHtml(r.date || "Official Notice Link")}</span>${getStatusPillHtml(r.date)}</div>
-                ${r.link ? `<a href="${escapeHtml(r.link)}" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#094053,#006975);color:#f8c016;text-decoration:none;padding:4px 9px;border-radius:6px;font-size:0.69rem;font-weight:900;white-space:nowrap;">Direct Link ↗</a>` : ""}
+                ${r.link ? `<a href="${escapeHtml(r.link)}" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#094053,#006975);color:#f8c016;text-decoration:none;padding:4px 9px;border-radius:6px;font-size:0.7rem;font-weight:900;white-space:nowrap;">Direct Link ↗</a>` : ""}
               </div>`;
             });
           });
-          const card = document.createElement("div");
-          card.className = "sn-unified-stage-dates-box";
-          card.style.cssText = "margin:10px 0 12px 0;border:2px solid #094053;border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(9,64,83,0.12);";
-          card.innerHTML = `<div style="background:linear-gradient(90deg,#094053,#006975);color:#ffffff;padding:8px 12px;font-size:0.8rem;font-weight:900;">📅 Official Stage-Wise Important Dates &amp; Direct Links</div><div>${bodyHtml}</div>`;
-          pairGrid.parentNode.insertBefore(card, pairGrid.nextSibling);
+          const dCard = document.createElement("div");
+          dCard.className = "sn-unified-stage-dates-box";
+          dCard.style.cssText = "margin:10px 0 14px 0;border:2px solid #094053;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px rgba(9,64,83,0.12);";
+          dCard.innerHTML = `<div style="background:linear-gradient(90deg,#094053,#006975);color:#ffffff;padding:9px 13px;font-size:0.84rem;font-weight:900;">📅 OFFICIAL STAGE-WISE IMPORTANT DATES &amp; DIRECT LINKS</div><div>${bodyHtml}</div>`;
+          pairGrid.parentNode.insertBefore(dCard, pairGrid.nextSibling);
         }
 
-        // C. REBUILD ALL OFFICIAL DIRECT LINKS AS 100% REAL CLICKABLE BUTTONS (ZERO PLAIN-TEXT COLLAPSE!)
-        rebuildOfficialLinksBoxAsRealButtons(modal, raw, title, cat, isNonFormPost, stagePrefix);
+        // 3. Upgrade All 5 Dossier Cards + Official Direct Links with EXACT Original Visual Styling!
+        upgradePostWiseQualificationCard(modal, raw, title);
+        upgradeSelectionProcessCard(modal, raw);
+        upgradeExamPatternCard(modal, raw);
+        upgradeSyllabusCard(modal, raw);
+        upgradePrepChecklistCard(modal, raw);
+        renderOriginalOfficialLinksBox(modal, raw, title, cat, isNonFormPost, stagePrefix);
 
         return out;
       };
     }
 
     // =========================================================================
-    // 2. 100% STRICT EDITORIAL-TO-GK FIREWALL
-    //    • ZERO Editorial Digest / Broadsheet questions in Daily 10, VIP Hub or Mocks!
-    //    • Loads Daily 10 strictly from `daily_gk_live.json` + Admin Manual GK ONLY!
+    // 100% EDITORIAL-TO-GK FIREWALL (ZERO EDITORIAL LEAK IN DAILY 10 / MOCKS)
     // =========================================================================
     const EDITORIAL_LEAK_RX = /(editorial\s*digest|broadsheet|the\s*hindu\s*editorial|op-ed|passage\s*tone|author'?s\s*argument|primary\s*argument\s*in\s*the\s*editorial)/i;
-
     function isEditorialDerivedGkItem(q) {
       if (!q || typeof q !== "object") return true;
       if (q.isBroadsheet || q.fromEditorial || q.scope_lock === "BROADSHEET_MODAL_ONLY") return true;
-      const meta = `${q.cat || ""} ${q.topic || ""} ${q.source || ""} ${q.sourceType || ""} ${q.qEn || q.q || ""}`;
-      return EDITORIAL_LEAK_RX.test(meta);
+      return EDITORIAL_LEAK_RX.test(`${q.cat || ""} ${q.topic || ""} ${q.source || ""} ${q.sourceType || ""} ${q.qEn || q.q || ""}`);
     }
 
     const d10State = window.__DAILY_10_STATE__;
     if (d10State) {
-      d10State.livePoolCache = null; // Flush any previously mixed editorial items immediately
-
+      d10State.livePoolCache = null;
       async function loadStrictlyNonEditorialDailyGkBank() {
         const loader = window.loadRepoJsonSmart;
         const gkJson = typeof loader === "function" ? await loader("daily_gk_live.json", true) : null;
         const incoming = [], seen = new Set();
-
         const pushClean = raw => {
           if (!raw || typeof raw !== "object" || isEditorialDerivedGkItem(raw)) return;
           const qEn = String(raw.qEn || raw.q || raw.question || "").trim();
@@ -25741,7 +25911,6 @@
           const fp = qEn.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 48);
           if (!fp || seen.has(fp)) return;
           seen.add(fp);
-
           const ans = Math.max(0, Math.min(optsEn.length - 1, Number(raw.ans !== undefined ? raw.ans : raw.answerIndex) || 0));
           incoming.push({
             exams: Array.isArray(raw.exams) && raw.exams.length ? raw.exams : ["All_Exams", "Banking", "SSC", "Railway", "State_Govt", "Police_Defence"],
@@ -25752,20 +25921,15 @@
             optsMr: Array.isArray(raw.optsMr) && raw.optsMr.length === optsEn.length ? raw.optsMr.map(String) : null,
             ans,
             exp: String(raw.expEn || raw.exp || raw.explanation || "Verified 24-hour current affairs fact.").trim(),
-            expHi: String(raw.expHi || "").trim(),
-            expMr: String(raw.expMr || "").trim(),
+            expHi: String(raw.expHi || "").trim(), expMr: String(raw.expMr || "").trim(),
             recallTrick: String(raw.recallTrick || "").trim(),
             isLiveSource: true, isLast24HrLive: true
           });
         };
-
-        const admQs = (window.adminBridgeConfig && Array.isArray(window.adminBridgeConfig.dailyGkQuestions))
-          ? window.adminBridgeConfig.dailyGkQuestions : [];
+        const admQs = (window.adminBridgeConfig && Array.isArray(window.adminBridgeConfig.dailyGkQuestions)) ? window.adminBridgeConfig.dailyGkQuestions : [];
         admQs.forEach(pushClean);
-
         const arr = Array.isArray(gkJson) ? gkJson : (gkJson && Array.isArray(gkJson.questions) ? gkJson.questions : []);
         arr.forEach(pushClean);
-
         d10State.livePoolCache = incoming;
       }
 
@@ -25779,4 +25943,4 @@
     }
   })();
   </script>
-<!-- ==================== END OF INDEX.HTML FINAL FIX PATCH ==================== -->
+<!-- ==================== END OF INDEX.HTML MASTER VISUAL & DATA PATCH ==================== -->
