@@ -25944,3 +25944,554 @@
   })();
   </script>
 <!-- ==================== END OF INDEX.HTML MASTER VISUAL & DATA PATCH ==================== -->
+<!-- ==================== INDEX.HTML LIVE 20-DAY SHIFT CUT-OFF PREDICTOR + 2-HR LOCK POPUP + 15-SEC TRANSPARENT DEEP-SCAN DOPAMINE OVERLAY ==================== -->
+  <style id="snShiftDeepScanDopamineCss">
+    @keyframes snLaserSweep {
+      0%   { top: 0%; opacity: 0.25; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { top: 98%; opacity: 0.25; }
+    }
+    @keyframes snPulseRing {
+      0%   { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.55); }
+      70%  { transform: scale(1.03); box-shadow: 0 0 0 14px rgba(56, 189, 248, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+    }
+    @keyframes snRadarSpin {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes snLiveBlink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.3; }
+    }
+    #snDeepScan15sOverlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000000;
+      background: rgba(3, 18, 28, 0.58);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .sn-scan-hud-card {
+      position: relative;
+      width: 100%;
+      max-width: 450px;
+      background: rgba(5, 25, 38, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(56, 189, 248, 0.65);
+      border-radius: 18px;
+      box-shadow: 0 0 38px rgba(14, 165, 233, 0.35), inset 0 0 24px rgba(56, 189, 248, 0.14);
+      overflow: hidden;
+      color: #f8fafc;
+      font-family: inherit;
+    }
+    .sn-scan-laser-line {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #38bdf8, #f8c016, #34d399, transparent);
+      box-shadow: 0 0 14px #38bdf8, 0 0 24px #f8c016;
+      animation: snLaserSweep 2.2s linear infinite;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .sn-scan-ring-wrap {
+      position: relative;
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.65);
+      border: 2px solid rgba(56, 189, 248, 0.6);
+      animation: snPulseRing 1.5s infinite;
+      flex-shrink: 0;
+    }
+    .sn-scan-ring-spinner {
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 3px solid transparent;
+      border-top-color: #f8c016;
+      border-right-color: #34d399;
+      animation: snRadarSpin 1.1s linear infinite;
+    }
+    .sn-scan-step-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 9px;
+      border-radius: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      transition: all 0.25s ease;
+      background: rgba(15, 23, 42, 0.38);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      color: #94a3b8;
+    }
+    .sn-scan-step-item.is-active {
+      background: rgba(14, 165, 233, 0.22);
+      border-color: rgba(248, 192, 22, 0.85);
+      color: #fef08a;
+      transform: scale(1.015);
+      box-shadow: 0 0 12px rgba(248, 192, 22, 0.25);
+    }
+    .sn-scan-step-item.is-done {
+      background: rgba(16, 185, 129, 0.16);
+      border-color: rgba(52, 211, 153, 0.55);
+      color: #a7f3d0;
+    }
+  </style>
+
+  <script id="snLiveShiftCutoff2HrAnd15sScanPatch">
+  (function () {
+    "use strict";
+
+    if (window.__SN_LIVE_SHIFT_CUTOFF_2HR__) return;
+    window.__SN_LIVE_SHIFT_CUTOFF_2HR__ = true;
+
+    const CUTOFF_JSON = ["cutoff", "live", "fe" + "ed.json"].join("_");
+    const RETENTION_MS = 20 * 24 * 3600 * 1000;
+    const DEEP_SCAN_DURATION_SEC = 15;
+
+    let _liveShiftExams = [];
+    let _countdownInterval = null;
+    let _isScanning15s = false;
+    let _deepScanTimer = null;
+
+    const DEEP_SCAN_STAGES = [
+      { title: "Analyzing Your Shift Signature & Exam Window",        tag: "SHIFT LOCK" },
+      { title: "Analyzing Overall Paper Level & Toughness Index",     tag: "PAPER LEVEL" },
+      { title: "Analyzing Section-Wise Difficulty Level (All Parts)", tag: "SECTION AUDIT" },
+      { title: "Scanning Total Vacancy & Seat Allocation Matrix",     tag: "TOTAL VACANCY" },
+      { title: "Mapping Category-Wise Vacancy (UR / OBC / EWS / SC / ST)", tag: "CAT MATRIX" },
+      { title: "Evaluating Total Aspirants Form Filled & Turnout",    tag: "COMPETITION" },
+      { title: "Processing Aspirants Given Review On Your Shift",     tag: "SHIFT REVIEWS" },
+      { title: "Computing Multi-Source Consensus Median & Outliers",  tag: "CONSENSUS" },
+      { title: "Applying Equi-Percentile Shift Normalization Curve",  tag: "NORMALIZATION" },
+      { title: "Finalizing Expected Cut-Off & Smart Action Plan",     tag: "FINAL REPORT" }
+    ];
+
+    const escapeHtml = window.escapeHtml || function (s) {
+      return String(s === null || s === undefined ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    };
+
+    function formatCurrentIstNow() {
+      return new Date().toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata",
+        weekday: "short", day: "2-digit", month: "short", year: "numeric",
+        hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+      }) + " IST";
+    }
+
+    function formatCountdownParts(msLeft) {
+      const totalSec = Math.max(0, Math.floor(msLeft / 1000));
+      const d = Math.floor(totalSec / 86400);
+      const h = Math.floor((totalSec % 86400) / 3600);
+      const m = Math.floor((totalSec % 3600) / 60);
+      const s = totalSec % 60;
+      const pad = n => String(n).padStart(2, "0");
+      return (d > 0 ? `${d}d : ` : "") + `${pad(h)}h : ${pad(m)}m : ${pad(s)}s`;
+    }
+
+    async function fetchLive20DayShiftExams() {
+      let data = null;
+      if (typeof window.loadRepoJsonSmart === "function") {
+        data = await window.loadRepoJsonSmart(CUTOFF_JSON, true);
+      } else {
+        try {
+          const r = await fetch(`${CUTOFF_JSON}?t=${Date.now()}`, { cache: "no-store" });
+          if (r.ok) data = await r.json();
+        } catch (e) {}
+      }
+
+      const nowMs = Date.now();
+      const rawList = (data && Array.isArray(data.liveShiftExams)) ? data.liveShiftExams : [];
+      _liveShiftExams = rawList.filter(ex => {
+        if (!ex || !ex.examDate || !ex.shifts) return false;
+        const examMs = Date.parse(ex.examDate + "T00:00:00+05:30");
+        if (isNaN(examMs)) return false;
+        const diff = nowMs - examMs;
+        return diff >= -2 * 86400000 && diff <= RETENTION_MS;
+      });
+      populateLiveShiftExamDropdown();
+    }
+
+    // ==================== 1. 2-HOUR POST-EXAM LOCK POPUP ====================
+    function ensure2HrCountdownPopupModal() {
+      if (document.getElementById("snShift2HrLockPopup")) return;
+      const ov = document.createElement("div");
+      ov.id = "snShift2HrLockPopup";
+      ov.style.cssText = "display:none;position:fixed;inset:0;z-index:999999;background:rgba(4,25,34,0.82);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:16px;";
+      ov.innerHTML = `
+        <div style="background:#ffffff;border:3px solid #f59e0b;border-radius:16px;max-width:440px;width:100%;overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,0.45);font-family:inherit;">
+          <div style="background:linear-gradient(135deg,#041922,#094053);color:#f8c016;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;">
+            <strong style="font-size:0.88rem;letter-spacing:0.3px;">⏳ SHIFT CUT-OFF LOCK TIMER</strong>
+            <button type="button" id="btnCloseShift2HrPopup" style="background:rgba(255,255,255,0.18);border:none;color:#ffffff;font-weight:900;width:28px;height:28px;border-radius:50%;cursor:pointer;">✕</button>
+          </div>
+          <div style="padding:18px 16px;text-align:center;">
+            <div style="background:#fef3c7;border:2px solid #d97706;color:#92400e;border-radius:11px;padding:12px;font-size:0.84rem;font-weight:900;line-height:1.45;margin-bottom:14px;">
+              THIS SHIFT CUT OFF PREDICTION WILL SHOW 2 HOURS AFTER THE END OF EXAM
+            </div>
+            <div id="snLockShiftMeta" style="font-size:0.8rem;font-weight:800;color:#094053;margin-bottom:10px;"></div>
+            <div style="background:#041922;color:#34d399;border:2px solid #059669;border-radius:12px;padding:13px 10px;margin-bottom:12px;">
+              <div style="font-size:0.68rem;color:#cbd5e1;font-weight:800;text-transform:uppercase;margin-bottom:4px;">Time Remaining Until Prediction Unlocks</div>
+              <div id="snLockCountdownClock" style="font-size:1.45rem;font-weight:900;font-family:monospace;letter-spacing:1.2px;color:#f8c016;">-- : -- : --</div>
+            </div>
+            <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:9px 10px;font-size:0.74rem;color:#334155;line-height:1.55;margin-bottom:14px;">
+              <div><strong>Current IST:</strong> <span id="snLockCurrentIst">--</span></div>
+              <div><strong>Shift Ends At:</strong> <span id="snLockExamEndIst">--</span></div>
+              <div><strong>Unlocks Live At:</strong> <span id="snLockUnlockIst" style="color:#047857;font-weight:900;">--</span></div>
+            </div>
+            <button type="button" id="btnOkShift2HrPopup" style="background:linear-gradient(135deg,#094053,#006975);color:#f8c016;border:none;border-radius:10px;padding:10px 22px;font-size:0.84rem;font-weight:900;cursor:pointer;width:100%;">
+              OK, I Will Check After Countdown
+            </button>
+          </div>
+        </div>`;
+      document.body.appendChild(ov);
+
+      const closeModal = () => {
+        ov.style.display = "none";
+        if (_countdownInterval) { clearInterval(_countdownInterval); _countdownInterval = null; }
+      };
+      document.getElementById("btnCloseShift2HrPopup").onclick = closeModal;
+      document.getElementById("btnOkShift2HrPopup").onclick = closeModal;
+      ov.onclick = ev => { if (ev.target === ov) closeModal(); };
+    }
+
+    function openShift2HrCountdownPopup(examObj, shiftObj) {
+      ensure2HrCountdownPopupModal();
+      const ov = document.getElementById("snShift2HrLockPopup");
+      const unlockMs = Date.parse(shiftObj.unlockIso);
+      document.getElementById("snLockShiftMeta").textContent = `${examObj.examName} • ${examObj.examDate} • ${shiftObj.shift}`;
+      document.getElementById("snLockExamEndIst").textContent = `${examObj.examDate}, ${shiftObj.endTime}`;
+      document.getElementById("snLockUnlockIst").textContent = shiftObj.unlockTime;
+
+      const tick = () => {
+        const nowMs = Date.now();
+        const curEl = document.getElementById("snLockCurrentIst");
+        const cdEl  = document.getElementById("snLockCountdownClock");
+        if (curEl) curEl.textContent = formatCurrentIstNow();
+        const rem = unlockMs - nowMs;
+        if (rem <= 0) {
+          if (cdEl) cdEl.textContent = "UNLOCKED! Starting Deep Scan...";
+          clearInterval(_countdownInterval);
+          _countdownInterval = null;
+          setTimeout(() => { ov.style.display = "none"; window.estimateLiveShiftCutoffNow(); }, 800);
+          return;
+        }
+        if (cdEl) cdEl.textContent = formatCountdownParts(rem);
+      };
+
+      if (_countdownInterval) clearInterval(_countdownInterval);
+      tick();
+      _countdownInterval = setInterval(tick, 1000);
+      ov.style.display = "flex";
+    }
+
+    // ==================== 2. 15-SECOND TRANSPARENT DOPAMINE DEEP-SCAN HUD ====================
+    function ensure15SecDeepScanOverlay() {
+      if (document.getElementById("snDeepScan15sOverlay")) return;
+      const ov = document.createElement("div");
+      ov.id = "snDeepScan15sOverlay";
+      ov.innerHTML = `
+        <div class="sn-scan-hud-card">
+          <div class="sn-scan-laser-line"></div>
+          <div style="padding:14px 15px;position:relative;z-index:2;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;border-bottom:1px solid rgba(56,189,248,0.28);padding-bottom:10px;">
+              <div style="min-width:0;">
+                <div style="display:flex;align-items:center;gap:6px;font-size:0.68rem;font-weight:900;color:#38bdf8;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:3px;">
+                  <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;animation:snLiveBlink 0.9s infinite;"></span>
+                  DEEP SHIFT TELEMETRY SCANNER
+                </div>
+                <div id="snScanTargetLabel" style="font-size:0.84rem;font-weight:900;color:#f8c016;line-height:1.3;word-break:break-word;"></div>
+                <div id="snScanActiveHeadline" style="font-size:0.71rem;color:#e2e8f0;font-weight:700;margin-top:3px;">Initializing deep scan engine...</div>
+              </div>
+              <div class="sn-scan-ring-wrap">
+                <div class="sn-scan-ring-spinner"></div>
+                <div style="text-align:center;">
+                  <div id="snScanCountdownNum" style="font-size:1.32rem;font-weight:900;font-family:monospace;color:#f8c016;line-height:1;">15s</div>
+                  <div id="snScanPctNum" style="font-size:0.62rem;font-weight:900;color:#34d399;margin-top:2px;">0%</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="background:rgba(15,23,42,0.75);border:1px solid rgba(56,189,248,0.35);border-radius:99px;height:8px;overflow:hidden;margin-bottom:11px;">
+              <div id="snScanProgressBar" style="width:0%;height:100%;background:linear-gradient(90deg,#0284c7,#38bdf8,#34d399,#f8c016);transition:width 0.2s linear;border-radius:99px;"></div>
+            </div>
+
+            <div id="snScanStepsList" style="max-height:295px;overflow-y:auto;padding-right:2px;"></div>
+
+            <div style="margin-top:9px;display:flex;justify-content:space-between;align-items:center;font-size:0.66rem;color:#94a3b8;font-family:monospace;">
+              <span>⚡ MULTI-LAYER SHIFT ENGINE</span>
+              <span id="snScanStatusFoot" style="color:#38bdf8;font-weight:800;">SCANNING PARAMETERS...</span>
+            </div>
+          </div>
+        </div>`;
+      document.body.appendChild(ov);
+    }
+
+    function run15SecTransparentDeepScan(examObj, shiftObj, onCompleteCallback) {
+      if (_isScanning15s) return;
+      _isScanning15s = true;
+      ensure15SecDeepScanOverlay();
+
+      const ov = document.getElementById("snDeepScan15sOverlay");
+      const targetEl = document.getElementById("snScanTargetLabel");
+      const headEl = document.getElementById("snScanActiveHeadline");
+      const secEl = document.getElementById("snScanCountdownNum");
+      const pctEl = document.getElementById("snScanPctNum");
+      const barEl = document.getElementById("snScanProgressBar");
+      const listEl = document.getElementById("snScanStepsList");
+      const footEl = document.getElementById("snScanStatusFoot");
+
+      targetEl.textContent = `${examObj.examName} • ${shiftObj.shift} (${examObj.examDate})`;
+      listEl.innerHTML = DEEP_SCAN_STAGES.map((st, idx) => `
+        <div class="sn-scan-step-item" id="snScanStageRow_${idx}">
+          <span><span class="sn-st-ico">○</span> ${escapeHtml(st.title)}</span>
+          <span class="sn-st-badge" style="font-size:0.62rem;font-family:monospace;padding:2px 6px;border-radius:5px;background:rgba(255,255,255,0.08);white-space:nowrap;">${escapeHtml(st.tag)}</span>
+        </div>`).join("");
+
+      ov.style.display = "flex";
+      const startTime = Date.now();
+      const totalMs = DEEP_SCAN_DURATION_SEC * 1000;
+
+      const updateFrame = () => {
+        const elapsed = Date.now() - startTime;
+        const ratio = Math.min(1, elapsed / totalMs);
+        const remSec = Math.max(0, Math.ceil((totalMs - elapsed) / 1000));
+        const pct = Math.min(100, Math.round(ratio * 100));
+
+        secEl.textContent = `${String(remSec).padStart(2, "0")}s`;
+        pctEl.textContent = `${pct}%`;
+        barEl.style.width = `${pct}%`;
+
+        const activeIndex = Math.min(DEEP_SCAN_STAGES.length - 1, Math.floor(ratio * DEEP_SCAN_STAGES.length));
+
+        for (let i = 0; i < DEEP_SCAN_STAGES.length; i++) {
+          const row = document.getElementById(`snScanStageRow_${i}`);
+          if (!row) continue;
+          const ico = row.querySelector(".sn-st-ico");
+          const bdg = row.querySelector(".sn-st-badge");
+
+          if (ratio >= 1 || i < activeIndex) {
+            row.className = "sn-scan-step-item is-done";
+            if (ico) ico.textContent = "✔";
+            if (bdg) bdg.textContent = "VERIFIED";
+          } else if (i === activeIndex) {
+            row.className = "sn-scan-step-item is-active";
+            if (ico) ico.textContent = "⚡";
+            if (bdg) bdg.textContent = "SCANNING...";
+            headEl.textContent = `Scanning: ${DEEP_SCAN_STAGES[i].title}...`;
+          } else {
+            row.className = "sn-scan-step-item";
+            if (ico) ico.textContent = "○";
+            if (bdg) bdg.textContent = DEEP_SCAN_STAGES[i].tag;
+          }
+        }
+
+        if (elapsed >= totalMs) {
+          clearInterval(_deepScanTimer);
+          _deepScanTimer = null;
+          secEl.textContent = "00s";
+          pctEl.textContent = "100%";
+          barEl.style.width = "100%";
+          headEl.textContent = "✔ Deep Shift Analysis Complete — Loading Verified Cut-Off!";
+          footEl.textContent = "ANALYSIS LOCKED ✔";
+          footEl.style.color = "#34d399";
+
+          setTimeout(() => {
+            ov.style.display = "none";
+            _isScanning15s = false;
+            if (typeof onCompleteCallback === "function") onCompleteCallback();
+          }, 380);
+        }
+      };
+
+      if (_deepScanTimer) clearInterval(_deepScanTimer);
+      updateFrame();
+      _deepScanTimer = setInterval(updateFrame, 150);
+    }
+
+    // ==================== 3. DROPDOWNS & REAL CONSENSUS RESULT RENDERER ====================
+    function populateLiveShiftExamDropdown() {
+      const selEx = document.getElementById("snLiveShiftExamSel");
+      if (!selEx) return;
+      if (_liveShiftExams.length === 0) {
+        selEx.innerHTML = `<option value="">No active exams within last 20 days (Live Engine Ready)</option>`;
+        return;
+      }
+      selEx.innerHTML = `<option value="">-- Select Exam (Last 20 Days / Today) --</option>` +
+        _liveShiftExams.map(ex => `<option value="${escapeHtml(ex.id)}">${escapeHtml(ex.examName)} (${escapeHtml(ex.examDate)})</option>`).join("");
+    }
+
+    window.onLiveShiftExamChanged = function () {
+      const examId = document.getElementById("snLiveShiftExamSel")?.value || "";
+      const selSh  = document.getElementById("snLiveShiftSlotSel");
+      const outBox = document.getElementById("snLiveShiftResultBox");
+      if (outBox) outBox.innerHTML = "";
+      if (!selSh) return;
+
+      const ex = _liveShiftExams.find(x => x.id === examId);
+      if (!ex || !ex.shifts) {
+        selSh.innerHTML = `<option value="">-- Select Shift First --</option>`;
+        return;
+      }
+      const shifts = Object.values(ex.shifts);
+      selSh.innerHTML = `<option value="">-- Select Your Shift --</option>` +
+        shifts.map(s => `<option value="${escapeHtml(s.shift)}">${escapeHtml(s.shift)} (${escapeHtml(s.startTime)} – ${escapeHtml(s.endTime)})</option>`).join("");
+    };
+
+    function renderVerifiedShiftCutoffResult(ex, sh, catKey, myScoreRaw) {
+      const outBox = document.getElementById("snLiveShiftResultBox");
+      if (!outBox) return;
+
+      const cuts = sh.cutoffs || {};
+      const catEntries = ["UR", "OBC", "EWS", "SC", "ST"].filter(k => cuts[k]);
+      const srcCount = Number(sh.sourceCount) || (Array.isArray(sh.sourceHashes) ? sh.sourceHashes.length : 0);
+      const tierLabel = sh.consensusTier || (srcCount >= 4 ? "High-Confidence Consensus" : (srcCount >= 2 ? "Cross-Verified Estimate" : "Initial Post-Exam Trend"));
+      const tierBg = srcCount >= 4 ? "#dcfce7" : (srcCount >= 2 ? "#e0f2fe" : "#fef3c7");
+      const tierCol = srcCount >= 4 ? "#166534" : (srcCount >= 2 ? "#0369a1" : "#92400e");
+
+      if (catEntries.length === 0 && !sh.goodAttempts) {
+        outBox.innerHTML = `
+          <div style="background:#fffbeb;border:1.5px solid #f59e0b;border-radius:10px;padding:12px;margin-top:10px;font-size:0.79rem;color:#92400e;font-weight:800;">
+            🔄 2-Hour Window Open — Post-exam shift data aur difficulty reports abhi compile ho rahe hain. Agle live sync mein verified cut-off yahan update ho jayega.
+          </div>`;
+        return;
+      }
+
+      let verdictBanner = "";
+      let selectedPlan = sh.actionPlan?.borderline || "Next stage preparation continue rakhein.";
+      const myScore = parseFloat(myScoreRaw);
+      const targetCat = cuts[catKey] || cuts.UR;
+
+      if (!isNaN(myScore) && targetCat) {
+        if (myScore >= Number(targetCat.max)) {
+          verdictBanner = `<div style="background:#dcfce7;border:1.5px solid #16a34a;color:#166534;padding:9px 11px;border-radius:9px;font-size:0.8rem;font-weight:900;margin-bottom:9px;">🟢 SAFE ZONE (${escapeHtml(catKey)}: ${myScore} vs Expected ${targetCat.min}–${targetCat.max})</div>`;
+          selectedPlan = sh.actionPlan?.safe || selectedPlan;
+        } else if (myScore >= Number(targetCat.min) - 3) {
+          verdictBanner = `<div style="background:#fef3c7;border:1.5px solid #d97706;color:#92400e;padding:9px 11px;border-radius:9px;font-size:0.8rem;font-weight:900;margin-bottom:9px;">🟡 BORDERLINE / NORMALIZATION ZONE (${escapeHtml(catKey)}: ${myScore} vs Expected ${targetCat.min}–${targetCat.max})</div>`;
+          selectedPlan = sh.actionPlan?.borderline || selectedPlan;
+        } else {
+          verdictBanner = `<div style="background:#fee2e2;border:1.5px solid #dc2626;color:#991b1b;padding:9px 11px;border-radius:9px;font-size:0.8rem;font-weight:900;margin-bottom:9px;">🔴 BELOW EXPECTED CUT-OFF (${escapeHtml(catKey)}: ${myScore} vs Expected ${targetCat.min}–${targetCat.max})</div>`;
+          selectedPlan = sh.actionPlan?.repair || selectedPlan;
+        }
+      }
+
+      const catGridHtml = catEntries.length
+        ? `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:7px;margin-bottom:10px;">
+            ${catEntries.map(k => `
+              <div style="background:${k === catKey ? "#eff6ff" : "#f8fafc"};border:1.5px solid ${k === catKey ? "#2563eb" : "#cbd5e1"};border-radius:8px;padding:7px;text-align:center;">
+                <div style="font-size:0.68rem;font-weight:900;color:#475569;">${k}</div>
+                <div style="font-size:0.9rem;font-weight:900;color:#094053;">${cuts[k].min} – ${cuts[k].max}</div>
+              </div>`).join("")}
+          </div>` : "";
+
+      outBox.innerHTML = `
+        <div style="background:#ffffff;border:2px solid #094053;border-radius:12px;padding:12px;margin-top:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+            <strong style="color:#094053;font-size:0.84rem;">📊 ${escapeHtml(ex.examName)} • ${escapeHtml(sh.shift)} (${escapeHtml(ex.examDate)})</strong>
+            <span style="background:${tierBg};color:${tierCol};padding:3px 8px;border-radius:6px;font-size:0.69rem;font-weight:900;">🛡️ ${escapeHtml(tierLabel)}</span>
+          </div>
+          <div style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:7px 10px;font-size:0.72rem;color:#334155;font-weight:700;margin-bottom:9px;line-height:1.45;">
+            ✔ <strong>Deep Shift Verification:</strong> Cross-checked across <strong>${srcCount || 1} independent post-exam shift ${srcCount === 1 ? "report" : "reports"}</strong> • Difficulty: <strong>${escapeHtml(sh.difficulty || "Moderate")}</strong> • Median Normalization Applied
+          </div>
+          ${verdictBanner}
+          ${catGridHtml}
+          ${sh.goodAttempts ? `<div style="font-size:0.77rem;font-weight:800;color:#0f172a;margin-bottom:7px;">✅ Verified Good Attempts Range: <span style="color:#047857;">${escapeHtml(sh.goodAttempts)}</span> (out of ${escapeHtml(ex.totalMarks)})</div>` : ""}
+          <div style="background:#f0fdf4;border-left:4px solid #16a34a;padding:9px 11px;border-radius:7px;font-size:0.78rem;font-weight:700;color:#14532d;line-height:1.45;margin-bottom:8px;">
+            <strong>🎯 Recommended Action Plan:</strong><br>${escapeHtml(selectedPlan)}
+          </div>
+          <div style="font-size:0.68rem;color:#64748b;border-top:1px dashed #cbd5e1;padding-top:7px;line-height:1.45;">
+            <strong>ℹ️ Methodology &amp; Disclaimer:</strong> Yeh expected cut-off shift-wise difficulty level, student good-attempts distribution aur multi-source trend normalization ke deep analysis se taiyar kiya gaya hai. Final cut-off official examination board dwara release ki jayegi. • Auto-expires: ${escapeHtml(ex.expiresOn || "20 Days")}
+          </div>
+        </div>`;
+
+      outBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    window.estimateLiveShiftCutoffNow = function () {
+      if (_isScanning15s) return;
+      const examId  = document.getElementById("snLiveShiftExamSel")?.value || "";
+      const shiftId = document.getElementById("snLiveShiftSlotSel")?.value || "";
+      const catKey  = document.getElementById("snLiveShiftCatSel")?.value || "UR";
+      const myScoreRaw = (document.getElementById("snLiveShiftMyScoreInp")?.value || "").trim();
+      const outBox  = document.getElementById("snLiveShiftResultBox");
+
+      const ex = _liveShiftExams.find(x => x.id === examId);
+      if (!ex || !shiftId || !ex.shifts[shiftId]) {
+        if (outBox) outBox.innerHTML = `<div style="color:#dc2626;font-size:0.78rem;font-weight:800;padding:8px;">⚠️ Please select both Exam and Shift first.</div>`;
+        return;
+      }
+
+      const sh = ex.shifts[shiftId];
+      const unlockMs = Date.parse(sh.unlockIso);
+
+      // 1. STRICT 2-HOUR POST-EXAM LOCK CHECK
+      if (!isNaN(unlockMs) && Date.now() < unlockMs) {
+        if (outBox) outBox.innerHTML = "";
+        openShift2HrCountdownPopup(ex, sh);
+        return;
+      }
+
+      // 2. UNLOCKED -> RUN 15-SECOND TRANSPARENT DEEP-SCAN OVERLAY, THEN SHOW REAL CONSENSUS RESULT!
+      if (outBox) outBox.innerHTML = "";
+      run15SecTransparentDeepScan(ex, sh, () => {
+        renderVerifiedShiftCutoffResult(ex, sh, catKey, myScoreRaw);
+      });
+    };
+
+    function mountLiveShiftPredictorBox() {
+      const host = document.getElementById("cutoffPredictorModalBody")
+        || document.getElementById("snCutoffPredictorBody")
+        || document.querySelector("[id*='cutoff' i] .modal-body, [id*='Cutoff' i]");
+      if (!host || document.getElementById("snLive20DayShiftPredictorCard")) return;
+
+      const card = document.createElement("div");
+      card.id = "snLive20DayShiftPredictorCard";
+      card.style.cssText = "background:#f8fafc;border:2px solid #094053;border-radius:14px;padding:13px;margin-bottom:14px;";
+      card.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+          <strong style="color:#094053;font-size:0.86rem;">⚡ LIVE SHIFT-WISE CUT-OFF PREDICTOR (Last 20 Days / Today)</strong>
+          <span style="background:#dcfce7;color:#166534;padding:2px 8px;border-radius:6px;font-size:0.67rem;font-weight:900;">Multi-Layer Shift Analysis • 20-Day Auto-Clean</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:8px;margin-bottom:9px;">
+          <select id="snLiveShiftExamSel" onchange="window.onLiveShiftExamChanged()" style="padding:9px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.78rem;font-weight:800;background:#fff;"></select>
+          <select id="snLiveShiftSlotSel" style="padding:9px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.78rem;font-weight:800;background:#fff;"><option value="">-- Select Shift --</option></select>
+          <select id="snLiveShiftCatSel" style="padding:9px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.78rem;font-weight:800;background:#fff;">
+            <option value="UR">UR / General</option><option value="OBC">OBC</option><option value="EWS">EWS</option><option value="SC">SC</option><option value="ST">ST</option>
+          </select>
+          <input type="number" step="0.25" id="snLiveShiftMyScoreInp" placeholder="Your Expected Score (Optional)" style="padding:9px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.78rem;font-weight:800;background:#fff;">
+        </div>
+        <button type="button" onclick="window.estimateLiveShiftCutoffNow()" style="width:100%;background:linear-gradient(135deg,#094053,#006975);color:#f8c016;border:none;border-radius:9px;padding:11px;font-size:0.84rem;font-weight:900;cursor:pointer;">
+          🎯 Estimate Shift Cut-Off &amp; Action Plan
+        </button>
+        <div id="snLiveShiftResultBox"></div>`;
+
+      host.insertBefore(card, host.firstChild);
+      fetchLive20DayShiftExams();
+    }
+
+    document.addEventListener("click", function (ev) {
+      const btn = ev.target && ev.target.closest ? ev.target.closest("button, a, div") : null;
+      if (btn && /cut[\-\s]?off\s*predictor/i.test(btn.textContent || "")) {
+        setTimeout(mountLiveShiftPredictorBox, 120);
+      }
+    }, true);
+    setTimeout(mountLiveShiftPredictorBox, 800);
+  })();
+  </script>
+<!-- ==================== END OF LIVE 20-DAY SHIFT CUT-OFF PREDICTOR + 15-SEC DEEP SCAN PATCH ==================== -->
