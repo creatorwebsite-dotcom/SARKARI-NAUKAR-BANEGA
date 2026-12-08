@@ -4,7 +4,8 @@ on:
   repository_dispatch:
     types: [cron_2hr_live_sync]
   schedule:
-    - cron: "0 */6 * * *"
+    # Exact IST Slots: 04:00 AM, 06:00 AM, 10:00 AM, 01:00 PM, 04:00 PM, 07:00 PM, 10:00 PM IST
+    - cron: "30 0,4,7,10,13,16,22 * * *"
   workflow_dispatch:
     inputs:
       run_mode:
@@ -37,7 +38,7 @@ concurrency:
 jobs:
   sync-verify-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     env:
       PORTAL_BRAND_NAME: "SARKARI NAUKAR BANEGA"
@@ -101,12 +102,12 @@ jobs:
           done
           printf '{"editorial_bot":"skipped","recruitment_bot":"skipped","editorial_error":"","recruitment_error":""}' > /tmp/sn_bot_status.json
 
-      - name: Verify & Run Daily Editorial Digest (3-Day Split) & Trilingual GK Engine
+      - name: Verify & Run Staggered Editorial (20-Quota + Hinglish) & 24h Non-Editorial GK Engine
         run: |
           STATUS="skipped"
           ERR_MSG=""
           if [ "$RUN_MODE" = "jobs_only" ]; then
-            echo "Skipping Editorial Digest engine (run_mode=jobs_only)."
+            echo "Skipping Editorial & GK engine (run_mode=jobs_only)."
           elif [ ! -f the_hindu_bot.py ]; then
             STATUS="missing"
             ERR_MSG="the_hindu_bot.py not found"
@@ -116,7 +117,7 @@ jobs:
             else
               STATUS="error"
               ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log | tr '\n' ' ' | cut -c 1-220)
-              echo "Editorial digest engine exited with error; rollback guard will protect 3-day archive."
+              echo "Editorial/GK engine exited with error; rollback guard will protect 3-day archive."
               cat /tmp/sn_ed_err.log || true
             fi
           fi
@@ -129,12 +130,12 @@ jobs:
           json.dump(d, open(p, "w", encoding="utf-8"))
           PYEOF
 
-      - name: Verify & Run Multi-Engine Recruitment (Split-JSON) & Cut-Off Sync
+      - name: Verify & Run Recruitment (Split-JSON + Verbatim Links + Exact Dates) & 20-Day Shift Cut-Off Engine
         run: |
           STATUS="skipped"
           ERR_MSG=""
           if [ "$RUN_MODE" = "editorial_only" ]; then
-            echo "Skipping Recruitment engine (run_mode=editorial_only)."
+            echo "Skipping Recruitment & Cut-Off engine (run_mode=editorial_only)."
           elif [ ! -f multi_agent_scraper.py ]; then
             STATUS="missing"
             ERR_MSG="multi_agent_scraper.py not found"
@@ -144,7 +145,7 @@ jobs:
             else
               STATUS="error"
               ERR_MSG=$(tail -n 3 /tmp/sn_rec_err.log | tr '\n' ' ' | cut -c 1-220)
-              echo "Recruitment sync engine exited with error; rollback guard will protect split databases."
+              echo "Recruitment/Cut-Off engine exited with error; rollback guard will protect split databases."
               cat /tmp/sn_rec_err.log || true
             fi
           fi
@@ -157,7 +158,7 @@ jobs:
           json.dump(d, open(p, "w", encoding="utf-8"))
           PYEOF
 
-      - name: 6-Stage Autonomous Integrity, Orphan Cleanup & Rollback Guard
+      - name: 7-Stage Autonomous Integrity, Brand-Safety, Orphan Cleanup & Rollback Guard
         run: |
           python - << 'PYEOF'
           import json
@@ -198,12 +199,12 @@ jobs:
               "jobs_links.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
               "jobs_content.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
               "exam_blueprints.json": {"portal_brand": brand, "updated_at": now_ist_str, "domains": {}, "strategies": {}},
-              "the_hindu_daily.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "splitVersion": 2, "updatedAt": now_ist_str, "availableDates": [], "dateToFile": {}, "daySlots": [], "totalArticles": 0},
+              "the_hindu_daily.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "splitVersion": 2, "dailyRange": "10-20", "updatedAt": now_ist_str, "availableDates": [], "dateToFile": {}, "daySlots": [], "totalArticles": 0},
               "editorial_day1.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 1, "file": "editorial_day1.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
               "editorial_day2.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 2, "file": "editorial_day2.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
               "editorial_day3.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 3, "file": "editorial_day3.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
-              "daily_gk_live.json": {"portalBrand": brand, "updatedAt": now_ist_str, "totalQuestions": 0, "questions": []},
-              "cutoff_live_feed.json": {"portalBrand": brand, "updatedAt": now_ist_iso, "totalExams": 0, "exams": []},
+              "daily_gk_live.json": {"portalBrand": brand, "sourceIsolation": "NON_EDITORIAL_24H_TOPIC_CA_ONLY", "updatedAt": now_ist_str, "totalQuestions": 0, "questions": []},
+              "cutoff_live_feed.json": {"portalBrand": brand, "updatedAt": now_ist_iso, "updatedIst": now_ist_str, "retentionDays": 20, "analysisMethodology": "Multi-Source Post-Exam Shift Normalization & Median Consensus", "totalExams": 0, "totalLiveShiftExams": 0, "exams": [], "liveShiftExams": []},
               "admin_boxes.json": {"portal_brand": brand, "updated_at": now_ist_str},
               "google_jobs_schema.json": {"@context": "https://schema.org", "@graph": []}
           }
@@ -279,6 +280,23 @@ jobs:
                       restore_from_backup(fname, "unexpected zero-editorial wipe")
                       rollbacks.append(fname)
 
+          # Brand-Neutral Safety Guard on cutoff_live_feed.json (Zero third-party portal names in public JSON)
+          cut_obj = load_json_strict("cutoff_live_feed.json")
+          if isinstance(cut_obj, dict):
+              cut_dirty = False
+              if "monitoredPortals" in cut_obj:
+                  cut_obj.pop("monitoredPortals", None)
+                  cut_dirty = True
+              for ex in (cut_obj.get("liveShiftExams") or []):
+                  if isinstance(ex, dict) and isinstance(ex.get("shifts"), dict):
+                      for sh in ex["shifts"].values():
+                          if isinstance(sh, dict) and "sources" in sh:
+                              sh.pop("sources", None)
+                              cut_dirty = True
+              if cut_dirty:
+                  atomic_write("cutoff_live_feed.json", cut_obj)
+                  print("[Brand Guard] Stripped third-party source names from cutoff_live_feed.json.")
+
           if os.path.exists("sitemap.xml"):
               try:
                   ET.parse("sitemap.xml")
@@ -311,12 +329,20 @@ jobs:
                   if kb >= 900.0:
                       oversized_warnings.append(f"{mf}:{kb}KB")
 
+          # Update admin_boxes.json telemetry + per-module live IST timestamps (Fixed key typo!)
           adm = load_json_strict("admin_boxes.json")
           if not isinstance(adm, dict):
-              adm = dict(DEFAULTS["admin_boxes"])
+              adm = dict(DEFAULTS["admin_boxes.json"])
           adm["portal_brand"] = brand
           adm["last_2hr_sync_ist"] = now_ist_str
           adm["last_2hr_sync_iso"] = now_ist_iso
+          if status_info.get("recruitment_bot") == "ok":
+              adm["posts_last_auto_ist"] = adm.get("posts_last_auto_ist") or now_ist_str
+              adm["cutoff_last_auto_ist"] = adm.get("cutoff_last_auto_ist") or now_ist_str
+          if status_info.get("editorial_bot") == "ok":
+              adm["editorial_sync_ist"] = adm.get("editorial_sync_ist") or now_ist_str
+              adm["daily_gk_sync_ist"] = adm.get("daily_gk_sync_ist") or now_ist_str
+
           adm["sync_health"] = {
               "run_mode": run_mode,
               "editorial_engine": status_info.get("editorial_bot", "unknown"),
@@ -330,14 +356,20 @@ jobs:
           }
           atomic_write("admin_boxes.json", adm)
 
+          # Live Module Counts for GitHub Step Summary
+          ed_manifest = load_json_strict("the_hindu_daily.json") or {}
+          gk_doc = load_json_strict("daily_gk_live.json") or {}
+          cut_final = load_json_strict("cutoff_live_feed.json") or {}
+
           summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary_path:
               with open(summary_path, "a", encoding="utf-8") as sm:
-                  sm.write(f"## {brand} - 2-Hour Split-JSON Sync Report\n\n")
+                  sm.write(f"## {brand} - Automated Split-JSON Live Sync Report\n\n")
                   sm.write(f"- **Timestamp (IST):** `{now_ist_str}`\n")
                   sm.write(f"- **Run Mode:** `{run_mode}` | **Manual Purge:** `{force_purge}`\n")
-                  sm.write(f"- **Editorial Engine:** `{status_info.get('editorial_bot')}` {status_info.get('editorial_error', '')}\n")
-                  sm.write(f"- **Recruitment Engine:** `{status_info.get('recruitment_bot')}` {status_info.get('recruitment_error', '')}\n")
+                  sm.write(f"- **Editorial & 24h GK Engine:** `{status_info.get('editorial_bot')}` {status_info.get('editorial_error', '')}\n")
+                  sm.write(f"- **Recruitment & Shift Cut-Off Engine:** `{status_info.get('recruitment_bot')}` {status_info.get('recruitment_error', '')}\n")
+                  sm.write(f"- **Live Counts:** Posts=`{len(master_jobs) if isinstance(master_jobs, list) else 0}` | Editorial(3-Day)=`{ed_manifest.get('totalArticles', 0)}` (Slot: `{ed_manifest.get('activeSlot', 'N/A')}`) | 24h GK=`{gk_doc.get('totalQuestions', 0)}` | 20-Day Shift Cut-Offs=`{len(cut_final.get('liveShiftExams') or [])}`\n")
                   sm.write(f"- **Rollbacks Triggered:** `{sorted(set(rollbacks)) or 'None'}`\n\n")
                   sm.write("| File | Size (KB) | API 1MB Guard |\n| :--- | :---: | :---: |\n")
                   for k, v in file_sizes_kb.items():
@@ -393,7 +425,7 @@ jobs:
           fi
 
           STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
-          git commit -m "Auto 2-Hr Split-JSON Live Sync [${STAMP}]"
+          git commit -m "Auto Split-JSON Live Sync [${STAMP}]"
 
           PUSHED=0
           for attempt in 1 2 3; do
@@ -420,7 +452,7 @@ jobs:
               st = json.load(fh)
           ed = st.get("editorial_bot")
           rec = st.get("recruitment_bot")
-          print(f"Final Bot Health -> Editorial: {ed} | Recruitment: {rec}")
+          print(f"Final Bot Health -> Editorial/GK: {ed} | Recruitment/Cut-Off: {rec}")
           if ed == "error" or rec == "error":
               print("One or more bots failed (rollback data + telemetry committed to admin_boxes.json).")
               sys.exit(1)
