@@ -48,6 +48,7 @@ jobs:
       FORCE_PURGE_OLDEST_2_DAYS: ${{ github.event.inputs.purge_oldest_2_days || 'false' }}
       PRUNE_DAYS_COUNT: ${{ github.event.inputs.prune_days_count || '2' }}
       TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
 
     steps:
       - name: Checkout Repository
@@ -112,12 +113,17 @@ jobs:
             STATUS="missing"
             ERR_MSG="the_hindu_bot.py not found"
           else
-            if python -m py_compile the_hindu_bot.py && python the_hindu_bot.py 2> /tmp/sn_ed_err.log; then
+            if python -m py_compile the_hindu_bot.py && timeout 300s python -u the_hindu_bot.py 2> /tmp/sn_ed_err.log; then
               STATUS="ok"
             else
+              RC=$?
               STATUS="error"
-              ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log | tr '\n' ' ' | cut -c 1-220)
-              echo "Editorial/GK engine exited with error; rollback guard will protect 3-day archive."
+              if [ "$RC" -eq 124 ]; then
+                ERR_MSG="Timed out after 300s safety limit"
+              else
+                ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log | tr '\n' ' ' | cut -c 1-220)
+              fi
+              echo "Editorial/GK engine exited (code=${RC}); rollback guard will protect 3-day archive."
               cat /tmp/sn_ed_err.log || true
             fi
           fi
@@ -140,12 +146,17 @@ jobs:
             STATUS="missing"
             ERR_MSG="multi_agent_scraper.py not found"
           else
-            if python -m py_compile multi_agent_scraper.py && python multi_agent_scraper.py 2> /tmp/sn_rec_err.log; then
+            if python -m py_compile multi_agent_scraper.py && timeout 360s python -u multi_agent_scraper.py 2> /tmp/sn_rec_err.log; then
               STATUS="ok"
             else
+              RC=$?
               STATUS="error"
-              ERR_MSG=$(tail -n 3 /tmp/sn_rec_err.log | tr '\n' ' ' | cut -c 1-220)
-              echo "Recruitment/Cut-Off engine exited with error; rollback guard will protect split databases."
+              if [ "$RC" -eq 124 ]; then
+                ERR_MSG="Timed out after 360s safety limit"
+              else
+                ERR_MSG=$(tail -n 3 /tmp/sn_rec_err.log | tr '\n' ' ' | cut -c 1-220)
+              fi
+              echo "Recruitment/Cut-Off engine exited (code=${RC}); rollback guard will protect split databases."
               cat /tmp/sn_rec_err.log || true
             fi
           fi
@@ -160,7 +171,7 @@ jobs:
 
       - name: 7-Stage Autonomous Integrity, Brand-Safety, Orphan Cleanup & Rollback Guard
         run: |
-          python - << 'PYEOF'
+          python -u - << 'PYEOF'
           import json
           import os
           import shutil
@@ -329,7 +340,7 @@ jobs:
                   if kb >= 900.0:
                       oversized_warnings.append(f"{mf}:{kb}KB")
 
-          # Update admin_boxes.json telemetry + per-module live IST timestamps (Fixed key typo!)
+          # Update admin_boxes.json telemetry + per-module live IST timestamps
           adm = load_json_strict("admin_boxes.json")
           if not isinstance(adm, dict):
               adm = dict(DEFAULTS["admin_boxes.json"])
@@ -356,7 +367,6 @@ jobs:
           }
           atomic_write("admin_boxes.json", adm)
 
-          # Live Module Counts for GitHub Step Summary
           ed_manifest = load_json_strict("the_hindu_daily.json") or {}
           gk_doc = load_json_strict("daily_gk_live.json") or {}
           cut_final = load_json_strict("cutoff_live_feed.json") or {}
@@ -446,7 +456,7 @@ jobs:
 
       - name: Final Non-Silent Health Gate
         run: |
-          python - << 'PYEOF'
+          python -u - << 'PYEOF'
           import json, sys
           with open("/tmp/sn_bot_status.json", "r", encoding="utf-8") as fh:
               st = json.load(fh)
