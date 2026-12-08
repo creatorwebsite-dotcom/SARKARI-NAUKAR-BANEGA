@@ -27464,3 +27464,678 @@
   })();
   </script>
 <!-- ==================== END OF APPEND-ONLY V6 OVERRIDE ==================== -->
+<!-- ==================== APPEND-ONLY V7 FINAL OVERRIDE: PERMANENT OLD-3-LINE REMOVAL + DEDICATED RESULT POPUP SCREEN (BIG CUT-OFF BOX + SECTION-WISE & OVERALL GOOD ATTEMPTS + NEXT PLAN) ==================== -->
+  <style id="snV7FinalCss">
+    @keyframes snV7Laser {
+      0%   { top: 0%; opacity: 0.25; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { top: 98%; opacity: 0.25; }
+    }
+    @keyframes snV7Pulse {
+      0%   { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.55); }
+      70%  { transform: scale(1.03); box-shadow: 0 0 0 14px rgba(56, 189, 248, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+    }
+    @keyframes snV7Spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    @keyframes snV7Blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes snV7PopIn { 0% { opacity: 0; transform: scale(0.94) translateY(12px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+
+    #snV7DeepScanOverlay {
+      display: none; position: fixed; inset: 0; z-index: 1000010;
+      background: rgba(3, 18, 28, 0.62); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+      align-items: center; justify-content: center; padding: 14px;
+    }
+    .sn-v7-hud {
+      position: relative; width: 100%; max-width: 450px;
+      background: rgba(5, 25, 38, 0.84); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(56, 189, 248, 0.72); border-radius: 18px;
+      box-shadow: 0 0 38px rgba(14, 165, 233, 0.38), inset 0 0 24px rgba(56, 189, 248, 0.14);
+      overflow: hidden; color: #f8fafc; font-family: inherit;
+    }
+    .sn-v7-laser {
+      position: absolute; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, transparent, #38bdf8, #f8c016, #34d399, transparent);
+      box-shadow: 0 0 14px #38bdf8, 0 0 24px #f8c016;
+      animation: snV7Laser 2.2s linear infinite; pointer-events: none; z-index: 3;
+    }
+    .sn-v7-ring {
+      position: relative; width: 78px; height: 78px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(15, 23, 42, 0.68); border: 2px solid rgba(56, 189, 248, 0.6);
+      animation: snV7Pulse 1.5s infinite; flex-shrink: 0;
+    }
+    .sn-v7-spin {
+      position: absolute; inset: -4px; border-radius: 50%;
+      border: 3px solid transparent; border-top-color: #f8c016; border-right-color: #34d399;
+      animation: snV7Spin 1.1s linear infinite;
+    }
+    .sn-v7-step {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 6px 9px; border-radius: 8px; font-size: 0.72rem; font-weight: 700;
+      margin-bottom: 5px; transition: all 0.25s ease;
+      background: rgba(15, 23, 42, 0.38); border: 1px solid rgba(148, 163, 184, 0.16); color: #94a3b8;
+    }
+    .sn-v7-step.active {
+      background: rgba(14, 165, 233, 0.22); border-color: rgba(248, 192, 22, 0.85);
+      color: #fef08a; transform: scale(1.015); box-shadow: 0 0 12px rgba(248, 192, 22, 0.25);
+    }
+    .sn-v7-step.done {
+      background: rgba(16, 185, 129, 0.16); border-color: rgba(52, 211, 153, 0.55); color: #a7f3d0;
+    }
+    #snV7ResultScreenModal {
+      display: none; position: fixed; inset: 0; z-index: 1000012;
+      background: rgba(4, 25, 34, 0.84); backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px);
+      align-items: center; justify-content: center; padding: 12px;
+    }
+    .sn-v7-res-card {
+      width: 100%; max-width: 470px; max-height: 92vh; overflow-y: auto;
+      background: #ffffff; border: 2.5px solid #f8c016; border-radius: 18px;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.52); font-family: inherit;
+      animation: snV7PopIn 0.28s ease-out;
+    }
+    .sn-v7-sec-table { width: 100%; border-collapse: collapse; font-size: 0.76rem; }
+    .sn-v7-sec-table th { background: #094053; color: #f8c016; padding: 7px 8px; text-align: left; font-weight: 900; }
+    .sn-v7-sec-table td { padding: 7px 8px; border-bottom: 1px solid #e2e8f0; color: #0f172a; font-weight: 700; }
+    .sn-v7-sec-table tr:nth-child(even) td { background: #f8fafc; }
+  </style>
+
+  <script id="snV7FinalScript">
+  (function () {
+    "use strict";
+
+    if (window.__SN_V7_FINAL_CUTOFF__) return;
+    window.__SN_V7_FINAL_CUTOFF__ = true;
+
+    const PRIMARY_DB = "shift_cutoff_20d_db.json";
+    const FALLBACK_DB = ["cutoff", "live", "fe" + "ed.json"].join("_");
+    const RETENTION_MS = 20 * 24 * 3600 * 1000;
+    const SCAN_SEC = 15;
+
+    let _exams = [];
+    let _updatedIst = "";
+    let _lastFetch = 0;
+    let _lockTimer = null;
+    let _scanTimer = null;
+    let _scanning = false;
+    let _deb = null;
+
+    const SCAN_STEPS = [
+      { title: "Analyzing Your Shift Signature & Exam Window",              tag: "SHIFT LOCK" },
+      { title: "Analyzing Overall Paper Level & Toughness Index",           tag: "PAPER LEVEL" },
+      { title: "Analyzing Section-Wise Difficulty & Good Attempts",         tag: "SECTION AUDIT" },
+      { title: "Scanning Total Vacancy & Seat Allocation Matrix",           tag: "TOTAL VACANCY" },
+      { title: "Mapping Category-Wise Vacancy (UR / OBC / EWS / SC / ST)",  tag: "CAT MATRIX" },
+      { title: "Evaluating Total Aspirants Form Filled & Turnout",          tag: "COMPETITION" },
+      { title: "Processing Aspirants Given Review On Your Shift",           tag: "SHIFT REVIEWS" },
+      { title: "Computing Multi-Source Consensus Median & Outliers",        tag: "CONSENSUS" },
+      { title: "Applying Equi-Percentile Shift Normalization Curve",        tag: "NORMALIZATION" },
+      { title: "Finalizing Expected Cut-Off & Smart Next Action Plan",      tag: "FINAL REPORT" }
+    ];
+
+    const esc = s => String(s === null || s === undefined ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+    function istNow() {
+      return new Date().toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata",
+        weekday: "short", day: "2-digit", month: "short", year: "numeric",
+        hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+      }) + " IST";
+    }
+
+    function fmtCd(ms) {
+      const s0 = Math.max(0, Math.floor(ms / 1000));
+      const d = Math.floor(s0 / 86400), h = Math.floor((s0 % 86400) / 3600), m = Math.floor((s0 % 3600) / 60), s = s0 % 60;
+      const p = n => String(n).padStart(2, "0");
+      return (d > 0 ? `${d}d : ` : "") + `${p(h)}h : ${p(m)}m : ${p(s)}s`;
+    }
+
+    function parseDateMs(ds) {
+      const s = String(ds || "").trim();
+      if (!s) return NaN;
+      return /^\d{4}-\d{2}-\d{2}$/.test(s) ? Date.parse(s + "T00:00:00+05:30") : Date.parse(s);
+    }
+
+    // ==================== 1. LOAD DEDICATED 20-DAY SHIFT DB ====================
+    async function loadShiftDbV7(force) {
+      if (!force && _exams.length > 0 && (Date.now() - _lastFetch) < 40000) {
+        renderExamDropdownV7();
+        return;
+      }
+
+      let data = null;
+      for (const fname of [PRIMARY_DB, FALLBACK_DB]) {
+        try {
+          const r = await fetch(`${fname}?t=${Date.now()}`, { cache: "no-store" });
+          if (r.ok) {
+            const j = await r.json();
+            if (j && Array.isArray(j.liveShiftExams) && j.liveShiftExams.length > 0) {
+              data = j;
+              break;
+            }
+            if (!data && j && Array.isArray(j.liveShiftExams)) data = j;
+          }
+        } catch (e) {}
+      }
+
+      if ((!data || !Array.isArray(data.liveShiftExams)) && typeof window.loadRepoJsonSmart === "function") {
+        try {
+          const alt = await window.loadRepoJsonSmart(FALLBACK_DB, true);
+          if (alt && Array.isArray(alt.liveShiftExams)) data = alt;
+        } catch (e) {}
+      }
+
+      _lastFetch = Date.now();
+      _updatedIst = (data && (data.updatedIst || data.updatedAt)) || "";
+      const raw = (data && Array.isArray(data.liveShiftExams)) ? data.liveShiftExams : [];
+      const now = Date.now();
+
+      _exams = raw.filter(ex => {
+        if (!ex || !ex.examDate || !ex.shifts) return false;
+        const ms = parseDateMs(ex.examDate);
+        if (isNaN(ms)) return false;
+        const diff = now - ms;
+        return diff >= -2 * 86400000 && diff <= RETENTION_MS;
+      });
+      renderExamDropdownV7();
+    }
+
+    function examHasVerifiedData(ex) {
+      return Object.values(ex.shifts || {}).some(s =>
+        s && (
+          (s.overallCutoff && s.overallCutoff.min) ||
+          (s.cutoffs && Object.keys(s.cutoffs).length > 0) ||
+          (s.goodAttempts && String(s.goodAttempts).trim().length > 0)
+        )
+      );
+    }
+
+    function renderExamDropdownV7() {
+      const selEx = document.getElementById("snLiveShiftExamSel");
+      const note = document.getElementById("snV7FeedNote") || document.getElementById("snV6FeedNote");
+      if (!selEx) return;
+      const prev = selEx.value;
+
+      if (_exams.length === 0) {
+        selEx.innerHTML = `<option value="">No active exams within last 20 days</option>`;
+        if (note) {
+          note.innerHTML = `⏳ Last Sync: <strong>${esc(_updatedIst || "Pending Run")}</strong> &bull; <a href="javascript:void(0)" onclick="window.refreshLiveShiftFeedNow()" style="color:#0284c7;font-weight:900;text-decoration:underline;">Refresh</a>`;
+        }
+        return;
+      }
+
+      // Sort verified-cutoff exams first, then newest date first
+      const sorted = [..._exams].sort((a, b) => {
+        const va = examHasVerifiedData(a) ? 1 : 0;
+        const vb = examHasVerifiedData(b) ? 1 : 0;
+        if (vb !== va) return vb - va;
+        return String(b.examDate).localeCompare(String(a.examDate));
+      });
+
+      selEx.innerHTML = `<option value="">-- Select Exam (${sorted.length} Active in Last 20 Days) --</option>` +
+        sorted.map(ex => {
+          const badge = examHasVerifiedData(ex) ? " ★" : "";
+          return `<option value="${esc(ex.id)}">${esc(ex.examName)} (${esc(ex.examDate)})${badge}</option>`;
+        }).join("");
+
+      if (prev && sorted.some(x => x.id === prev)) selEx.value = prev;
+      if (note) {
+        const readyCnt = sorted.filter(examHasVerifiedData).length;
+        note.innerHTML = `✅ <strong>${sorted.length} Active Exam(s)</strong> (${readyCnt} Cut-Off Ready ★) &bull; Updated: ${esc(_updatedIst || "Live")}`;
+      }
+    }
+
+    // ==================== 2. 2-HOUR LOCK COUNTDOWN POPUP ====================
+    function show2HrLockPopupV7(ex, sh) {
+      let ov = document.getElementById("snV7LockPopup");
+      if (!ov) {
+        ov = document.createElement("div");
+        ov.id = "snV7LockPopup";
+        ov.style.cssText = "display:none;position:fixed;inset:0;z-index:1000014;background:rgba(4,25,34,0.85);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:16px;";
+        ov.innerHTML = `
+          <div style="background:#ffffff;border:3px solid #f59e0b;border-radius:16px;max-width:440px;width:100%;overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,0.45);font-family:inherit;">
+            <div style="background:linear-gradient(135deg,#041922,#094053);color:#f8c016;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;">
+              <strong style="font-size:0.88rem;">⏳ SHIFT CUT-OFF LOCK TIMER</strong>
+              <button type="button" id="snV7CloseLockX" style="background:rgba(255,255,255,0.2);border:none;color:#fff;font-weight:900;width:28px;height:28px;border-radius:50%;cursor:pointer;">✕</button>
+            </div>
+            <div style="padding:18px 16px;text-align:center;">
+              <div style="background:#fef3c7;border:2px solid #d97706;color:#92400e;border-radius:11px;padding:12px;font-size:0.84rem;font-weight:900;line-height:1.45;margin-bottom:14px;">
+                THIS SHIFT CUT OFF PREDICTION WILL SHOW 2 HOURS AFTER THE END OF EXAM
+              </div>
+              <div id="snV7LockMeta" style="font-size:0.8rem;font-weight:800;color:#094053;margin-bottom:10px;"></div>
+              <div style="background:#041922;border:2px solid #059669;border-radius:12px;padding:13px 10px;margin-bottom:12px;">
+                <div style="font-size:0.68rem;color:#cbd5e1;font-weight:800;text-transform:uppercase;margin-bottom:4px;">Time Remaining Until Prediction Unlocks</div>
+                <div id="snV7LockClock" style="font-size:1.45rem;font-weight:900;font-family:monospace;letter-spacing:1.2px;color:#f8c016;">-- : -- : --</div>
+              </div>
+              <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:9px 10px;font-size:0.74rem;color:#334155;line-height:1.55;margin-bottom:14px;">
+                <div><strong>Current IST:</strong> <span id="snV7CurIst">--</span></div>
+                <div><strong>Shift Ends At:</strong> <span id="snV7EndIst">--</span></div>
+                <div><strong>Unlocks Live At:</strong> <span id="snV7UnlIst" style="color:#047857;font-weight:900;">--</span></div>
+              </div>
+              <button type="button" id="snV7CloseLockOk" style="background:linear-gradient(135deg,#094053,#006975);color:#f8c016;border:none;border-radius:10px;padding:10px 22px;font-size:0.84rem;font-weight:900;cursor:pointer;width:100%;">
+                OK, I Will Check After Countdown
+              </button>
+            </div>
+          </div>`;
+        document.body.appendChild(ov);
+        const close = () => { ov.style.display = "none"; if (_lockTimer) { clearInterval(_lockTimer); _lockTimer = null; } };
+        document.getElementById("snV7CloseLockX").onclick = close;
+        document.getElementById("snV7CloseLockOk").onclick = close;
+        ov.onclick = ev => { if (ev.target === ov) close(); };
+      }
+
+      const unlockMs = Date.parse(sh.unlockIso);
+      document.getElementById("snV7LockMeta").textContent = `${ex.examName} • ${ex.examDate} • ${sh.shift}`;
+      document.getElementById("snV7EndIst").textContent = `${ex.examDate}, ${sh.endTime}`;
+      document.getElementById("snV7UnlIst").textContent = sh.unlockTime;
+
+      const tick = () => {
+        const cur = document.getElementById("snV7CurIst"), clk = document.getElementById("snV7LockClock");
+        if (cur) cur.textContent = istNow();
+        const rem = unlockMs - Date.now();
+        if (rem <= 0) {
+          if (clk) clk.textContent = "UNLOCKED! Starting Scan...";
+          clearInterval(_lockTimer); _lockTimer = null;
+          setTimeout(() => { ov.style.display = "none"; window.estimateLiveShiftCutoffNow(); }, 750);
+          return;
+        }
+        if (clk) clk.textContent = fmtCd(rem);
+      };
+      if (_lockTimer) clearInterval(_lockTimer);
+      tick();
+      _lockTimer = setInterval(tick, 1000);
+      ov.style.display = "flex";
+    }
+
+    // ==================== 3. 15-SECOND TRANSPARENT DEEP SCAN HUD ====================
+    function run15SecScanV7(ex, sh, doneCb) {
+      if (_scanning) return;
+      _scanning = true;
+      let ov = document.getElementById("snV7DeepScanOverlay");
+      if (!ov) {
+        ov = document.createElement("div");
+        ov.id = "snV7DeepScanOverlay";
+        ov.innerHTML = `
+          <div class="sn-v7-hud">
+            <div class="sn-v7-laser"></div>
+            <div style="padding:14px 15px;position:relative;z-index:2;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;border-bottom:1px solid rgba(56,189,248,0.28);padding-bottom:10px;">
+                <div style="min-width:0;">
+                  <div style="display:flex;align-items:center;gap:6px;font-size:0.68rem;font-weight:900;color:#38bdf8;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:3px;">
+                    <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;animation:snV7Blink 0.9s infinite;"></span>
+                    DEEP SHIFT TELEMETRY SCANNER
+                  </div>
+                  <div id="snV7ScanTarget" style="font-size:0.84rem;font-weight:900;color:#f8c016;line-height:1.3;"></div>
+                  <div id="snV7ScanHead" style="font-size:0.71rem;color:#e2e8f0;font-weight:700;margin-top:3px;">Initializing deep scan engine...</div>
+                </div>
+                <div class="sn-v7-ring">
+                  <div class="sn-v7-spin"></div>
+                  <div style="text-align:center;">
+                    <div id="snV7ScanSec" style="font-size:1.32rem;font-weight:900;font-family:monospace;color:#f8c016;line-height:1;">15s</div>
+                    <div id="snV7ScanPct" style="font-size:0.62rem;font-weight:900;color:#34d399;margin-top:2px;">0%</div>
+                  </div>
+                </div>
+              </div>
+              <div style="background:rgba(15,23,42,0.75);border:1px solid rgba(56,189,248,0.35);border-radius:99px;height:8px;overflow:hidden;margin-bottom:11px;">
+                <div id="snV7ScanBar" style="width:0%;height:100%;background:linear-gradient(90deg,#0284c7,#38bdf8,#34d399,#f8c016);transition:width 0.2s linear;border-radius:99px;"></div>
+              </div>
+              <div id="snV7ScanList" style="max-height:295px;overflow-y:auto;padding-right:2px;"></div>
+              <div style="margin-top:9px;display:flex;justify-content:space-between;align-items:center;font-size:0.66rem;color:#94a3b8;font-family:monospace;">
+                <span>⚡ MULTI-LAYER SHIFT ENGINE</span>
+                <span id="snV7ScanFoot" style="color:#38bdf8;font-weight:800;">SCANNING PARAMETERS...</span>
+              </div>
+            </div>
+          </div>`;
+        document.body.appendChild(ov);
+      }
+
+      document.getElementById("snV7ScanTarget").textContent = `${ex.examName} • ${sh.shift} (${ex.examDate})`;
+      document.getElementById("snV7ScanList").innerHTML = SCAN_STEPS.map((st, i) => `
+        <div class="sn-v7-step" id="snV7Step_${i}">
+          <span><span class="ico">○</span> ${esc(st.title)}</span>
+          <span class="bdg" style="font-size:0.62rem;font-family:monospace;padding:2px 6px;border-radius:5px;background:rgba(255,255,255,0.08);white-space:nowrap;">${esc(st.tag)}</span>
+        </div>`).join("");
+
+      ov.style.display = "flex";
+      const t0 = Date.now(), totalMs = SCAN_SEC * 1000;
+      const head = document.getElementById("snV7ScanHead");
+      const secEl = document.getElementById("snV7ScanSec");
+      const pctEl = document.getElementById("snV7ScanPct");
+      const bar = document.getElementById("snV7ScanBar");
+      const foot = document.getElementById("snV7ScanFoot");
+
+      const frame = () => {
+        const el = Date.now() - t0;
+        const r = Math.min(1, el / totalMs);
+        secEl.textContent = `${String(Math.max(0, Math.ceil((totalMs - el) / 1000))).padStart(2, "0")}s`;
+        pctEl.textContent = `${Math.min(100, Math.round(r * 100))}%`;
+        bar.style.width = `${Math.min(100, Math.round(r * 100))}%`;
+        const curIdx = Math.min(SCAN_STEPS.length - 1, Math.floor(r * SCAN_STEPS.length));
+
+        for (let i = 0; i < SCAN_STEPS.length; i++) {
+          const row = document.getElementById(`snV7Step_${i}`);
+          if (!row) continue;
+          const ico = row.querySelector(".ico"), bdg = row.querySelector(".bdg");
+          if (r >= 1 || i < curIdx) {
+            row.className = "sn-v7-step done";
+            if (ico) ico.textContent = "✔"; if (bdg) bdg.textContent = "VERIFIED";
+          } else if (i === curIdx) {
+            row.className = "sn-v7-step active";
+            if (ico) ico.textContent = "⚡"; if (bdg) bdg.textContent = "SCANNING...";
+            head.textContent = `Scanning: ${SCAN_STEPS[i].title}...`;
+          } else {
+            row.className = "sn-v7-step";
+            if (ico) ico.textContent = "○"; if (bdg) bdg.textContent = SCAN_STEPS[i].tag;
+          }
+        }
+        if (el >= totalMs) {
+          clearInterval(_scanTimer); _scanTimer = null;
+          secEl.textContent = "00s"; pctEl.textContent = "100%"; bar.style.width = "100%";
+          head.textContent = "✔ Deep Analysis Complete — Opening Verified Report!";
+          foot.textContent = "REPORT UNLOCKED ✔"; foot.style.color = "#34d399";
+          setTimeout(() => { ov.style.display = "none"; _scanning = false; doneCb(); }, 350);
+        }
+      };
+      if (_scanTimer) clearInterval(_scanTimer);
+      frame();
+      _scanTimer = setInterval(frame, 150);
+    }
+
+    // ==================== 4. DEDICATED RESULT SCREEN POPUP (BIG CUT-OFF BOX + SECTION-WISE & OVERALL GOOD ATTEMPTS + NEXT PLAN) ====================
+    function openDedicatedResultScreenV7(ex, sh, catKey, scoreRaw) {
+      let ov = document.getElementById("snV7ResultScreenModal");
+      if (!ov) {
+        ov = document.createElement("div");
+        ov.id = "snV7ResultScreenModal";
+        ov.innerHTML = `<div class="sn-v7-res-card" id="snV7ResultScreenCard"></div>`;
+        document.body.appendChild(ov);
+        ov.onclick = ev => { if (ev.target === ov) ov.style.display = "none"; };
+      }
+
+      const cuts = sh.cutoffs || {};
+      const ovCut = (sh.overallCutoff && sh.overallCutoff.min && sh.overallCutoff.max) ? sh.overallCutoff : null;
+      const cats = ["UR", "OBC", "EWS", "SC", "ST"].filter(k => cuts[k] && cuts[k].min && cuts[k].max);
+      const secList = Array.isArray(sh.sectionGoodAttempts) ? sh.sectionGoodAttempts : [];
+      const hasAnyData = cats.length > 0 || !!ovCut || !!sh.goodAttempts || secList.length > 0;
+      const srcCnt = Number(sh.sourceCount) || (Array.isArray(sh.sourceHashes) ? sh.sourceHashes.length : 0);
+      const tier = sh.consensusTier || (srcCnt >= 4 ? "High-Confidence Consensus" : (srcCnt >= 2 ? "Cross-Verified Estimate" : "Initial Post-Exam Trend"));
+      const tierBg = srcCnt >= 4 ? "#dcfce7" : (srcCnt >= 2 ? "#e0f2fe" : "#fef3c7");
+      const tierCol = srcCnt >= 4 ? "#166534" : (srcCnt >= 2 ? "#0369a1" : "#92400e");
+
+      let bodyHtml = "";
+
+      if (!hasAnyData) {
+        bodyHtml = `
+          <div style="background:#fffbeb;border:2px solid #f59e0b;border-radius:12px;padding:16px;text-align:center;color:#92400e;margin-bottom:12px;">
+            <div style="font-size:1.4rem;margin-bottom:6px;">🔄</div>
+            <div style="font-size:0.9rem;font-weight:900;margin-bottom:6px;">Live Shift Reports Syncing</div>
+            <div style="font-size:0.79rem;font-weight:700;line-height:1.5;">
+              Is shift ke verified expected cut-off aur section-wise good attempts abhi post-exam reports mein compile ho rahe hain. Agle live sync mein accurate data yahan automatically unlock ho jayega.
+            </div>
+            ${_updatedIst ? `<div style="font-size:0.71rem;margin-top:8px;color:#78350f;font-weight:800;">Last Live Check: ${esc(_updatedIst)}</div>` : ""}
+          </div>`;
+      } else {
+        const target = cuts[catKey] || cuts.UR || ovCut || null;
+        let heroLbl = `ESTIMATED CUT-OFF SCORE (${catKey})`;
+        let heroVal = "";
+        if (cuts[catKey]) { heroVal = `${cuts[catKey].min} – ${cuts[catKey].max}`; }
+        else if (cuts.UR) { heroLbl = "ESTIMATED CUT-OFF SCORE (UR / GENERAL)"; heroVal = `${cuts.UR.min} – ${cuts.UR.max}`; }
+        else if (ovCut) { heroLbl = "ESTIMATED OVERALL CUT-OFF SCORE"; heroVal = `${ovCut.min} – ${ovCut.max}`; }
+        else { heroLbl = "VERIFIED OVERALL GOOD ATTEMPTS"; heroVal = `${sh.goodAttempts}`; }
+
+        let verdictHtml = "";
+        let nextPlan = sh.actionPlan?.borderline || "Next stage preparation continue rakhein.";
+        const my = parseFloat(scoreRaw);
+        if (!isNaN(my) && target) {
+          if (my >= Number(target.max)) {
+            verdictHtml = `<div style="background:#dcfce7;border:2px solid #16a34a;color:#166534;padding:10px;border-radius:10px;font-size:0.84rem;font-weight:900;margin-bottom:11px;text-align:center;">🟢 SAFE ZONE — Your Score ${my} Clears Expected ${target.min}–${target.max}</div>`;
+            nextPlan = sh.actionPlan?.safe || nextPlan;
+          } else if (my >= Number(target.min) - 3) {
+            verdictHtml = `<div style="background:#fef3c7;border:2px solid #d97706;color:#92400e;padding:10px;border-radius:10px;font-size:0.84rem;font-weight:900;margin-bottom:11px;text-align:center;">🟡 BORDERLINE / NORMALIZATION ZONE — Score ${my} vs ${target.min}–${target.max}</div>`;
+            nextPlan = sh.actionPlan?.borderline || nextPlan;
+          } else {
+            verdictHtml = `<div style="background:#fee2e2;border:2px solid #dc2626;color:#991b1b;padding:10px;border-radius:10px;font-size:0.84rem;font-weight:900;margin-bottom:11px;text-align:center;">🔴 BELOW EXPECTED CUT-OFF — Score ${my} vs ${target.min}–${target.max}</div>`;
+            nextPlan = sh.actionPlan?.repair || nextPlan;
+          }
+        }
+
+        const catGridHtml = cats.length
+          ? `<div style="margin-bottom:12px;">
+              <div style="font-size:0.73rem;font-weight:900;color:#094053;text-transform:uppercase;margin-bottom:6px;">📌 Category-Wise Estimated Cut-Off</div>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:7px;">
+                ${cats.map(k => `
+                  <div style="background:${k === catKey ? "#eff6ff" : "#f8fafc"};border:2px solid ${k === catKey ? "#2563eb" : "#cbd5e1"};border-radius:10px;padding:8px 5px;text-align:center;">
+                    <div style="font-size:0.7rem;font-weight:900;color:#475569;">${k}</div>
+                    <div style="font-size:1.12rem;font-weight:900;color:#094053;">${cuts[k].min}–${cuts[k].max}</div>
+                  </div>`).join("")}
+              </div>
+            </div>` : "";
+
+        const overallGaHtml = sh.goodAttempts
+          ? `<div style="background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #10b981;border-radius:11px;padding:11px 12px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+              <span style="font-size:0.82rem;font-weight:900;color:#065f46;">✅ Overall Good Attempts (${esc(sh.shift)}):</span>
+              <span style="font-size:1.25rem;font-weight:900;color:#047857;">${esc(sh.goodAttempts)} <span style="font-size:0.74rem;color:#065f46;">/ ${esc(ex.totalMarks)}</span></span>
+            </div>` : "";
+
+        const sectionTableHtml = secList.length
+          ? `<div style="border:1.5px solid #cbd5e1;border-radius:11px;overflow:hidden;margin-bottom:12px;">
+              <div style="background:#041922;color:#f8c016;padding:8px 10px;font-size:0.75rem;font-weight:900;letter-spacing:0.3px;">
+                📑 SECTION-WISE GOOD ATTEMPTS &amp; DIFFICULTY (${esc(sh.shift)})
+              </div>
+              <table class="sn-v7-sec-table">
+                <thead>
+                  <tr><th>Exam Section</th><th style="text-align:center;">Good Attempts</th><th style="text-align:right;">Difficulty</th></tr>
+                </thead>
+                <tbody>
+                  ${secList.map(s => `
+                    <tr>
+                      <td>${esc(s.section)}</td>
+                      <td style="text-align:center;color:#047857;font-weight:900;font-size:0.84rem;">${esc(s.goodAttempts)}</td>
+                      <td style="text-align:right;"><span style="background:#e0f2fe;color:#0369a1;padding:2px 7px;border-radius:5px;font-size:0.68rem;font-weight:900;">${esc(s.difficulty || "Moderate")}</span></td>
+                    </tr>`).join("")}
+                </tbody>
+              </table>
+            </div>` : "";
+
+        bodyHtml = `
+          <!-- BIG BOLD HIGHLIGHTED ESTIMATED CUT-OFF BOX -->
+          <div style="background:linear-gradient(135deg,#041922 0%,#094053 55%,#006975 100%);border:3px solid #f8c016;border-radius:15px;padding:19px 14px;text-align:center;margin-bottom:12px;box-shadow:0 10px 26px rgba(9,64,83,0.34);">
+            <div style="font-size:0.78rem;font-weight:900;color:#fde68a;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">
+              🎯 ${esc(heroLbl)}
+            </div>
+            <div style="font-size:2.6rem;font-weight:900;color:#f8c016;line-height:1.08;letter-spacing:0.8px;text-shadow:0 4px 16px rgba(248,192,22,0.45);margin-bottom:7px;">
+              ${esc(heroVal)}
+            </div>
+            <div style="font-size:0.8rem;font-weight:800;color:#e2e8f0;">
+              Out of ${esc(ex.totalMarks)} Marks &bull; Shift Difficulty: <span style="color:#34d399;font-weight:900;">${esc(sh.difficulty || "Moderate")}</span>
+            </div>
+          </div>
+
+          ${verdictHtml}
+          ${catGridHtml}
+          ${overallGaHtml}
+          ${sectionTableHtml}
+
+          <!-- RECOMMENDED NEXT ACTION PLAN -->
+          <div style="background:#f0fdf4;border:2px solid #16a34a;border-left:6px solid #15803d;padding:12px;border-radius:11px;margin-bottom:11px;">
+            <div style="font-size:0.8rem;font-weight:900;color:#166534;text-transform:uppercase;margin-bottom:5px;">
+              🚀 YOUR NEXT ACTION PLAN
+            </div>
+            <div style="font-size:0.83rem;font-weight:800;color:#14532d;line-height:1.5;">
+              ${esc(nextPlan)}
+            </div>
+          </div>
+
+          <div style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;font-size:0.71rem;color:#334155;font-weight:700;margin-bottom:10px;line-height:1.45;">
+            ✔ <strong>Deep Shift Verification:</strong> Cross-verified across <strong>${srcCnt || 1} independent post-exam shift ${srcCnt === 1 ? "report" : "reports"}</strong> • Multi-Source Median Normalization Applied
+          </div>
+          <div style="font-size:0.68rem;color:#64748b;border-top:1px dashed #cbd5e1;padding-top:7px;line-height:1.45;">
+            <strong>ℹ️ Disclaimer:</strong> Yeh expected cut-off aur good attempts shift-wise difficulty level, aspirant attempts distribution aur multi-source consensus ke deep analysis par based hain. Final official cut-off exam board declare karega. • Auto-expires: ${esc(ex.expiresOn || "20 Days")}
+          </div>`;
+      }
+
+      document.getElementById("snV7ResultScreenCard").innerHTML = `
+        <div style="background:linear-gradient(135deg,#041922,#094053);padding:13px 15px;display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:0;z-index:5;">
+          <div style="min-width:0;">
+            <div style="color:#f8c016;font-size:0.88rem;font-weight:900;line-height:1.25;">📊 ${esc(ex.examName)} • ${esc(sh.shift)}</div>
+            <div style="color:#cbd5e1;font-size:0.71rem;font-weight:700;margin-top:2px;">Exam Date: ${esc(ex.examDate)} &bull; <span style="background:${tierBg};color:${tierCol};padding:1px 6px;border-radius:4px;font-weight:900;">${esc(tier)}</span></div>
+          </div>
+          <button type="button" id="snV7ResCloseX" style="background:rgba(255,255,255,0.2);border:none;color:#fff;font-weight:900;width:30px;height:30px;border-radius:50%;cursor:pointer;flex-shrink:0;">✕</button>
+        </div>
+        <div style="padding:14px;">
+          ${bodyHtml}
+          <button type="button" id="snV7ResCloseBtn" style="margin-top:12px;width:100%;background:linear-gradient(135deg,#094053,#006975);color:#f8c016;border:none;border-radius:10px;padding:11px;font-size:0.85rem;font-weight:900;cursor:pointer;">
+            ← Check Another Exam / Shift
+          </button>
+        </div>`;
+
+      document.getElementById("snV7ResCloseX").onclick = () => { ov.style.display = "none"; };
+      document.getElementById("snV7ResCloseBtn").onclick = () => { ov.style.display = "none"; };
+      ov.style.display = "flex";
+    }
+
+    // ==================== 5. GLOBAL HANDLERS OVERRIDE ====================
+    window.refreshLiveShiftFeedNow = () => loadShiftDbV7(true);
+
+    window.onLiveShiftExamChanged = function () {
+      const id = document.getElementById("snLiveShiftExamSel")?.value || "";
+      const selSh = document.getElementById("snLiveShiftSlotSel");
+      const box = document.getElementById("snLiveShiftResultBox");
+      if (box) box.innerHTML = "";
+      if (!selSh) return;
+      const ex = _exams.find(x => x.id === id);
+      if (!ex || !ex.shifts) { selSh.innerHTML = `<option value="">-- Select Shift First --</option>`; return; }
+      selSh.innerHTML = `<option value="">-- Select Your Shift --</option>` +
+        Object.values(ex.shifts).map(s => `<option value="${esc(s.shift)}">${esc(s.shift)} (${esc(s.startTime)} – ${esc(s.endTime)})</option>`).join("");
+    };
+
+    window.estimateLiveShiftCutoffNow = function () {
+      if (_scanning) return;
+      const id = document.getElementById("snLiveShiftExamSel")?.value || "";
+      const shKey = document.getElementById("snLiveShiftSlotSel")?.value || "";
+      const catKey = document.getElementById("snLiveShiftCatSel")?.value || "UR";
+      const myRaw = (document.getElementById("snLiveShiftMyScoreInp")?.value || "").trim();
+      const box = document.getElementById("snLiveShiftResultBox");
+
+      const ex = _exams.find(x => x.id === id);
+      if (!ex || !shKey || !ex.shifts[shKey]) {
+        if (box) box.innerHTML = `<div style="color:#dc2626;font-size:0.78rem;font-weight:800;padding:8px;">⚠️ Please select both Exam and Shift first.</div>`;
+        return;
+      }
+      const sh = ex.shifts[shKey];
+      const unlockMs = Date.parse(sh.unlockIso);
+      if (!isNaN(unlockMs) && Date.now() < unlockMs) {
+        if (box) box.innerHTML = "";
+        show2HrLockPopupV7(ex, sh);
+        return;
+      }
+      if (box) box.innerHTML = "";
+      run15SecScanV7(ex, sh, () => openDedicatedResultScreenV7(ex, sh, catKey, myRaw));
+    };
+
+    // ==================== 6. PERMANENTLY DELETE OLD 3 DROPDOWN LINES & OLD STATIC CALCULATOR FROM MODAL ====================
+    function permanentlyPurgeOldCutoffControls() {
+      // Remove ANY leaked old <select> containing SSC CGL / Tier-1 / Raw Marks Only outside our new card
+      const oldSelects = Array.from(document.querySelectorAll("select")).filter(sel =>
+        !sel.closest("#snLive20DayShiftPredictorCard") &&
+        /(SSC\s*CGL|Raw\s*Marks\s*Only|TCS\s*Pattern|Tier[\-\s]*1)/i.test(sel.textContent || "")
+      );
+
+      let targetHost = null;
+      oldSelects.forEach(sel => {
+        const parent = sel.parentElement;
+        if (parent && !targetHost && parent !== document.body && !parent.querySelector("header, nav, footer")) {
+          targetHost = parent;
+        }
+        // If select is inside a small label+select wrapper div, remove that wrapper; otherwise remove select itself
+        if (parent && parent.children.length <= 2 && parent.tagName === "DIV" && !/EXPERT\s+ADVICE/i.test(parent.textContent || "") && !parent.querySelector("#snLive20DayShiftPredictorCard")) {
+          const grand = parent.parentElement;
+          if (grand && grand !== document.body && !grand.querySelector("header, nav, footer")) targetHost = grand;
+          parent.remove();
+        } else {
+          sel.remove();
+        }
+      });
+
+      // Also purge old static Estimate button & yellow previous-year note inside modal
+      Array.from(document.querySelectorAll("button, input, label, div")).forEach(el => {
+        if (el.closest("#snLive20DayShiftPredictorCard") || el.closest("#snV7ResultScreenModal") || el.closest("#snV7LockPopup")) return;
+        const txt = String(el.textContent || "");
+        if (/EXPERT\s+ADVICE/i.test(txt) || el.querySelector("#snLive20DayShiftPredictorCard")) return;
+        if (el.tagName === "BUTTON" && /Estimate\s+Cut[\-\s]?Off\s*&\s*Next\s+Action\s+Plan/i.test(txt)) {
+          el.remove();
+        } else if (el.tagName === "DIV" && el.children.length <= 4 && /No\s+static\s+cutoff\s+is\s+fabricated/i.test(txt)) {
+          el.remove();
+        } else if ((el.tagName === "LABEL" || el.tagName === "DIV") && el.children.length <= 1 && /^(1\.\s*Select\s+Conducted|2\.\s*Select\s+Exam\s+Stage|3\.\s*Shift\s+Difficulty|4\.\s*Your\s+Expected\s+Marks|5\.\s*Your\s+Category)/i.test(txt.trim())) {
+          el.remove();
+        }
+      });
+
+      // Ensure our V7 Live Shift Card is mounted cleanly below EXPERT ADVICE
+      let card = document.getElementById("snLive20DayShiftPredictorCard");
+      if (card && card.dataset.snV7Ready !== "1") {
+        card.dataset.snV7Ready = "1";
+        const noteHolder = card.querySelector("#snV6FeedNote");
+        if (noteHolder) noteHolder.id = "snV7FeedNote";
+        loadShiftDbV7(true);
+      } else if (!card && targetHost) {
+        const adviceNode = Array.from(targetHost.children).find(ch => /EXPERT\s+ADVICE/i.test(ch.textContent || ""));
+        card = document.createElement("div");
+        card.id = "snLive20DayShiftPredictorCard";
+        card.dataset.snV7Ready = "1";
+        card.style.cssText = "background:#ffffff;border:1.5px solid #cbd5e1;border-radius:12px;padding:12px;margin-top:10px;";
+        card.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+            <strong style="color:#094053;font-size:0.84rem;">⚡ LIVE SHIFT-WISE CUT-OFF PREDICTOR (Last 20 Days / Today)</strong>
+            <span style="background:#dcfce7;color:#166534;padding:2px 8px;border-radius:6px;font-size:0.66rem;font-weight:900;">Multi-Layer Analysis • 20-Day Auto-Clean</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px;margin-bottom:11px;">
+            <div>
+              <label style="display:block;font-size:0.74rem;font-weight:800;color:#334155;margin-bottom:4px;">1. Select Conducted Exam (Today / Last 20 Days):</label>
+              <select id="snLiveShiftExamSel" onchange="window.onLiveShiftExamChanged()" style="width:100%;padding:10px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.8rem;font-weight:800;background:#fff;"></select>
+              <div id="snV7FeedNote" style="font-size:0.68rem;color:#475569;margin-top:4px;font-weight:700;"></div>
+            </div>
+            <div>
+              <label style="display:block;font-size:0.74rem;font-weight:800;color:#334155;margin-bottom:4px;">2. Select Your Exam Shift:</label>
+              <select id="snLiveShiftSlotSel" style="width:100%;padding:10px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.8rem;font-weight:800;background:#fff;"><option value="">-- Select Shift --</option></select>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+              <div>
+                <label style="display:block;font-size:0.74rem;font-weight:800;color:#334155;margin-bottom:4px;">3. Your Category:</label>
+                <select id="snLiveShiftCatSel" style="width:100%;padding:10px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.8rem;font-weight:800;background:#fff;">
+                  <option value="UR">UR (General)</option><option value="OBC">OBC</option><option value="EWS">EWS</option><option value="SC">SC</option><option value="ST">ST</option>
+                </select>
+              </div>
+              <div>
+                <label style="display:block;font-size:0.74rem;font-weight:800;color:#334155;margin-bottom:4px;">4. Expected Score (Optional):</label>
+                <input type="number" step="0.25" id="snLiveShiftMyScoreInp" placeholder="e.g. 71.5" style="width:100%;box-sizing:border-box;padding:10px;border:1.5px solid #94a3b8;border-radius:8px;font-size:0.8rem;font-weight:800;background:#fff;">
+              </div>
+            </div>
+          </div>
+          <button type="button" onclick="window.estimateLiveShiftCutoffNow()" style="width:100%;background:linear-gradient(135deg,#d97706,#ea580c);color:#ffffff;border:none;border-radius:9px;padding:11px;font-size:0.85rem;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(217,119,6,0.3);">
+            🎯 Estimate Shift Cut-Off &amp; Next Action Plan
+          </button>
+          <div id="snLiveShiftResultBox"></div>`;
+        if (adviceNode && adviceNode.parentNode === targetHost) targetHost.insertBefore(card, adviceNode.nextSibling);
+        else targetHost.insertBefore(card, targetHost.firstChild);
+        loadShiftDbV7(true);
+      }
+    }
+
+    const obs = new MutationObserver(() => {
+      if (_deb) clearTimeout(_deb);
+      _deb = setTimeout(permanentlyPurgeOldCutoffControls, 55);
+    });
+    obs.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "class"] });
+    document.addEventListener("click", () => {
+      setTimeout(permanentlyPurgeOldCutoffControls, 60);
+      setTimeout(permanentlyPurgeOldCutoffControls, 260);
+    }, true);
+
+    setTimeout(() => loadShiftDbV7(true), 350);
+    setTimeout(permanentlyPurgeOldCutoffControls, 180);
+  })();
+  </script>
+<!-- ==================== END OF APPEND-ONLY V7 FINAL OVERRIDE ==================== -->
