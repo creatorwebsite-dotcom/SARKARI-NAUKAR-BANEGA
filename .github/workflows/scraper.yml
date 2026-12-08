@@ -74,7 +74,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Snapshot Pre-Run Valid Databases (17-File Rollback Vault)
+      - name: Snapshot Pre-Run Valid Databases (18-File Rollback Vault)
         run: |
           mkdir -p /tmp/sn_backup
           BACKUP_FILES=(
@@ -92,6 +92,7 @@ jobs:
             editorial_day3.json
             daily_gk_live.json
             cutoff_live_feed.json
+            shift_cutoff_20d_db.json
             admin_boxes.json
             google_jobs_schema.json
             sitemap.xml
@@ -215,7 +216,8 @@ jobs:
               "editorial_day2.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 2, "file": "editorial_day2.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
               "editorial_day3.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 3, "file": "editorial_day3.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
               "daily_gk_live.json": {"portalBrand": brand, "sourceIsolation": "NON_EDITORIAL_24H_TOPIC_CA_ONLY", "updatedAt": now_ist_str, "totalQuestions": 0, "questions": []},
-              "cutoff_live_feed.json": {"portalBrand": brand, "updatedAt": now_ist_iso, "updatedIst": now_ist_str, "retentionDays": 20, "analysisMethodology": "Multi-Source Post-Exam Shift Normalization & Median Consensus", "totalExams": 0, "totalLiveShiftExams": 0, "exams": [], "liveShiftExams": []},
+              "cutoff_live_feed.json": {"portalBrand": brand, "updatedAt": now_ist_iso, "updatedIst": now_ist_str, "retentionDays": 20, "analysisMethodology": "Multi-Source Post-Exam Shift Normalization, Section-Wise Good Attempts & Median Consensus", "totalExams": 0, "totalLiveShiftExams": 0, "exams": [], "liveShiftExams": []},
+              "shift_cutoff_20d_db.json": {"portalBrand": brand, "schemaVersion": "7.0-dedicated-20d-shift-cutoff", "updatedAt": now_ist_iso, "updatedIst": now_ist_str, "retentionDays": 20, "analysisMethodology": "Multi-Source Post-Exam Shift Normalization, Section-Wise Good Attempts & Median Consensus", "totalLiveShiftExams": 0, "liveShiftExams": []},
               "admin_boxes.json": {"portal_brand": brand, "updated_at": now_ist_str},
               "google_jobs_schema.json": {"@context": "https://schema.org", "@graph": []}
           }
@@ -224,7 +226,7 @@ jobs:
               "jobs_database.json", "jobs_part1_latest.json", "jobs_part2_results_admit.json",
               "jobs_part3_keys_syl_adm.json", "jobs_dates.json", "jobs_links.json",
               "jobs_content.json", "exam_blueprints.json", "cutoff_live_feed.json",
-              "google_jobs_schema.json"
+              "shift_cutoff_20d_db.json", "google_jobs_schema.json"
           ]
           EDITORIAL_FILES = [
               "the_hindu_daily.json", "editorial_day1.json", "editorial_day2.json",
@@ -290,23 +292,27 @@ jobs:
                   elif fname == "the_hindu_daily.json" and int(prev.get("totalArticles", 0)) >= 3 and int(cur.get("totalArticles", 0)) == 0:
                       restore_from_backup(fname, "unexpected zero-editorial wipe")
                       rollbacks.append(fname)
+                  elif fname in ("cutoff_live_feed.json", "shift_cutoff_20d_db.json") and len(prev.get("liveShiftExams") or []) >= 1 and len(cur.get("liveShiftExams") or []) == 0:
+                      restore_from_backup(fname, "unexpected zero liveShiftExams wipe")
+                      rollbacks.append(fname)
 
-          # Brand-Neutral Safety Guard on cutoff_live_feed.json (Zero third-party portal names in public JSON)
-          cut_obj = load_json_strict("cutoff_live_feed.json")
-          if isinstance(cut_obj, dict):
-              cut_dirty = False
-              if "monitoredPortals" in cut_obj:
-                  cut_obj.pop("monitoredPortals", None)
-                  cut_dirty = True
-              for ex in (cut_obj.get("liveShiftExams") or []):
-                  if isinstance(ex, dict) and isinstance(ex.get("shifts"), dict):
-                      for sh in ex["shifts"].values():
-                          if isinstance(sh, dict) and "sources" in sh:
-                              sh.pop("sources", None)
-                              cut_dirty = True
-              if cut_dirty:
-                  atomic_write("cutoff_live_feed.json", cut_obj)
-                  print("[Brand Guard] Stripped third-party source names from cutoff_live_feed.json.")
+          # Brand-Neutral Safety Guard on BOTH cutoff_live_feed.json and shift_cutoff_20d_db.json
+          for cut_file in ("cutoff_live_feed.json", "shift_cutoff_20d_db.json"):
+              cut_obj = load_json_strict(cut_file)
+              if isinstance(cut_obj, dict):
+                  cut_dirty = False
+                  if "monitoredPortals" in cut_obj:
+                      cut_obj.pop("monitoredPortals", None)
+                      cut_dirty = True
+                  for ex in (cut_obj.get("liveShiftExams") or []):
+                      if isinstance(ex, dict) and isinstance(ex.get("shifts"), dict):
+                          for sh in ex["shifts"].values():
+                              if isinstance(sh, dict) and "sources" in sh:
+                                  sh.pop("sources", None)
+                                  cut_dirty = True
+                  if cut_dirty:
+                      atomic_write(cut_file, cut_obj)
+                      print(f"[Brand Guard] Stripped third-party source names from {cut_file}.")
 
           if os.path.exists("sitemap.xml"):
               try:
@@ -348,8 +354,8 @@ jobs:
           adm["last_2hr_sync_ist"] = now_ist_str
           adm["last_2hr_sync_iso"] = now_ist_iso
           if status_info.get("recruitment_bot") == "ok":
-              adm["posts_last_auto_ist"] = adm.get("posts_last_auto_ist") or now_ist_str
-              adm["cutoff_last_auto_ist"] = adm.get("cutoff_last_auto_ist") or now_ist_str
+              adm["posts_last_auto_ist"] = now_ist_str
+              adm["cutoff_last_auto_ist"] = now_ist_str
           if status_info.get("editorial_bot") == "ok":
               adm["editorial_sync_ist"] = adm.get("editorial_sync_ist") or now_ist_str
               adm["daily_gk_sync_ist"] = adm.get("daily_gk_sync_ist") or now_ist_str
@@ -369,7 +375,15 @@ jobs:
 
           ed_manifest = load_json_strict("the_hindu_daily.json") or {}
           gk_doc = load_json_strict("daily_gk_live.json") or {}
-          cut_final = load_json_strict("cutoff_live_feed.json") or {}
+          db_final = load_json_strict("shift_cutoff_20d_db.json") or load_json_strict("cutoff_live_feed.json") or {}
+          live_exams_list = db_final.get("liveShiftExams") or []
+          ready_cutoffs = sum(
+              1 for ex in live_exams_list
+              if isinstance(ex, dict) and any(
+                  isinstance(s, dict) and (s.get("cutoffs") or s.get("overallCutoff") or s.get("goodAttempts"))
+                  for s in (ex.get("shifts") or {}).values()
+              )
+          )
 
           summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary_path:
@@ -379,17 +393,17 @@ jobs:
                   sm.write(f"- **Run Mode:** `{run_mode}` | **Manual Purge:** `{force_purge}`\n")
                   sm.write(f"- **Editorial & 24h GK Engine:** `{status_info.get('editorial_bot')}` {status_info.get('editorial_error', '')}\n")
                   sm.write(f"- **Recruitment & Shift Cut-Off Engine:** `{status_info.get('recruitment_bot')}` {status_info.get('recruitment_error', '')}\n")
-                  sm.write(f"- **Live Counts:** Posts=`{len(master_jobs) if isinstance(master_jobs, list) else 0}` | Editorial(3-Day)=`{ed_manifest.get('totalArticles', 0)}` (Slot: `{ed_manifest.get('activeSlot', 'N/A')}`) | 24h GK=`{gk_doc.get('totalQuestions', 0)}` | 20-Day Shift Cut-Offs=`{len(cut_final.get('liveShiftExams') or [])}`\n")
+                  sm.write(f"- **Live Counts:** Posts=`{len(master_jobs) if isinstance(master_jobs, list) else 0}` | Editorial(3-Day)=`{ed_manifest.get('totalArticles', 0)}` (Slot: `{ed_manifest.get('activeSlot', 'N/A')}`) | 24h GK=`{gk_doc.get('totalQuestions', 0)}` | 20-Day Shift Cut-Offs=`{len(live_exams_list)}` (Verified Ready=`{ready_cutoffs}`)\n")
                   sm.write(f"- **Rollbacks Triggered:** `{sorted(set(rollbacks)) or 'None'}`\n\n")
                   sm.write("| File | Size (KB) | API 1MB Guard |\n| :--- | :---: | :---: |\n")
                   for k, v in file_sizes_kb.items():
                       flag = "Near 1MB" if v >= 850 else "Safe"
                       sm.write(f"| `{k}` | {v} KB | {flag} |\n")
 
-          print(f"[Integrity Gate] All 17 files verified. Largest: {max(file_sizes_kb.values()) if file_sizes_kb else 0} KB.")
+          print(f"[Integrity Gate] All 18 files verified. 20d Shift DB={len(live_exams_list)} (Ready={ready_cutoffs}). Largest: {max(file_sizes_kb.values()) if file_sizes_kb else 0} KB.")
           PYEOF
 
-      - name: Conflict-Proof Commit & Push All 17 Split-JSON Portal Files
+      - name: Conflict-Proof Commit & Push All 18 Split-JSON Portal Files
         run: |
           git config user.name "Sarkari Naukar Banega Bot"
           git config user.email "actions-bot@users.noreply.github.com"
@@ -409,6 +423,7 @@ jobs:
             editorial_day3.json
             daily_gk_live.json
             cutoff_live_feed.json
+            shift_cutoff_20d_db.json
             admin_boxes.json
             google_jobs_schema.json
             sitemap.xml
