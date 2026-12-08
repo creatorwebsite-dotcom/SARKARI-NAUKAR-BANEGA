@@ -2,10 +2,45 @@
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "scope_lock": "BROADSHEET_MODAL_ONLY",
   "splitVersion": 2,
-  "updatedAt": "08 Dec 2026, 07:31:29 AM IST",
-  "updatedIso": "2026-12-08T07:31:29+05:30",
+  "updatedAt": "08 Dec 2026, 09:31:30 AM IST",
+  "updatedIso": "2026-12-08T09:31:30+05:30",
   "maxDays": 3,
   "dailyRange": "10-20",
+  "topicSequence": [
+    {
+      "topic": "Editorial",
+      "quota": 4
+    },
+    {
+      "topic": "Economy & Financial",
+      "quota": 3
+    },
+    {
+      "topic": "International",
+      "quota": 3
+    },
+    {
+      "topic": "Political",
+      "quota": 3
+    },
+    {
+      "topic": "Awards & Sports",
+      "quota": 2
+    },
+    {
+      "topic": "Science & Tech",
+      "quota": 2
+    },
+    {
+      "topic": "Environment & Schemes",
+      "quota": 2
+    },
+    {
+      "topic": "Defence & National",
+      "quota": 1
+    }
+  ],
+  "activeSlot": "06:00 AM IST",
   "availableDates": [
     "2026-12-08",
     "2026-12-07",
@@ -23,7 +58,7 @@
       "date": "2026-12-08",
       "dateDisplay": "2026-12-08",
       "count": 20,
-      "paragraphs": 89
+      "paragraphs": 98
     },
     {
       "slot": 2,
