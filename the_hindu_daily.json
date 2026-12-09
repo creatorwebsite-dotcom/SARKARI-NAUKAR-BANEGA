@@ -2,9 +2,45 @@
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "scope_lock": "BROADSHEET_MODAL_ONLY",
   "splitVersion": 2,
-  "updatedAt": "9/12/2026, 10:49:49 am",
-  "updatedIso": "2026-12-09T05:20:02.536Z",
+  "updatedAt": "09 Dec 2026, 11:31:30 AM IST",
+  "updatedIso": "2026-12-09T11:31:30+05:30",
   "maxDays": 3,
+  "dailyRange": "10-20",
+  "topicSequence": [
+    {
+      "topic": "Editorial",
+      "quota": 4
+    },
+    {
+      "topic": "Economy & Financial",
+      "quota": 3
+    },
+    {
+      "topic": "International",
+      "quota": 3
+    },
+    {
+      "topic": "Political",
+      "quota": 3
+    },
+    {
+      "topic": "Awards & Sports",
+      "quota": 2
+    },
+    {
+      "topic": "Science & Tech",
+      "quota": 2
+    },
+    {
+      "topic": "Environment & Schemes",
+      "quota": 2
+    },
+    {
+      "topic": "Defence & National",
+      "quota": 1
+    }
+  ],
+  "activeSlot": "10:00 AM IST",
   "availableDates": [
     "2026-12-09",
     "2026-12-08",
@@ -21,22 +57,25 @@
       "file": "editorial_day1.json",
       "date": "2026-12-09",
       "dateDisplay": "2026-12-09",
-      "count": 18
+      "count": 19,
+      "paragraphs": 157
     },
     {
       "slot": 2,
       "file": "editorial_day2.json",
       "date": "2026-12-08",
       "dateDisplay": "2026-12-08",
-      "count": 17
+      "count": 17,
+      "paragraphs": 84
     },
     {
       "slot": 3,
       "file": "editorial_day3.json",
       "date": "2026-12-07",
       "dateDisplay": "2026-12-07",
-      "count": 85
+      "count": 20,
+      "paragraphs": 83
     }
   ],
-  "totalArticles": 120
+  "totalArticles": 56
 }
