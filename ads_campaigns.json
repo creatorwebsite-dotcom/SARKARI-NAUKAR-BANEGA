@@ -1,9 +1,9 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 1:17:12 pm IST",
-  "updatedAtMs": 1796802432143,
-  "totalCampaigns": 4,
+  "updatedIst": "9/12/2026, 1:17:27 pm IST",
+  "updatedAtMs": 1796802447415,
+  "totalCampaigns": 3,
   "analyticsWebhookUrl": "",
   "ads": {
     "adsense": {
@@ -33,67 +33,6 @@
       "expiryDate": ""
     },
     "campaigns": [
-      {
-        "id": "ad_1796789865315_2072",
-        "name": "[SAMPLE] All-India Free Mock Test Portal — Check Live Percentile",
-        "category": "url",
-        "format": "native_link",
-        "position": "top_header",
-        "trigger": "immediate",
-        "mode": "option_a",
-        "delaySec": 0,
-        "watchSec": 0,
-        "cooldownHours": 0,
-        "blurPx": 0,
-        "startDate": "2026-12-09",
-        "expiryDate": "2027-01-08",
-        "videoUrl": "",
-        "imageUrl": "https://placehold.co/800x240/0f172a/34d399?text=All-India+Free+CBT+Mock+Portal",
-        "bookPdfUrl": "",
-        "apkUrl": "",
-        "mediaUrl": "https://placehold.co/800x240/0f172a/34d399?text=All-India+Free+CBT+Mock+Portal",
-        "targetUrl": "https://example.com/free-all-india-mock",
-        "ctaText": "Attempt Free Mock →",
-        "priceOffer": "Free Entry",
-        "priceMrp": "",
-        "discountPct": 0,
-        "couponCode": "",
-        "badgeText": "PARTNER PORTAL",
-        "desc": "Attempt TCS-pattern Live CBT Mock Test with instant All-India Rank & detailed solution report.",
-        "customHtml": "",
-        "active": true,
-        "billing": {
-          "model": "flat_deal",
-          "flatAmount": 0,
-          "cpmRate": 0,
-          "cpcRate": 0,
-          "dailyRate": 0,
-          "maxBudget": 0,
-          "maxImpressions": 0,
-          "maxClicks": 0,
-          "verifiedViews": 0,
-          "verifiedClicks": 0
-        },
-        "customBtn": {
-          "enabled": false,
-          "label": "",
-          "color": "indigo",
-          "action": "open_url",
-          "value": "",
-          "message": ""
-        },
-        "targeting": {
-          "device": "all",
-          "hourStart": 0,
-          "hourEnd": 23,
-          "priority": 5
-        },
-        "abTest": {
-          "enabled": false,
-          "titleB": "",
-          "ctaB": ""
-        }
-      },
       {
         "id": "ad_1796789852155_4372",
         "name": "[SAMPLE] Ergonomic Study Table Lamp + Exam Timer Combo Pack",
@@ -278,7 +217,7 @@
         }
       }
     ],
-    "updatedAtMs": 1796802432143,
+    "updatedAtMs": 1796802447415,
     "analyticsWebhookUrl": ""
   }
 }
