@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 7:51:06 am",
-  "last_2hr_sync_ist": "9/12/2026, 7:51:06 am",
+  "updated_at": "9/12/2026, 8:03:03 am",
+  "last_2hr_sync_ist": "9/12/2026, 8:03:03 am",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -152,7 +152,7 @@
         "category": "video_reel",
         "format": "video_mp4",
         "position": "center_popup",
-        "trigger": "immediate",
+        "trigger": "on_post_open",
         "mode": "option_b",
         "delaySec": 10,
         "watchSec": 8,
@@ -225,7 +225,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T02:21:06.545Z",
+  "last_2hr_sync_iso": "2026-12-09T02:33:03.791Z",
   "window_days": 15,
   "pruned_posts_last_run": 0,
   "unseen_auto_published_count": 2,
