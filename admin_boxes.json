@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 9:48:56 am",
-  "last_2hr_sync_ist": "9/12/2026, 9:48:56 am",
+  "updated_at": "9/12/2026, 10:37:59 am",
+  "last_2hr_sync_ist": "9/12/2026, 10:37:59 am",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -146,6 +146,36 @@
       "expiryDate": ""
     },
     "campaigns": [
+      {
+        "id": "ad_1796792742511_2963",
+        "name": "[SAMPLE] Live Marathon Class — 500 Expected GA Questions for Mains",
+        "category": "youtube",
+        "format": "youtube_embed",
+        "position": "editorial_reader",
+        "trigger": "immediate",
+        "mode": "option_a",
+        "delaySec": 0,
+        "watchSec": 0,
+        "cooldownHours": 0,
+        "blurPx": 0,
+        "startDate": "2026-12-09",
+        "expiryDate": "2027-01-08",
+        "videoUrl": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+        "imageUrl": "https://placehold.co/800x450/7f1d1d/fef08a?text=YouTube+Live+Marathon+Class",
+        "bookPdfUrl": "https://example.com/marathon-class-notes.pdf",
+        "apkUrl": "",
+        "mediaUrl": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+        "targetUrl": "https://www.youtube.com/@examplechannel",
+        "ctaText": "▶️ Watch Live on YouTube",
+        "priceOffer": "Free Live",
+        "priceMrp": "",
+        "discountPct": 0,
+        "couponCode": "",
+        "badgeText": "LIVE MARATHON",
+        "desc": "Last 6 Months Banking, Economy & Static GK Revision with Free Class PDF Download.",
+        "customHtml": "",
+        "active": true
+      },
       {
         "id": "ad_1796789906735_9849",
         "name": "[SAMPLE] Flat 60% OFF Annual Banking + SSC Test Series Pass",
@@ -435,7 +465,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T04:18:56.005Z",
+  "last_2hr_sync_iso": "2026-12-09T05:07:59.620Z",
   "window_days": 15,
   "pruned_posts_last_run": 0,
   "unseen_auto_published_count": 2,
