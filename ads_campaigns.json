@@ -1,8 +1,8 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 1:23:22 pm IST",
-  "updatedAtMs": 1796802802662,
+  "updatedIst": "9/12/2026, 1:24:14 pm IST",
+  "updatedAtMs": 1796802854086,
   "totalCampaigns": 2,
   "analyticsWebhookUrl": "",
   "ads": {
@@ -39,7 +39,7 @@
         "category": "coaching",
         "format": "video_mp4",
         "position": "below_trending",
-        "trigger": "on_post_open",
+        "trigger": "immediate",
         "mode": "option_a",
         "delaySec": 0,
         "watchSec": 0,
@@ -156,7 +156,7 @@
         }
       }
     ],
-    "updatedAtMs": 1796802802662,
+    "updatedAtMs": 1796802854086,
     "analyticsWebhookUrl": ""
   }
 }
