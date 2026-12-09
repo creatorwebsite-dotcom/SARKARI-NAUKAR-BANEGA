@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 1:18:54 pm",
-  "last_2hr_sync_ist": "9/12/2026, 1:18:54 pm",
+  "updated_at": "9/12/2026, 1:19:00 pm",
+  "last_2hr_sync_ist": "9/12/2026, 1:19:00 pm",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -145,69 +145,7 @@
       "startDate": "",
       "expiryDate": ""
     },
-    "campaigns": [
-      {
-        "id": "ad_1796782317695_4469",
-        "name": "Target Banking & SSC 2027 Foundation Batch",
-        "category": "video_reel",
-        "format": "video_mp4",
-        "position": "center_popup",
-        "trigger": "on_post_open",
-        "mode": "option_b",
-        "delaySec": 2,
-        "watchSec": 8,
-        "cooldownHours": 12,
-        "blurPx": 6,
-        "startDate": "2026-12-09",
-        "expiryDate": "2026-12-10",
-        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-        "imageUrl": "https://placehold.co/800x450/1e293b/ffffff?text=Banking+%26+SSC+2027+Live+Batch",
-        "bookPdfUrl": "",
-        "apkUrl": "",
-        "mediaUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-        "targetUrl": "https://example.com/enroll-batch",
-        "ctaText": "",
-        "priceOffer": "Enroll Now @ ₹499",
-        "priceMrp": "2000",
-        "discountPct": 75,
-        "couponCode": "Save 300",
-        "badgeText": "SPONSORED • 80% OFF",
-        "desc": "Complete Maths, Reasoning, English & Current Affairs Live + Recorded Classes with 500+ Mock Tests & PDF Notes. Offer valid for first 100 students only!",
-        "customHtml": "",
-        "active": true,
-        "billing": {
-          "model": "flat_deal",
-          "flatAmount": 0,
-          "cpmRate": 0,
-          "cpcRate": 0,
-          "dailyRate": 0,
-          "maxBudget": 0,
-          "maxImpressions": 0,
-          "maxClicks": 0,
-          "verifiedViews": 0,
-          "verifiedClicks": 0
-        },
-        "customBtn": {
-          "enabled": false,
-          "label": "",
-          "color": "indigo",
-          "action": "open_url",
-          "value": "",
-          "message": ""
-        },
-        "targeting": {
-          "device": "all",
-          "hourStart": 0,
-          "hourEnd": 23,
-          "priority": 5
-        },
-        "abTest": {
-          "enabled": false,
-          "titleB": "",
-          "ctaB": ""
-        }
-      }
-    ]
+    "campaigns": []
   },
   "blur24hAd": {
     "enabled": false,
@@ -256,7 +194,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T07:48:54.229Z",
+  "last_2hr_sync_iso": "2026-12-09T07:49:00.494Z",
   "window_days": 15,
   "pruned_posts_last_run": 2,
   "unseen_auto_published_count": 12,
