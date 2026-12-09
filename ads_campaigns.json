@@ -1,8 +1,8 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 1:24:14 pm IST",
-  "updatedAtMs": 1796802854086,
+  "updatedIst": "9/12/2026, 1:24:27 pm IST",
+  "updatedAtMs": 1796802867340,
   "totalCampaigns": 2,
   "analyticsWebhookUrl": "",
   "ads": {
@@ -100,7 +100,7 @@
         "category": "video_reel",
         "format": "video_mp4",
         "position": "center_popup",
-        "trigger": "on_post_open",
+        "trigger": "delay_timer",
         "mode": "option_b",
         "delaySec": 2,
         "watchSec": 8,
@@ -156,7 +156,7 @@
         }
       }
     ],
-    "updatedAtMs": 1796802854086,
+    "updatedAtMs": 1796802867340,
     "analyticsWebhookUrl": ""
   }
 }
