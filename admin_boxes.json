@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 9:39:43 am",
-  "last_2hr_sync_ist": "9/12/2026, 9:39:43 am",
+  "updated_at": "9/12/2026, 9:41:02 am",
+  "last_2hr_sync_ist": "9/12/2026, 9:41:02 am",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -152,7 +152,7 @@
         "category": "coaching",
         "format": "video_mp4",
         "position": "below_trending",
-        "trigger": "immediate",
+        "trigger": "on_post_open",
         "mode": "option_a",
         "delaySec": 0,
         "watchSec": 0,
@@ -255,7 +255,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T04:09:43.199Z",
+  "last_2hr_sync_iso": "2026-12-09T04:11:02.694Z",
   "window_days": 15,
   "pruned_posts_last_run": 0,
   "unseen_auto_published_count": 2,
