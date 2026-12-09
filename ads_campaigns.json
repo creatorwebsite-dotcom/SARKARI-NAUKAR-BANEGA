@@ -1,8 +1,8 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 3:19:35 pm IST",
-  "updatedAtMs": 1796809775709,
+  "updatedIst": "9/12/2026, 3:21:52 pm IST",
+  "updatedAtMs": 1796809912724,
   "totalCampaigns": 1,
   "analyticsWebhookUrl": "",
   "ads": {
@@ -38,8 +38,8 @@
         "name": "[SAMPLE] ExamPrep Pro Mock Test Android App (v4.2 APK)",
         "category": "apk",
         "format": "apk_box",
-        "position": "marquee_ticker",
-        "trigger": "on_post_open",
+        "position": "full_screen_blur_24h",
+        "trigger": "on_tool_click",
         "mode": "option_b",
         "delaySec": 0,
         "watchSec": 0,
@@ -95,7 +95,7 @@
         }
       }
     ],
-    "updatedAtMs": 1796809775709,
+    "updatedAtMs": 1796809912724,
     "analyticsWebhookUrl": ""
   }
 }
