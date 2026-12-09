@@ -147,67 +147,6 @@
     },
     "campaigns": [
       {
-        "id": "ad_1796789873503_3149",
-        "name": "[SAMPLE] Instant Photo Resizer & Govt Form Autofill Helper",
-        "category": "age_tool",
-        "format": "image_banner",
-        "position": "top_header",
-        "trigger": "immediate",
-        "mode": "option_a",
-        "delaySec": 0,
-        "watchSec": 0,
-        "cooldownHours": 0,
-        "blurPx": 0,
-        "startDate": "2026-12-09",
-        "expiryDate": "2027-01-08",
-        "videoUrl": "",
-        "imageUrl": "https://placehold.co/800x360/0f766e/fef08a?text=Instant+Exam+Form+Photo+Resizer",
-        "bookPdfUrl": "",
-        "apkUrl": "",
-        "mediaUrl": "https://placehold.co/800x360/0f766e/fef08a?text=Instant+Exam+Form+Photo+Resizer",
-        "targetUrl": "https://example.com/photo-resizer-pro",
-        "ctaText": "Use Partner Utility →",
-        "priceOffer": "Free Tool",
-        "priceMrp": "",
-        "discountPct": 0,
-        "couponCode": "",
-        "badgeText": "EXAM UTILITY",
-        "desc": "Resize SSC, IBPS & Railway photo (20-50KB) and signature (10-20KB) in 1 click without watermark.",
-        "customHtml": "",
-        "active": true,
-        "billing": {
-          "model": "flat_deal",
-          "flatAmount": 0,
-          "cpmRate": 0,
-          "cpcRate": 0,
-          "dailyRate": 0,
-          "maxBudget": 0,
-          "maxImpressions": 0,
-          "maxClicks": 0,
-          "verifiedViews": 0,
-          "verifiedClicks": 0
-        },
-        "customBtn": {
-          "enabled": false,
-          "label": "",
-          "color": "indigo",
-          "action": "open_url",
-          "value": "",
-          "message": ""
-        },
-        "targeting": {
-          "device": "all",
-          "hourStart": 0,
-          "hourEnd": 23,
-          "priority": 5
-        },
-        "abTest": {
-          "enabled": false,
-          "titleB": "",
-          "ctaB": ""
-        }
-      },
-      {
         "id": "ad_1796789865315_2072",
         "name": "[SAMPLE] All-India Free Mock Test Portal — Check Live Percentile",
         "category": "url",
@@ -451,7 +390,9 @@
           "ctaB": ""
         }
       }
-    ]
+    ],
+    "updatedAtMs": 1796802429578,
+    "analyticsWebhookUrl": ""
   },
   "blur24hAd": {
     "enabled": false,
@@ -942,5 +883,6 @@
   ],
   "posts_last_auto_ist": "09 Dec 2026, 11:34:52 AM IST",
   "cutoff_last_auto_ist": "09 Dec 2026, 11:34:52 AM IST",
-  "daily_gk_sync_ist": "09 Dec 2026, 11:31:32 AM IST"
+  "daily_gk_sync_ist": "09 Dec 2026, 11:31:32 AM IST",
+  "sponsored_ads": []
 }
