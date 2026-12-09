@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 3:19:43 pm",
-  "last_2hr_sync_ist": "9/12/2026, 3:19:43 pm",
+  "updated_at": "9/12/2026, 3:21:53 pm",
+  "last_2hr_sync_ist": "9/12/2026, 3:21:53 pm",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -151,8 +151,8 @@
         "name": "[SAMPLE] ExamPrep Pro Mock Test Android App (v4.2 APK)",
         "category": "apk",
         "format": "apk_box",
-        "position": "marquee_ticker",
-        "trigger": "on_post_open",
+        "position": "full_screen_blur_24h",
+        "trigger": "on_tool_click",
         "mode": "option_b",
         "delaySec": 0,
         "watchSec": 0,
@@ -256,7 +256,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T09:49:43.864Z",
+  "last_2hr_sync_iso": "2026-12-09T09:51:53.444Z",
   "window_days": 15,
   "pruned_posts_last_run": 2,
   "unseen_auto_published_count": 14,
