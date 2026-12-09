@@ -1,9 +1,9 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 3:21:52 pm IST",
-  "updatedAtMs": 1796809912724,
-  "totalCampaigns": 1,
+  "updatedIst": "9/12/2026, 3:22:36 pm IST",
+  "updatedAtMs": 1796809956760,
+  "totalCampaigns": 0,
   "analyticsWebhookUrl": "",
   "ads": {
     "adsense": {
@@ -32,70 +32,8 @@
       "startDate": "",
       "expiryDate": ""
     },
-    "campaigns": [
-      {
-        "id": "ad_1796809733026_332",
-        "name": "[SAMPLE] ExamPrep Pro Mock Test Android App (v4.2 APK)",
-        "category": "apk",
-        "format": "apk_box",
-        "position": "full_screen_blur_24h",
-        "trigger": "on_tool_click",
-        "mode": "option_b",
-        "delaySec": 0,
-        "watchSec": 0,
-        "cooldownHours": 0,
-        "blurPx": 0,
-        "startDate": "2026-12-09",
-        "expiryDate": "2027-01-08",
-        "videoUrl": "",
-        "imageUrl": "https://placehold.co/800x420/064e3b/a7f3d0?text=ExamPrep+Pro+Android+APK+v4.2",
-        "bookPdfUrl": "",
-        "apkUrl": "https://example.com/downloads/examprep-pro-v4.2.apk",
-        "mediaUrl": "https://placehold.co/800x420/064e3b/a7f3d0?text=ExamPrep+Pro+Android+APK+v4.2",
-        "targetUrl": "https://example.com/app-landing-page",
-        "ctaText": "📲 Download APK Free",
-        "priceOffer": "₹0 (Free)",
-        "priceMrp": "₹199",
-        "discountPct": 100,
-        "couponCode": "APPFREE",
-        "badgeText": "OFFICIAL APK • 18 MB",
-        "desc": "Daily Free SBI/IBPS/SSC Live Mock Tests, Instant All-India Rank & Offline PDF Notes.",
-        "customHtml": "",
-        "active": true,
-        "billing": {
-          "model": "cpc",
-          "flatAmount": 0,
-          "cpmRate": 0,
-          "cpcRate": 6,
-          "dailyRate": 0,
-          "maxBudget": 4000,
-          "maxImpressions": 0,
-          "maxClicks": 0,
-          "verifiedViews": 0,
-          "verifiedClicks": 0
-        },
-        "customBtn": {
-          "enabled": true,
-          "label": "📲 Direct APK Download",
-          "color": "green",
-          "action": "download_file",
-          "value": "https://example.com/downloads/examprep-pro-v4.2.apk",
-          "message": ""
-        },
-        "targeting": {
-          "device": "all",
-          "hourStart": 0,
-          "hourEnd": 23,
-          "priority": 5
-        },
-        "abTest": {
-          "enabled": false,
-          "titleB": "",
-          "ctaB": ""
-        }
-      }
-    ],
-    "updatedAtMs": 1796809912724,
+    "campaigns": [],
+    "updatedAtMs": 1796809956760,
     "analyticsWebhookUrl": ""
   }
 }
