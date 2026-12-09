@@ -1,9 +1,9 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 1:17:36 pm IST",
-  "updatedAtMs": 1796802456277,
-  "totalCampaigns": 2,
+  "updatedIst": "9/12/2026, 1:18:40 pm IST",
+  "updatedAtMs": 1796802520832,
+  "totalCampaigns": 1,
   "analyticsWebhookUrl": "",
   "ads": {
     "adsense": {
@@ -33,67 +33,6 @@
       "expiryDate": ""
     },
     "campaigns": [
-      {
-        "id": "ad_1796789609179_517",
-        "name": "[SAMPLE] Ergonomic Study Table Lamp + Exam Timer Combo Pack",
-        "category": "ecommerce",
-        "format": "product_card",
-        "position": "floating_reel",
-        "trigger": "delay_timer",
-        "mode": "option_a",
-        "delaySec": 6,
-        "watchSec": 0,
-        "cooldownHours": 0,
-        "blurPx": 0,
-        "startDate": "2026-12-09",
-        "expiryDate": "2027-01-08",
-        "videoUrl": "",
-        "imageUrl": "https://placehold.co/800x450/312e81/fde68a?text=Student+Study+Lamp+%2B+Timer+Combo",
-        "bookPdfUrl": "",
-        "apkUrl": "",
-        "mediaUrl": "https://placehold.co/800x450/312e81/fde68a?text=Student+Study+Lamp+%2B+Timer+Combo",
-        "targetUrl": "https://example.com/product/study-lamp-combo",
-        "ctaText": "🛍️ Grab Deal Now",
-        "priceOffer": "₹699",
-        "priceMrp": "₹1499",
-        "discountPct": 53,
-        "couponCode": "STUDY53",
-        "badgeText": "STUDENT DEAL",
-        "desc": "Eye-care rechargeable LED desk lamp with 3 brightness modes + silent Pomodoro exam timer.",
-        "customHtml": "",
-        "active": true,
-        "billing": {
-          "model": "flat_deal",
-          "flatAmount": 0,
-          "cpmRate": 0,
-          "cpcRate": 0,
-          "dailyRate": 0,
-          "maxBudget": 0,
-          "maxImpressions": 0,
-          "maxClicks": 0,
-          "verifiedViews": 0,
-          "verifiedClicks": 0
-        },
-        "customBtn": {
-          "enabled": false,
-          "label": "",
-          "color": "indigo",
-          "action": "open_url",
-          "value": "",
-          "message": ""
-        },
-        "targeting": {
-          "device": "all",
-          "hourStart": 0,
-          "hourEnd": 23,
-          "priority": 5
-        },
-        "abTest": {
-          "enabled": false,
-          "titleB": "",
-          "ctaB": ""
-        }
-      },
       {
         "id": "ad_1796782317695_4469",
         "name": "Target Banking & SSC 2027 Foundation Batch",
@@ -156,7 +95,7 @@
         }
       }
     ],
-    "updatedAtMs": 1796802456277,
+    "updatedAtMs": 1796802520832,
     "analyticsWebhookUrl": ""
   }
 }
