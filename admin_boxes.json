@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 1:16:03 pm",
-  "last_2hr_sync_ist": "9/12/2026, 1:16:03 pm",
+  "updated_at": "9/12/2026, 1:16:33 pm",
+  "last_2hr_sync_ist": "9/12/2026, 1:16:33 pm",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -146,6 +146,67 @@
       "expiryDate": ""
     },
     "campaigns": [
+      {
+        "id": "ad_1796789906735_9849",
+        "name": "[SAMPLE] Flat 60% OFF Annual Banking + SSC Test Series Pass",
+        "category": "coupon",
+        "format": "product_card",
+        "position": "top_header",
+        "trigger": "immediate",
+        "mode": "option_a",
+        "delaySec": 0,
+        "watchSec": 0,
+        "cooldownHours": 0,
+        "blurPx": 0,
+        "startDate": "2026-12-09",
+        "expiryDate": "2027-01-08",
+        "videoUrl": "",
+        "imageUrl": "https://placehold.co/800x400/7c2d12/fde68a?text=60%25+OFF+Annual+Test+Series+Pass",
+        "bookPdfUrl": "",
+        "apkUrl": "",
+        "mediaUrl": "https://placehold.co/800x400/7c2d12/fde68a?text=60%25+OFF+Annual+Test+Series+Pass",
+        "targetUrl": "https://example.com/annual-test-pass",
+        "ctaText": "🎟️ Claim Coupon Deal",
+        "priceOffer": "₹249",
+        "priceMrp": "₹699",
+        "discountPct": 64,
+        "couponCode": "RANK60",
+        "badgeText": "FLASH COUPON",
+        "desc": "Unlock 1,500+ Full Mocks & Sectional Tests for SBI, IBPS, RRB NTPC & SSC CGL for 12 Months.",
+        "customHtml": "",
+        "active": true,
+        "billing": {
+          "model": "flat_deal",
+          "flatAmount": 0,
+          "cpmRate": 0,
+          "cpcRate": 0,
+          "dailyRate": 0,
+          "maxBudget": 0,
+          "maxImpressions": 0,
+          "maxClicks": 0,
+          "verifiedViews": 0,
+          "verifiedClicks": 0
+        },
+        "customBtn": {
+          "enabled": false,
+          "label": "",
+          "color": "indigo",
+          "action": "open_url",
+          "value": "",
+          "message": ""
+        },
+        "targeting": {
+          "device": "all",
+          "hourStart": 0,
+          "hourEnd": 23,
+          "priority": 5
+        },
+        "abTest": {
+          "enabled": false,
+          "titleB": "",
+          "ctaB": ""
+        }
+      },
       {
         "id": "ad_1796789896031_9196",
         "name": "[SAMPLE] 60-Second Quant Calculation Speed Booster Promo Reel",
@@ -573,9 +634,7 @@
           "ctaB": ""
         }
       }
-    ],
-    "updatedAtMs": 1796802387792,
-    "analyticsWebhookUrl": ""
+    ]
   },
   "blur24hAd": {
     "enabled": false,
@@ -624,7 +683,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T07:46:03.351Z",
+  "last_2hr_sync_iso": "2026-12-09T07:46:33.542Z",
   "window_days": 15,
   "pruned_posts_last_run": 2,
   "unseen_auto_published_count": 12,
@@ -1066,6 +1125,5 @@
   ],
   "posts_last_auto_ist": "09 Dec 2026, 11:34:52 AM IST",
   "cutoff_last_auto_ist": "09 Dec 2026, 11:34:52 AM IST",
-  "daily_gk_sync_ist": "09 Dec 2026, 11:31:32 AM IST",
-  "sponsored_ads": []
+  "daily_gk_sync_ist": "09 Dec 2026, 11:31:32 AM IST"
 }
