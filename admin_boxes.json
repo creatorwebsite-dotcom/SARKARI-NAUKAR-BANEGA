@@ -213,7 +213,7 @@
         "category": "video_reel",
         "format": "video_mp4",
         "position": "center_popup",
-        "trigger": "on_post_open",
+        "trigger": "delay_timer",
         "mode": "option_b",
         "delaySec": 2,
         "watchSec": 8,
@@ -268,7 +268,9 @@
           "ctaB": ""
         }
       }
-    ]
+    ],
+    "updatedAtMs": 1796802867340,
+    "analyticsWebhookUrl": ""
   },
   "blur24hAd": {
     "enabled": false,
@@ -759,5 +761,6 @@
   ],
   "posts_last_auto_ist": "09 Dec 2026, 11:34:52 AM IST",
   "cutoff_last_auto_ist": "09 Dec 2026, 11:34:52 AM IST",
-  "daily_gk_sync_ist": "09 Dec 2026, 11:31:32 AM IST"
+  "daily_gk_sync_ist": "09 Dec 2026, 11:31:32 AM IST",
+  "sponsored_ads": []
 }
