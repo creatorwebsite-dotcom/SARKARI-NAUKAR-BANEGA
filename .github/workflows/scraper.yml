@@ -44,9 +44,9 @@ jobs:
       PORTAL_BRAND_NAME: "SARKARI NAUKAR BANEGA"
       PORTAL_SITE_URL: "https://creatorwebsite-dotcom.github.io/SARKARI-NAUKAR-BANEGA"
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      RUN_MODE: ${{ github.event.inputs.run_mode || 'full' }}
-      FORCE_PURGE_OLDEST_2_DAYS: ${{ github.event.inputs.purge_oldest_2_days || 'false' }}
-      PRUNE_DAYS_COUNT: ${{ github.event.inputs.prune_days_count || '2' }}
+      RUN_MODE: ${{ github.event.inputs.run_mode || github.event.client_payload.run_mode || 'full' }}
+      FORCE_PURGE_OLDEST_2_DAYS: ${{ github.event.inputs.purge_oldest_2_days || github.event.client_payload.purge_oldest_2_days || 'false' }}
+      PRUNE_DAYS_COUNT: ${{ github.event.inputs.prune_days_count || github.event.client_payload.prune_days_count || '2' }}
       TZ: "Asia/Kolkata"
       PYTHONUNBUFFERED: "1"
 
@@ -55,9 +55,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
 
       - name: Ensure Python Dependency Manifest Exists
         run: |
+          set -euo pipefail
           if [ ! -f requirements.txt ]; then
             printf "beautifulsoup4>=4.12.3\nlxml>=5.2.0\nrequests>=2.32.3\ncurl_cffi>=0.7.1\nurllib3>=2.2.2\nhtml5lib>=1.1\n" > requirements.txt
           fi
@@ -71,11 +73,14 @@ jobs:
 
       - name: Install Runtime Dependencies
         run: |
+          set -euo pipefail
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Snapshot Pre-Run Valid Databases (18-File Rollback Vault)
         run: |
+          set -euo pipefail
+          rm -rf /tmp/sn_backup
           mkdir -p /tmp/sn_backup
           BACKUP_FILES=(
             jobs_database.json
@@ -99,75 +104,97 @@ jobs:
           )
           for f in "${BACKUP_FILES[@]}"; do
             if [ -f "$f" ]; then
-              cp "$f" "/tmp/sn_backup/$f"
+              cp -p "$f" "/tmp/sn_backup/$f"
             fi
           done
           printf '{"editorial_bot":"skipped","recruitment_bot":"skipped","editorial_error":"","recruitment_error":""}' > /tmp/sn_bot_status.json
 
       - name: Verify & Run Staggered Editorial (20-Quota + Hinglish) & 24h Non-Editorial GK Engine
+        timeout-minutes: 7
         run: |
           STATUS="skipped"
           ERR_MSG=""
+          rm -f /tmp/sn_ed_err.log
           if [ "$RUN_MODE" = "jobs_only" ]; then
             echo "Skipping Editorial & GK engine (run_mode=jobs_only)."
           elif [ ! -f the_hindu_bot.py ]; then
             STATUS="missing"
             ERR_MSG="the_hindu_bot.py not found"
           else
-            if python -m py_compile the_hindu_bot.py && timeout 300s python -u the_hindu_bot.py 2> /tmp/sn_ed_err.log; then
+            if python -m py_compile the_hindu_bot.py 2> /tmp/sn_ed_err.log && timeout -k 15s 300s python -u the_hindu_bot.py 2>> /tmp/sn_ed_err.log; then
               STATUS="ok"
+              if [ -s /tmp/sn_ed_err.log ]; then
+                echo "--- Editorial/GK stderr notices ---"
+                tail -n 15 /tmp/sn_ed_err.log || true
+              fi
             else
               RC=$?
               STATUS="error"
-              if [ "$RC" -eq 124 ]; then
-                ERR_MSG="Timed out after 300s safety limit"
+              if [ "$RC" -eq 124 ] || [ "$RC" -eq 137 ]; then
+                ERR_MSG="Timed out & force-killed after 300s safety limit (code=${RC})"
               else
-                ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log | tr '\n' ' ' | cut -c 1-220)
+                ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log 2>/dev/null | tr '\n' ' ' | cut -c 1-220)
+                if [ -z "$ERR_MSG" ]; then
+                  ERR_MSG="Exited with code ${RC}"
+                fi
               fi
               echo "Editorial/GK engine exited (code=${RC}); rollback guard will protect 3-day archive."
-              cat /tmp/sn_ed_err.log || true
+              cat /tmp/sn_ed_err.log 2>/dev/null || true
             fi
           fi
           python - "$STATUS" "$ERR_MSG" << 'PYEOF'
           import json, sys
           p = "/tmp/sn_bot_status.json"
-          d = json.load(open(p, encoding="utf-8"))
+          with open(p, "r", encoding="utf-8") as fh:
+              d = json.load(fh)
           d["editorial_bot"] = sys.argv[1]
           d["editorial_error"] = sys.argv[2]
-          json.dump(d, open(p, "w", encoding="utf-8"))
+          with open(p, "w", encoding="utf-8") as fh:
+              json.dump(d, fh, ensure_ascii=False)
           PYEOF
 
       - name: Verify & Run Recruitment (Split-JSON + Verbatim Links + Exact Dates) & 20-Day Shift Cut-Off Engine
+        timeout-minutes: 8
         run: |
           STATUS="skipped"
           ERR_MSG=""
+          rm -f /tmp/sn_rec_err.log
           if [ "$RUN_MODE" = "editorial_only" ]; then
             echo "Skipping Recruitment & Cut-Off engine (run_mode=editorial_only)."
           elif [ ! -f multi_agent_scraper.py ]; then
             STATUS="missing"
             ERR_MSG="multi_agent_scraper.py not found"
           else
-            if python -m py_compile multi_agent_scraper.py && timeout 360s python -u multi_agent_scraper.py 2> /tmp/sn_rec_err.log; then
+            if python -m py_compile multi_agent_scraper.py 2> /tmp/sn_rec_err.log && timeout -k 15s 360s python -u multi_agent_scraper.py 2>> /tmp/sn_rec_err.log; then
               STATUS="ok"
+              if [ -s /tmp/sn_rec_err.log ]; then
+                echo "--- Recruitment/Cut-Off stderr notices ---"
+                tail -n 15 /tmp/sn_rec_err.log || true
+              fi
             else
               RC=$?
               STATUS="error"
-              if [ "$RC" -eq 124 ]; then
-                ERR_MSG="Timed out after 360s safety limit"
+              if [ "$RC" -eq 124 ] || [ "$RC" -eq 137 ]; then
+                ERR_MSG="Timed out & force-killed after 360s safety limit (code=${RC})"
               else
-                ERR_MSG=$(tail -n 3 /tmp/sn_rec_err.log | tr '\n' ' ' | cut -c 1-220)
+                ERR_MSG=$(tail -n 3 /tmp/sn_rec_err.log 2>/dev/null | tr '\n' ' ' | cut -c 1-220)
+                if [ -z "$ERR_MSG" ]; then
+                  ERR_MSG="Exited with code ${RC}"
+                fi
               fi
               echo "Recruitment/Cut-Off engine exited (code=${RC}); rollback guard will protect split databases."
-              cat /tmp/sn_rec_err.log || true
+              cat /tmp/sn_rec_err.log 2>/dev/null || true
             fi
           fi
           python - "$STATUS" "$ERR_MSG" << 'PYEOF'
           import json, sys
           p = "/tmp/sn_bot_status.json"
-          d = json.load(open(p, encoding="utf-8"))
+          with open(p, "r", encoding="utf-8") as fh:
+              d = json.load(fh)
           d["recruitment_bot"] = sys.argv[1]
           d["recruitment_error"] = sys.argv[2]
-          json.dump(d, open(p, "w", encoding="utf-8"))
+          with open(p, "w", encoding="utf-8") as fh:
+              json.dump(d, fh, ensure_ascii=False)
           PYEOF
 
       - name: 7-Stage Autonomous Integrity, Brand-Safety, Orphan Cleanup & Rollback Guard
@@ -233,6 +260,12 @@ jobs:
               "editorial_day3.json", "daily_gk_live.json"
           ]
 
+          # Admin-owned keys inside admin_boxes.json that automated bots must NEVER overwrite during concurrent push
+          ADMIN_PROTECTED_KEYS = {
+              "ads", "sponsored_ads", "blur24hAd", "socialLinks", "tickerText",
+              "custom_boxes", "booksToolUrl", "marquee"
+          }
+
           def atomic_write(path, obj):
               compact = path in COMPACT_FILES
               txt = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2)
@@ -250,6 +283,14 @@ jobs:
                       return json.load(fh)
               except Exception:
                   return None
+
+          def iter_shifts(ex):
+              sh = ex.get("shifts") if isinstance(ex, dict) else None
+              if isinstance(sh, dict):
+                  return list(sh.values())
+              if isinstance(sh, list):
+                  return sh
+              return []
 
           def restore_from_backup(fname, reason):
               bpath = os.path.join(BACKUP_DIR, fname)
@@ -305,11 +346,10 @@ jobs:
                       cut_obj.pop("monitoredPortals", None)
                       cut_dirty = True
                   for ex in (cut_obj.get("liveShiftExams") or []):
-                      if isinstance(ex, dict) and isinstance(ex.get("shifts"), dict):
-                          for sh in ex["shifts"].values():
-                              if isinstance(sh, dict) and "sources" in sh:
-                                  sh.pop("sources", None)
-                                  cut_dirty = True
+                      for sh in iter_shifts(ex):
+                          if isinstance(sh, dict) and "sources" in sh:
+                              sh.pop("sources", None)
+                              cut_dirty = True
                   if cut_dirty:
                       atomic_write(cut_file, cut_obj)
                       print(f"[Brand Guard] Stripped third-party source names from {cut_file}.")
@@ -346,21 +386,32 @@ jobs:
                   if kb >= 900.0:
                       oversized_warnings.append(f"{mf}:{kb}KB")
 
-          # Update admin_boxes.json telemetry + per-module live IST timestamps
+          # Capture ALL bot-updated keys in admin_boxes.json while excluding Admin Panel protected keys
+          prev_adm = load_json_strict(os.path.join(BACKUP_DIR, "admin_boxes.json"))
+          if not isinstance(prev_adm, dict):
+              prev_adm = {}
           adm = load_json_strict("admin_boxes.json")
           if not isinstance(adm, dict):
               adm = dict(DEFAULTS["admin_boxes.json"])
-          adm["portal_brand"] = brand
-          adm["last_2hr_sync_ist"] = now_ist_str
-          adm["last_2hr_sync_iso"] = now_ist_iso
-          if status_info.get("recruitment_bot") == "ok":
-              adm["posts_last_auto_ist"] = now_ist_str
-              adm["cutoff_last_auto_ist"] = now_ist_str
-          if status_info.get("editorial_bot") == "ok":
-              adm["editorial_sync_ist"] = adm.get("editorial_sync_ist") or now_ist_str
-              adm["daily_gk_sync_ist"] = adm.get("daily_gk_sync_ist") or now_ist_str
 
-          adm["sync_health"] = {
+          bot_telemetry_patch = {}
+          for k, v in adm.items():
+              if k in ADMIN_PROTECTED_KEYS:
+                  continue
+              if k not in prev_adm or prev_adm.get(k) != v:
+                  bot_telemetry_patch[k] = v
+
+          bot_telemetry_patch["portal_brand"] = brand
+          bot_telemetry_patch["last_2hr_sync_ist"] = now_ist_str
+          bot_telemetry_patch["last_2hr_sync_iso"] = now_ist_iso
+          if status_info.get("recruitment_bot") == "ok":
+              bot_telemetry_patch["posts_last_auto_ist"] = now_ist_str
+              bot_telemetry_patch["cutoff_last_auto_ist"] = now_ist_str
+          if status_info.get("editorial_bot") == "ok":
+              bot_telemetry_patch["editorial_sync_ist"] = now_ist_str
+              bot_telemetry_patch["daily_gk_sync_ist"] = now_ist_str
+
+          bot_telemetry_patch["sync_health"] = {
               "run_mode": run_mode,
               "editorial_engine": status_info.get("editorial_bot", "unknown"),
               "recruitment_engine": status_info.get("recruitment_bot", "unknown"),
@@ -371,6 +422,11 @@ jobs:
               "file_sizes_kb": file_sizes_kb,
               "checked_at_ist": now_ist_str
           }
+
+          with open("/tmp/sn_admin_telemetry_patch.json", "w", encoding="utf-8") as tf:
+              json.dump(bot_telemetry_patch, tf, ensure_ascii=False, indent=2)
+
+          adm.update(bot_telemetry_patch)
           atomic_write("admin_boxes.json", adm)
 
           ed_manifest = load_json_strict("the_hindu_daily.json") or {}
@@ -381,7 +437,7 @@ jobs:
               1 for ex in live_exams_list
               if isinstance(ex, dict) and any(
                   isinstance(s, dict) and (s.get("cutoffs") or s.get("overallCutoff") or s.get("goodAttempts"))
-                  for s in (ex.get("shifts") or {}).values()
+                  for s in iter_shifts(ex)
               )
           )
 
@@ -403,11 +459,15 @@ jobs:
           print(f"[Integrity Gate] All 18 files verified. 20d Shift DB={len(live_exams_list)} (Ready={ready_cutoffs}). Largest: {max(file_sizes_kb.values()) if file_sizes_kb else 0} KB.")
           PYEOF
 
-      - name: Conflict-Proof Commit & Push All 18 Split-JSON Portal Files
+      - name: Conflict-Proof Zero-Rebase Commit & Push All 18 Split-JSON Portal Files
         run: |
+          set -euo pipefail
           git config user.name "Sarkari Naukar Banega Bot"
           git config user.email "actions-bot@users.noreply.github.com"
 
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          # Managed bot files ONLY (index.html, admin.html, ads_campaigns.json are NEVER overwritten!)
           TARGET_FILES=(
             jobs_database.json
             jobs_part1_latest.json
@@ -430,42 +490,104 @@ jobs:
             requirements.txt
           )
 
-          EXISTING_TARGETS=()
+          # 1. Stage ONLY files that actually changed in this run into /tmp/sn_push_stage
+          rm -rf /tmp/sn_push_stage
+          mkdir -p /tmp/sn_push_stage
+          STAGED_COUNT=0
+
           for f in "${TARGET_FILES[@]}"; do
             if [ -f "$f" ]; then
-              EXISTING_TARGETS+=("$f")
+              if ! git ls-files --error-unmatch "$f" >/dev/null 2>&1 || ! git diff --quiet -- "$f"; then
+                cp -f "$f" "/tmp/sn_push_stage/$f"
+                STAGED_COUNT=$((STAGED_COUNT + 1))
+              fi
             fi
           done
 
-          if [ ${#EXISTING_TARGETS[@]} -eq 0 ]; then
-            echo "No target files found to commit."
-            exit 0
-          fi
-
-          git add -- "${EXISTING_TARGETS[@]}"
-
-          if git diff --cached --quiet; then
+          if [ "$STAGED_COUNT" -eq 0 ]; then
             echo "No data changes since last sync - skipping empty commit."
             exit 0
           fi
 
-          STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
-          git commit -m "Auto Split-JSON Live Sync [${STAMP}]"
+          echo "Staged ${STAGED_COUNT} updated bot file(s) for zero-conflict push to branch '${TARGET_BRANCH}'."
 
+          # 2. Zero-Rebase Replay Loop (Immune to Detached HEAD, Unmerged Files & Concurrent Admin/Manual Commits)
           PUSHED=0
-          for attempt in 1 2 3; do
-            if git push origin HEAD; then
+          for attempt in 1 2 3 4 5; do
+            # Clean any half-rebase/merge state and clear dirty working tree before fetching latest remote
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+            for f in "${TARGET_FILES[@]}"; do
+              if [ -f "/tmp/sn_push_stage/$f" ]; then
+                rm -f "$f"
+              fi
+            done
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            # Replay non-admin bot files on top of latest origin/<branch>
+            for f in "${TARGET_FILES[@]}"; do
+              if [ "$f" != "admin_boxes.json" ] && [ -f "/tmp/sn_push_stage/$f" ]; then
+                cp -f "/tmp/sn_push_stage/$f" "$f"
+              fi
+            done
+
+            # Smart JSON merge for admin_boxes.json: preserves 100% of concurrent Admin Panel edits (ads/social/ticker)
+            if [ -f /tmp/sn_admin_telemetry_patch.json ]; then
+              python -u - << 'PYEOF'
+          import json, os
+          with open("/tmp/sn_admin_telemetry_patch.json", "r", encoding="utf-8") as pf:
+              patch = json.load(pf)
+          cur = {}
+          if os.path.exists("admin_boxes.json"):
+              try:
+                  with open("admin_boxes.json", "r", encoding="utf-8") as af:
+                      loaded = json.load(af)
+                      if isinstance(loaded, dict):
+                          cur = loaded
+              except Exception:
+                  cur = {}
+          cur.update(patch)
+          tmp = "admin_boxes.json.tmp"
+          with open(tmp, "w", encoding="utf-8") as wf:
+              json.dump(cur, wf, ensure_ascii=False, indent=2)
+          os.replace(tmp, "admin_boxes.json")
+          PYEOF
+            fi
+
+            EXISTING_ADD=()
+            for f in "${TARGET_FILES[@]}"; do
+              if [ -f "$f" ]; then
+                EXISTING_ADD+=("$f")
+              fi
+            done
+
+            git add -- "${EXISTING_ADD[@]}"
+
+            if git diff --cached --quiet; then
+              echo "Remote branch '${TARGET_BRANCH}' already up to date - nothing to push."
               PUSHED=1
-              echo "Pushed all updated Split-JSON files on attempt ${attempt}."
               break
             fi
-            echo "Push rejected on attempt ${attempt} - rebasing remote changes..."
-            git pull --rebase --autostash origin HEAD || true
-            sleep 3
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "Auto Split-JSON Live Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed all updated Split-JSON files cleanly to '${TARGET_BRANCH}' on attempt ${attempt}."
+              break
+            fi
+
+            echo "Push rejected on attempt ${attempt} (concurrent commit detected) - replaying on fresh origin/${TARGET_BRANCH} in 4s..."
+            sleep 4
           done
 
           if [ "$PUSHED" -ne 1 ]; then
-            echo "Failed to push after 3 attempts."
+            echo "Failed to push after 5 zero-conflict attempts."
             exit 1
           fi
 
