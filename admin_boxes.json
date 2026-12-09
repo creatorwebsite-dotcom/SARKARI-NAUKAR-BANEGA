@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "9/12/2026, 1:25:27 pm",
-  "last_2hr_sync_ist": "9/12/2026, 1:25:27 pm",
+  "updated_at": "9/12/2026, 1:25:40 pm",
+  "last_2hr_sync_ist": "9/12/2026, 1:25:40 pm",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -145,7 +145,69 @@
       "startDate": "",
       "expiryDate": ""
     },
-    "campaigns": []
+    "campaigns": [
+      {
+        "id": "ad_1796789372258_9211",
+        "name": "[SAMPLE] Target Banking & SSC 2027 Foundation Batch",
+        "category": "coaching",
+        "format": "video_mp4",
+        "position": "below_trending",
+        "trigger": "immediate",
+        "mode": "option_a",
+        "delaySec": 0,
+        "watchSec": 0,
+        "cooldownHours": 0,
+        "blurPx": 0,
+        "startDate": "2026-12-09",
+        "expiryDate": "2027-01-08",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+        "imageUrl": "https://placehold.co/800x420/094053/f8c016?text=Banking+%26+SSC+Live+Batch+2027",
+        "bookPdfUrl": "https://example.com/sample-batch-schedule.pdf",
+        "apkUrl": "",
+        "mediaUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+        "targetUrl": "https://example.com/enroll-foundation-batch",
+        "ctaText": "Enroll Now →",
+        "priceOffer": "₹499",
+        "priceMrp": "₹2000",
+        "discountPct": 75,
+        "couponCode": "SAVE300",
+        "badgeText": "SPONSORED • 75% OFF",
+        "desc": "Complete Maths, Reasoning, English & GA Live Classes + 200 Full-Length CBT Mocks + Bilingual PDFs.",
+        "customHtml": "",
+        "active": true,
+        "billing": {
+          "model": "flat_deal",
+          "flatAmount": 0,
+          "cpmRate": 0,
+          "cpcRate": 0,
+          "dailyRate": 0,
+          "maxBudget": 0,
+          "maxImpressions": 0,
+          "maxClicks": 0,
+          "verifiedViews": 0,
+          "verifiedClicks": 0
+        },
+        "customBtn": {
+          "enabled": false,
+          "label": "",
+          "color": "indigo",
+          "action": "open_url",
+          "value": "",
+          "message": ""
+        },
+        "targeting": {
+          "device": "all",
+          "hourStart": 0,
+          "hourEnd": 23,
+          "priority": 5
+        },
+        "abTest": {
+          "enabled": false,
+          "titleB": "",
+          "ctaB": ""
+        }
+      }
+    ]
   },
   "blur24hAd": {
     "enabled": false,
@@ -194,7 +256,7 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-09T07:55:27.407Z",
+  "last_2hr_sync_iso": "2026-12-09T07:55:40.524Z",
   "window_days": 15,
   "pruned_posts_last_run": 2,
   "unseen_auto_published_count": 12,
