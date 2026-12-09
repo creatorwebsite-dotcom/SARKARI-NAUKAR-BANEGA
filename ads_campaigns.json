@@ -1,9 +1,9 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "schemaVersion": "4.0-revenue-15zone-ads",
-  "updatedIst": "9/12/2026, 1:16:27 pm IST",
-  "updatedAtMs": 1796802387792,
-  "totalCampaigns": 7,
+  "updatedIst": "9/12/2026, 1:16:38 pm IST",
+  "updatedAtMs": 1796802398300,
+  "totalCampaigns": 6,
   "analyticsWebhookUrl": "",
   "ads": {
     "adsense": {
@@ -33,67 +33,6 @@
       "expiryDate": ""
     },
     "campaigns": [
-      {
-        "id": "ad_1796789896031_9196",
-        "name": "[SAMPLE] 60-Second Quant Calculation Speed Booster Promo Reel",
-        "category": "video_reel",
-        "format": "video_mp4",
-        "position": "top_header",
-        "trigger": "immediate",
-        "mode": "option_a",
-        "delaySec": 0,
-        "watchSec": 0,
-        "cooldownHours": 0,
-        "blurPx": 0,
-        "startDate": "2026-12-09",
-        "expiryDate": "2027-01-08",
-        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-        "imageUrl": "https://placehold.co/800x450/1e1b4b/38bdf8?text=Quant+Speed+Booster+Reel",
-        "bookPdfUrl": "",
-        "apkUrl": "",
-        "mediaUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-        "targetUrl": "https://example.com/speed-maths-course",
-        "ctaText": "Watch Full Course →",
-        "priceOffer": "₹199",
-        "priceMrp": "₹999",
-        "discountPct": 80,
-        "couponCode": "SPEED80",
-        "badgeText": "VIDEO PROMO",
-        "desc": "Solve Simplification & DI in 15 seconds — Watch short demo reel & unlock full playlist.",
-        "customHtml": "",
-        "active": true,
-        "billing": {
-          "model": "flat_deal",
-          "flatAmount": 0,
-          "cpmRate": 0,
-          "cpcRate": 0,
-          "dailyRate": 0,
-          "maxBudget": 0,
-          "maxImpressions": 0,
-          "maxClicks": 0,
-          "verifiedViews": 0,
-          "verifiedClicks": 0
-        },
-        "customBtn": {
-          "enabled": false,
-          "label": "",
-          "color": "indigo",
-          "action": "open_url",
-          "value": "",
-          "message": ""
-        },
-        "targeting": {
-          "device": "all",
-          "hourStart": 0,
-          "hourEnd": 23,
-          "priority": 5
-        },
-        "abTest": {
-          "enabled": false,
-          "titleB": "",
-          "ctaB": ""
-        }
-      },
       {
         "id": "ad_1796789873503_3149",
         "name": "[SAMPLE] Instant Photo Resizer & Govt Form Autofill Helper",
@@ -461,7 +400,7 @@
         }
       }
     ],
-    "updatedAtMs": 1796802387792,
+    "updatedAtMs": 1796802398300,
     "analyticsWebhookUrl": ""
   }
 }
