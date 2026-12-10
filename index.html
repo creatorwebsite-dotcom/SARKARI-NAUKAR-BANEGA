@@ -28311,3 +28311,34 @@
   })();
   </script>
 <!-- ==================== END OF INDEX.HTML MASTER 15-ZONE AD ENGINE V4.0 ==================== -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+<script id="snLiveJsonNoCacheShield">
+(function () {
+  if (window.__snNoCachePatched) return;
+  window.__snNoCachePatched = true;
+
+  var origFetch = window.fetch;
+  if (typeof origFetch === "function") {
+    window.fetch = function (input, init) {
+      try {
+        var rawUrl = (typeof input === "string") ? input : (input && input.url ? input.url : "");
+        if (rawUrl) {
+          var u = new URL(rawUrl, window.location.href);
+          // Sirf apni website ki .json files par instant fresh cache-buster lagaye
+          if (u.origin === window.location.origin && /\.json$/i.test(u.pathname)) {
+            u.searchParams.set("_live", String(Date.now()));
+            var nextInit = Object.assign({}, init || {}, { cache: "no-store" });
+            if (typeof input === "string") {
+              return origFetch.call(this, u.toString(), nextInit);
+            }
+            return origFetch.call(this, new Request(u.toString(), input), nextInit);
+          }
+        }
+      } catch (e) {}
+      return origFetch.apply(this, arguments);
+    };
+  }
+})();
+</script>
