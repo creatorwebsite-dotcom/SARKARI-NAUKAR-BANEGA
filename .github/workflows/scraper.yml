@@ -4,8 +4,8 @@ on:
   repository_dispatch:
     types: [cron_2hr_live_sync]
   schedule:
-    # Exact IST Slots: 04:00 AM, 06:00 AM, 10:00 AM, 01:00 PM, 04:00 PM, 07:00 PM, 10:00 PM IST
-    - cron: "30 0,4,7,10,13,16,22 * * *"
+    # Standard Automatic 2-Hour Sync (24x7 â€” No Separate Editorial Time-Slot Restrictions)
+    - cron: "30 */2 * * *"
   workflow_dispatch:
     inputs:
       run_mode:
@@ -109,8 +109,7 @@ jobs:
           done
           printf '{"editorial_bot":"skipped","recruitment_bot":"skipped","editorial_error":"","recruitment_error":""}' > /tmp/sn_bot_status.json
 
-      - name: Verify & Run Staggered Editorial (20-Quota + Hinglish) & 24h Non-Editorial GK Engine
-        timeout-minutes: 7
+      - name: Verify & Run 2-Hour Editorial (Full 20-Quota + Hinglish) & 24h Non-Editorial GK Engine
         run: |
           STATUS="skipped"
           ERR_MSG=""
@@ -121,7 +120,7 @@ jobs:
             STATUS="missing"
             ERR_MSG="the_hindu_bot.py not found"
           else
-            if python -m py_compile the_hindu_bot.py 2> /tmp/sn_ed_err.log && timeout -k 15s 300s python -u the_hindu_bot.py 2>> /tmp/sn_ed_err.log; then
+            if python -m py_compile the_hindu_bot.py 2> /tmp/sn_ed_err.log && python -u the_hindu_bot.py 2>> /tmp/sn_ed_err.log; then
               STATUS="ok"
               if [ -s /tmp/sn_ed_err.log ]; then
                 echo "--- Editorial/GK stderr notices ---"
@@ -130,8 +129,8 @@ jobs:
             else
               RC=$?
               STATUS="error"
-              if [ "$RC" -eq 124 ] || [ "$RC" -eq 137 ]; then
-                ERR_MSG="Timed out & force-killed after 300s safety limit (code=${RC})"
+              if [ "$RC" -eq 137 ]; then
+                ERR_MSG="Killed by runner (code=${RC})"
               else
                 ERR_MSG=$(tail -n 3 /tmp/sn_ed_err.log 2>/dev/null | tr '\n' ' ' | cut -c 1-220)
                 if [ -z "$ERR_MSG" ]; then
@@ -238,7 +237,7 @@ jobs:
               "jobs_links.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
               "jobs_content.json": {"updated_at": now_ist_str, "count": 0, "items": {}},
               "exam_blueprints.json": {"portal_brand": brand, "updated_at": now_ist_str, "domains": {}, "strategies": {}},
-              "the_hindu_daily.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "splitVersion": 2, "dailyRange": "10-20", "updatedAt": now_ist_str, "availableDates": [], "dateToFile": {}, "daySlots": [], "totalArticles": 0},
+              "the_hindu_daily.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "splitVersion": 2, "dailyRange": "20", "updatedAt": now_ist_str, "availableDates": [], "dateToFile": {}, "daySlots": [], "totalArticles": 0},
               "editorial_day1.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 1, "file": "editorial_day1.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
               "editorial_day2.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 2, "file": "editorial_day2.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
               "editorial_day3.json": {"portalBrand": brand, "scope_lock": "BROADSHEET_MODAL_ONLY", "slot": 3, "file": "editorial_day3.json", "date": "", "dateDisplay": "", "updatedAt": now_ist_str, "totalArticles": 0, "articles": []},
