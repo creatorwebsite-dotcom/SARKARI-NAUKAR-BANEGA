@@ -2,8 +2,8 @@
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "scope_lock": "BROADSHEET_MODAL_ONLY",
   "splitVersion": 2,
-  "updatedAt": "11 Dec 2026, 11:31:15 PM IST",
-  "updatedIso": "2026-12-11T23:31:15+05:30",
+  "updatedAt": "12 Dec 2026, 01:31:19 AM IST",
+  "updatedIso": "2026-12-12T01:31:19+05:30",
   "maxDays": 3,
   "dailyRange": "20",
   "topicSequence": [
@@ -40,46 +40,48 @@
       "quota": 1
     }
   ],
-  "activeSlot": "11:31 PM IST (2-Hr Auto)",
+  "activeSlot": "01:31 AM IST (2-Hr Auto)",
   "availableDates": [
+    "2026-12-12",
     "2026-12-11",
-    "2026-12-10",
-    "2026-12-09"
+    "2026-12-10"
   ],
   "dateToFile": {
-    "2026-12-11": "editorial_day1.json",
-    "2026-12-10": "editorial_day2.json",
-    "2026-12-09": "editorial_day3.json"
+    "2026-12-12": "editorial_day1.json",
+    "2026-12-11": "editorial_day2.json",
+    "2026-12-10": "editorial_day3.json"
   },
   "daySlots": [
     {
       "slot": 1,
       "file": "editorial_day1.json",
-      "date": "2026-12-11",
-      "dateDisplay": "11 Dec 2026",
-      "count": 20,
-      "paragraphs": 215,
-      "sizeKb": 457.0
+      "date": "2026-12-12",
+      "dateDisplay": "12 Dec 2026",
+      "count": 18,
+      "paragraphs": 130,
+      "sizeKb": 367.6
     },
     {
       "slot": 2,
       "file": "editorial_day2.json",
+      "date": "2026-12-11",
+      "dateDisplay": "11 Dec 2026",
+      "count": 20,
+      "paragraphs": 215,
+      "sizeKb": 456.8
+    },
+    {
+      "slot": 3,
+      "file": "editorial_day3.json",
       "date": "2026-12-10",
       "dateDisplay": "10 Dec 2026",
       "count": 20,
       "paragraphs": 170,
       "sizeKb": 422.8
-    },
-    {
-      "slot": 3,
-      "file": "editorial_day3.json",
-      "date": "2026-12-09",
-      "dateDisplay": "09 Dec 2026",
-      "count": 20,
-      "paragraphs": 160,
-      "sizeKb": 387.8
     }
   ],
-  "totalArticles": 60,
-  "droppedOldDates": []
+  "totalArticles": 58,
+  "droppedOldDates": [
+    "2026-12-09"
+  ]
 }
