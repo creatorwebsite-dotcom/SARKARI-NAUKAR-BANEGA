@@ -2,41 +2,86 @@
   "portalBrand": "SARKARI NAUKAR BANEGA",
   "scope_lock": "BROADSHEET_MODAL_ONLY",
   "splitVersion": 2,
-  "updatedAt": "12/12/2026, 11:53:43 am",
-  "updatedIso": "2026-12-12T06:23:54.627Z",
+  "updatedAt": "12 Dec 2026, 12:04:58 PM IST",
+  "updatedIso": "2026-12-12T12:04:58+05:30",
   "maxDays": 3,
+  "dailyRange": "20",
+  "topicSequence": [
+    {
+      "topic": "Editorial",
+      "quota": 4
+    },
+    {
+      "topic": "Economy & Financial",
+      "quota": 3
+    },
+    {
+      "topic": "International",
+      "quota": 3
+    },
+    {
+      "topic": "Political",
+      "quota": 3
+    },
+    {
+      "topic": "Awards & Sports",
+      "quota": 2
+    },
+    {
+      "topic": "Science & Tech",
+      "quota": 2
+    },
+    {
+      "topic": "Environment & Schemes",
+      "quota": 2
+    },
+    {
+      "topic": "Defence & National",
+      "quota": 1
+    }
+  ],
+  "activeSlot": "12:04 PM IST (2-Hr Auto)",
   "availableDates": [
+    "2026-12-12",
     "2026-12-10",
-    "2026-12-09",
-    "2026-12-08"
+    "2026-12-09"
   ],
   "dateToFile": {
-    "2026-12-10": "editorial_day1.json",
-    "2026-12-09": "editorial_day2.json",
-    "2026-12-08": "editorial_day3.json"
+    "2026-12-12": "editorial_day1.json",
+    "2026-12-10": "editorial_day2.json",
+    "2026-12-09": "editorial_day3.json"
   },
   "daySlots": [
     {
       "slot": 1,
       "file": "editorial_day1.json",
-      "date": "2026-12-10",
-      "dateDisplay": "2026-12-10",
-      "count": 8
+      "date": "2026-12-12",
+      "dateDisplay": "12 Dec 2026",
+      "count": 20,
+      "paragraphs": 195,
+      "sizeKb": 125.0
     },
     {
       "slot": 2,
       "file": "editorial_day2.json",
-      "date": "2026-12-09",
-      "dateDisplay": "2026-12-09",
-      "count": 19
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "count": 8,
+      "paragraphs": 56,
+      "sizeKb": 35.4
     },
     {
       "slot": 3,
       "file": "editorial_day3.json",
-      "date": "2026-12-08",
-      "dateDisplay": "2026-12-08",
-      "count": 17
+      "date": "2026-12-09",
+      "dateDisplay": "09 Dec 2026",
+      "count": 19,
+      "paragraphs": 156,
+      "sizeKb": 92.7
     }
   ],
-  "totalArticles": 44
+  "totalArticles": 47,
+  "droppedOldDates": [
+    "2026-12-08"
+  ]
 }
