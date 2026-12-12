@@ -1,4 +1,4 @@
-name: Mind and Knowledge Booster - Authentic 400-Part Library Builder
+name: Mind and Knowledge Booster - Authentic 200-Lesson Library Builder
 
 on:
   workflow_dispatch:
@@ -15,10 +15,10 @@ on:
           - vedas
         default: all
       max_parts_per_run:
-        description: "Max authentic parts to build in this run (5-100)"
+        description: "Max lessons to build in this run (5-200)"
         required: false
         type: string
-        default: "40"
+        default: "200"
 
 permissions:
   contents: write
@@ -30,13 +30,13 @@ concurrency:
 jobs:
   build-authentic-library:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     env:
       PORTAL_BRAND_NAME: "SARKARI NAUKAR BANEGA"
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_API_KEY_11 }}
       TARGET_BOOK: ${{ github.event.inputs.target_book || 'all' }}
-      MAX_PARTS_PER_RUN: ${{ github.event.inputs.max_parts_per_run || '40' }}
+      MAX_PARTS_PER_RUN: ${{ github.event.inputs.max_parts_per_run || '200' }}
       TZ: "Asia/Kolkata"
       PYTHONUNBUFFERED: "1"
 
@@ -52,7 +52,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run Authentic 400-Part Resumable Library Builder
+      - name: Run Authentic 50x4 Resumable Library Builder
         run: |
           set -euo pipefail
           python -m py_compile grantha_builder_bot.py
@@ -87,7 +87,7 @@ jobs:
           done
 
           if [ "$CHANGED" -eq 0 ]; then
-            echo "All selected books already complete or unchanged."
+            echo "All selected books already 50/50 complete."
             exit 0
           fi
 
@@ -110,7 +110,6 @@ jobs:
               fi
             done
 
-            # Smart merge admin_boxes.json without touching Admin Panel ads/settings
             if [ -f "/tmp/sn_mkb_stage/admin_boxes.json" ]; then
               python -u - << 'PYEOF'
           import json, os
@@ -147,7 +146,7 @@ jobs:
             fi
 
             STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
-            git commit -m "Mind & Knowledge Booster Authentic Library Sync [${STAMP}]"
+            git commit -m "Mind & Knowledge Booster 50x4 Library Sync [${STAMP}]"
 
             if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
               PUSHED=1
