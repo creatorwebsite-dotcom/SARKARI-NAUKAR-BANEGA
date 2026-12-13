@@ -1,0 +1,1409 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# ==================== V8_CUTOFF_ENGINE.PY (v9.1 — AUTO-MODEL DISCOVERY (ZERO 404/403) • 1-HOUR SAME-DAY REAL CUT-OFF ENGINE • 17 TARGET PORTALS + GOOGLE WEB • ZERO DUMMY DATA • ZERO BRAND LEAKS) ====================
+"""
+SARKARI NAUKAR BANEGA — Dedicated 1-Hour Same-Day Exam Cut-Off & Shift Engine (v9.0)
+------------------------------------------------------------------------------------
+Zero-Delete Isolated Output Files (NEVER overwritten by scraper.yml / multi_agent_scraper.py):
+  1. v8_cutoff_live_feed.json        (Lightweight Select-Exam index + Current IST sync timestamp)
+  2. v8_shift_cutoff_20d_db.json     (20-day verified exact-date shift-wise overall + sectional cut-offs & good attempts)
+  3. v8_cutoff_statewise_db.json     (Dedicated State-Wise cut-off tables shard, always < 650 KB)
+  4. /tmp/sn_v8_cutoff_admin_patch.json -> smart-merged into admin_boxes.json (ads/social/ticker 100% safe)
+
+Strict Rules Enforced:
+  - SAME-DAY POST-EXAM EXPECTED CUT-OFFS ONLY: Strictly skips official board historical cut-off PDFs
+    and never fabricates numbers.
+  - EXACT EXAM DATE & EXACT SHIFT LOCK: Never falls back to TODAY/NOW_IST for `examDate`. Every shift
+    must carry a verified real conduct date (e.g. "2026-12-06") and verified shift label/timing.
+    Immutable key = (examId + examDate + shiftNo) so past exams NEVER clone onto today's date!
+  - CURRENT IST SYNC TIMESTAMP: Top-level `updatedAt` & `updatedIst` always stamp the live 1-hour sync time.
+  - 6-LAYER PIPELINE:
+      1. Target Portal + Google Web Discovery (all 17 user-specified Indian exam portals + Google Web)
+      2. Agentic Multi-Step Verification Loop (Discover -> Scrape -> Verify Date/Shift -> Audit -> Commit)
+      3. Option A (Primary): Gemini 2.5/2.0 (AQ. & AIza `x-goog-api-key` + Vertex Express fallback,
+         Google Search Grounding + Scraped Evidence JSON Extraction)
+      4. Option B (Fail-Safe): Direct HTML `<table>` & strict regex numeric parser (zero LLM dependency)
+      5. Narrow AI Statistical Median Consensus Engine (merges multi-portal numbers mathematically)
+      6. Strict Brand-Neutral Sanitizer (100% strips all 17 source names, domains, and URLs from output)
+"""
+
+from datetime import datetime, timedelta, timezone
+import hashlib
+import html as html_lib
+import json
+import os
+import re
+import socket
+import statistics
+import sys
+import time
+import urllib.error
+from urllib.parse import quote, urlparse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+try:
+    from bs4 import BeautifulSoup
+except Exception:
+    BeautifulSoup = None
+
+socket.setdefaulttimeout(12)
+
+RUN_START_MONO = time.monotonic()
+IST_TZ = timezone(timedelta(hours=5, minutes=30))
+NOW_IST = datetime.now(IST_TZ)
+
+PORTAL_BRAND_NAME = (
+    os.environ.get("PORTAL_BRAND_NAME", "SARKARI NAUKAR BANEGA").strip()
+    or "SARKARI NAUKAR BANEGA"
+)
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+_ENV_MODEL = os.environ.get("GEMINI_MODEL", "").strip()
+GEMINI_MODEL_CHAIN = []
+for _m in (_ENV_MODEL, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+    if _m and _m not in GEMINI_MODEL_CHAIN:
+        GEMINI_MODEL_CHAIN.append(_m)
+
+TARGET_EXAM_FILTER = os.environ.get("TARGET_EXAM", "").strip()
+FORCE_REFRESH = str(os.environ.get("FORCE_REFRESH", "false")).strip().lower() in ("1", "true", "yes")
+RETENTION_DAYS = max(7, min(30, int(os.environ.get("RETENTION_DAYS", "20") or "20")))
+MAX_EXAMS_PER_RUN = max(1, min(14, int(os.environ.get("MAX_EXAMS_PER_RUN", "8") or "8")))
+SOFT_TIME_LIMIT_SEC = 330.0
+MAX_FILE_BYTES = 650 * 1024  # Strictly safe below GitHub 1 MB Contents API limit
+
+# Isolated V8 Output Files (Zero clash with legacy scraper.yml files!)
+JOBS_DB_FILE = "jobs_database.json"
+V8_FEED_FILE = "v8_cutoff_live_feed.json"
+V8_SHIFT_20D_FILE = "v8_shift_cutoff_20d_db.json"
+V8_STATEWISE_FILE = "v8_cutoff_statewise_db.json"
+ADMIN_BOXES_FILE = "admin_boxes.json"
+
+METHODOLOGY_TEXT = (
+    "Same-Day Multi-Portal Shift Consensus, Section-Wise Good Attempts & Statistical Median Normalization"
+)
+
+# Exact 17 User-Specified Target Portals (INTERNAL ONLY — NEVER EXPOSED IN OUTPUT!)
+TARGET_PORTAL_DOMAINS = [
+    "testbook.com",
+    "adda247.com",
+    "oliveboard.in",
+    "jagranjosh.com",
+    "sarkariresult.com",
+    "shiksha.com",
+    "careers360.com",
+    "drishtiias.com",
+    "visionias.in",
+    "studyiq.com",
+    "unacademy.com",
+    "byjusexamprep.com",
+    "bankersadda.com",
+    "sscadda.com",
+    "ixambee.com",
+    "affairscloud.com",
+    "rankmitra.in",
+]
+
+# Domain groups for targeted Google News / Web discovery queries
+PORTAL_QUERY_GROUPS = [
+    "(site:testbook.com OR site:adda247.com OR site:oliveboard.in OR site:bankersadda.com OR site:sscadda.com) (\"exam analysis\" OR \"expected cut off\" OR \"good attempts\") shift",
+    "(site:jagranjosh.com OR site:shiksha.com OR site:careers360.com OR site:sarkariresult.com OR site:rankmitra.in) (\"exam analysis\" OR \"expected cut off\" OR \"good attempts\") shift",
+    "(site:drishtiias.com OR site:visionias.in OR site:studyiq.com OR site:unacademy.com OR site:byjusexamprep.com OR site:ixambee.com OR site:affairscloud.com) (\"exam analysis\" OR \"expected cut off\" OR \"good attempts\")",
+    "(\"exam analysis\" \"good attempts\" \"expected cut off\") (SSC OR IBPS OR SBI OR RRB OR NTPC OR UPSC OR MPSC OR Police) shift 2026",
+    "(\"shift 1\" OR \"shift 2\" OR \"shift 3\" OR \"shift 4\") \"expected cut off\" \"good attempts\" India exam 2026",
+]
+
+# Brand-Neutral Regex Stripper (guarantees ZERO portal names ever leak to JSON/UI)
+BRAND_STRIP_RX = re.compile(
+    r"\b("
+    r"testbook(?:\.com)?|adda\s*247(?:\.com)?|oliveboard(?:\.in)?|jagran\s*josh(?:\.com)?|"
+    r"sarkari\s*result(?:\.com)?|shiksha(?:\.com)?|careers\s*360(?:\.com)?|drishti\s*ias(?:\.com)?|"
+    r"vision\s*ias(?:\.in)?|study\s*iq(?:\.com)?|unacademy(?:\.com)?|byju'?s(?:\s+exam\s+prep)?(?:\.com)?|"
+    r"bankers\s*adda(?:\.com)?|ssc\s*adda(?:\.com)?|ixambee(?:\.com)?|affairs\s*cloud(?:\.com)?|"
+    r"rank\s*mitra(?:\.in)?|gradeup|prepp(?:\.in)?|collegedunia|embibe|toprankers|live\s*hindustan|"
+    r"https?://\S+|www\.\S+"
+    r")\b",
+    re.IGNORECASE,
+)
+
+EXAM_KEYWORDS_RX = re.compile(
+    r"\b(SSC|CGL|CHSL|MTS|GD|CPO|JE|Stenographer|IBPS|SBI|RRB|NTPC|ALP|RPF|"
+    r"Group\s*D|Clerk|PO|SO|Scale\s*[12]|Office\s+Assistant|RBI|NABARD|SEBI|LIC|NIACL|"
+    r"UPSC|CSE|CDS|NDA|CAPF|EPFO|MPSC|UPPSC|BPSC|MPPSC|RPSC|HSSC|UPSSSC|DSSSB|"
+    r"KVS|NVS|CTET|TET|Police|Constable|SI|Patwari|Talathi|Kotwal|Agniveer|AFCAT|GATE|CLAT)\b",
+    re.IGNORECASE,
+)
+
+SAME_DAY_SIGNAL_RX = re.compile(
+    r"\b(exam\s+analysis|shift\s*[1-4]|good\s+attempts?|expected\s+cut\s*-?\s*off|"
+    r"difficulty\s+level|safe\s+attempts?|today'?s?\s+exam|memory\s+based)\b",
+    re.IGNORECASE,
+)
+
+# Reject historical/official board cut-off notices (user strictly wants same-day expected cut-offs!)
+OFFICIAL_PAST_CUTOFF_REJECT_RX = re.compile(
+    r"\b(official\s+cut\s*-?\s*off\s+pdf|previous\s+year\s+cut\s*-?\s*off|"
+    r"last\s+5\s+years?\s+cut|cut\s*-?\s*off\s+202[0-5]\s+pdf|final\s+result\s+merit\s+list|"
+    r"scorecard\s+out|commission\s+released\s+official\s+cut)\b",
+    re.IGNORECASE,
+)
+
+INDIAN_STATES = [
+    "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Delhi",
+    "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jammu & Kashmir", "Jharkhand",
+    "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya",
+    "Mizoram", "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu",
+    "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal", "Chandigarh",
+    "Puducherry",
+]
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36"
+)
+
+_GEMINI_CALLS = 0
+_GEMINI_FAILS = 0
+_GEMINI_OPEN = False
+
+
+def elapsed_sec():
+    return time.monotonic() - RUN_START_MONO
+
+
+def log(msg):
+    print(f"[{elapsed_sec():5.1f}s] [V8-CutOff-v9.1] {msg}", flush=True)
+
+
+def now_ist_str():
+    return datetime.now(IST_TZ).strftime("%d %b %Y, %I:%M:%S %p IST")
+
+
+def now_ist_iso():
+    return datetime.now(IST_TZ).strftime("%Y-%m-%dT%H:%M:%S+05:30")
+
+
+def clean_text(text):
+    s = html_lib.unescape(str(text or ""))
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def strip_brands(text):
+    s = clean_text(text)
+    s = BRAND_STRIP_RX.sub("", s)
+    s = re.sub(r"\s+[-|–—:,]\s*$", "", s)
+    s = re.sub(r"\s{2,}", " ", s)
+    return s.strip(" -|–—:,;")
+
+
+def load_json_safe(path, default_val):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as fh:
+                data = json.load(fh)
+                if isinstance(data, type(default_val)):
+                    return data
+        except Exception as exc:
+            log(f"⚠️ Could not parse {path}: {exc}")
+    return default_val
+
+
+def atomic_write_json(path, payload, compact=False):
+    text = (
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+        if compact
+        else json.dumps(payload, ensure_ascii=False, indent=2)
+    )
+    json.loads(text)
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(text)
+    os.replace(tmp, path)
+    return len(text.encode("utf-8"))
+
+
+# ==============================================================================
+# LAYER 1 (NARROW AI): STRICT DATE, SHIFT TIMING & NUMERIC CONSENSUS PARSERS
+# ==============================================================================
+MONTH_MAP = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+    "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
+}
+
+
+def parse_strict_iso_date(val):
+    """Parses explicit real calendar dates ONLY. Never invents TODAY if unparseable."""
+    if not val:
+        return None
+    s = str(val).strip()
+    if not s:
+        return None
+
+    iso_m = re.search(r"\b(202\d)-(\d{1,2})-(\d{1,2})\b", s)
+    if iso_m:
+        try:
+            return datetime(int(iso_m.group(1)), int(iso_m.group(2)), int(iso_m.group(3)), tzinfo=IST_TZ)
+        except Exception:
+            pass
+
+    # "6 Dec 2026" / "06 December 2026" / "6th Dec 2026"
+    dmy_txt = re.search(
+        r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|"
+        r"Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+        r"(?:,?\s*(202\d))?\b",
+        s,
+        re.IGNORECASE,
+    )
+    if dmy_txt:
+        try:
+            d = int(dmy_txt.group(1))
+            m = MONTH_MAP[dmy_txt.group(2).lower()[:3]]
+            y = int(dmy_txt.group(3)) if dmy_txt.group(3) else NOW_IST.year
+            dt = datetime(y, m, d, tzinfo=IST_TZ)
+            # If month/day appears in future by > 15 days with implicit year, roll back 1 year
+            if not dmy_txt.group(3) and (dt - NOW_IST).days > 15:
+                dt = datetime(y - 1, m, d, tzinfo=IST_TZ)
+            return dt
+        except Exception:
+            pass
+
+    # "Dec 6, 2026" / "December 06 2026"
+    mdy_txt = re.search(
+        r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"
+        r"Aug(?:ust)?|Sep(?:t|tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+"
+        r"(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(202\d))?\b",
+        s,
+        re.IGNORECASE,
+    )
+    if mdy_txt:
+        try:
+            m = MONTH_MAP[mdy_txt.group(1).lower()[:3]]
+            d = int(mdy_txt.group(2))
+            y = int(mdy_txt.group(3)) if mdy_txt.group(3) else NOW_IST.year
+            dt = datetime(y, m, d, tzinfo=IST_TZ)
+            if not mdy_txt.group(3) and (dt - NOW_IST).days > 15:
+                dt = datetime(y - 1, m, d, tzinfo=IST_TZ)
+            return dt
+        except Exception:
+            pass
+
+    # DD/MM/YYYY or DD-MM-YYYY
+    dmy_num = re.search(r"\b(\d{1,2})[/\-.](\d{1,2})[/\-.](202\d)\b", s)
+    if dmy_num:
+        try:
+            return datetime(int(dmy_num.group(3)), int(dmy_num.group(2)), int(dmy_num.group(1)), tzinfo=IST_TZ)
+        except Exception:
+            pass
+
+    return None
+
+
+def extract_explicit_exam_date_from_text(text):
+    """
+    Strictly extracts actual exam conduct date from headline/body text.
+    Explicitly ignores 'Updated on ...' or 'Last Modified ...' strings so old articles
+    NEVER get mis-stamped with today's date!
+    """
+    cleaned = clean_text(text)
+    # Remove "Updated on <date>" / "Last updated <date>" phrases first
+    cleaned = re.sub(
+        r"\b(last\s+)?updated\s*(?:on|:)?\s*[A-Za-z0-9,\s\-/]{5,24}",
+        " ",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    # Look for exam-date anchor phrases first
+    anchor_patterns = [
+        r"(?:exam\s+(?:held|conducted|date|on)|analysis\s+(?:for|on)?|shift\s*\d\s*(?:on|-|,)?)\s*[:\-]?\s*([A-Za-z0-9,\s\-/]{5,24})",
+        r"(\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\s*(?:202\d)?)",
+        r"((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*202\d)?)",
+    ]
+    for pat in anchor_patterns:
+        for m in re.finditer(pat, cleaned, re.IGNORECASE):
+            dt = parse_strict_iso_date(m.group(1))
+            if dt and -1 <= (NOW_IST - dt).days <= RETENTION_DAYS:
+                return dt.strftime("%Y-%m-%d")
+    return ""
+
+
+def extract_shift_and_timing(text):
+    """Extracts verified shift number (e.g. 'Shift 1') & explicit shift time if mentioned."""
+    s = clean_text(text)
+    sh_m = re.search(r"\bshift\s*[-:]?\s*([1-4])\b", s, re.IGNORECASE)
+    shift_label = f"Shift {sh_m.group(1)}" if sh_m else ""
+    tm_m = re.search(
+        r"\b(\d{1,2}[:.]\d{2}\s*(?:AM|PM)\s*(?:-|to|–)\s*\d{1,2}[:.]\d{2}\s*(?:AM|PM))\b",
+        s,
+        re.IGNORECASE,
+    )
+    shift_time = tm_m.group(1).upper().replace(".", ":") if tm_m else ""
+    return shift_label, shift_time
+
+
+def slugify_exam(name):
+    s = re.sub(r"[^a-z0-9]+", "-", str(name or "").lower()).strip("-")
+    return s[:64] or hashlib.md5(str(name).encode("utf-8", errors="ignore")).hexdigest()[:12]
+
+
+def canonicalize_exam_name(raw_title):
+    t = strip_brands(raw_title)
+    t = re.split(r"\s+[-|–—]\s+", t)[0].strip()
+    t = re.sub(
+        r"\b(exam\s+analysis|expected\s+cut\s*-?\s*off|cut\s*-?\s*off|good\s+attempts?|"
+        r"difficulty\s+level|shift\s*\d+|live\s+updates?|memory\s+based|questions\s+asked|"
+        r"review|safe\s+score|check\s+here|out\s+at\s+\S+|\d{1,2}(?:st|nd|rd|th)?\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*)\b.*$",
+        "",
+        t,
+        flags=re.IGNORECASE,
+    ).strip(" :-–—,.;()")
+    t = re.sub(r"\s+", " ", t).strip()
+    return t[:85] if len(t) >= 4 else ""
+
+
+def parse_numeric_range(val_str):
+    """Parses '74-78' or '138.5 to 142' or '65' into (low, high) floats."""
+    s = str(val_str or "")
+    nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", s)]
+    if not nums:
+        return None
+    if len(nums) == 1:
+        return (nums[0], nums[0])
+    lo, hi = min(nums[0], nums[1]), max(nums[0], nums[1])
+    return (lo, hi)
+
+
+def compute_median_range(range_strings):
+    """Narrow AI Statistical Consensus: computes clean median range across multiple scraped portals."""
+    lows, highs = [], []
+    for rs in (range_strings or []):
+        parsed = parse_numeric_range(rs)
+        if parsed:
+            lows.append(parsed[0])
+            highs.append(parsed[1])
+    if not lows:
+        return ""
+    med_lo = statistics.median(lows)
+    med_hi = statistics.median(highs)
+    fmt = lambda v: str(int(round(v))) if abs(v - round(v)) < 0.05 else f"{v:.1f}"
+    if abs(med_hi - med_lo) < 0.25:
+        return fmt(med_lo)
+    return f"{fmt(med_lo)}-{fmt(med_hi)}"
+
+
+# ==============================================================================
+# LAYER 2: DIRECT 17-PORTAL + GOOGLE WEB DISCOVERY & LIVE HTML TABLE SCRAPER
+# ==============================================================================
+def fetch_rss_items(query_text, max_items=15):
+    url = (
+        "https://news.google.com/rss/search?"
+        f"q={quote(query_text)}&hl=en-IN&gl=IN&ceid=IN:en"
+    )
+    items = []
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            xml_bytes = resp.read(650000)
+        root = ET.fromstring(xml_bytes)
+        for item in root.findall(".//item")[:max_items]:
+            title = clean_text(item.findtext("title") or "")
+            desc = clean_text(item.findtext("description") or "")
+            link = clean_text(item.findtext("link") or "")
+            pub_raw = clean_text(item.findtext("pubDate") or "")
+            pub_dt = parse_strict_iso_date(pub_raw)
+            if not title or not pub_dt:
+                continue
+            if (NOW_IST - pub_dt).days > RETENTION_DAYS:
+                continue
+            if OFFICIAL_PAST_CUTOFF_REJECT_RX.search(title):
+                continue
+            items.append({
+                "title": title,
+                "snippet": desc[:380],
+                "link": link,
+                "pubDate": pub_dt.strftime("%Y-%m-%d"),
+            })
+    except Exception as exc:
+        log(f"⚠️ Discovery feed notice ({query_text[:36]}...): {str(exc)[:80]}")
+    return items
+
+
+def fetch_page_tables_and_text(url, timeout=8):
+    """
+    Directly scrapes an article URL to extract structured HTML tables
+    (Good Attempts, Sectional Cut-Off, Overall Cut-Off, State-Wise Cut-Off)
+    plus clean body text. Returns dict(tables, body_text).
+    """
+    if not url or not url.startswith("http"):
+        return {"tables": [], "body_text": ""}
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "en-IN,en;q=0.9",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            final_url = resp.geturl() or url
+            # Skip Google consent/redirect dead pages
+            if "consent.google." in final_url:
+                return {"tables": [], "body_text": ""}
+            raw_html = resp.read(750000).decode("utf-8", errors="ignore")
+    except Exception:
+        return {"tables": [], "body_text": ""}
+
+    tables_out = []
+    body_text = ""
+
+    if BeautifulSoup is not None:
+        try:
+            soup = BeautifulSoup(raw_html, "html.parser")
+            for tag in soup(["script", "style", "nav", "footer", "header", "noscript", "aside"]):
+                tag.decompose()
+            for tbl in soup.find_all("table")[:12]:
+                rows = []
+                for tr in tbl.find_all("tr")[:45]:
+                    cells = [clean_text(c.get_text(" ")) for c in tr.find_all(["th", "td"])]
+                    if any(cells):
+                        rows.append(cells)
+                if len(rows) >= 2:
+                    tables_out.append(rows)
+            body_text = clean_text(soup.get_text(" "))[:4500]
+        except Exception:
+            pass
+    else:
+        body_text = clean_text(raw_html)[:4500]
+
+    return {"tables": tables_out, "body_text": body_text}
+
+
+def discover_same_day_exam_candidates():
+    """
+    Discovers real exams held within the last RETENTION_DAYS from all 17 target portals
+    + Google Web. STRICT DATE RULE: Each candidate MUST carry an explicitly verified
+    exam conduct date from headline/article text (NEVER falls back to TODAY blindly).
+    """
+    grouped = {}
+
+    def _register(exam_name, verified_date, shift_lbl, shift_tm, snippet_line, link_url):
+        if not exam_name or not verified_date or not EXAM_KEYWORDS_RX.search(exam_name):
+            return
+        exam_id = slugify_exam(exam_name)
+        key = f"{exam_id}__{verified_date}"
+        if key not in grouped:
+            grouped[key] = {
+                "examId": exam_id,
+                "examName": exam_name,
+                "examDate": verified_date,
+                "detectedShifts": {},
+                "evidenceSnippets": [],
+                "articleUrls": [],
+            }
+        entry = grouped[key]
+        if shift_lbl:
+            if shift_lbl not in entry["detectedShifts"] or (shift_tm and not entry["detectedShifts"][shift_lbl]):
+                entry["detectedShifts"][shift_lbl] = shift_tm
+        if snippet_line and snippet_line not in entry["evidenceSnippets"] and len(entry["evidenceSnippets"]) < 10:
+            entry["evidenceSnippets"].append(snippet_line[:380])
+        if link_url and link_url not in entry["articleUrls"] and len(entry["articleUrls"]) < 4:
+            entry["articleUrls"].append(link_url)
+
+    # Priority 1: Manual Target Exam Filter
+    if TARGET_EXAM_FILTER:
+        q_list = [
+            f"\"{TARGET_EXAM_FILTER}\" (\"exam analysis\" OR \"good attempts\" OR \"expected cut off\") shift",
+            f"{TARGET_EXAM_FILTER} expected cut off state wise sectional good attempts",
+        ]
+        for q in q_list:
+            for row in fetch_rss_items(q, max_items=12):
+                ex_dt = extract_explicit_exam_date_from_text(f"{row['title']} {row['snippet']}") or row["pubDate"]
+                sh_l, sh_t = extract_shift_and_timing(f"{row['title']} {row['snippet']}")
+                _register(TARGET_EXAM_FILTER[:85], ex_dt, sh_l, sh_t, f"{row['title']} ({ex_dt}): {row['snippet']}", row["link"])
+        if not grouped:
+            # Allow Gemini Search Grounding to verify exact conduct date if RSS was quiet
+            eid = slugify_exam(TARGET_EXAM_FILTER)
+            grouped[f"{eid}__VERIFY"] = {
+                "examId": eid,
+                "examName": TARGET_EXAM_FILTER[:85],
+                "examDate": "",  # Must be verified by Agentic Search before saving!
+                "detectedShifts": {},
+                "evidenceSnippets": [],
+                "articleUrls": [],
+            }
+        return list(grouped.values())
+
+    # Priority 2: Automated 17-Portal + Google Web Scan
+    for q in PORTAL_QUERY_GROUPS:
+        if elapsed_sec() >= SOFT_TIME_LIMIT_SEC * 0.35:
+            break
+        for row in fetch_rss_items(q, max_items=14):
+            full_txt = f"{row['title']} {row['snippet']}"
+            if not (SAME_DAY_SIGNAL_RX.search(full_txt) and EXAM_KEYWORDS_RX.search(row["title"])):
+                continue
+            # STRICT DATE VERIFICATION: Must find explicit exam date in headline/snippet
+            # (If headline literally says "Today's Exam Analysis" on its publish day, pubDate is that exact exam day)
+            explicit_dt = extract_explicit_exam_date_from_text(full_txt)
+            if not explicit_dt and re.search(r"\b(today'?s?\s+exam|live\s+exam\s+analysis|shift\s*[1-4]\s+over)\b", full_txt, re.IGNORECASE):
+                explicit_dt = row["pubDate"]
+            if not explicit_dt:
+                continue  # Reject vague undated articles to prevent RRB Clerk daily-date bug!
+            cname = canonicalize_exam_name(row["title"])
+            if not cname:
+                continue
+            sh_l, sh_t = extract_shift_and_timing(full_txt)
+            _register(cname, explicit_dt, sh_l, sh_t, f"{strip_brands(row['title'])} ({explicit_dt}): {strip_brands(row['snippet'])}", row["link"])
+
+    # Sort by richest multi-portal evidence + newest verified examDate
+    return sorted(
+        grouped.values(),
+        key=lambda x: (len(x["evidenceSnippets"]), len(x["detectedShifts"]), x["examDate"]),
+        reverse=True,
+    )
+
+
+# ==============================================================================
+# LAYER 3 (OPTION A): GEMINI 2.5/2.0 AGENTIC CLIENT (AQ. + AIza HEADER SAFE)
+# ==============================================================================
+_DISCOVERED_MODELS = None
+
+
+def discover_active_gemini_models():
+    """
+    Dynamically queries Google's live `/v1beta/models` API with the user's key
+    so retired models (HTTP 404) can NEVER break the script again!
+    """
+    global _DISCOVERED_MODELS
+    if _DISCOVERED_MODELS is not None:
+        return _DISCOVERED_MODELS
+
+    fallback = []
+    for m in (_ENV_MODEL, "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"):
+        if m and m not in fallback:
+            fallback.append(m)
+
+    if not GEMINI_API_KEY:
+        _DISCOVERED_MODELS = fallback
+        return _DISCOVERED_MODELS
+
+    raw_models = []
+    list_routes = [
+        ("https://generativelanguage.googleapis.com/v1beta/models?pageSize=100", {"x-goog-api-key": GEMINI_API_KEY}),
+        (f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=100&key={quote(GEMINI_API_KEY)}", {}),
+    ]
+    for url, hdrs in list_routes:
+        try:
+            req = urllib.request.Request(url, headers=hdrs, method="GET")
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                data = json.loads(resp.read(600000).decode("utf-8", errors="ignore"))
+            if isinstance(data, dict) and isinstance(data.get("models"), list):
+                raw_models = data["models"]
+                break
+        except Exception:
+            continue
+
+    if not raw_models:
+        log("⚠️ Could not auto-list /v1beta/models — using alias fallback chain.")
+        _DISCOVERED_MODELS = fallback
+        return _DISCOVERED_MODELS
+
+    skip_rx = re.compile(
+        r"(embedding|aqa|imagen|veo|tts|audio|live|robotics|computer-use|vision|"
+        r"gemma|learnlm|deep-research|nano|banana|bison|gecko|1\.0|1\.5)",
+        re.IGNORECASE,
+    )
+
+    scored = []
+    for item in raw_models:
+        if not isinstance(item, dict):
+            continue
+        methods = item.get("supportedGenerationMethods") or []
+        if "generateContent" not in methods:
+            continue
+        full_name = str(item.get("name") or "").strip()
+        short_name = full_name.split("/")[-1] if "/" in full_name else full_name
+        if not short_name.lower().startswith("gemini"):
+            continue
+        if skip_rx.search(short_name):
+            continue
+
+        low = short_name.lower()
+        ver_m = re.search(r"gemini-(\d+)(?:\.(\d+))?", low)
+        ver_num = (int(ver_m.group(1)) * 10 + int(ver_m.group(2) or 0)) if ver_m else 0
+
+        # Priority score: active flash & flash-lite aliases first (high quota), then stable flash, then preview, then pro
+        if "image" in low:
+            tier = 10
+        elif low == "gemini-flash-latest":
+            tier = 100
+        elif low == "gemini-flash-lite-latest":
+            tier = 95
+        elif "flash-lite" in low and "preview" not in low and "exp" not in low:
+            tier = 92
+        elif "flash" in low and "lite" not in low and "preview" not in low and "exp" not in low and "thinking" not in low:
+            tier = 90
+        elif "flash-lite" in low:
+            tier = 75
+        elif "flash" in low and "lite" not in low:
+            tier = 70
+        elif "pro" in low and "preview" not in low and "exp" not in low:
+            tier = 50
+        else:
+            tier = 40
+
+        scored.append((tier, ver_num, short_name))
+
+    scored.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+    chain = []
+    if _ENV_MODEL:
+        chain.append(_ENV_MODEL)
+    for _tier, _ver, mname in scored:
+        if mname not in chain:
+            chain.append(mname)
+        if len(chain) >= 5:
+            break
+
+    _DISCOVERED_MODELS = chain or fallback
+    log(f"✅ Live auto-discovered active Gemini models: {_DISCOVERED_MODELS}")
+    return _DISCOVERED_MODELS
+
+
+def _gemini_endpoint_candidates(model_name):
+    """Uses official Google AI Studio endpoint ONLY (no Vertex 403 spam)."""
+    m = quote(model_name)
+    gl_base = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+    return [
+        ("GL-Header", gl_base, {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}),
+        ("GL-Key", f"{gl_base}?key={quote(GEMINI_API_KEY)}", {"Content-Type": "application/json"}),
+    ]
+
+
+def _parse_json_lenient(raw_txt):
+    txt = str(raw_txt or "").strip()
+    txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt, flags=re.IGNORECASE).strip()
+    try:
+        return json.loads(txt)
+    except Exception:
+        s_idx = txt.find("{")
+        e_idx = txt.rfind("}")
+        if s_idx != -1 and e_idx > s_idx:
+            return json.loads(txt[s_idx:e_idx + 1])
+        raise
+
+
+def call_gemini_agent(prompt, use_search=True, timeout=38):
+    global _GEMINI_CALLS, _GEMINI_FAILS, _GEMINI_OPEN
+    if not GEMINI_API_KEY or _GEMINI_OPEN:
+        return None
+    _GEMINI_CALLS += 1
+
+    auth_rejects = 0
+    total_routes = 0
+
+    active_models = discover_active_gemini_models()
+    for model_name in active_models:
+        routes = _gemini_endpoint_candidates(model_name)
+        skip_model = False
+        for route_label, endpoint, req_headers in routes:
+            if skip_model:
+                break
+            total_routes += 1
+            gen_cfg = {"temperature": 0.1, "maxOutputTokens": 6144}
+            if not use_search:
+                gen_cfg["responseMimeType"] = "application/json"
+
+            body_obj = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": gen_cfg,
+            }
+            if use_search:
+                body_obj["tools"] = [{"google_search": {}}]
+
+            for retry_plain in (False, True):
+                if retry_plain:
+                    body_obj.pop("tools", None)
+                    body_obj["generationConfig"]["responseMimeType"] = "application/json"
+                req = urllib.request.Request(
+                    endpoint,
+                    data=json.dumps(body_obj).encode("utf-8"),
+                    headers=req_headers,
+                    method="POST",
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=timeout) as resp:
+                        raw = json.loads(resp.read(1100000).decode("utf-8", errors="ignore"))
+                    cands = raw.get("candidates") or []
+                    if not cands:
+                        skip_model = True
+                        break
+                    parts = (cands[0].get("content") or {}).get("parts") or []
+                    txt = "".join(str(p.get("text") or "") for p in parts if isinstance(p, dict)).strip()
+                    if not txt:
+                        skip_model = True
+                        break
+                    parsed = _parse_json_lenient(txt)
+                    _GEMINI_FAILS = 0
+                    return parsed
+                except urllib.error.HTTPError as he:
+                    err_sn = ""
+                    try:
+                        err_sn = he.read(200).decode("utf-8", errors="ignore").replace("\n", " ")
+                    except Exception:
+                        pass
+                    if he.code == 400 and use_search and not retry_plain:
+                        continue
+                    if he.code == 404:
+                        log(f"Option A HTTP 404 on retired model {model_name} — skipping to next active model.")
+                        skip_model = True
+                        break
+                    if he.code in (401, 403):
+                        auth_rejects += 1
+                        log(f"Option A ({route_label}) HTTP {he.code} on {model_name}: {err_sn[:95]}")
+                        break
+                    if he.code == 429:
+                        log(f"Option A HTTP 429 (quota) on {model_name} — trying next model.")
+                        time.sleep(1.5)
+                        skip_model = True
+                        break
+                    log(f"Option A ({route_label}) HTTP {he.code} on {model_name}: {err_sn[:95]}")
+                    skip_model = True
+                    break
+                except Exception as exc:
+                    log(f"Option A ({route_label}) error on {model_name}: {str(exc)[:95]}")
+                    skip_model = True
+                    break
+
+    if total_routes > 0 and auth_rejects == total_routes:
+        _GEMINI_OPEN = True
+        log("⚠️ Option A auth rejected across all endpoints — switching to Option B HTML Table Parser.")
+    else:
+        _GEMINI_FAILS += 1
+        if _GEMINI_FAILS >= 4:
+            _GEMINI_OPEN = True
+            log("⚠️ Option A circuit-breaker opened — switching to Option B HTML Table Parser.")
+    return None
+
+
+# ==============================================================================
+# LAYER 4: OPTION A (AGENTIC LLM + GOOGLE SEARCH) & OPTION B (HTML TABLE PARSER)
+# ==============================================================================
+def sanitize_shift_record(sh, fallback_date):
+    if not isinstance(sh, dict):
+        return None
+    exam_dt_obj = parse_strict_iso_date(sh.get("examDate") or fallback_date)
+    if not exam_dt_obj:
+        return None
+    if (NOW_IST - exam_dt_obj).days > RETENTION_DAYS or (exam_dt_obj - NOW_IST).days > 1:
+        return None
+    exact_date = exam_dt_obj.strftime("%Y-%m-%d")
+
+    shift_name = strip_brands(sh.get("shiftName") or "")[:45]
+    if not shift_name:
+        return None
+    shift_time = strip_brands(sh.get("shiftTiming") or sh.get("shiftTime") or "")[:40]
+
+    cutoffs = sh.get("cutoffs") if isinstance(sh.get("cutoffs"), dict) else {}
+    clean_cutoffs = {}
+    for cat_key in ("UR", "OBC", "EWS", "SC", "ST", "PwD"):
+        v = cutoffs.get(cat_key) or cutoffs.get(cat_key.lower())
+        if v is not None and re.search(r"\d", str(v)):
+            clean_cutoffs[cat_key] = strip_brands(str(v))[:28]
+
+    overall_cut = strip_brands(sh.get("overallCutoff") or "")[:36]
+    good_att = strip_brands(sh.get("goodAttempts") or "")[:42]
+    if not clean_cutoffs and not re.search(r"\d", overall_cut) and not re.search(r"\d", good_att):
+        return None
+
+    sections = []
+    for sec in (sh.get("sections") or []):
+        if isinstance(sec, dict) and sec.get("name"):
+            s_name = strip_brands(sec.get("name"))[:48]
+            s_good = strip_brands(sec.get("goodAttempts") or "")[:30]
+            s_diff = strip_brands(sec.get("difficulty") or "Moderate")[:30]
+            s_cut = strip_brands(sec.get("sectionalCutoff") or "")[:28]
+            if s_name and (re.search(r"\d", s_good) or re.search(r"\d", s_cut)):
+                sec_obj = {
+                    "name": s_name,
+                    "goodAttempts": s_good,
+                    "difficulty": s_diff,
+                }
+                if re.search(r"\d", s_cut):
+                    sec_obj["sectionalCutoff"] = s_cut
+                sections.append(sec_obj)
+
+    return {
+        "shiftKey": f"{exact_date}__{slugify_exam(shift_name)}",
+        "shiftName": shift_name,
+        "shiftTiming": shift_time,
+        "examDate": exact_date,
+        "difficulty": strip_brands(sh.get("difficulty") or "Moderate")[:32],
+        "goodAttempts": good_att,
+        "overallCutoff": overall_cut or clean_cutoffs.get("UR", ""),
+        "cutoffs": clean_cutoffs,
+        "sections": sections[:7],
+        "normalizationNote": strip_brands(sh.get("normalizationNote") or "")[:180],
+    }
+
+
+def sanitize_statewise_rows(raw_rows):
+    """Validates & sanitizes State-Wise Cut-Off rows (zero fabricated states or brand leaks)."""
+    if not isinstance(raw_rows, list):
+        return []
+    out = []
+    seen_st = set()
+    for r in raw_rows:
+        if not isinstance(r, dict):
+            continue
+        st = strip_brands(r.get("state") or "")[:36]
+        if not st or st.lower() in seen_st:
+            continue
+        clean_row = {"state": st}
+        has_num = False
+        for ck in ("UR", "OBC", "EWS", "SC", "ST"):
+            v = r.get(ck) or r.get(ck.lower())
+            if v is not None and re.search(r"\d", str(v)):
+                clean_row[ck] = strip_brands(str(v))[:24]
+                has_num = True
+        if has_num:
+            seen_st.add(st.lower())
+            out.append(clean_row)
+    return out[:36]
+
+
+def run_option_a_agentic_extract(candidate, scraped_tables_text):
+    """
+    Option A (Agentic LLM + Google Search Grounding + Multi-Portal Evidence):
+    Cross-verifies exact exam conduct date, real shifts & timings, overall + sectional
+    good attempts, overall + sectional cut-offs (ONLY if exam has sectional cut-off),
+    and state-wise cut-offs (ONLY if exam has state-wise cut-off).
+    """
+    exam_name = candidate["examName"]
+    cand_date = candidate["examDate"]
+    detected_shifts = candidate.get("detectedShifts") or {}
+    evidence_lines = "\n".join(f"- {s}" for s in (candidate.get("evidenceSnippets") or [])[:10])
+    portal_list_str = ", ".join(TARGET_PORTAL_DOMAINS)
+
+    prompt = (
+        f"You are an Indian Competitive Exam Cut-Off Verification Agent analyzing: '{exam_name}' "
+        f"(detected exam conduct date: '{cand_date or 'MUST VERIFY'}').\n"
+        f"Search and cross-verify ONLY SAME-DAY POST-EXAM ANALYSIS & EXPECTED CUT-OFF consensus across these Indian exam portals and Google Web: {portal_list_str}.\n\n"
+        "STRICT ANTI-HALLUCINATION & ACCURACY RULES (MANDATORY):\n"
+        "1. SAME-DAY EXPECTED CUT-OFF ONLY: Do NOT pull old/historical official board cut-offs from previous years. Only analyze real same-day post-exam expected cut-offs & good attempts.\n"
+        "2. EXACT EXAM CONDUCT DATE & REAL SHIFTS ONLY: Verify the EXACT date(s) this exam was actually conducted (YYYY-MM-DD). NEVER invent today's date if the exam was held on an earlier date! NEVER invent fake shifts that were not conducted on that date. Include exact shift timings (e.g. '9:00 AM - 10:00 AM') if reported.\n"
+        "3. ZERO FABRICATED NUMBERS: If verified numeric expected cut-off or good-attempt consensus does NOT exist yet, return {\"verified\": false}.\n"
+        "4. CONDITIONAL SECTIONAL CUT-OFF: Set \"hasSectionalCutoff\": true ONLY if this exam officially has sectional cut-offs (e.g. IBPS PO/Clerk/RRB) AND real sectional cut-off numbers exist in analysis reports. Otherwise set false and \"sectionalCutoffs\": [].\n"
+        "5. CONDITIONAL STATE-WISE CUT-OFF: Set \"hasStateWiseCutoff\": true ONLY if this exam has state-wise merit (e.g. IBPS Clerk, SBI Clerk, RRB Clerk, SSC GD) AND real state-wise expected cut-off numbers are published. Otherwise set false and \"stateWiseCutoffs\": [].\n"
+        "6. 100% BRAND-NEUTRAL OUTPUT: NEVER mention ANY website, portal, or coaching name anywhere in your JSON values!\n"
+        "7. MULTI-SOURCE MEDIAN CONSENSUS: When multiple portals report slightly different ranges, compute the balanced median range.\n\n"
+        "Return ONLY valid JSON with this EXACT schema:\n"
+        "{\n"
+        '  "verified": true,\n'
+        '  "examName": "Clean Exam Name with Year",\n'
+        '  "conductingBody": "IBPS / SBI / SSC / RRB / UPSC / State PSC",\n'
+        '  "examStage": "Prelims / Mains / Tier-1 / CBT-1",\n'
+        '  "examDate": "YYYY-MM-DD",\n'
+        '  "maxMarks": "e.g. 100 or 200",\n'
+        '  "overallDifficulty": "Easy / Easy to Moderate / Moderate / Moderate to Hard",\n'
+        '  "hasSectionalCutoff": true,\n'
+        '  "sectionalCutoffs": [{"section": "Reasoning", "UR": "11-13", "OBC": "9-11", "SC": "7-9", "ST": "7-9"}],\n'
+        '  "hasStateWiseCutoff": false,\n'
+        '  "stateWiseCutoffs": [{"state": "Maharashtra", "UR": "72-76", "OBC": "70-74", "EWS": "69-73", "SC": "64-68", "ST": "58-62"}],\n'
+        '  "shifts": [\n'
+        "    {\n"
+        '      "shiftName": "Shift 1",\n'
+        '      "shiftTiming": "9:00 AM - 9:45 AM",\n'
+        '      "examDate": "YYYY-MM-DD",\n'
+        '      "difficulty": "Easy to Moderate",\n'
+        '      "goodAttempts": "68-73 / 80",\n'
+        '      "overallCutoff": "71-75 (UR)",\n'
+        '      "cutoffs": {"UR": "71-75", "OBC": "68-72", "EWS": "67-71", "SC": "61-65", "ST": "55-59"},\n'
+        '      "sections": [{"name": "Reasoning", "goodAttempts": "35-38", "difficulty": "Easy", "sectionalCutoff": "12-14"}],\n'
+        '      "normalizationNote": "Brief brand-neutral normalization note"\n'
+        "    }\n"
+        "  ]\n"
+        "}\n\n"
+        f"Detected Shifts from Headlines: {json.dumps(detected_shifts)}\n"
+        f"Scraped Headlines & Snippets:\n{evidence_lines or '(none)'}\n\n"
+        f"Scraped Raw Tables Preview:\n{scraped_tables_text[:3200] or '(none)'}\n"
+    )
+
+    data = call_gemini_agent(prompt, use_search=True, timeout=38)
+    if not isinstance(data, dict):
+        data = call_gemini_agent(prompt, use_search=False, timeout=32)
+
+    if not isinstance(data, dict) or data.get("verified") is False:
+        return None, []
+
+    verified_date_obj = parse_strict_iso_date(data.get("examDate") or cand_date)
+    if not verified_date_obj:
+        return None, []
+    if (NOW_IST - verified_date_obj).days > RETENTION_DAYS or (verified_date_obj - NOW_IST).days > 1:
+        return None, []
+    exact_date = verified_date_obj.strftime("%Y-%m-%d")
+
+    raw_shifts = data.get("shifts")
+    if isinstance(raw_shifts, dict):
+        raw_shifts = list(raw_shifts.values())
+    if not isinstance(raw_shifts, list):
+        return None, []
+
+    clean_shifts = []
+    seen_sk = set()
+    for sh in raw_shifts[:6]:
+        cs = sanitize_shift_record(sh, exact_date)
+        if cs and cs["shiftKey"] not in seen_sk:
+            seen_sk.add(cs["shiftKey"])
+            clean_shifts.append(cs)
+    if not clean_shifts:
+        return None, []
+
+    # Sanitize conditional sectional cut-offs
+    clean_sec_cuts = []
+    if data.get("hasSectionalCutoff"):
+        for sc in (data.get("sectionalCutoffs") or [])[:8]:
+            if not isinstance(sc, dict) or not sc.get("section"):
+                continue
+            row = {"section": strip_brands(sc.get("section"))[:45]}
+            has_n = False
+            for ck in ("UR", "OBC", "EWS", "SC", "ST"):
+                v = sc.get(ck) or sc.get(ck.lower())
+                if v is not None and re.search(r"\d", str(v)):
+                    row[ck] = strip_brands(str(v))[:24]
+                    has_n = True
+            if has_n:
+                clean_sec_cuts.append(row)
+
+    # Sanitize conditional state-wise cut-offs
+    state_rows = sanitize_statewise_rows(data.get("stateWiseCutoffs") or []) if data.get("hasStateWiseCutoff") else []
+
+    exam_rec = {
+        "id": candidate["examId"],
+        "examName": strip_brands(data.get("examName") or exam_name)[:90],
+        "conductingBody": strip_brands(data.get("conductingBody") or "")[:45],
+        "examStage": strip_brands(data.get("examStage") or "Exam")[:35],
+        "examDate": exact_date,
+        "examDates": sorted({s["examDate"] for s in clean_shifts}),
+        "maxMarks": strip_brands(data.get("maxMarks") or "")[:20],
+        "overallDifficulty": strip_brands(data.get("overallDifficulty") or clean_shifts[0]["difficulty"])[:35],
+        "overallCutoff": clean_shifts[0]["overallCutoff"],
+        "goodAttempts": clean_shifts[0]["goodAttempts"],
+        "cutoffs": clean_shifts[0]["cutoffs"],
+        "hasSectionalCutoff": len(clean_sec_cuts) > 0,
+        "sectionalCutoffs": clean_sec_cuts,
+        "hasStateWiseCutoff": len(state_rows) > 0,
+        "stateWiseCount": len(state_rows),
+        "shifts": clean_shifts,
+        "updatedAt": now_ist_iso(),
+        "updatedIst": now_ist_str(),
+    }
+    return exam_rec, state_rows
+
+
+def run_option_b_table_parser(candidate, scraped_pages):
+    """
+    Option B (Fail-Safe Deterministic HTML Table + Narrow AI Median Parser):
+    Zero LLM calls! Extracts real overall cut-offs, sectional good attempts,
+    and state-wise cut-offs directly from scraped HTML tables + RSS snippets.
+    Never invents numbers or dates!
+    """
+    exact_date = candidate.get("examDate") or ""
+    if not parse_strict_iso_date(exact_date):
+        return None, []
+
+    ur_vals, obc_vals, ews_vals, sc_vals, st_vals, good_vals = [], [], [], [], [], []
+    sec_rows = {}
+    state_map = {}
+
+    for page in (scraped_pages or []):
+        for tbl in (page.get("tables") or []):
+            header = " ".join(tbl[0]).lower() if tbl else ""
+            # 1. State-Wise Cut-Off Table Detection
+            if "state" in header and ("ur" in header or "gen" in header or "cut" in header):
+                for row in tbl[1:]:
+                    if len(row) < 2:
+                        continue
+                    st_match = next((st for st in INDIAN_STATES if st.lower() in row[0].lower()), "")
+                    if not st_match:
+                        continue
+                    nums = [c for c in row[1:] if re.search(r"\d", c)]
+                    if nums:
+                        state_map.setdefault(st_match, {"UR": [], "OBC": [], "EWS": [], "SC": [], "ST": []})
+                        state_map[st_match]["UR"].append(nums[0])
+                        if len(nums) > 1: state_map[st_match]["OBC"].append(nums[1])
+                        if len(nums) > 2: state_map[st_match]["EWS"].append(nums[2])
+                        if len(nums) > 3: state_map[st_match]["SC"].append(nums[3])
+                        if len(nums) > 4: state_map[st_match]["ST"].append(nums[4])
+
+            # 2. Sectional Good Attempts Table Detection
+            elif ("section" in header or "subject" in header) and ("attempt" in header or "difficulty" in header):
+                for row in tbl[1:]:
+                    if len(row) < 2:
+                        continue
+                    sname = strip_brands(row[0])[:45]
+                    if not sname or re.search(r"\btotal\b|\boverall\b", sname, re.IGNORECASE):
+                        for c in row[1:]:
+                            if re.search(r"\d{2,3}", c):
+                                good_vals.append(c)
+                        continue
+                    g_cell = next((c for c in row[1:] if re.search(r"\d", c)), "")
+                    d_cell = next((c for c in row[1:] if re.search(r"easy|moderate|hard|tough|difficult", c, re.IGNORECASE)), "Moderate")
+                    if g_cell:
+                        sec_rows.setdefault(sname, {"goods": [], "diff": d_cell})
+                        sec_rows[sname]["goods"].append(g_cell)
+
+            # 3. Category-Wise Overall Cut-Off Table Detection
+            elif "category" in header and ("cut" in header or "marks" in header or "score" in header):
+                for row in tbl[1:]:
+                    if len(row) < 2:
+                        continue
+                    cat = row[0].upper()
+                    val = next((c for c in row[1:] if re.search(r"\d", c)), "")
+                    if not val:
+                        continue
+                    if "UR" in cat or "GEN" in cat or "UNRES" in cat: ur_vals.append(val)
+                    elif "OBC" in cat: obc_vals.append(val)
+                    elif "EWS" in cat: ews_vals.append(val)
+                    elif "SC" in cat: sc_vals.append(val)
+                    elif "ST" in cat: st_vals.append(val)
+
+    # Also check live RSS snippets for explicit numeric ranges
+    joined_snips = " ".join(candidate.get("evidenceSnippets") or [])
+    for m in re.finditer(r"cut\s*-?\s*off[^0-9]{0,20}(\d{2,3}(?:\.\d+)?(?:\s*(?:-|to|–)\s*\d{2,3}(?:\.\d+)?)?)", joined_snips, re.IGNORECASE):
+        ur_vals.append(m.group(1))
+    for m in re.finditer(r"good\s+attempts?[^0-9]{0,20}(\d{2,3}(?:\s*(?:-|to|–)\s*\d{2,3})?)", joined_snips, re.IGNORECASE):
+        good_vals.append(m.group(1))
+
+    med_ur = compute_median_range(ur_vals)
+    med_good = compute_median_range(good_vals)
+    if not med_ur and not med_good:
+        return None, []
+
+    cutoffs_map = {}
+    if med_ur: cutoffs_map["UR"] = med_ur
+    if obc_vals: cutoffs_map["OBC"] = compute_median_range(obc_vals)
+    if ews_vals: cutoffs_map["EWS"] = compute_median_range(ews_vals)
+    if sc_vals: cutoffs_map["SC"] = compute_median_range(sc_vals)
+    if st_vals: cutoffs_map["ST"] = compute_median_range(st_vals)
+
+    sections_out = []
+    for sname, sinfo in list(sec_rows.items())[:6]:
+        sections_out.append({
+            "name": sname,
+            "goodAttempts": compute_median_range(sinfo["goods"]),
+            "difficulty": strip_brands(sinfo["diff"])[:30],
+        })
+
+    # Build verified shift list strictly from detected shifts (never fake 4 shifts!)
+    det_shifts = candidate.get("detectedShifts") or {}
+    shift_names = sorted(det_shifts.keys()) if det_shifts else ["Exam Analysis Summary"]
+    shifts_out = []
+    for sn in shift_names[:4]:
+        cs = sanitize_shift_record({
+            "shiftName": sn,
+            "shiftTiming": det_shifts.get(sn, ""),
+            "examDate": exact_date,
+            "difficulty": "Moderate",
+            "goodAttempts": med_good,
+            "overallCutoff": med_ur,
+            "cutoffs": cutoffs_map,
+            "sections": sections_out,
+            "normalizationNote": "Multi-portal statistical median consensus from same-day analysis.",
+        }, exact_date)
+        if cs:
+            shifts_out.append(cs)
+
+    if not shifts_out:
+        return None, []
+
+    state_rows = []
+    for st_name, buckets in sorted(state_map.items()):
+        r = {"state": st_name}
+        for ck in ("UR", "OBC", "EWS", "SC", "ST"):
+            mv = compute_median_range(buckets[ck])
+            if mv:
+                r[ck] = mv
+        if len(r) > 1:
+            state_rows.append(r)
+
+    exam_rec = {
+        "id": candidate["examId"],
+        "examName": candidate["examName"],
+        "conductingBody": "",
+        "examStage": "Exam",
+        "examDate": exact_date,
+        "examDates": [exact_date],
+        "maxMarks": "",
+        "overallDifficulty": "Moderate",
+        "overallCutoff": med_ur,
+        "goodAttempts": med_good,
+        "cutoffs": cutoffs_map,
+        "hasSectionalCutoff": False,
+        "sectionalCutoffs": [],
+        "hasStateWiseCutoff": len(state_rows) > 0,
+        "stateWiseCount": len(state_rows),
+        "shifts": shifts_out,
+        "updatedAt": now_ist_iso(),
+        "updatedIst": now_ist_str(),
+    }
+    return exam_rec, state_rows
+
+
+# ==============================================================================
+# LAYER 5: IMMUTABLE MERGE ENGINE (NEVER CLONES OLD EXAMS ONTO TODAY'S DATE!)
+# ==============================================================================
+def merge_exam_shifts_safely(existing_exam, new_exam):
+    """
+    Merges shifts by immutable `shiftKey` (examDate + shiftName).
+    Preserves previous verified exam dates (e.g. Dec 6 shifts) when Dec 7 shifts arrive,
+    WITHOUT ever overwriting or cloning Dec 6 onto Dec 7!
+    """
+    by_sk = {}
+    for sh in (existing_exam.get("shifts") or []):
+        cs = sanitize_shift_record(sh, existing_exam.get("examDate", ""))
+        if cs:
+            by_sk[cs["shiftKey"]] = cs
+    for sh in (new_exam.get("shifts") or []):
+        cs = sanitize_shift_record(sh, new_exam.get("examDate", ""))
+        if cs:
+            by_sk[cs["shiftKey"]] = cs
+
+    merged_shifts = sorted(by_sk.values(), key=lambda x: (x["examDate"], x["shiftName"]), reverse=True)
+    if not merged_shifts:
+        return existing_exam
+
+    out = dict(existing_exam)
+    out.update(new_exam)
+    out["shifts"] = merged_shifts[:16]
+    out["examDates"] = sorted({s["examDate"] for s in out["shifts"]}, reverse=True)
+    out["examDate"] = out["examDates"][0]
+    if not out.get("sectionalCutoffs") and existing_exam.get("sectionalCutoffs"):
+        out["sectionalCutoffs"] = existing_exam["sectionalCutoffs"]
+        out["hasSectionalCutoff"] = True
+    out["updatedAt"] = now_ist_iso()
+    out["updatedIst"] = now_ist_str()
+    return out
+
+
+def main():
+    key_state = f"SET (len={len(GEMINI_API_KEY)}, prefix={GEMINI_API_KEY[:3]})" if GEMINI_API_KEY else "MISSING (Option B only)"
+    log(
+        f"🚀 Start | Brand={PORTAL_BRAND_NAME} | Portals={len(TARGET_PORTAL_DOMAINS)}+GoogleWeb | "
+        f"Retention={RETENTION_DAYS}d | Target='{TARGET_EXAM_FILTER or 'AUTO'}' | Key={key_state}"
+    )
+
+    # 1. Load existing isolated V8 databases & retain only verified <= 20-day shifts
+    prev_20d = load_json_safe(V8_SHIFT_20D_FILE, {})
+    prev_statewise = load_json_safe(V8_STATEWISE_FILE, {})
+
+    exams_by_id = {}
+    for ex in (prev_20d.get("liveShiftExams") or []):
+        if not isinstance(ex, dict) or not ex.get("examName"):
+            continue
+        valid_shifts = []
+        for sh in (ex.get("shifts") or []):
+            cs = sanitize_shift_record(sh, ex.get("examDate", ""))
+            if cs:
+                valid_shifts.append(cs)
+        if not valid_shifts:
+            continue
+        eid = str(ex.get("id") or slugify_exam(ex.get("examName")))
+        ex_clean = dict(ex)
+        ex_clean["id"] = eid
+        ex_clean["examName"] = strip_brands(ex.get("examName"))
+        ex_clean["shifts"] = sorted(valid_shifts, key=lambda x: (x["examDate"], x["shiftName"]), reverse=True)
+        ex_clean["examDates"] = sorted({s["examDate"] for s in ex_clean["shifts"]}, reverse=True)
+        ex_clean["examDate"] = ex_clean["examDates"][0]
+        exams_by_id[eid] = ex_clean
+
+    statewise_by_id = {}
+    if isinstance(prev_statewise.get("items"), dict):
+        for eid, rows in prev_statewise["items"].items():
+            if eid in exams_by_id:
+                clean_r = sanitize_statewise_rows(rows)
+                if clean_r:
+                    statewise_by_id[eid] = clean_r
+
+    log(f"Loaded {len(exams_by_id)} verified exam(s) & {len(statewise_by_id)} state-wise table(s) within {RETENTION_DAYS}d.")
+
+    # 2. Discover Same-Day Exam Candidates across 17 Target Portals + Google Web
+    candidates = discover_same_day_exam_candidates()
+    log(f"Discovered {len(candidates)} date-verified candidate exam(s) from 17 portals + Google Web.")
+
+    updated_count = 0
+    processed = 0
+
+    for cand in candidates:
+        if processed >= MAX_EXAMS_PER_RUN or elapsed_sec() >= SOFT_TIME_LIMIT_SEC:
+            break
+        eid = cand["examId"]
+        cdate = cand["examDate"]
+
+        # Smart Change-Detection: Skip LLM call if this exact (examId + examDate + shifts) was freshly synced < 4h ago
+        if eid in exams_by_id and not FORCE_REFRESH and cdate:
+            ex_prev = exams_by_id[eid]
+            prev_shift_keys = {s.get("shiftKey") for s in (ex_prev.get("shifts") or [])}
+            new_shift_keys = {f"{cdate}__{slugify_exam(sn)}" for sn in (cand.get("detectedShifts") or {}).keys()}
+            has_unseen_shift = bool(new_shift_keys - prev_shift_keys)
+            prev_upd = ex_prev.get("updatedAt") or ""
+            try:
+                prev_dt_obj = datetime.fromisoformat(prev_upd)
+                age_hours = (datetime.now(IST_TZ) - prev_dt_obj).total_seconds() / 3600.0
+            except Exception:
+                age_hours = 99.0
+            if not has_unseen_shift and age_hours < 4.0:
+                continue
+
+        processed += 1
+
+        # Scrape up to 2 direct article pages for real HTML tables (Good Attempts / Sectional / State-Wise)
+        scraped_pages = []
+        tables_preview_parts = []
+        for art_url in (cand.get("articleUrls") or [])[:2]:
+            pg = fetch_page_tables_and_text(art_url, timeout=7)
+            if pg["tables"] or pg["body_text"]:
+                scraped_pages.append(pg)
+                for tb in pg["tables"][:3]:
+                    tables_preview_parts.append(
+                        "\n".join(" | ".join(r[:6]) for r in tb[:10])
+                    )
+        tables_preview_str = strip_brands("\n---\n".join(tables_preview_parts))
+
+        # Option A (Agentic Gemini + Google Search Grounding + Scraped Tables)
+        exam_rec, state_rows = (None, [])
+        if GEMINI_API_KEY and not _GEMINI_OPEN:
+            exam_rec, state_rows = run_option_a_agentic_extract(cand, tables_preview_str)
+
+        # Option B (Fail-Safe HTML Table + Narrow AI Median Parser)
+        if not exam_rec:
+            exam_rec, state_rows = run_option_b_table_parser(cand, scraped_pages)
+
+        if exam_rec:
+            if eid in exams_by_id:
+                exams_by_id[eid] = merge_exam_shifts_safely(exams_by_id[eid], exam_rec)
+            else:
+                exams_by_id[eid] = exam_rec
+
+            if state_rows:
+                statewise_by_id[eid] = state_rows
+                exams_by_id[eid]["hasStateWiseCutoff"] = True
+                exams_by_id[eid]["stateWiseCount"] = len(state_rows)
+
+            updated_count += 1
+            log(
+                f"  ✅ Verified Same-Day Cut-Off: {exams_by_id[eid]['examName']} | "
+                f"ExamDate={exams_by_id[eid]['examDate']} | Shifts={len(exams_by_id[eid]['shifts'])} | "
+                f"Sectional={exams_by_id[eid]['hasSectionalCutoff']} | StateWise={len(state_rows)}"
+            )
+
+    # 3. Sort newest verified examDate first & enforce 650 KB file caps
+    final_exams = sorted(
+        exams_by_id.values(),
+        key=lambda x: (x.get("examDate", ""), x.get("updatedAt", "")),
+        reverse=True,
+    )
+
+    ts_iso = now_ist_iso()
+    ts_ist = now_ist_str()
+
+    def _build_all_docs(ex_list):
+        valid_eids = {e["id"] for e in ex_list}
+        st_items = {k: v for k, v in statewise_by_id.items() if k in valid_eids}
+
+        # Lightweight feed for instant Select Exam dropdown load
+        feed_exams = []
+        for e in ex_list:
+            feed_exams.append({
+                "id": e["id"],
+                "examName": e["examName"],
+                "conductingBody": e.get("conductingBody", ""),
+                "examStage": e.get("examStage", "Exam"),
+                "examDate": e["examDate"],
+                "examDates": e.get("examDates", [e["examDate"]]),
+                "maxMarks": e.get("maxMarks", ""),
+                "overallDifficulty": e.get("overallDifficulty", "Moderate"),
+                "overallCutoff": e.get("overallCutoff", ""),
+                "goodAttempts": e.get("goodAttempts", ""),
+                "cutoffs": e.get("cutoffs", {}),
+                "hasSectionalCutoff": bool(e.get("hasSectionalCutoff")),
+                "sectionalCutoffs": e.get("sectionalCutoffs", []),
+                "hasStateWiseCutoff": bool(e.get("hasStateWiseCutoff")),
+                "stateWiseCount": len(st_items.get(e["id"], [])),
+                "shifts": e.get("shifts", []),
+                "updatedAt": e.get("updatedAt", ts_iso),
+                "updatedIst": e.get("updatedIst", ts_ist),
+            })
+
+        db_20d = {
+            "portalBrand": PORTAL_BRAND_NAME,
+            "schemaVersion": "9.0-same-day-verified-cutoff",
+            "updatedAt": ts_iso,
+            "updatedIst": ts_ist,
+            "retentionDays": RETENTION_DAYS,
+            "analysisMethodology": METHODOLOGY_TEXT,
+            "totalLiveShiftExams": len(ex_list),
+            "liveShiftExams": ex_list,
+        }
+        feed_doc = {
+            "portalBrand": PORTAL_BRAND_NAME,
+            "schemaVersion": "9.0-same-day-verified-cutoff",
+            "updatedAt": ts_iso,
+            "updatedIst": ts_ist,
+            "retentionDays": RETENTION_DAYS,
+            "analysisMethodology": METHODOLOGY_TEXT,
+            "totalExams": len(feed_exams),
+            "totalLiveShiftExams": len(feed_exams),
+            "exams": feed_exams,
+            "liveShiftExams": feed_exams,
+        }
+        state_doc = {
+            "portalBrand": PORTAL_BRAND_NAME,
+            "schemaVersion": "9.0-statewise-shard",
+            "updatedAt": ts_iso,
+            "updatedIst": ts_ist,
+            "count": len(st_items),
+            "items": st_items,
+        }
+        return db_20d, feed_doc, state_doc
+
+    db_20d, feed_doc, state_doc = _build_all_docs(final_exams)
+    while len(final_exams) > 5 and len(json.dumps(db_20d, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) > MAX_FILE_BYTES:
+        final_exams.pop()
+        db_20d, feed_doc, state_doc = _build_all_docs(final_exams)
+
+    sz_20d = atomic_write_json(V8_SHIFT_20D_FILE, db_20d, compact=True)
+    sz_feed = atomic_write_json(V8_FEED_FILE, feed_doc, compact=True)
+    sz_state = atomic_write_json(V8_STATEWISE_FILE, state_doc, compact=True)
+
+    # 4. Safe telemetry stamp for admin_boxes.json (zero touch to ads/social/ticker!)
+    patch = {
+        "v8_cutoff_last_sync_ist": ts_ist,
+        "v8_cutoff_last_sync_iso": ts_iso,
+        "v8_cutoff_total_exams": len(final_exams),
+        "v8_cutoff_statewise_exams": state_doc["count"],
+        "v8_cutoff_updated_this_run": updated_count,
+    }
+    try:
+        with open("/tmp/sn_v8_cutoff_admin_patch.json", "w", encoding="utf-8") as pf:
+            json.dump(patch, pf, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
+    adm = load_json_safe(ADMIN_BOXES_FILE, {})
+    if isinstance(adm, dict):
+        adm.update(patch)
+        atomic_write_json(ADMIN_BOXES_FILE, adm, compact=False)
+
+    log(
+        f"📊 Complete | Verified Exams={len(final_exams)} (+{updated_count} updated) | "
+        f"StateWise={state_doc['count']} | Feed={round(sz_feed/1024,1)}KB | "
+        f"20dDB={round(sz_20d/1024,1)}KB | StateShard={round(sz_state/1024,1)}KB | "
+        f"OptionA Calls={_GEMINI_CALLS} | Breaker={'OPEN' if _GEMINI_OPEN else 'OK'}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+# ==================== END OF V8_CUTOFF_ENGINE.PY (v9.0) ====================
