@@ -1,0 +1,178 @@
+name: Sarkari Naukar Banega - Auto-Shard & Self-Healing Cleanup Guard
+
+on:
+  workflow_run:
+    workflows: ["Sarkari Naukar Banega - Automated 2-Hour Split-JSON Sync"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      purge_oldest_2_days:
+        description: "Force-prune oldest IST days now?"
+        required: false
+        type: boolean
+        default: false
+      prune_days_count:
+        description: "Number of oldest IST days to prune (if enabled)"
+        required: false
+        type: string
+        default: "2"
+      review_ttl_days:
+        description: "Auto-delete Pending Review drafts older than N days"
+        required: false
+        type: string
+        default: "3"
+      short_ttl_days:
+        description: "Auto-delete Answer Keys & Admit Cards older than N days"
+        required: false
+        type: string
+        default: "15"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sn-jobs-shard-guard
+  cancel-in-progress: false
+
+jobs:
+  auto-shard-and-clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      FORCE_PURGE_OLDEST_2_DAYS: ${{ github.event.inputs.purge_oldest_2_days || 'false' }}
+      PRUNE_DAYS_COUNT: ${{ github.event.inputs.prune_days_count || '2' }}
+      REVIEW_TTL_DAYS: ${{ github.event.inputs.review_ttl_days || '3' }}
+      SHORT_TTL_DAYS: ${{ github.event.inputs.short_ttl_days || '15' }}
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Multi-Shard Content Splitter, Auto-Delete & Orphan Purge
+        run: |
+          set -euo pipefail
+          python -m py_compile jobs_shard_auto_cleaner.py
+          python -u jobs_shard_auto_cleaner.py
+
+      - name: Conflict-Proof Commit & Push Shards (Zero Touch to scraper.yml / admin.html / ads)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          rm -rf /tmp/sn_shard_stage
+          mkdir -p /tmp/sn_shard_stage
+          STAGED_FILES=()
+
+          BASE_FILES=(
+            jobs_database.json
+            jobs_part1_latest.json
+            jobs_part2_results_admit.json
+            jobs_part3_keys_syl_adm.json
+            jobs_dates.json
+            jobs_links.json
+            jobs_content.json
+            jobs_content_manifest.json
+            google_jobs_schema.json
+          )
+
+          shopt -s nullglob
+          SHARD_GLOB=(jobs_content_*.json)
+          shopt -u nullglob
+
+          ALL_CANDIDATES=("${BASE_FILES[@]}" "${SHARD_GLOB[@]}")
+          declare -A SEEN_F=()
+
+          for f in "${ALL_CANDIDATES[@]}"; do
+            if [ -n "${SEEN_F[$f]+x}" ]; then continue; fi
+            SEEN_F["$f"]=1
+            if [ -f "$f" ]; then
+              if ! git ls-files --error-unmatch "$f" >/dev/null 2>&1 || ! git diff --quiet -- "$f"; then
+                cp -f "$f" "/tmp/sn_shard_stage/$f"
+                STAGED_FILES+=("$f")
+              fi
+            fi
+          done
+
+          if [ "${#STAGED_FILES[@]}" -eq 0 ] && [ ! -f /tmp/sn_shard_admin_patch.json ]; then
+            echo "All shards and databases already clean and under 650 KB."
+            exit 0
+          fi
+
+          PUSHED=0
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+            for f in "${STAGED_FILES[@]}"; do rm -f "$f"; done
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            for f in "${STAGED_FILES[@]}"; do
+              if [ -f "/tmp/sn_shard_stage/$f" ]; then
+                cp -f "/tmp/sn_shard_stage/$f" "$f"
+              fi
+            done
+
+            # Smart merge into admin_boxes.json without touching ads/social/ticker/custom_boxes
+            if [ -f /tmp/sn_shard_admin_patch.json ]; then
+              python -u - << 'PYEOF'
+          import json, os
+          with open("/tmp/sn_shard_admin_patch.json", "r", encoding="utf-8") as pf:
+              patch = json.load(pf)
+          cur = {}
+          if os.path.exists("admin_boxes.json"):
+              try:
+                  with open("admin_boxes.json", "r", encoding="utf-8") as af:
+                      loaded = json.load(af)
+                      if isinstance(loaded, dict):
+                          cur = loaded
+              except Exception:
+                  cur = {}
+          cur.update(patch)
+          tmp = "admin_boxes.json.tmp"
+          with open(tmp, "w", encoding="utf-8") as wf:
+              json.dump(cur, wf, ensure_ascii=False, indent=2)
+          os.replace(tmp, "admin_boxes.json")
+          PYEOF
+            fi
+
+            TO_ADD=("${STAGED_FILES[@]}")
+            if [ -f admin_boxes.json ]; then TO_ADD+=(admin_boxes.json); fi
+            git add -- "${TO_ADD[@]}"
+
+            if git diff --cached --quiet; then
+              PUSHED=1
+              break
+            fi
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "Auto-Shard & Self-Healing Cleanup Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed sharded & cleaned JSON files cleanly on attempt ${attempt}."
+              break
+            fi
+            sleep 4
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "Failed to push after 5 attempts."
+            exit 1
+          fi
