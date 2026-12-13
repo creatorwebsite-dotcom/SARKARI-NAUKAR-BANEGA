@@ -109,6 +109,15 @@ jobs:
           done
           printf '{"editorial_bot":"skipped","recruitment_bot":"skipped","editorial_error":"","recruitment_error":""}' > /tmp/sn_bot_status.json
 
+      - name: Auto-Discover Live Active Gemini Model (Central Hub - Zero 404)
+        run: |
+          if [ -f gemini_auto_hub.py ]; then
+            python -m py_compile gemini_auto_hub.py
+            python -u gemini_auto_hub.py --export-env >> "$GITHUB_ENV" || echo "GEMINI_MODEL=gemini-flash-latest" >> "$GITHUB_ENV"
+          else
+            echo "GEMINI_MODEL=gemini-flash-latest" >> "$GITHUB_ENV"
+          fi
+
       - name: Verify & Run 2-Hour Editorial (Full 20-Quota + Hinglish) & 24h Non-Editorial GK Engine
         run: |
           STATUS="skipped"
