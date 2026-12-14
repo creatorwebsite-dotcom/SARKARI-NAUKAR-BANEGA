@@ -1,7 +1,7 @@
 {
   "portalBrand": "SARKARI NAUKAR BANEGA",
-  "updatedAt": "2026-12-14T11:32:16.175988+05:30",
-  "totalExams": 2,
+  "updatedAt": "2026-12-14T13:32:52.281532+05:30",
+  "totalExams": 3,
   "exams": [
     {
       "key": "bsf_paramedical_staff",
@@ -57,9 +57,34 @@
           "nextStage": "Check Official Merit List & Prepare for Next Selection Stage / DV"
         }
       ]
+    },
+    {
+      "key": "bsf_engineering_setup",
+      "exam": "BSF Engineering Setup",
+      "officialPortal": "https://rectt.bsf.gov.in",
+      "minQualPct": null,
+      "stages": [
+        {
+          "key": "auto_555cbaa15c",
+          "label": "Constable (Generator Operator) (100 Marks)",
+          "totalQ": 100,
+          "pos": 1.0,
+          "neg": 0.25,
+          "total": 100,
+          "cutoffs": {
+            "UR": 45.0,
+            "EWS": 45.0,
+            "ST": 40.0
+          },
+          "source": "https://rectt.bsf.gov.in",
+          "sourceType": "auto_verified",
+          "year": "2026",
+          "nextStage": "Check Official Merit List & Prepare for Next Selection Stage / DV"
+        }
+      ]
     }
   ],
-  "updatedIst": "14 Dec 2026, 11:32:16 AM IST",
+  "updatedIst": "14 Dec 2026, 01:32:52 PM IST",
   "retentionDays": 20,
   "analysisMethodology": "6-Layer Multi-Source Shift Normalization, Section-Wise Good Attempts & Median Consensus",
   "liveShiftExams": [
@@ -842,7 +867,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Interview / Document Verification / Final Merit ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -885,7 +910,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Interview / Document Verification / Final Merit ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -1603,7 +1628,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -1648,7 +1673,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -1693,7 +1718,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -1738,7 +1763,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -2020,7 +2045,7 @@
           "endIso": "2026-12-14T10:00:00+05:30",
           "unlockTime": "14 Dec 2026, 12:00 PM IST",
           "unlockIso": "2026-12-14T12:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Tough",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -2029,16 +2054,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -2059,10 +2084,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -2071,7 +2096,7 @@
           "endIso": "2026-12-14T12:30:00+05:30",
           "unlockTime": "14 Dec 2026, 02:30 PM IST",
           "unlockIso": "2026-12-14T14:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Tough",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -2080,16 +2105,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -2110,10 +2135,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -2122,7 +2147,7 @@
           "endIso": "2026-12-14T15:00:00+05:30",
           "unlockTime": "14 Dec 2026, 05:00 PM IST",
           "unlockIso": "2026-12-14T17:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Tough",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -2131,16 +2156,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -2161,10 +2186,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -2173,7 +2198,7 @@
           "endIso": "2026-12-14T17:30:00+05:30",
           "unlockTime": "14 Dec 2026, 07:30 PM IST",
           "unlockIso": "2026-12-14T19:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Tough",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -2182,16 +2207,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -2212,10 +2237,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -3297,7 +3322,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Interview / Document Verification / Final Merit ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -3341,7 +3366,7 @@
             "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Interview / Document Verification / Final Merit ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -4449,7 +4474,7 @@
           "endIso": "2026-12-13T10:00:00+05:30",
           "unlockTime": "13 Dec 2026, 12:00 PM IST",
           "unlockIso": "2026-12-13T12:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -4458,12 +4483,12 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "OBC": {
               "min": 156.6,
@@ -4490,10 +4515,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -4502,7 +4527,7 @@
           "endIso": "2026-12-13T12:30:00+05:30",
           "unlockTime": "13 Dec 2026, 02:30 PM IST",
           "unlockIso": "2026-12-13T14:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -4511,12 +4536,12 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "OBC": {
               "min": 156.6,
@@ -4543,10 +4568,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -4555,7 +4580,7 @@
           "endIso": "2026-12-13T15:00:00+05:30",
           "unlockTime": "13 Dec 2026, 05:00 PM IST",
           "unlockIso": "2026-12-13T17:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -4564,12 +4589,12 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "OBC": {
               "min": 156.6,
@@ -4596,10 +4621,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -4608,7 +4633,7 @@
           "endIso": "2026-12-13T17:30:00+05:30",
           "unlockTime": "13 Dec 2026, 07:30 PM IST",
           "unlockIso": "2026-12-13T19:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -4617,12 +4642,12 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "OBC": {
               "min": 156.6,
@@ -4649,10 +4674,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -5109,7 +5134,7 @@
           "endIso": "2026-12-13T10:00:00+05:30",
           "unlockTime": "13 Dec 2026, 12:00 PM IST",
           "unlockIso": "2026-12-13T12:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "65-74",
           "sectionGoodAttempts": [
             {
@@ -5140,10 +5165,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -5152,7 +5177,7 @@
           "endIso": "2026-12-13T12:30:00+05:30",
           "unlockTime": "13 Dec 2026, 02:30 PM IST",
           "unlockIso": "2026-12-13T14:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "65-74",
           "sectionGoodAttempts": [
             {
@@ -5183,10 +5208,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -5195,7 +5220,7 @@
           "endIso": "2026-12-13T15:00:00+05:30",
           "unlockTime": "13 Dec 2026, 05:00 PM IST",
           "unlockIso": "2026-12-13T17:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "65-74",
           "sectionGoodAttempts": [
             {
@@ -5226,10 +5251,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -5238,7 +5263,7 @@
           "endIso": "2026-12-13T17:30:00+05:30",
           "unlockTime": "13 Dec 2026, 07:30 PM IST",
           "unlockIso": "2026-12-13T19:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "65-74",
           "sectionGoodAttempts": [
             {
@@ -5269,10 +5294,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -6239,7 +6264,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -6292,7 +6317,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -6345,7 +6370,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -6398,7 +6423,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -7409,7 +7434,7 @@
           "endIso": "2026-12-12T10:00:00+05:30",
           "unlockTime": "12 Dec 2026, 12:00 PM IST",
           "unlockIso": "2026-12-12T12:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -7418,16 +7443,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -7450,10 +7475,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -7462,7 +7487,7 @@
           "endIso": "2026-12-12T12:30:00+05:30",
           "unlockTime": "12 Dec 2026, 02:30 PM IST",
           "unlockIso": "2026-12-12T14:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -7471,16 +7496,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -7503,10 +7528,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -7515,7 +7540,7 @@
           "endIso": "2026-12-12T15:00:00+05:30",
           "unlockTime": "12 Dec 2026, 05:00 PM IST",
           "unlockIso": "2026-12-12T17:00:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -7524,16 +7549,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -7556,10 +7581,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -7568,7 +7593,7 @@
           "endIso": "2026-12-12T17:30:00+05:30",
           "unlockTime": "12 Dec 2026, 07:30 PM IST",
           "unlockIso": "2026-12-12T19:30:00+05:30",
-          "difficulty": "Moderate to Tough",
+          "difficulty": "Moderate",
           "goodAttempts": "",
           "sectionGoodAttempts": [],
           "overallCutoff": {
@@ -7577,16 +7602,16 @@
           },
           "cutoffs": {
             "UR": {
-              "min": 132.0,
-              "max": 135.0
+              "min": 144.7,
+              "max": 146.2
             },
             "OBC": {
               "min": 156.6,
               "max": 156.6
             },
             "EWS": {
-              "min": 151.1,
-              "max": 151.1
+              "min": 150.8,
+              "max": 150.8
             },
             "SC": {
               "min": 139.7,
@@ -7609,10 +7634,10 @@
           "consensusTier": "High-Confidence Consensus",
           "actionPlan": {
             "safe": "Aapka score expected cut-off range se upar hai — bina wait kiye aaj se Mains / Tier-2 & High-Level Mock Prep shuru kar dein.",
-            "borderline": "Shift level 'Moderate to Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
+            "borderline": "Shift level 'Moderate' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },
@@ -9019,7 +9044,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 2": {
           "shift": "Shift 2",
@@ -9072,7 +9097,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 3": {
           "shift": "Shift 3",
@@ -9125,7 +9150,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         },
         "Shift 4": {
           "shift": "Shift 4",
@@ -9178,7 +9203,7 @@
             "borderline": "Shift level 'Tough' report hua hai; normalization mein +2 se +4 marks ka benefit mil sakta hai — Mains / Tier-2 & High-Level Mock Prep ke saath backup exam mock jari rakhein.",
             "repair": "Weakest section aur negative-marking mistakes ko error log mein daal kar agle upcoming exam ke liye daily 1 timed mock dein."
           },
-          "updatedAt": "14 Dec 2026, 11:32:16 AM IST"
+          "updatedAt": "14 Dec 2026, 01:32:52 PM IST"
         }
       }
     },

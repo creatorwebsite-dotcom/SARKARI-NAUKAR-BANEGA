@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "14 Dec 2026, 11:31:30 AM IST",
-  "last_2hr_sync_ist": "14 Dec 2026, 11:34:46 AM IST",
+  "updated_at": "14 Dec 2026, 01:32:09 PM IST",
+  "last_2hr_sync_ist": "14 Dec 2026, 01:36:05 PM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -73,7 +73,38 @@
       "active": true
     }
   ],
-  "trending_top_6": [],
+  "trending_top_6": [
+    {
+      "id": "f3cba4170cb6",
+      "postId": "f3cba4170cb6",
+      "title": "Allahabad High Court RO / ARO / CA Answer Key 2026",
+      "sub": "Answer Key",
+      "url": "https://cdn.digialm.com//EForms/configuredHtml/970/103540/IKuiiRXVDxSIXpGK42/login.html",
+      "details": "Application Fee For General, OBC : ₹ 1200/- For EWS / SC / ST : ₹ 1000/- Bank Charges Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "rushScore": 80,
+      "active": true
+    },
+    {
+      "id": "f2f097c99c68",
+      "postId": "f2f097c99c68",
+      "title": "ITDA Pakur Ghanti Teacher Merit List 2026",
+      "sub": "Result",
+      "url": "https://pakur.nic.in/notice_category/recruitment/",
+      "details": "The Ghanti teacher merit lists are posted in the recruitment section of the Pakur district website, pakur.nic.in. Follow these steps to find your list.",
+      "rushScore": 80,
+      "active": true
+    },
+    {
+      "id": "0d7cf7b45cd0",
+      "postId": "0d7cf7b45cd0",
+      "title": "AIIMS Raipur Faculty Result 2026",
+      "sub": "Result",
+      "url": "https://www.aiimsraipur.edu.in/user/vacancies-desc.php?descscr=873&desctype=Advrt",
+      "details": "AIIMS Raipur Faculty Result 2026 official notification, dates, eligibility and direct links on SARKARI NAUKAR BANEGA.",
+      "rushScore": 54,
+      "active": true
+    }
+  ],
   "dynamicCategories": [],
   "custom_boxes": [],
   "sidebarCustomButtons": [],
@@ -153,15 +184,15 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-14T11:34:46+05:30",
+  "last_2hr_sync_iso": "2026-12-14T13:36:05+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 0,
+  "unseen_auto_published_count": 3,
   "category_counts": {
     "latest_jobs": 0,
-    "results": 0,
+    "results": 2,
     "admit_cards": 0,
-    "answer_keys": 0,
+    "answer_keys": 1,
     "syllabus": 0,
     "admissions": 0
   },
@@ -182,32 +213,32 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1723.0KB",
-      "cutoff_live_feed.json:900.4KB"
+      "jobs_content.json:1817.8KB",
+      "cutoff_live_feed.json:900.8KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 494.7,
+      "jobs_database.json": 518.7,
       "jobs_part1_latest.json": 135.6,
-      "jobs_part2_results_admit.json": 191.7,
-      "jobs_part3_keys_syl_adm.json": 167.4,
-      "jobs_dates.json": 234.3,
-      "jobs_links.json": 404.0,
-      "jobs_content.json": 1723.0,
+      "jobs_part2_results_admit.json": 203.2,
+      "jobs_part3_keys_syl_adm.json": 179.9,
+      "jobs_dates.json": 245.6,
+      "jobs_links.json": 417.6,
+      "jobs_content.json": 1817.8,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 411.3,
       "editorial_day2.json": 441.5,
       "editorial_day3.json": 450.1,
-      "daily_gk_live.json": 66.1,
-      "cutoff_live_feed.json": 900.4,
-      "shift_cutoff_20d_db.json": 898.8,
-      "admin_boxes.json": 13.4,
-      "google_jobs_schema.json": 1.5,
-      "sitemap.xml": 0.7
+      "daily_gk_live.json": 78.3,
+      "cutoff_live_feed.json": 900.8,
+      "shift_cutoff_20d_db.json": 898.5,
+      "admin_boxes.json": 14.8,
+      "google_jobs_schema.json": 4.5,
+      "sitemap.xml": 1.3
     },
-    "checked_at_ist": "14 Dec 2026, 11:34:46 AM IST"
+    "checked_at_ist": "14 Dec 2026, 01:36:05 PM IST"
   },
-  "editorial_sync_ist": "14 Dec 2026, 11:34:46 AM IST",
+  "editorial_sync_ist": "14 Dec 2026, 01:36:05 PM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -224,7 +255,7 @@
     "totalArticles": 58
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 189,
+  "review_queue_count": 207,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -238,9 +269,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 433,
-    "published_posts": 244,
-    "review_posts": 189
+    "total_posts": 454,
+    "published_posts": 247,
+    "review_posts": 207
   },
   "deletedPostIds": [
     "12cc27fea00b",
@@ -594,9 +625,9 @@
     "892d6856301e",
     "fd1b68b9a8d4"
   ],
-  "posts_last_auto_ist": "14 Dec 2026, 11:34:46 AM IST",
-  "cutoff_last_auto_ist": "14 Dec 2026, 11:34:46 AM IST",
-  "daily_gk_sync_ist": "14 Dec 2026, 11:34:46 AM IST",
+  "posts_last_auto_ist": "14 Dec 2026, 01:36:05 PM IST",
+  "cutoff_last_auto_ist": "14 Dec 2026, 01:36:05 PM IST",
+  "daily_gk_sync_ist": "14 Dec 2026, 01:36:05 PM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "14 Dec 2026, 05:56:01 AM IST",
   "mkb_library_counts": {
