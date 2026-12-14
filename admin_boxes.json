@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "13 Dec 2026, 05:31:45 PM IST",
-  "last_2hr_sync_ist": "14 Dec 2026, 05:32:20 AM IST",
+  "updated_at": "14 Dec 2026, 05:50:35 AM IST",
+  "last_2hr_sync_ist": "14 Dec 2026, 05:53:29 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -75,13 +75,43 @@
   ],
   "trending_top_6": [
     {
-      "id": "e384f90d706d",
-      "postId": "e384f90d706d",
-      "title": "NMDC Various Apprentice Walk in Form 2026 (247 Vacancy)",
+      "id": "09acfc1f1729",
+      "postId": "09acfc1f1729",
+      "title": "2 DAYS LEFT Gujarat Police 13,152 Various Posts Online Form 2026",
+      "sub": "Closing Soon",
+      "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GPRB_202627_1.pdf",
+      "details": "GPRB Quick Summary 2026 · 13,152 Posts COMPANY NAME Gujarat Police Recruitment Board POST NAME Police Constable, Motor Transport Supervisor and More QUALIFICATION Any Bachelors Degree, 12TH VACANCY 13,152 Posts LAST DATE 16-12-2026",
+      "rushScore": 95,
+      "active": true
+    },
+    {
+      "id": "d332e5ab9fef",
+      "postId": "d332e5ab9fef",
+      "title": "2 DAYS LEFT SLPRB AP Police Constable, SI, Driver Online Form 2026",
+      "sub": "Closing Soon",
+      "url": "https://slprb.ap.gov.in/2026_PDFS/PressNote_dated_26112026.pdf",
+      "details": "The State Level Police Recruitment Board, Andhra Pradesh (SLPRB AP) has released the AP Police Recruitment 2026 notification for 2197 vacancies across Sub Inspector, Police Constable, Fireman, Warder, Scientific Assistant, Driver Operator and other technical posts. Candidates with Intermediate, ITI, Diploma, Degree, B.Tech or M.Sc. qualifications can apply depending on the post.",
+      "rushScore": 88,
+      "active": true
+    },
+    {
+      "id": "c5fc4f9d3c37",
+      "postId": "c5fc4f9d3c37",
+      "title": "SLPRB AP Police Constable, SI, Driver Online Form 2026",
+      "sub": "Closing Soon",
+      "url": "https://slprb.ap.gov.in/2026_PDFS/PressNote_dated_26112026.pdf",
+      "details": "The State Level Police Recruitment Board, Andhra Pradesh (SLPRB AP) has released the AP Police Recruitment 2026 notification for 2197 vacancies across Sub Inspector, Police Constable, Fireman, Warder, Scientific Assistant, Driver Operator and other technical posts. Candidates with Intermediate, ITI, Diploma, Degree, B.Tech or M.Sc. qualifications can apply depending on the post.",
+      "rushScore": 88,
+      "active": true
+    },
+    {
+      "id": "301909c14e32",
+      "postId": "301909c14e32",
+      "title": "PSPCL 2500 Apprentice Lineman Online Form 2026",
       "sub": "Latest Jobs",
       "url": "https://www.apprenticeshipindia.gov.in/",
-      "details": "NMDC Limited, Bailadila Iron Ore Mine, Kirandul Complex, has released the NMDC Kirandul Apprentice Recruitment 2026 notification for 247 Graduate, Technician (Diploma) and Trade Apprentice vacancies for the 2026-27 training session. Candidates with 10th Pass and ITI, Engineering Degree, Diploma, B.Pharm or BBA qualifications are eligible to participate, subject to the prescribed conditions.",
-      "rushScore": 56,
+      "details": "Punjab State Power Corporation Limited (PSPCL) has released the PSPCL Apprentice Recruitment 2026 notification for 2500 Lineman Apprentice seats for the 2026-27 session. The recruitment includes 2400 apprenticeship seats in PSPCL and 100 seats in Punjab State Transmission Corporation Limited (PSTCL). Candidates with ITI qualifications in Electrician or Wireman trades are eligible to apply.",
+      "rushScore": 54,
       "active": true
     }
   ],
@@ -164,12 +194,12 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-14T05:32:20+05:30",
+  "last_2hr_sync_iso": "2026-12-14T05:53:29+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 2,
-  "unseen_auto_published_count": 1,
+  "unseen_auto_published_count": 4,
   "category_counts": {
-    "latest_jobs": 1,
+    "latest_jobs": 4,
     "results": 0,
     "admit_cards": 0,
     "answer_keys": 0,
@@ -188,47 +218,36 @@
   "sync_health": {
     "run_mode": "full",
     "editorial_engine": "ok",
-    "recruitment_engine": "error",
+    "recruitment_engine": "ok",
     "editorial_error": "",
-    "recruitment_error": "Sorry: IndentationError: unindent does not match any outer indentation level (multi_agent_scraper.py, line 4435)",
-    "rollbacks": [
-      "cutoff_live_feed.json",
-      "exam_blueprints.json",
-      "google_jobs_schema.json",
-      "jobs_content.json",
-      "jobs_database.json",
-      "jobs_dates.json",
-      "jobs_links.json",
-      "jobs_part1_latest.json",
-      "jobs_part2_results_admit.json",
-      "jobs_part3_keys_syl_adm.json",
-      "shift_cutoff_20d_db.json",
-      "sitemap.xml"
+    "recruitment_error": "",
+    "rollbacks": [],
+    "oversized_warnings": [
+      "jobs_content.json:1616.0KB"
     ],
-    "oversized_warnings": [],
     "file_sizes_kb": {
-      "jobs_database.json": 409.9,
-      "jobs_part1_latest.json": 91.1,
-      "jobs_part2_results_admit.json": 141.5,
-      "jobs_part3_keys_syl_adm.json": 51.7,
-      "jobs_dates.json": 189.0,
-      "jobs_links.json": 377.5,
-      "jobs_content.json": 647.5,
+      "jobs_database.json": 438.2,
+      "jobs_part1_latest.json": 133.8,
+      "jobs_part2_results_admit.json": 179.1,
+      "jobs_part3_keys_syl_adm.json": 125.3,
+      "jobs_dates.json": 207.7,
+      "jobs_links.json": 391.0,
+      "jobs_content.json": 1616.0,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 411.3,
       "editorial_day2.json": 441.5,
       "editorial_day3.json": 450.1,
-      "daily_gk_live.json": 90.3,
-      "cutoff_live_feed.json": 795.2,
-      "shift_cutoff_20d_db.json": 793.7,
-      "admin_boxes.json": 14.5,
-      "google_jobs_schema.json": 1.5,
-      "sitemap.xml": 0.9
+      "daily_gk_live.json": 89.5,
+      "cutoff_live_feed.json": 871.6,
+      "shift_cutoff_20d_db.json": 870.1,
+      "admin_boxes.json": 16.4,
+      "google_jobs_schema.json": 6.0,
+      "sitemap.xml": 1.5
     },
-    "checked_at_ist": "14 Dec 2026, 05:32:20 AM IST"
+    "checked_at_ist": "14 Dec 2026, 05:53:29 AM IST"
   },
-  "editorial_sync_ist": "14 Dec 2026, 05:32:20 AM IST",
+  "editorial_sync_ist": "14 Dec 2026, 05:53:29 AM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -245,7 +264,7 @@
     "totalArticles": 58
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 106,
+  "review_queue_count": 137,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -259,9 +278,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 349,
-    "published_posts": 243,
-    "review_posts": 106
+    "total_posts": 383,
+    "published_posts": 246,
+    "review_posts": 137
   },
   "deletedPostIds": [
     "12cc27fea00b",
@@ -615,9 +634,9 @@
     "892d6856301e",
     "fd1b68b9a8d4"
   ],
-  "posts_last_auto_ist": "13 Dec 2026, 05:35:04 PM IST",
-  "cutoff_last_auto_ist": "13 Dec 2026, 05:35:04 PM IST",
-  "daily_gk_sync_ist": "14 Dec 2026, 05:32:20 AM IST",
+  "posts_last_auto_ist": "14 Dec 2026, 05:53:29 AM IST",
+  "cutoff_last_auto_ist": "14 Dec 2026, 05:53:29 AM IST",
+  "daily_gk_sync_ist": "14 Dec 2026, 05:53:29 AM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "13 Dec 2026, 06:45:53 PM IST",
   "mkb_library_counts": {
