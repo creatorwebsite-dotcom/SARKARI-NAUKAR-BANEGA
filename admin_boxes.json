@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "15/12/2026, 6:14:12 pm",
-  "last_2hr_sync_ist": "15/12/2026, 6:14:12 pm",
+  "updated_at": "15 Dec 2026, 06:15:42 PM IST",
+  "last_2hr_sync_ist": "15 Dec 2026, 06:20:13 PM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -30,7 +30,68 @@
     "x": ""
   },
   "trendingCards": [],
-  "trending_top_6": [],
+  "trending_top_6": [
+    {
+      "id": "be53691ec70c",
+      "postId": "be53691ec70c",
+      "title": "IBPS SO Mains Score Card 2026 Out",
+      "sub": "Result",
+      "url": "https://www.ibps.in/",
+      "details": "Important: As per the official IBPS recruitment notification, the mains scores of candidates shortlisted for the interview will not be disclosed until the interview process is completed.",
+      "rushScore": 110,
+      "active": true
+    },
+    {
+      "id": "2c2915d72155",
+      "postId": "2c2915d72155",
+      "title": "IBPS Specialist Officer SO SPL 16th Score Card 2026",
+      "sub": "Result",
+      "url": "https://ibpsreg.ibps.in/crpspxvimy26/scdee_dec26/login.php?appid=6ad65354faf5d9d287c7d1743eceda81",
+      "details": "IBPS Specialist Officer SO SPL 16th Score Card 2026 official notification, dates, eligibility and direct links on SARKARI NAUKAR BANEGA.",
+      "rushScore": 110,
+      "active": true
+    },
+    {
+      "id": "fc27ee62ed7c",
+      "postId": "fc27ee62ed7c",
+      "title": "KEA KSRP, KSISF & IRB Police Constable PST PET Admit Card 2026",
+      "sub": "Admit Card",
+      "url": "https://cetonline.karnataka.gov.in/KSP_ETPST_KSRP/Forms/Candidates/CallLetterViewer",
+      "details": "KEA has opened the Karnataka State Police (KSP) PST/ET call letter page for the KSRP, KSISF and IRB recruitments of 2026. The main details are below.",
+      "rushScore": 100,
+      "active": true
+    },
+    {
+      "id": "8d27e95e7742",
+      "postId": "8d27e95e7742",
+      "title": "IBPS SO XVI Mains Score Card 2026",
+      "sub": "Result",
+      "url": "https://ibpsreg.ibps.in/crpspxvimy26/scdee_dec26/login.php?appid=6ad65354faf5d9d287c7d1743eceda81",
+      "details": "Important Dates Application Start Date: 01 July 2026 Registration Last Date : 26 July 2026 Extended Pay Exam Fee Last Date : 26 July 2026 Correction Date : 29 – 30 July 2026 Pre Exam Date : August 2026 Pre Exam Admit Card : 20 August 2026 Result : 15 October 2026 Mains Exam Date : 01 November 2026 Mains Admit Card : 22 October 2026 Mains Result : 08 December 2026",
+      "rushScore": 100,
+      "active": true
+    },
+    {
+      "id": "0347216c6552",
+      "postId": "0347216c6552",
+      "title": "IBPS RRB 15th Officer Scale-II, III Admit Card 2026",
+      "sub": "Admit Card",
+      "url": "https://ibpsreg.ibps.in/rrbxvaug26/",
+      "details": "Application Fee For General, OBC, EWS : ₹ 850/- For SC, ST, PH : ₹ 175/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "rushScore": 100,
+      "active": true
+    },
+    {
+      "id": "c3aecba5609f",
+      "postId": "c3aecba5609f",
+      "title": "SSC Junior Engineer JE Paper – 1 Answer Key 2026",
+      "sub": "Answer Key",
+      "url": "https://ssc.gov.in/login",
+      "details": "Staff Selection Commission SSC has released Junior Engineer JE Recruitment Notification 2026 Those candidates who are Enrolled in this SSC JE Exam can Check the Exam City / Download Admit Card. Read the SSC Junior Engineer JE notification 2026 for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
+      "rushScore": 98,
+      "active": true
+    }
+  ],
   "dynamicCategories": [],
   "custom_boxes": [],
   "sidebarCustomButtons": [],
@@ -110,15 +171,15 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-15T12:44:12.801Z",
+  "last_2hr_sync_iso": "2026-12-15T18:20:13+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 2,
-  "unseen_auto_published_count": 0,
+  "pruned_posts_last_run": 0,
+  "unseen_auto_published_count": 19,
   "category_counts": {
     "latest_jobs": 0,
-    "results": 0,
-    "admit_cards": 0,
-    "answer_keys": 0,
+    "results": 6,
+    "admit_cards": 9,
+    "answer_keys": 4,
     "syllabus": 0,
     "admissions": 0
   },
@@ -134,50 +195,38 @@
   "sync_health": {
     "run_mode": "full",
     "editorial_engine": "ok",
-    "recruitment_engine": "error",
+    "recruitment_engine": "ok",
     "editorial_error": "",
-    "recruitment_error": "  File \"/home/runner/work/SARKARI-NAUKAR-BANEGA/SARKARI-NAUKAR-BANEGA/multi_agent_scraper.py\", line 579, in atomic_write_json     tf.write(serialized) UnicodeEncodeError: 'utf-8' codec can't encode character '\\ud83d' in ",
-    "rollbacks": [
-      "cutoff_live_feed.json",
-      "exam_blueprints.json",
-      "google_jobs_schema.json",
-      "jobs_content.json",
-      "jobs_database.json",
-      "jobs_dates.json",
-      "jobs_links.json",
-      "jobs_part1_latest.json",
-      "jobs_part2_results_admit.json",
-      "jobs_part3_keys_syl_adm.json",
-      "shift_cutoff_20d_db.json",
-      "sitemap.xml"
-    ],
+    "recruitment_error": "",
+    "rollbacks": [],
     "oversized_warnings": [
-      "cutoff_live_feed.json:1008.7KB",
-      "shift_cutoff_20d_db.json:1006.5KB"
+      "jobs_content.json:1238.9KB",
+      "cutoff_live_feed.json:1007.9KB",
+      "shift_cutoff_20d_db.json:1005.6KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 433.5,
-      "jobs_part1_latest.json": 144,
-      "jobs_part2_results_admit.json": 201.5,
-      "jobs_part3_keys_syl_adm.json": 88,
-      "jobs_dates.json": 205.5,
-      "jobs_links.json": 412,
-      "jobs_content.json": 506.7,
+      "jobs_database.json": 313.0,
+      "jobs_part1_latest.json": 112.0,
+      "jobs_part2_results_admit.json": 166.6,
+      "jobs_part3_keys_syl_adm.json": 34.3,
+      "jobs_dates.json": 152.6,
+      "jobs_links.json": 408.6,
+      "jobs_content.json": 1238.9,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 456.8,
       "editorial_day2.json": 464.6,
       "editorial_day3.json": 415.4,
       "daily_gk_live.json": 88.4,
-      "cutoff_live_feed.json": 1008.7,
-      "shift_cutoff_20d_db.json": 1006.5,
-      "admin_boxes.json": 13.3,
-      "google_jobs_schema.json": 1.5,
-      "sitemap.xml": 0.7
+      "cutoff_live_feed.json": 1007.9,
+      "shift_cutoff_20d_db.json": 1005.6,
+      "admin_boxes.json": 16.1,
+      "google_jobs_schema.json": 15.8,
+      "sitemap.xml": 3.4
     },
-    "checked_at_ist": "15 Dec 2026, 05:59:17 PM IST"
+    "checked_at_ist": "15 Dec 2026, 06:20:13 PM IST"
   },
-  "editorial_sync_ist": "15 Dec 2026, 05:59:17 PM IST",
+  "editorial_sync_ist": "15 Dec 2026, 06:20:13 PM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -194,7 +243,7 @@
     "totalArticles": 59
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 119,
+  "review_queue_count": 3,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -208,9 +257,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 372,
-    "published_posts": 253,
-    "review_posts": 119
+    "total_posts": 275,
+    "published_posts": 272,
+    "review_posts": 3
   },
   "deletedPostIds": [
     "4ed0b7a077ae",
@@ -564,9 +613,9 @@
     "8b96183d9fea",
     "7ac2bc199abb"
   ],
-  "posts_last_auto_ist": "15 Dec 2026, 11:59:35 AM IST",
-  "cutoff_last_auto_ist": "15 Dec 2026, 11:59:35 AM IST",
-  "daily_gk_sync_ist": "15 Dec 2026, 05:59:17 PM IST",
+  "posts_last_auto_ist": "15 Dec 2026, 06:20:13 PM IST",
+  "cutoff_last_auto_ist": "15 Dec 2026, 06:20:13 PM IST",
+  "daily_gk_sync_ist": "15 Dec 2026, 06:20:13 PM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "14 Dec 2026, 05:56:01 AM IST",
   "mkb_library_counts": {
