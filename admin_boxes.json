@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "17 Dec 2026, 02:16:11 PM IST",
-  "last_2hr_sync_ist": "17 Dec 2026, 02:20:02 PM IST",
+  "updated_at": "17 Dec 2026, 03:31:18 PM IST",
+  "last_2hr_sync_ist": "17 Dec 2026, 03:35:12 PM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -32,13 +32,23 @@
   "trendingCards": [],
   "trending_top_6": [
     {
-      "id": "6fb595be84fd",
-      "postId": "6fb595be84fd",
-      "title": "Bank of Maharashtra Generalist Officer Online Form 2026 (500 Vacancy)",
+      "id": "eaa8866aa2dc",
+      "postId": "eaa8866aa2dc",
+      "title": "Mandya District Court Various Posts Online Form 2026 (102 Vacancy)",
       "sub": "Latest Jobs",
-      "url": "https://ibpsreg.ibps.in/bomgeooct26/",
-      "details": "Bank of Maharashtra Recruitment 2026: Bank of Maharashtra (BOM) has announced recruitment for 500 Generalist Officer Scale II posts under Phase II of Recruitment Project 2026-27. The recruitment notification was released on 15 December 2026, and eligible candidates can apply online through the official website from 16 December to 31 December 2026.",
-      "rushScore": 88,
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121771.pdf",
+      "details": "Notification No. DR 01/2026 is a direct recruitment for ministerial and other posts in the various courts of the District and Sessions Court, Mandya unit, conducted under the Karnataka Subordinate Courts (Ministerial and Other Posts) (Recruitment) (Amendment) Rules, 2007 and 2021.",
+      "rushScore": 86,
+      "active": true
+    },
+    {
+      "id": "c32e9bda3723",
+      "postId": "c32e9bda3723",
+      "title": "ESIC Various Posts Walk-in Form 2026 (32 Vacancy)",
+      "sub": "Latest Jobs",
+      "url": "https://esic.gov.in/attachments/recruitmentfile/Request_for_Senior_Resident_Interview_Advertisement_Esic_MC_amp_Hospital_Noida_1797493589.pdf",
+      "details": "ESIC Medical College and Hospital, Noida (Employees' State Insurance Corporation, Ministry of Labour & Employment, Govt. of India), Uttar Pradesh, has invited applications for 32 posts in 13 roles under Advt No. 211-A-11/2025/Interview-Med.-Part(1). The posts include Senior Resident (Anesthesia), Senior Resident (Orthopedics), Senior Resident (ICU), Senior Resident (NICU) and 9 more. Selection is through a walk-in interview on 5 January 2027.",
+      "rushScore": 80,
       "active": true
     }
   ],
@@ -121,12 +131,12 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-17T14:20:02+05:30",
+  "last_2hr_sync_iso": "2026-12-17T15:35:12+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 2,
-  "unseen_auto_published_count": 1,
+  "unseen_auto_published_count": 2,
   "category_counts": {
-    "latest_jobs": 1,
+    "latest_jobs": 2,
     "results": 0,
     "admit_cards": 0,
     "answer_keys": 0,
@@ -150,33 +160,33 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1547.9KB",
-      "cutoff_live_feed.json:1182.3KB",
-      "shift_cutoff_20d_db.json:1180.0KB"
+      "jobs_content.json:1743.3KB",
+      "cutoff_live_feed.json:1182.1KB",
+      "shift_cutoff_20d_db.json:1179.9KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 395.1,
-      "jobs_part1_latest.json": 120.4,
-      "jobs_part2_results_admit.json": 194.7,
-      "jobs_part3_keys_syl_adm.json": 80.0,
-      "jobs_dates.json": 192.6,
-      "jobs_links.json": 464.9,
-      "jobs_content.json": 1547.9,
+      "jobs_database.json": 461.8,
+      "jobs_part1_latest.json": 136.1,
+      "jobs_part2_results_admit.json": 217.4,
+      "jobs_part3_keys_syl_adm.json": 108.3,
+      "jobs_dates.json": 224.1,
+      "jobs_links.json": 483.3,
+      "jobs_content.json": 1743.3,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 425.6,
       "editorial_day2.json": 417.6,
       "editorial_day3.json": 456.6,
-      "daily_gk_live.json": 99.2,
-      "cutoff_live_feed.json": 1182.3,
-      "shift_cutoff_20d_db.json": 1180.0,
-      "admin_boxes.json": 13.1,
-      "google_jobs_schema.json": 2.7,
-      "sitemap.xml": 0.9
+      "daily_gk_live.json": 89.8,
+      "cutoff_live_feed.json": 1182.1,
+      "shift_cutoff_20d_db.json": 1179.9,
+      "admin_boxes.json": 13.8,
+      "google_jobs_schema.json": 3.8,
+      "sitemap.xml": 1.1
     },
-    "checked_at_ist": "17 Dec 2026, 02:20:02 PM IST"
+    "checked_at_ist": "17 Dec 2026, 03:35:12 PM IST"
   },
-  "editorial_sync_ist": "17 Dec 2026, 02:20:02 PM IST",
+  "editorial_sync_ist": "17 Dec 2026, 03:35:12 PM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -193,7 +203,7 @@
     "totalArticles": 59
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 57,
+  "review_queue_count": 113,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -207,9 +217,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 348,
-    "published_posts": 291,
-    "review_posts": 57
+    "total_posts": 406,
+    "published_posts": 293,
+    "review_posts": 113
   },
   "deletedPostIds": [
     "4ed0b7a077ae",
@@ -563,9 +573,9 @@
     "8b96183d9fea",
     "7ac2bc199abb"
   ],
-  "posts_last_auto_ist": "17 Dec 2026, 02:20:02 PM IST",
-  "cutoff_last_auto_ist": "17 Dec 2026, 02:20:02 PM IST",
-  "daily_gk_sync_ist": "17 Dec 2026, 02:20:02 PM IST",
+  "posts_last_auto_ist": "17 Dec 2026, 03:35:12 PM IST",
+  "cutoff_last_auto_ist": "17 Dec 2026, 03:35:12 PM IST",
+  "daily_gk_sync_ist": "17 Dec 2026, 03:35:12 PM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "15 Dec 2026, 06:21:54 PM IST",
   "mkb_library_counts": {
