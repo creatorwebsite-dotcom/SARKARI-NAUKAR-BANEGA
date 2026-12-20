@@ -1,0 +1,168 @@
+name: Sarkari Naukar Banega - 1-Hour Verified Shift Cut-Off Engine
+
+on:
+  schedule:
+    # Runs automatically EVERY 1 HOUR at :15 (never clashes with scraper.yml at :30)
+    - cron: "15 * * * *"
+  workflow_dispatch:
+    inputs:
+      target_exam:
+        description: "Specific exam name (leave blank for automatic multi-portal scan)"
+        required: false
+        type: string
+        default: ""
+      force_refresh:
+        description: "Re-scan feed URLs for missing shifts? (Locked shifts stay permanently protected)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sn-v8-cutoff-hourly
+  cancel-in-progress: false
+
+jobs:
+  run-hourly-cutoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      PORTAL_BRAND_NAME: "SARKARI NAUKAR BANEGA"
+      GEMINI_API_KEY: ${{ secrets.CUTOFF_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+      SNB_ENABLE_SEARCH_GROUNDING: "true"
+      SNB_CUTOFF_DB_PATH: "v8_cutoff_verified_db.json"
+      RETENTION_DAYS: "20"
+      SNB_QUARANTINE_PATH: "v8_cutoff_quarantine_log.json"
+      SNB_MAX_RUNTIME_SECONDS: "260"
+      SNB_MAX_GEMINI_CALLS: "12"
+      TARGET_EXAM: ${{ github.event.inputs.target_exam || '' }}
+      FORCE_REFRESH: ${{ github.event.inputs.force_refresh || 'false' }}
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12 with Pip Cache
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Auto-Discover Live Active Gemini Model (Dedicated Cut-Off Key)
+        run: |
+          if [ -f gemini_auto_hub.py ]; then
+            python -m py_compile gemini_auto_hub.py
+            python -u gemini_auto_hub.py --export-env >> "$GITHUB_ENV" || echo "GEMINI_MODEL=gemini-3.5-flash-lite" >> "$GITHUB_ENV"
+          else
+            echo "GEMINI_MODEL=gemini-3.5-flash-lite" >> "$GITHUB_ENV"
+          fi
+
+      - name: Run V9.7 Strict 20-Day Verified Shift-Wise Cut-Off Engine (Permanent Lock Mode)
+        run: |
+          set -euo pipefail
+          python -m py_compile v8_cutoff_engine.py
+          python -u v8_cutoff_engine.py
+
+      - name: Zero-Conflict Commit & Push Verified Cut-Off Database (0% Touch to scraper.yml / admin / ads)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          rm -rf /tmp/sn_v8_stage
+          mkdir -p /tmp/sn_v8_stage
+          STAGED_FILES=()
+
+          V8_FILES=(
+            v8_cutoff_verified_db.json
+            v8_cutoff_quarantine_log.json
+          )
+
+          for f in "${V8_FILES[@]}"; do
+            if [ -f "$f" ]; then
+              if ! git ls-files --error-unmatch "$f" >/dev/null 2>&1 || ! git diff --quiet -- "$f"; then
+                cp -f "$f" "/tmp/sn_v8_stage/$f"
+                STAGED_FILES+=("$f")
+              fi
+            fi
+          done
+
+          if [ "${#STAGED_FILES[@]}" -eq 0 ] && [ ! -f /tmp/sn_v8_cutoff_admin_patch.json ]; then
+            echo "No new verified shift cut-offs this hour - skipping empty commit."
+            exit 0
+          fi
+
+          PUSHED=0
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+            for f in "${STAGED_FILES[@]}"; do rm -f "$f"; done
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            for f in "${STAGED_FILES[@]}"; do
+              if [ -f "/tmp/sn_v8_stage/$f" ]; then
+                cp -f "/tmp/sn_v8_stage/$f" "$f"
+              fi
+            done
+
+            if [ -f /tmp/sn_v8_cutoff_admin_patch.json ]; then
+              python -u - << 'PYEOF'
+          import json, os
+          with open("/tmp/sn_v8_cutoff_admin_patch.json", "r", encoding="utf-8") as pf:
+              patch = json.load(pf)
+          cur = {}
+          if os.path.exists("admin_boxes.json"):
+              try:
+                  with open("admin_boxes.json", "r", encoding="utf-8") as af:
+                      loaded = json.load(af)
+                      if isinstance(loaded, dict):
+                          cur = loaded
+              except Exception:
+                  cur = {}
+          cur.update(patch)
+          tmp = "admin_boxes.json.tmp"
+          with open(tmp, "w", encoding="utf-8") as wf:
+              json.dump(cur, wf, ensure_ascii=False, indent=2)
+          os.replace(tmp, "admin_boxes.json")
+          PYEOF
+            fi
+
+            TO_ADD=("${STAGED_FILES[@]}")
+            if [ -f admin_boxes.json ]; then TO_ADD+=(admin_boxes.json); fi
+            git add -- "${TO_ADD[@]}"
+
+            if git diff --cached --quiet; then
+              PUSHED=1
+              break
+            fi
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "Verified Shift Cut-Off Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed verified cut-off database cleanly on attempt ${attempt}."
+              break
+            fi
+            sleep 4
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "Failed to push after 5 attempts."
+            exit 1
+          fi
