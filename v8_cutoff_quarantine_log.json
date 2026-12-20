@@ -1,20 +1,96 @@
 {
-  "last_updated_ist": "20 Dec 2026, 10:15:39 AM IST",
+  "last_updated_ist": "20 Dec 2026, 11:51:55 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "20 Dec 2026, 10:15:39 AM IST",
+    "run_at_ist": "20 Dec 2026, 11:51:55 AM IST",
     "window": "2026-11-30 .. 2026-12-20",
-    "bing_urls_discovered": 0,
-    "articles_fetched_ok": 94,
-    "articles_via_md_reader": 0,
+    "bing_news_urls": 9,
+    "relevant_articles_fetched": 23,
+    "articles_via_md_reader": 2,
     "articles_fetch_failed": 0,
-    "gemini_calls_used": 12,
+    "grouped_exams_found": [
+      "IBPS RRB PO Mains 2026",
+      "UIIC AO Mains 2026",
+      "UPSC EPFO APFC 2026",
+      "IBPS RRB PO 2026",
+      "RRB NTPC Graduate Final 2025",
+      "Kerala Psc District Executive Officer Shortlist Pdf 2026",
+      "Kerala Psc Attender Shortlist 2026",
+      "NICL AO 2026",
+      "SBI Clerk Mains 2026",
+      "Jaiib Rbwm 2026",
+      "RRB ALP Final 2026"
+    ],
+    "sample_high_relevance_titles": [
+      "RRB NTPC Graduate Final 2025 | RRB NTPC Graduate Final Cut Off 2025–26 Out, CBT 1 Cut Off 2026",
+      "IBPS RRB PO Mains 2026 | IBPS RRB PO Mains Exam Analysis 2026, 20th December All Shifts Ex",
+      "IBPS RRB PO 2026 | IBPS RRB PO Prelims Expected Cut Off 2026, Check State wise, Cate",
+      "UPSC EPFO APFC 2026 | UPSC EPFO APFC Exam Analysis 2026: Difficulty Level, Good Attempt",
+      "Kerala Psc District Executive Officer Shortlist Pdf 2026 | Kerala PSC District Executive Officer Shortlist 2026 PDF – Cut Of",
+      "Kerala Psc Attender Shortlist 2026 | Kerala PSC Attender Shortlist 2026 – Cut Off, Download PDF & Deta",
+      "NICL AO 2026 | NICL AO Exam Analysis 2026, 17th November Exam Review",
+      "SBI Clerk Mains 2026 | SBI Clerk Mains Exam Analysis 2026: 26 & 27 November, All Shifts"
+    ],
+    "gemini_calls_used": 11,
     "active_model": "gemini-3.5-flash-lite",
     "newly_locked_or_enriched_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 1,
     "total_active_shifts": 1,
-    "last_error": "",
-    "elapsed_sec": 62.1
+    "bundle_errors": [],
+    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+    "elapsed_sec": 95.6
   },
-  "quarantined": []
+  "quarantined": [
+    {
+      "timestamp_ist": "20 Dec 2026, 11:51:31 AM IST",
+      "reason": "Missing valid UR category cut-off",
+      "record": {
+        "exam_id": "uiic_ao_mains_2026",
+        "exam_date": "2026-11-30",
+        "source_url": "https://www.oliveboard.in/blog/uiic-ao-exam-analysis/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Easy-Moderate",
+        "good_attempts": "102–125",
+        "max_marks": "",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [
+          {
+            "section": "English Language",
+            "difficulty": "Moderate",
+            "good_attempts": "18–26",
+            "max_marks": "40"
+          },
+          {
+            "section": "Reasoning Ability",
+            "difficulty": "Easy-Moderate",
+            "good_attempts": "20–28",
+            "max_marks": "50"
+          },
+          {
+            "section": "Quantitative Aptitude",
+            "difficulty": "Moderate",
+            "good_attempts": "23–27",
+            "max_marks": "50"
+          },
+          {
+            "section": "General Awareness",
+            "difficulty": "Moderate",
+            "good_attempts": "17–22",
+            "max_marks": "40"
+          },
+          {
+            "section": "Computer Knowledge",
+            "difficulty": "Easy",
+            "good_attempts": "26–30",
+            "max_marks": "20"
+          }
+        ],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_V10_BUNDLE_LLM",
+        "v10_complete": true
+      }
+    }
+  ]
 }
