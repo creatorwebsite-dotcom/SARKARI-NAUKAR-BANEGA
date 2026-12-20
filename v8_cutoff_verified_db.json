@@ -1,12 +1,12 @@
 {
   "schema_version": "4.1",
-  "last_synced_ist": "20 Dec 2026, 03:39:06 PM IST",
+  "last_synced_ist": "20 Dec 2026, 09:13:34 PM IST",
   "stats": {
     "verified_exams": 4,
-    "locked_shifts": 3,
+    "locked_shifts": 5,
     "analysis_only_shifts": 2,
-    "total_active_shifts": 5,
-    "locked_keys_count": 3
+    "total_active_shifts": 7,
+    "locked_keys_count": 5
   },
   "locked_keys": {
     "ibps_rrb_clerk_2026::2026-12-13::shift_1": {
@@ -26,20 +26,38 @@
       "expires_at_ist": "2027-01-09T23:59:59+05:30",
       "source_site": "PracticeMock",
       "source_url": "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/"
+    },
+    "ibps_rrb_po_mains_2026::2026-12-20::shift_3": {
+      "saved_at_ist": "20 Dec 2026, 09:13:25 PM IST",
+      "expires_at_ist": "2027-01-09T23:59:59+05:30",
+      "source_site": "Oliveboard",
+      "source_url": "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/"
+    },
+    "ibps_rrb_po_mains_2026::2026-12-20::shift_4": {
+      "saved_at_ist": "20 Dec 2026, 09:13:25 PM IST",
+      "expires_at_ist": "2027-01-09T23:59:59+05:30",
+      "source_site": "Oliveboard",
+      "source_url": "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/"
     }
   },
   "processed_urls": {
     "https://www.oliveboard.in/blog/nicl-ao-exam-analysis/": "2026-12-20T15:38:36.804926+05:30",
     "https://www.oliveboard.in/blog/sbi-clerk-exam-analysis/": "2026-12-20T15:38:36.822045+05:30",
     "https://www.bankersadda.com/ibps-rrb-clerk-prelims-expected-cut-off-2026/": "2026-12-20T15:38:57.222980+05:30",
-    "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/": "2026-12-20T15:38:57.222973+05:30",
+    "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/": "2026-12-20T21:13:28.265554+05:30",
     "https://www.bankersadda.com/ibps-rrb-clerk-prelims-exam-analysis-2026-13-december-shift-2/": "2026-12-20T15:38:51.208242+05:30",
     "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/": "2026-12-20T15:38:57.222957+05:30",
     "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ibps-rrb-po-mains-exam-analysis-2026": "2026-12-20T15:38:57.222969+05:30",
-    "https://www.jagranjosh.com/articles/ibps-so-expected-cut-off-post-wise-category-wise-prelims-mains-final-safe-score-1800020354-1": "2026-12-20T15:38:57.222977+05:30",
+    "https://www.jagranjosh.com/articles/ibps-so-expected-cut-off-post-wise-category-wise-prelims-mains-final-safe-score-1800020354-1": "2026-12-20T21:13:28.265563+05:30",
     "https://www.oliveboard.in/blog/uiic-ao-exam-analysis/": "2026-12-20T15:39:01.386594+05:30",
     "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/": "2026-12-20T15:39:06.800614+05:30",
-    "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=upsc-epfo-apfc-exam-analysis-2026": "2026-12-20T15:39:06.800617+05:30"
+    "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=upsc-epfo-apfc-exam-analysis-2026": "2026-12-20T15:39:06.800617+05:30",
+    "https://www.bankersadda.com/ibps-rrb-so-exam-analysis-2026/": "2026-12-20T21:13:22.855776+05:30",
+    "https://www.msn.com/en-in/money/economy/ibps-rrb-clerk-2026-dec-6-shift-1-analysis-and-good-attempts/ar-AA2iXEAL": "2026-12-20T21:13:22.855780+05:30",
+    "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/": "2026-12-20T21:13:28.265542+05:30",
+    "https://www.msn.com/en-in/money/general/ibps-rrb-po-prelims-cut-off-2026-check-category-wise-official-qualifying-marks-here/ar-AA2jmTWp": "2026-12-20T21:13:28.265559+05:30",
+    "https://www.oliveboard.in/blog/upsc-epfo-exam-analysis/": "2026-12-20T21:13:34.761115+05:30",
+    "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/": "2026-12-20T21:13:34.761126+05:30"
   },
   "exams": {
     "ibps_rrb_clerk_2026": {
@@ -309,6 +327,194 @@
                 ]
               },
               "v11_locked": true
+            },
+            "shift_3": {
+              "shift_no": 3,
+              "shift_label": "Shift 3",
+              "shift_timing": "",
+              "difficulty": "Moderate",
+              "good_attempts": "104-146",
+              "max_marks": "",
+              "has_sectional_cutoff": true,
+              "sectional_good_attempts": [
+                {
+                  "section": "Reasoning Ability",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "27–30",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Quantitative Aptitude",
+                  "difficulty": "Moderate",
+                  "good_attempts": "18–32",
+                  "max_marks": ""
+                },
+                {
+                  "section": "General Awareness",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "17–30",
+                  "max_marks": ""
+                },
+                {
+                  "section": "English Language",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "20–27",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Computer Knowledge",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "22–27",
+                  "max_marks": ""
+                }
+              ],
+              "sectional_cutoffs": [],
+              "cutoffs": {
+                "UR": {
+                  "min": 36.0,
+                  "max": 60.0
+                },
+                "OBC": {
+                  "min": 33.0,
+                  "max": 57.0
+                },
+                "EWS": {
+                  "min": 33.0,
+                  "max": 59.0
+                },
+                "SC": {
+                  "min": 24.0,
+                  "max": 50.0
+                },
+                "ST": {
+                  "min": 22.0,
+                  "max": 46.0
+                }
+              },
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "skydive_analytics": {
+                "normalization_outlook": "Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                "scoring_sections": [
+                  "Reasoning Ability",
+                  "General Awareness",
+                  "English Language"
+                ],
+                "challenging_sections": [
+                  "Quantitative Aptitude"
+                ],
+                "next_stage": "Interview / Document Verification & Skill Test",
+                "next_plan_steps": [
+                  "Safe Attempt Benchmark (104-146): Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                  "Focus Revision on Challenging Section (Quantitative Aptitude): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Immediate Next Stage (Interview / Document Verification & Skill Test): Keep official documents ready and practice current affairs / panel questions daily."
+                ]
+              },
+              "sources": [
+                {
+                  "site": "Oliveboard",
+                  "url": "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/"
+                }
+              ],
+              "verified": true,
+              "locked": true,
+              "v11_locked": true,
+              "extraction_mode": "OPTION_A_ZERO_LLM",
+              "scraped_at_ist": "20 Dec 2026, 09:13:25 PM IST",
+              "expires_at_ist": "2027-01-09T23:59:59+05:30"
+            },
+            "shift_4": {
+              "shift_no": 4,
+              "shift_label": "Shift 4",
+              "shift_timing": "",
+              "difficulty": "Moderate",
+              "good_attempts": "104-146",
+              "max_marks": "",
+              "has_sectional_cutoff": true,
+              "sectional_good_attempts": [
+                {
+                  "section": "Reasoning Ability",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "27–30",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Quantitative Aptitude",
+                  "difficulty": "Moderate",
+                  "good_attempts": "18–32",
+                  "max_marks": ""
+                },
+                {
+                  "section": "General Awareness",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "17–30",
+                  "max_marks": ""
+                },
+                {
+                  "section": "English Language",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "20–27",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Computer Knowledge",
+                  "difficulty": "Easy to Moderate",
+                  "good_attempts": "22–27",
+                  "max_marks": ""
+                }
+              ],
+              "sectional_cutoffs": [],
+              "cutoffs": {
+                "UR": {
+                  "min": 36.0,
+                  "max": 60.0
+                },
+                "OBC": {
+                  "min": 33.0,
+                  "max": 57.0
+                },
+                "EWS": {
+                  "min": 33.0,
+                  "max": 59.0
+                },
+                "SC": {
+                  "min": 24.0,
+                  "max": 50.0
+                },
+                "ST": {
+                  "min": 22.0,
+                  "max": 46.0
+                }
+              },
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "skydive_analytics": {
+                "normalization_outlook": "Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                "scoring_sections": [
+                  "Reasoning Ability",
+                  "General Awareness",
+                  "English Language"
+                ],
+                "challenging_sections": [
+                  "Quantitative Aptitude"
+                ],
+                "next_stage": "Interview / Document Verification & Skill Test",
+                "next_plan_steps": [
+                  "Safe Attempt Benchmark (104-146): Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                  "Focus Revision on Challenging Section (Quantitative Aptitude): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Immediate Next Stage (Interview / Document Verification & Skill Test): Keep official documents ready and practice current affairs / panel questions daily."
+                ]
+              },
+              "sources": [
+                {
+                  "site": "Oliveboard",
+                  "url": "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/"
+                }
+              ],
+              "verified": true,
+              "locked": true,
+              "v11_locked": true,
+              "extraction_mode": "OPTION_A_ZERO_LLM",
+              "scraped_at_ist": "20 Dec 2026, 09:13:25 PM IST",
+              "expires_at_ist": "2027-01-09T23:59:59+05:30"
             }
           }
         }
@@ -418,33 +624,69 @@
               "shift_no": 1,
               "shift_label": "Shift 1",
               "shift_timing": "",
-              "difficulty": "Moderate to Difficult",
+              "difficulty": "Moderate",
               "good_attempts": "68-84",
               "max_marks": "",
               "has_sectional_cutoff": false,
               "sectional_good_attempts": [
                 {
-                  "section": "General English",
+                  "section": "English",
                   "difficulty": "Moderate",
-                  "good_attempts": "12-18",
+                  "good_attempts": "13/20",
                   "max_marks": ""
                 },
                 {
-                  "section": "General Studies and Current Affairs",
-                  "difficulty": "Moderate to Difficult",
-                  "good_attempts": "20-28",
-                  "max_marks": ""
-                },
-                {
-                  "section": "Mathematics, Statistics and Reasoning",
+                  "section": "Quant & Reasoning",
                   "difficulty": "Moderate",
-                  "good_attempts": "12-19",
+                  "good_attempts": "10/14",
                   "max_marks": ""
                 },
                 {
-                  "section": "Labour Codes, Social Security, Accountancy and Insurance",
-                  "difficulty": "Moderate to Difficult",
-                  "good_attempts": "18-25",
+                  "section": "History & Culture",
+                  "difficulty": "Moderate",
+                  "good_attempts": "5/9",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Polity",
+                  "difficulty": "Moderate",
+                  "good_attempts": "6/9",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Computer",
+                  "difficulty": "Moderate",
+                  "good_attempts": "3/5",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Science",
+                  "difficulty": "Moderate",
+                  "good_attempts": "5/9",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Accounts",
+                  "difficulty": "Moderate",
+                  "good_attempts": "6/10",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Auditing & Insurance",
+                  "difficulty": "Moderate",
+                  "good_attempts": "3/5",
+                  "max_marks": ""
+                },
+                {
+                  "section": "IR & Labour Laws",
+                  "difficulty": "Moderate",
+                  "good_attempts": "4/6",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Social Security",
+                  "difficulty": "Moderate",
+                  "good_attempts": "7/14",
                   "max_marks": ""
                 }
               ],
@@ -452,16 +694,15 @@
               "cutoffs": {},
               "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
               "skydive_analytics": {
-                "normalization_outlook": "Tough shift — High positive normalization bonus possible if accuracy stays above 90%.",
+                "normalization_outlook": "Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
                 "scoring_sections": [],
                 "challenging_sections": [
-                  "General Studies and Current Affairs",
-                  "Labour Codes, Social Security, Accountancy and Insurance"
+                  "English"
                 ],
                 "next_stage": "Mains / Tier-2 Full-Length Mock & High-Level Revision",
                 "next_plan_steps": [
-                  "Safe Attempt Benchmark (68-84): Tough shift — High positive normalization bonus possible if accuracy stays above 90%.",
-                  "Focus Revision on Challenging Section (General Studies and Current Affairs, Labour Codes, Social Security, Accountancy and Insurance): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Safe Attempt Benchmark (68-84): Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                  "Focus Revision on Challenging Section (English): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
                   "Immediate Next Stage (Mains / Tier-2 Full-Length Mock & High-Level Revision): Shift immediately to timed Mains/Tier-2 sectional mocks and daily GA/current affairs without waiting for official result."
                 ]
               },
@@ -469,13 +710,17 @@
                 {
                   "site": "PracticeMock",
                   "url": "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/"
+                },
+                {
+                  "site": "Oliveboard",
+                  "url": "https://www.oliveboard.in/blog/upsc-epfo-exam-analysis/"
                 }
               ],
               "verified": true,
               "locked": false,
               "v11_locked": false,
               "extraction_mode": "OPTION_B_GENERATIVE_AI",
-              "scraped_at_ist": "20 Dec 2026, 03:39:06 PM IST",
+              "scraped_at_ist": "20 Dec 2026, 09:13:29 PM IST",
               "expires_at_ist": "2027-01-09T23:59:59+05:30"
             }
           }
@@ -483,7 +728,7 @@
       }
     }
   },
-  "last_checked_ist": "20 Dec 2026, 03:39:06 PM IST",
+  "last_checked_ist": "20 Dec 2026, 09:13:34 PM IST",
   "retention_days": 20,
   "window_start_iso": "2026-11-30",
   "window_end_iso": "2026-12-20"

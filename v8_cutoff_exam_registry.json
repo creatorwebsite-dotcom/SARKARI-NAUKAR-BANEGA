@@ -3,7 +3,7 @@
   "retention_days": 20,
   "window_start_iso": "2026-11-30",
   "window_end_iso": "2026-12-20",
-  "last_synced_ist": "20 Dec 2026, 03:39:06 PM IST",
+  "last_synced_ist": "20 Dec 2026, 09:13:34 PM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -70,6 +70,34 @@
               },
               "locked": true,
               "updated_at_ist": "20 Dec 2026, 03:38:53 PM IST"
+            },
+            "shift_3": {
+              "shift_no": 3,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "104-146",
+              "sections_count": 5,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 36.0,
+                "max": 60.0
+              },
+              "locked": true,
+              "updated_at_ist": "20 Dec 2026, 09:13:25 PM IST"
+            },
+            "shift_4": {
+              "shift_no": 4,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "104-146",
+              "sections_count": 5,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 36.0,
+                "max": 60.0
+              },
+              "locked": true,
+              "updated_at_ist": "20 Dec 2026, 09:13:25 PM IST"
             }
           }
         }
@@ -115,11 +143,11 @@
               "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
               "has_cutoffs": false,
               "good_attempts": "68-84",
-              "sections_count": 4,
+              "sections_count": 10,
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "20 Dec 2026, 03:39:06 PM IST"
+              "updated_at_ist": "20 Dec 2026, 09:13:29 PM IST"
             }
           }
         }

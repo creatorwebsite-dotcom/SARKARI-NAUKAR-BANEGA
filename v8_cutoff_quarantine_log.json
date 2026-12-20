@@ -1,35 +1,32 @@
 {
-  "last_updated_ist": "20 Dec 2026, 03:39:06 PM IST",
+  "last_updated_ist": "20 Dec 2026, 09:13:34 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "20 Dec 2026, 03:39:06 PM IST",
+    "run_at_ist": "20 Dec 2026, 09:13:34 PM IST",
     "window": "2026-11-30 .. 2026-12-20",
-    "bing_news_urls": 4,
-    "relevant_articles_fetched": 14,
+    "bing_news_urls": 5,
+    "relevant_articles_fetched": 9,
     "articles_via_md_reader": 1,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
-      "IBPS RRB PO Mains 2026",
       "UIIC AO Mains 2026",
+      "IBPS RRB PO Mains 2026",
       "UPSC EPFO APFC 2026"
     ],
     "sample_titles": [
-      "UPSC EPFO APFC 2026 | UPSC EPFO APFC Exam Analysis 2026: Difficulty Level, Good Attempt",
-      "IBPS RRB PO Mains 2026 | IBPS RRB PO Mains Exam Analysis 2026, 20th December All Shifts Ex",
-      "UIIC AO Mains 2026 | UIIC AO Mains Exam Analysis 2026, 30th November Exam Review",
-      "UPSC EPFO APFC 2026 | UPSC EPFO APFC Exam Analysis 2026: Difficulty Level, Good Attempt",
-      "IBPS RRB PO Mains 2026 | IBPS RRB PO Mains Exam Analysis 2026, 20th December All Shifts Ex"
+      "IBPS RRB PO Mains 2026 | IBPS RRB PO Mains Exam Analysis 2026, 20th December Review",
+      "UPSC EPFO APFC 2026 | UPSC EPFO APFC Exam Analysis 2026 for 20th December 2026"
     ],
-    "gemini_calls_used": 4,
+    "gemini_calls_used": 3,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 5,
+    "newly_saved_or_upgraded_shifts": 3,
     "purged_total": 0,
     "total_active_exams": 4,
-    "locked_cutoff_shifts": 3,
+    "locked_cutoff_shifts": 5,
     "analysis_live_shifts": 2,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 80.3
+    "elapsed_sec": 73.0
   },
   "quarantined": [
     {
@@ -132,6 +129,44 @@
         "cutoffs": {},
         "extraction_mode": "OPTION_B_V10_BUNDLE_LLM",
         "v10_complete": true
+      }
+    },
+    {
+      "timestamp_ist": "20 Dec 2026, 09:13:22 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_rrb_clerk_2026",
+        "exam_date": "2026-12-06",
+        "source_url": "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "80",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "20 Dec 2026, 09:13:34 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "upsc_epfo_apfc_2026",
+        "exam_date": "2026-12-20",
+        "source_url": "https://www.oliveboard.in/blog/upsc-epfo-exam-analysis/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "To be updated",
+        "good_attempts": "To be updated",
+        "max_marks": "",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
       }
     }
   ]
