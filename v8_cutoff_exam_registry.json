@@ -3,6 +3,127 @@
   "retention_days": 20,
   "window_start_iso": "2026-11-30",
   "window_end_iso": "2026-12-20",
-  "last_synced_ist": "20 Dec 2026, 01:25:02 PM IST",
-  "tracked_exams": {}
+  "last_synced_ist": "20 Dec 2026, 03:39:06 PM IST",
+  "tracked_exams": {
+    "ibps_rrb_clerk_2026": {
+      "exam_id": "ibps_rrb_clerk_2026",
+      "exam_name": "IBPS RRB Clerk 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": null,
+      "dates": {
+        "2026-12-13": {
+          "display_date": "13 Dec 2026",
+          "expires_at_ist": "2027-01-02T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "",
+              "sections_count": 0,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 57.38,
+                "max": 63.82
+              },
+              "locked": false,
+              "updated_at_ist": "20 Dec 2026, 09:02:33 AM IST"
+            }
+          }
+        }
+      }
+    },
+    "ibps_rrb_po_mains_2026": {
+      "exam_id": "ibps_rrb_po_mains_2026",
+      "exam_name": "IBPS RRB PO Mains 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": true,
+      "dates": {
+        "2026-12-20": {
+          "display_date": "20 Dec 2026",
+          "expires_at_ist": "2027-01-09T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "106 – 116",
+              "sections_count": 6,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 36.0,
+                "max": 60.0
+              },
+              "locked": true,
+              "updated_at_ist": "20 Dec 2026, 03:38:53 PM IST"
+            },
+            "shift_2": {
+              "shift_no": 2,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "106 – 116",
+              "sections_count": 6,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 36.0,
+                "max": 60.0
+              },
+              "locked": true,
+              "updated_at_ist": "20 Dec 2026, 03:38:53 PM IST"
+            }
+          }
+        }
+      }
+    },
+    "uiic_ao_mains_2026": {
+      "exam_id": "uiic_ao_mains_2026",
+      "exam_name": "UIIC AO Mains 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": true,
+      "dates": {
+        "2026-11-30": {
+          "display_date": "30 Nov 2026",
+          "expires_at_ist": "2026-12-20T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "102–125",
+              "sections_count": 5,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "20 Dec 2026, 03:39:01 PM IST"
+            }
+          }
+        }
+      }
+    },
+    "upsc_epfo_apfc_2026": {
+      "exam_id": "upsc_epfo_apfc_2026",
+      "exam_name": "UPSC EPFO APFC 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": false,
+      "dates": {
+        "2026-12-20": {
+          "display_date": "20 Dec 2026",
+          "expires_at_ist": "2027-01-09T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "68-84",
+              "sections_count": 4,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "20 Dec 2026, 03:39:06 PM IST"
+            }
+          }
+        }
+      }
+    }
+  }
 }

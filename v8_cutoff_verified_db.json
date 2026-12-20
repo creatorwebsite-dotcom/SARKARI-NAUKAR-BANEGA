@@ -1,9 +1,11 @@
 {
-  "schema_version": "4.0",
-  "last_synced_ist": "20 Dec 2026, 12:35:17 PM IST",
+  "schema_version": "4.1",
+  "last_synced_ist": "20 Dec 2026, 03:39:06 PM IST",
   "stats": {
-    "verified_exams": 2,
+    "verified_exams": 4,
     "locked_shifts": 3,
+    "analysis_only_shifts": 2,
+    "total_active_shifts": 5,
     "locked_keys_count": 3
   },
   "locked_keys": {
@@ -14,30 +16,30 @@
       "source_url": "https://www.oliveboard.in/ibps-rrb-clerk-cut-off/"
     },
     "ibps_rrb_po_mains_2026::2026-12-20::shift_1": {
-      "saved_at_ist": "20 Dec 2026, 12:35:06 PM IST",
+      "saved_at_ist": "20 Dec 2026, 03:38:53 PM IST",
       "expires_at_ist": "2027-01-09T23:59:59+05:30",
       "source_site": "PracticeMock",
       "source_url": "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/"
     },
     "ibps_rrb_po_mains_2026::2026-12-20::shift_2": {
-      "saved_at_ist": "20 Dec 2026, 12:35:06 PM IST",
+      "saved_at_ist": "20 Dec 2026, 03:38:53 PM IST",
       "expires_at_ist": "2027-01-09T23:59:59+05:30",
       "source_site": "PracticeMock",
       "source_url": "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/"
     }
   },
   "processed_urls": {
-    "https://www.oliveboard.in/blog/nicl-ao-exam-analysis/": "2026-12-20T12:34:51.292105+05:30",
-    "https://www.oliveboard.in/blog/sbi-clerk-exam-analysis/": "2026-12-20T12:34:51.310668+05:30",
-    "https://www.bankersadda.com/ibps-rrb-clerk-prelims-expected-cut-off-2026/": "2026-12-20T12:35:04.435143+05:30",
-    "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/": "2026-12-20T12:35:09.286965+05:30",
-    "https://www.bankersadda.com/ibps-rrb-clerk-prelims-exam-analysis-2026-13-december-shift-2/": "2026-12-20T12:35:04.435171+05:30",
-    "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/": "2026-12-20T12:35:09.286942+05:30",
-    "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ibps-rrb-po-mains-exam-analysis-2026": "2026-12-20T12:35:09.286961+05:30",
-    "https://www.jagranjosh.com/articles/ibps-so-expected-cut-off-post-wise-category-wise-prelims-mains-final-safe-score-1800020354-1": "2026-12-20T12:35:09.286968+05:30",
-    "https://www.msn.com/en-in/money/general/ibps-rrb-po-prelims-cut-off-2026-check-category-wise-official-qualifying-marks-here/ar-AA2jmTWp": "2026-12-20T12:35:09.286971+05:30",
-    "https://www.oliveboard.in/blog/uiic-ao-exam-analysis/": "2026-12-20T12:35:13.045889+05:30",
-    "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/": "2026-12-20T12:35:17.546688+05:30"
+    "https://www.oliveboard.in/blog/nicl-ao-exam-analysis/": "2026-12-20T15:38:36.804926+05:30",
+    "https://www.oliveboard.in/blog/sbi-clerk-exam-analysis/": "2026-12-20T15:38:36.822045+05:30",
+    "https://www.bankersadda.com/ibps-rrb-clerk-prelims-expected-cut-off-2026/": "2026-12-20T15:38:57.222980+05:30",
+    "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/": "2026-12-20T15:38:57.222973+05:30",
+    "https://www.bankersadda.com/ibps-rrb-clerk-prelims-exam-analysis-2026-13-december-shift-2/": "2026-12-20T15:38:51.208242+05:30",
+    "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/": "2026-12-20T15:38:57.222957+05:30",
+    "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ibps-rrb-po-mains-exam-analysis-2026": "2026-12-20T15:38:57.222969+05:30",
+    "https://www.jagranjosh.com/articles/ibps-so-expected-cut-off-post-wise-category-wise-prelims-mains-final-safe-score-1800020354-1": "2026-12-20T15:38:57.222977+05:30",
+    "https://www.oliveboard.in/blog/uiic-ao-exam-analysis/": "2026-12-20T15:39:01.386594+05:30",
+    "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/": "2026-12-20T15:39:06.800614+05:30",
+    "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=upsc-epfo-apfc-exam-analysis-2026": "2026-12-20T15:39:06.800617+05:30"
   },
   "exams": {
     "ibps_rrb_clerk_2026": {
@@ -189,15 +191,32 @@
               "locked": true,
               "v10_complete": true,
               "extraction_mode": "OPTION_A_EXAM_BUNDLE",
-              "scraped_at_ist": "20 Dec 2026, 12:35:06 PM IST",
-              "expires_at_ist": "2027-01-09T23:59:59+05:30"
+              "scraped_at_ist": "20 Dec 2026, 03:38:53 PM IST",
+              "expires_at_ist": "2027-01-09T23:59:59+05:30",
+              "skydive_analytics": {
+                "normalization_outlook": "Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                "scoring_sections": [
+                  "English / Hindi Language",
+                  "Computer Knowledge"
+                ],
+                "challenging_sections": [
+                  "Reasoning Ability"
+                ],
+                "next_stage": "Interview / Document Verification & Skill Test",
+                "next_plan_steps": [
+                  "Safe Attempt Benchmark (106 – 116): Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                  "Focus Revision on Challenging Section (Reasoning Ability): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Immediate Next Stage (Interview / Document Verification & Skill Test): Keep official documents ready and practice current affairs / panel questions daily."
+                ]
+              },
+              "v11_locked": true
             },
             "shift_2": {
               "shift_no": 2,
               "shift_label": "Shift 2",
               "shift_timing": "1:30 PM – 3:30 PM",
-              "difficulty": "To be updated",
-              "good_attempts": "",
+              "difficulty": "Moderate",
+              "good_attempts": "106 – 116",
               "max_marks": "200",
               "has_sectional_cutoff": true,
               "sectional_good_attempts": [
@@ -271,7 +290,192 @@
               "locked": true,
               "v10_complete": true,
               "extraction_mode": "OPTION_A_EXAM_BUNDLE",
-              "scraped_at_ist": "20 Dec 2026, 12:35:06 PM IST",
+              "scraped_at_ist": "20 Dec 2026, 03:38:53 PM IST",
+              "expires_at_ist": "2027-01-09T23:59:59+05:30",
+              "skydive_analytics": {
+                "normalization_outlook": "Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                "scoring_sections": [
+                  "English / Hindi Language",
+                  "Computer Knowledge"
+                ],
+                "challenging_sections": [
+                  "Reasoning Ability"
+                ],
+                "next_stage": "Interview / Document Verification & Skill Test",
+                "next_plan_steps": [
+                  "Safe Attempt Benchmark (106 – 116): Balanced shift — Moderate normalization swing; accuracy and sectional balance will decide.",
+                  "Focus Revision on Challenging Section (Reasoning Ability): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Immediate Next Stage (Interview / Document Verification & Skill Test): Keep official documents ready and practice current affairs / panel questions daily."
+                ]
+              },
+              "v11_locked": true
+            }
+          }
+        }
+      }
+    },
+    "uiic_ao_mains_2026": {
+      "exam_id": "uiic_ao_mains_2026",
+      "exam_name": "UIIC AO Mains 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": true,
+      "max_marks": "200",
+      "dates": {
+        "2026-11-30": {
+          "date": "2026-11-30",
+          "display_date": "30 Nov 2026",
+          "expires_at_ist": "2026-12-20T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "shift_label": "Shift 1",
+              "shift_timing": "",
+              "difficulty": "Easy-Moderate",
+              "good_attempts": "102–125",
+              "max_marks": "200",
+              "has_sectional_cutoff": true,
+              "sectional_good_attempts": [
+                {
+                  "section": "English Language",
+                  "difficulty": "Moderate",
+                  "good_attempts": "18–26",
+                  "max_marks": "40"
+                },
+                {
+                  "section": "Reasoning Ability",
+                  "difficulty": "Easy-Moderate",
+                  "good_attempts": "20–28",
+                  "max_marks": "50"
+                },
+                {
+                  "section": "Quantitative Aptitude",
+                  "difficulty": "Moderate",
+                  "good_attempts": "23–27",
+                  "max_marks": "50"
+                },
+                {
+                  "section": "General Awareness",
+                  "difficulty": "Moderate",
+                  "good_attempts": "17–22",
+                  "max_marks": "40"
+                },
+                {
+                  "section": "Computer Knowledge",
+                  "difficulty": "Easy",
+                  "good_attempts": "26–30",
+                  "max_marks": "20"
+                }
+              ],
+              "sectional_cutoffs": [],
+              "cutoffs": {},
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "skydive_analytics": {
+                "normalization_outlook": "Scoring shift — High attempts expected; negative marking control is critical.",
+                "scoring_sections": [
+                  "Reasoning Ability",
+                  "Computer Knowledge"
+                ],
+                "challenging_sections": [
+                  "English Language"
+                ],
+                "next_stage": "Interview / Document Verification & Skill Test",
+                "next_plan_steps": [
+                  "Safe Attempt Benchmark (102–125): Scoring shift — High attempts expected; negative marking control is critical.",
+                  "Focus Revision on Challenging Section (English Language): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Immediate Next Stage (Interview / Document Verification & Skill Test): Keep official documents ready and practice current affairs / panel questions daily."
+                ]
+              },
+              "sources": [
+                {
+                  "site": "Oliveboard",
+                  "url": "https://www.oliveboard.in/blog/uiic-ao-exam-analysis/"
+                }
+              ],
+              "verified": true,
+              "locked": false,
+              "v11_locked": false,
+              "extraction_mode": "OPTION_A_ZERO_LLM",
+              "scraped_at_ist": "20 Dec 2026, 03:39:01 PM IST",
+              "expires_at_ist": "2026-12-20T23:59:59+05:30"
+            }
+          }
+        }
+      }
+    },
+    "upsc_epfo_apfc_2026": {
+      "exam_id": "upsc_epfo_apfc_2026",
+      "exam_name": "UPSC EPFO APFC 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": false,
+      "max_marks": "",
+      "dates": {
+        "2026-12-20": {
+          "date": "2026-12-20",
+          "display_date": "20 Dec 2026",
+          "expires_at_ist": "2027-01-09T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "shift_label": "Shift 1",
+              "shift_timing": "",
+              "difficulty": "Moderate to Difficult",
+              "good_attempts": "68-84",
+              "max_marks": "",
+              "has_sectional_cutoff": false,
+              "sectional_good_attempts": [
+                {
+                  "section": "General English",
+                  "difficulty": "Moderate",
+                  "good_attempts": "12-18",
+                  "max_marks": ""
+                },
+                {
+                  "section": "General Studies and Current Affairs",
+                  "difficulty": "Moderate to Difficult",
+                  "good_attempts": "20-28",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Mathematics, Statistics and Reasoning",
+                  "difficulty": "Moderate",
+                  "good_attempts": "12-19",
+                  "max_marks": ""
+                },
+                {
+                  "section": "Labour Codes, Social Security, Accountancy and Insurance",
+                  "difficulty": "Moderate to Difficult",
+                  "good_attempts": "18-25",
+                  "max_marks": ""
+                }
+              ],
+              "sectional_cutoffs": [],
+              "cutoffs": {},
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "skydive_analytics": {
+                "normalization_outlook": "Tough shift — High positive normalization bonus possible if accuracy stays above 90%.",
+                "scoring_sections": [],
+                "challenging_sections": [
+                  "General Studies and Current Affairs",
+                  "Labour Codes, Social Security, Accountancy and Insurance"
+                ],
+                "next_stage": "Mains / Tier-2 Full-Length Mock & High-Level Revision",
+                "next_plan_steps": [
+                  "Safe Attempt Benchmark (68-84): Tough shift — High positive normalization bonus possible if accuracy stays above 90%.",
+                  "Focus Revision on Challenging Section (General Studies and Current Affairs, Labour Codes, Social Security, Accountancy and Insurance): Re-attempt memory-based questions from this shift and log accuracy errors before the next stage.",
+                  "Immediate Next Stage (Mains / Tier-2 Full-Length Mock & High-Level Revision): Shift immediately to timed Mains/Tier-2 sectional mocks and daily GA/current affairs without waiting for official result."
+                ]
+              },
+              "sources": [
+                {
+                  "site": "PracticeMock",
+                  "url": "https://www.practicemock.com/blog/upsc-epfo-apfc-exam-analysis-2026/"
+                }
+              ],
+              "verified": true,
+              "locked": false,
+              "v11_locked": false,
+              "extraction_mode": "OPTION_B_GENERATIVE_AI",
+              "scraped_at_ist": "20 Dec 2026, 03:39:06 PM IST",
               "expires_at_ist": "2027-01-09T23:59:59+05:30"
             }
           }
@@ -279,7 +483,7 @@
       }
     }
   },
-  "last_checked_ist": "20 Dec 2026, 12:35:17 PM IST",
+  "last_checked_ist": "20 Dec 2026, 03:39:06 PM IST",
   "retention_days": 20,
   "window_start_iso": "2026-11-30",
   "window_end_iso": "2026-12-20"
