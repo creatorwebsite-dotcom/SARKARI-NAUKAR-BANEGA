@@ -1,0 +1,22 @@
+{
+  "last_updated_ist": "20 Dec 2026, 08:28:33 AM IST",
+  "last_run_diagnostics": {
+    "run_at_ist": "20 Dec 2026, 08:28:33 AM IST",
+    "window": "2026-11-30 .. 2026-12-20",
+    "gemini_api_key_set": true,
+    "active_model": "none",
+    "dead_models": [
+      "gemini-2.5-flash-lite"
+    ],
+    "gemini_calls_used": 18,
+    "rss_hints_found": 30,
+    "stage1a_exams_discovered": [],
+    "newly_locked_shifts": 0,
+    "purged_total": 0,
+    "total_active_exams": 0,
+    "total_active_shifts": 0,
+    "last_error": "HTTP 429 on gemini-2.5-flash-image: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing deta",
+    "elapsed_sec": 33.6
+  },
+  "quarantined": []
+}
