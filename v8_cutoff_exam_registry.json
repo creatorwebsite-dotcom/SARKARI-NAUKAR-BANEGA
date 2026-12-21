@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "retention_days": 20,
-  "window_start_iso": "2026-12-01",
-  "window_end_iso": "2026-12-21",
-  "last_synced_ist": "21 Dec 2026, 08:56:13 PM IST",
+  "window_start_iso": "2026-12-02",
+  "window_end_iso": "2026-12-22",
+  "last_synced_ist": "22 Dec 2026, 04:33:38 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -28,23 +28,6 @@
               },
               "locked": true,
               "updated_at_ist": "21 Dec 2026, 01:37:15 AM IST"
-            }
-          }
-        },
-        "2026-12-01": {
-          "display_date": "01 Dec 2026",
-          "expires_at_ist": "2026-12-21T23:59:59+05:30",
-          "shifts": {
-            "shift_1": {
-              "shift_no": 1,
-              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
-              "has_cutoffs": false,
-              "good_attempts": "116-146",
-              "sections_count": 5,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": null,
-              "locked": false,
-              "updated_at_ist": "21 Dec 2026, 08:55:50 PM IST"
             }
           }
         },
@@ -166,26 +149,6 @@
               },
               "locked": true,
               "updated_at_ist": "20 Dec 2026, 09:13:25 PM IST"
-            }
-          }
-        },
-        "2026-12-01": {
-          "display_date": "01 Dec 2026",
-          "expires_at_ist": "2026-12-21T23:59:59+05:30",
-          "shifts": {
-            "shift_1": {
-              "shift_no": 1,
-              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
-              "has_cutoffs": true,
-              "good_attempts": "116-146",
-              "sections_count": 5,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": {
-                "min": 36.0,
-                "max": 60.0
-              },
-              "locked": true,
-              "updated_at_ist": "21 Dec 2026, 01:37:26 AM IST"
             }
           }
         }
