@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "21 Dec 2026, 09:32:02 AM IST",
-  "last_2hr_sync_ist": "21 Dec 2026, 09:35:55 AM IST",
+  "updated_at": "21 Dec 2026, 11:31:39 AM IST",
+  "last_2hr_sync_ist": "21 Dec 2026, 11:35:35 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -93,13 +93,23 @@
   ],
   "trending_top_6": [
     {
-      "id": "f43eaeeecff0",
-      "postId": "f43eaeeecff0",
-      "title": "UPESSC UP TGT Teacher Admit Card 2026",
+      "id": "bfb915e56a42",
+      "postId": "bfb915e56a42",
+      "title": "IBPS Clerk Mains Admit Card 2026 Out",
       "sub": "Admit Card",
-      "url": "https://youtu.be/ns2BZJnumWM",
-      "details": "UPESSC UP TGT Teacher Admit Card 2026 official notification, dates, eligibility and direct links on SARKARI NAUKAR BANEGA.",
-      "rushScore": 98,
+      "url": "https://ibpsreg.ibps.in/csaxvijul26/omeclza_dec26/login.php?appid=d0769518d0dcfaa925ddbaf209092fea",
+      "details": "Original Notification IBPS Clerk Recruitment 2026 (CRP CSA-XVI) Last Date Extended - Apply Online 11403 Posts",
+      "rushScore": 100,
+      "active": true
+    },
+    {
+      "id": "14b6a7c10c4d",
+      "postId": "14b6a7c10c4d",
+      "title": "NABARD 158 Grade A Online Form 2026",
+      "sub": "Latest Jobs",
+      "url": "https://img2.freejobalert.com/news/2026/12/786541-6b28a2e3b0d9659772784.pdf",
+      "details": "National Bank for Agriculture and Rural Development (NABARD) has announced recruitment for 158 Assistant Manager Grade A posts . Online registration is scheduled from 23 December 2026 to 11 January 2027. The vacancies include 150 posts in Rural Development Banking Service (RDBS), 4 in Rajbhasha Service and 4 in Protocol & Security Service.",
+      "rushScore": 86,
       "active": true
     }
   ],
@@ -182,12 +192,12 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-21T09:35:55+05:30",
+  "last_2hr_sync_iso": "2026-12-21T11:35:35+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 2,
-  "unseen_auto_published_count": 1,
+  "unseen_auto_published_count": 2,
   "category_counts": {
-    "latest_jobs": 0,
+    "latest_jobs": 1,
     "results": 0,
     "admit_cards": 1,
     "answer_keys": 0,
@@ -211,33 +221,33 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1539.9KB",
-      "cutoff_live_feed.json:1585.9KB",
-      "shift_cutoff_20d_db.json:1581.3KB"
+      "jobs_content.json:1606.1KB",
+      "cutoff_live_feed.json:1586.2KB",
+      "shift_cutoff_20d_db.json:1581.7KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 432.9,
-      "jobs_part1_latest.json": 164.0,
-      "jobs_part2_results_admit.json": 175.6,
-      "jobs_part3_keys_syl_adm.json": 93.4,
-      "jobs_dates.json": 209.0,
-      "jobs_links.json": 461.6,
-      "jobs_content.json": 1539.9,
+      "jobs_database.json": 453.4,
+      "jobs_part1_latest.json": 168.5,
+      "jobs_part2_results_admit.json": 183.6,
+      "jobs_part3_keys_syl_adm.json": 101.3,
+      "jobs_dates.json": 218.8,
+      "jobs_links.json": 468.5,
+      "jobs_content.json": 1606.1,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 431.4,
       "editorial_day2.json": 433.2,
       "editorial_day3.json": 379.7,
-      "daily_gk_live.json": 97.4,
-      "cutoff_live_feed.json": 1585.9,
-      "shift_cutoff_20d_db.json": 1581.3,
-      "admin_boxes.json": 15.0,
-      "google_jobs_schema.json": 2.6,
-      "sitemap.xml": 0.9
+      "daily_gk_live.json": 88.6,
+      "cutoff_live_feed.json": 1586.2,
+      "shift_cutoff_20d_db.json": 1581.7,
+      "admin_boxes.json": 15.7,
+      "google_jobs_schema.json": 3.4,
+      "sitemap.xml": 1.1
     },
-    "checked_at_ist": "21 Dec 2026, 09:35:55 AM IST"
+    "checked_at_ist": "21 Dec 2026, 11:35:35 AM IST"
   },
-  "editorial_sync_ist": "21 Dec 2026, 09:35:55 AM IST",
+  "editorial_sync_ist": "21 Dec 2026, 11:35:35 AM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -254,7 +264,7 @@
     "totalArticles": 60
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 93,
+  "review_queue_count": 109,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -268,9 +278,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 375,
-    "published_posts": 282,
-    "review_posts": 93
+    "total_posts": 393,
+    "published_posts": 284,
+    "review_posts": 109
   },
   "deletedPostIds": [
     "4350e71c2ca0",
@@ -624,9 +634,9 @@
     "e755e473ac78",
     "96b9e81b6369"
   ],
-  "posts_last_auto_ist": "21 Dec 2026, 09:35:55 AM IST",
-  "cutoff_last_auto_ist": "21 Dec 2026, 09:35:55 AM IST",
-  "daily_gk_sync_ist": "21 Dec 2026, 09:35:55 AM IST",
+  "posts_last_auto_ist": "21 Dec 2026, 11:35:35 AM IST",
+  "cutoff_last_auto_ist": "21 Dec 2026, 11:35:35 AM IST",
+  "daily_gk_sync_ist": "21 Dec 2026, 11:35:35 AM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "15 Dec 2026, 06:21:54 PM IST",
   "mkb_library_counts": {
