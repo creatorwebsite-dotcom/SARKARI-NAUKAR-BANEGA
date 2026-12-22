@@ -1,12 +1,12 @@
 {
   "schema_version": "4.1",
-  "last_synced_ist": "22 Dec 2026, 04:33:38 AM IST",
+  "last_synced_ist": "22 Dec 2026, 05:09:36 PM IST",
   "stats": {
-    "verified_exams": 3,
-    "locked_shifts": 5,
+    "verified_exams": 4,
+    "locked_shifts": 6,
     "analysis_only_shifts": 4,
-    "total_active_shifts": 9,
-    "locked_keys_count": 5
+    "total_active_shifts": 10,
+    "locked_keys_count": 6
   },
   "locked_keys": {
     "ibps_rrb_clerk_2026::2026-12-13::shift_1": {
@@ -38,13 +38,19 @@
       "expires_at_ist": "2027-01-09T23:59:59+05:30",
       "source_site": "Oliveboard",
       "source_url": "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/"
+    },
+    "nicl_ao_mains_2026::2026-12-22::shift_1": {
+      "saved_at_ist": "22 Dec 2026, 05:09:29 PM IST",
+      "expires_at_ist": "2027-01-11T23:59:59+05:30",
+      "source_site": "PracticeMock",
+      "source_url": "https://www.practicemock.com/blog/nicl-ao-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=nicl-ao-mains-exam-analysis-2026"
     }
   },
   "processed_urls": {
     "https://www.oliveboard.in/blog/nicl-ao-exam-analysis/": "2026-12-20T15:38:36.804926+05:30",
     "https://www.oliveboard.in/blog/sbi-clerk-exam-analysis/": "2026-12-20T15:38:36.822045+05:30",
     "https://www.bankersadda.com/ibps-rrb-clerk-prelims-expected-cut-off-2026/": "2026-12-20T15:38:57.222980+05:30",
-    "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/": "2026-12-22T04:33:35.338974+05:30",
+    "https://www.bankersadda.com/ibps-rrb-po-mains-exam-analysis-2026-shift-1/": "2026-12-22T17:09:25.265656+05:30",
     "https://www.bankersadda.com/ibps-rrb-clerk-prelims-exam-analysis-2026-13-december-shift-2/": "2026-12-20T15:38:51.208242+05:30",
     "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/": "2026-12-20T15:38:57.222957+05:30",
     "https://www.practicemock.com/blog/ibps-rrb-po-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ibps-rrb-po-mains-exam-analysis-2026": "2026-12-20T15:38:57.222969+05:30",
@@ -57,12 +63,14 @@
     "https://www.oliveboard.in/blog/ibps-rrb-po-exam-analysis/": "2026-12-20T21:13:28.265542+05:30",
     "https://www.msn.com/en-in/money/general/ibps-rrb-po-prelims-cut-off-2026-check-category-wise-official-qualifying-marks-here/ar-AA2jmTWp": "2026-12-21T01:37:31.574520+05:30",
     "https://www.oliveboard.in/blog/upsc-epfo-exam-analysis/": "2026-12-20T21:13:34.761115+05:30",
-    "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/": "2026-12-22T04:33:38.738447+05:30",
-    "https://www.bankersadda.com/ibps-rrb-po-mains-expected-cut-off-2026/": "2026-12-21T20:55:56.219406+05:30",
+    "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/": "2026-12-22T17:09:28.979182+05:30",
+    "https://www.bankersadda.com/ibps-rrb-po-mains-expected-cut-off-2026/": "2026-12-22T17:09:25.265621+05:30",
     "https://www.jagranjosh.com/articles/rrb-je-cbt-1-cut-off-2026-out-check-zone-wise-and-category-wise-qualifying-marks-here-1800020950-1": "2026-12-21T20:55:36.226728+05:30",
-    "https://www.bankersadda.com/ibps-rrb-clerk-exam-analysis-2026-12-december-shift-1/": "2026-12-22T04:33:35.338947+05:30",
+    "https://www.bankersadda.com/ibps-rrb-clerk-exam-analysis-2026-12-december-shift-1/": "2026-12-22T17:09:25.265652+05:30",
     "https://www.practicemock.com/blog/nicl-ao-mains-exam-analysis-2026/": "2026-12-21T20:56:09.397044+05:30",
-    "https://www.oliveboard.in/blog/rrb-ntpc-graduate-cut-off/": "2026-12-21T20:56:13.597404+05:30"
+    "https://www.oliveboard.in/blog/rrb-ntpc-graduate-cut-off/": "2026-12-21T20:56:13.597404+05:30",
+    "https://www.practicemock.com/blog/nicl-ao-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=nicl-ao-mains-exam-analysis-2026": "2026-12-22T17:09:32.592611+05:30",
+    "https://timesofindia.indiatimes.com/education/news/rrb-je-result-2026-released-check-cutoff-marks-qualifying-percentage-and-cbt-2-selection-details/articleshow/136938895.cms": "2026-12-22T17:09:36.856044+05:30"
   },
   "exams": {
     "ibps_rrb_clerk_2026": {
@@ -893,9 +901,81 @@
           }
         }
       }
+    },
+    "nicl_ao_mains_2026": {
+      "exam_id": "nicl_ao_mains_2026",
+      "exam_name": "NICL AO Mains 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": true,
+      "max_marks": "",
+      "dates": {
+        "2026-12-22": {
+          "date": "2026-12-22",
+          "display_date": "22 Dec 2026",
+          "expires_at_ist": "2027-01-11T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "shift_label": "Shift 1",
+              "shift_timing": "",
+              "difficulty": "Easy",
+              "good_attempts": "",
+              "max_marks": "",
+              "has_sectional_cutoff": true,
+              "sectional_good_attempts": [],
+              "sectional_cutoffs": [],
+              "cutoffs": {
+                "UR": {
+                  "min": 135.5,
+                  "max": 135.5
+                },
+                "OBC": {
+                  "min": 133.5,
+                  "max": 133.5
+                },
+                "EWS": {
+                  "min": 129.25,
+                  "max": 129.25
+                },
+                "SC": {
+                  "min": 118.25,
+                  "max": 118.25
+                },
+                "ST": {
+                  "min": 107.0,
+                  "max": 107.0
+                }
+              },
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "skydive_analytics": {
+                "normalization_outlook": "Scoring shift — High attempts expected; negative marking control is critical.",
+                "scoring_sections": [],
+                "challenging_sections": [],
+                "next_stage": "Interview / Document Verification & Skill Test",
+                "next_plan_steps": [
+                  "Scoring shift — High attempts expected; negative marking control is critical.",
+                  "Immediate Next Stage (Interview / Document Verification & Skill Test): Keep official documents ready and practice current affairs / panel questions daily."
+                ]
+              },
+              "sources": [
+                {
+                  "site": "PracticeMock",
+                  "url": "https://www.practicemock.com/blog/nicl-ao-mains-exam-analysis-2026/?utm_source=rss&utm_medium=rss&utm_campaign=nicl-ao-mains-exam-analysis-2026"
+                }
+              ],
+              "verified": true,
+              "locked": false,
+              "v11_locked": false,
+              "extraction_mode": "OPTION_A_ZERO_LLM",
+              "scraped_at_ist": "22 Dec 2026, 05:09:29 PM IST",
+              "expires_at_ist": "2027-01-11T23:59:59+05:30"
+            }
+          }
+        }
+      }
     }
   },
-  "last_checked_ist": "22 Dec 2026, 04:33:38 AM IST",
+  "last_checked_ist": "22 Dec 2026, 05:09:36 PM IST",
   "retention_days": 20,
   "window_start_iso": "2026-12-02",
   "window_end_iso": "2026-12-22"

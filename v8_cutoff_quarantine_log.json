@@ -1,27 +1,32 @@
 {
-  "last_updated_ist": "22 Dec 2026, 09:28:08 AM IST",
+  "last_updated_ist": "22 Dec 2026, 05:09:36 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "22 Dec 2026, 09:28:08 AM IST",
+    "run_at_ist": "22 Dec 2026, 05:09:36 PM IST",
     "window": "2026-12-02 .. 2026-12-22",
-    "bing_news_urls": 7,
-    "relevant_articles_fetched": 4,
+    "bing_news_urls": 8,
+    "relevant_articles_fetched": 5,
     "articles_via_md_reader": 1,
-    "articles_fetch_failed": 0,
+    "articles_fetch_failed": 1,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
-      "UPSC EPFO APFC 2026"
+      "UPSC EPFO APFC 2026",
+      "NICL AO Mains 2026",
+      "RRB JE Result Released Check 2026"
     ],
-    "sample_titles": [],
-    "gemini_calls_used": 2,
+    "sample_titles": [
+      "NICL AO Mains 2026 | NICL AO Mains Exam Analysis 2026: Difficulty Level & Good Attempt",
+      "RRB JE Result Released Check 2026 | RRB JE Result 2026 released: Check cutoff marks, qualifying perce"
+    ],
+    "gemini_calls_used": 4,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 0,
+    "newly_saved_or_upgraded_shifts": 1,
     "purged_total": 0,
-    "total_active_exams": 3,
-    "locked_cutoff_shifts": 5,
+    "total_active_exams": 4,
+    "locked_cutoff_shifts": 6,
     "analysis_live_shifts": 4,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 65.3
+    "elapsed_sec": 84.0
   },
   "quarantined": [
     {
