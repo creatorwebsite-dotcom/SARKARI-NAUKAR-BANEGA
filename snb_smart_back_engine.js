@@ -1,62 +1,60 @@
 /**
- * Sarkari Naukar Banega — Multi-Level Zero-Skip Step-Back & Home-Only Exit Guard (v2.0)
- * =====================================================================================
+ * Sarkari Naukar Banega — Capture-Phase Zero-Skip Step-Back & True-Home Exit Guard (v4.0)
+ * =======================================================================================
  * Upload directly to GitHub repo root as: snb_smart_back_engine.js
- * (No changes needed in index.html if the loader line is already present!)
+ * (Zero edits needed in index.html if loader line is already present!)
  *
- * Real Working Architecture (Zero Dummy Code, Zero Step Skipping):
- *   1. NARROW CLASSIFIER (`NarrowDomClassifier`):
- *      - Strict Home-Screen Verification (`isStrictlyOnHomeScreen()`):
- *        Exit Confirmation is PHYSICALLY BLOCKED unless 0 modals/popups/word-screens/
- *        readers/drawers are visible, 0 inner back buttons are visible, AND the
- *        homepage itself occupies the viewport center.
- *      - High-Precision Inner Step-Back Button Matcher (`findInnerStepBackButton()`):
- *        Accurately detects "← All 50 Stories", "← All Books", "← Back", "Back to ...",
- *        "All Lessons", "All Chapters", Hindi "वापस / पीछे", and SVG left-arrow buttons
- *        — strictly separated from top-right "✕" modal close buttons!
- *      - Innermost-First Active Layer Scanner (`getActiveOverlayLayers()`):
- *        Always separates nested/stacked layers (e.g. Double-Tap Word Meaning Screen
- *        sitting on top of Book Lesson Modal) by z-index + DOM containment + recency.
- *   2. AGENTIC NAVIGATION ORCHESTRATOR (`AgenticNavigationController`):
- *      - Syncs every forward step (overlay open, inner navigation, double-tap word)
- *        with History API frames during real user gestures.
- *      - Executes STRICTLY 1 atomic step per Back press (Device Back, Android Finger
- *        Swipe Back, Left-Edge Fallback Swipe, or Escape) — NEVER skips steps!
- *      - Exact 5-Priority Unwind Order:
- *          P0: Close Exit Confirmation if open
- *          P1: Close ONLY topmost child popup (e.g. Double-Tap Word Screen) if 2+ layers open
- *          P2 [OPTION A]: Click inner step-back button (e.g. "← All 50 Stories" -> "← All Books")
- *          P3 [OPTION B]: Safe non-overlay sub-view restore OR close single topmost modal via "✕"
- *          P4: Re-arm History Guard immediately if user is still NOT on Home Screen
- *          P5: Show Bilingual Exit Confirmation (English + Hindi) ONLY on true Home Screen!
- *   3. DEVINE STATE AUDITOR (`DevineStateAuditor`):
- *      - Orphan Word-Popup Anti-Lock Cleaner: Whenever user clicks top-right "✕" on any
- *        Book/Tool modal, automatically closes & clears any orphaned/residual double-tap
- *        word meaning popup and releases any stuck scroll-lock — prevents full-screen lock!
- *      - Zero-Resurrection Guard: Modals/popups/word-screens are strictly excluded from
- *        sub-view restore snapshots so a previously closed word screen can NEVER reappear!
- *      - Anti-Double-Fire Debouncer: Prevents Android system edge-swipe + touchend from
- *        ever double-firing and skipping a step.
+ * V4.0 Point-to-Point Root-Cause Fixes:
+ *   1. MATHEMATICAL HOME-STABILITY INVARIANT (Devine AI):
+ *      - Continuously tracks `HOME_STABLE_SINCE` via MutationObserver + 150ms monitor.
+ *      - Exit Confirmation is 100% PHYSICALLY IMPOSSIBLE unless the user was ALREADY
+ *        on the true Home Screen with 0 modals/popups/word-screens/back-buttons for
+ *        at least 650ms BEFORE pressing Back.
+ *      - Even if any other script in index.html closes a modal during popstate,
+ *        Exit Confirmation will NEVER fire falsely!
+ *   2. CAPTURE-PHASE `popstate` SUPREMACY (Agentic AI):
+ *      - Intercepts `popstate` in CAPTURE phase (`true`) BEFORE any inline script in
+ *        index.html and calls `stopImmediatePropagation()` while unwinding inside tools,
+ *        preventing legacy handlers from closing the whole Book modal in 1 jump!
+ *   3. ZERO-LOCK WORD POPUP & GRADIENT RED-X DETECTION (Narrow AI):
+ *      - Detects Word Meaning screens (`Hindi / Hinglish Meaning:`, `Meaning:` +
+ *        `Synonyms:`, IPA phonetics, word/dict classes) even WITHOUT "Antonyms".
+ *      - Detects red circular "✕" buttons by text, attributes, solid `backgroundColor`,
+ *        AND red `linear-gradient` `backgroundImage` (works on SVG icons too!).
+ *      - Uses reversible `.snb-force-hide` fallback (`display: none !important`) ONLY if
+ *        native close fails, and automatically clears `.snb-force-hide` whenever the
+ *        site mutates that element to reopen a new word/modal — 0% screen lock!
+ *   4. OPTION A + OPTION B EXACT 1-STEP UNWINDING:
+ *      - Option A: Detects inner step-back buttons (`← All 50 Stories`, `← All Books`,
+ *        `← All 50 Lessons`, `← Back`, `वापस`) across `<button>`, `<a>`, AND clickable
+ *        pill `<div>`/`<span>` elements.
+ *      - Option B: Closes ONLY 1 modal/popup layer at a time (Word Screen first,
+ *        never skipping steps!).
+ *   5. INSTANT EXIT ON CONFIRM:
+ *      - Exact `CURRENT_IDX` tracking with 0 extra frames pushed on Exit Dialog.
+ *      - On Confirm: synchronous `history.go(-(CURRENT_IDX + 1))` + synchronous
+ *        `window.close()` + 180ms `location.replace("about:blank")` fallback for
+ *        fresh single-page tabs `[1]` where Chrome blocks `window.close()`.
  */
 (function () {
   "use strict";
 
-  if (window.__SNB_SMART_BACK_V2__) return;
-  window.__SNB_SMART_BACK_V2__ = true;
+  if (window.__SNB_SMART_BACK_V4__) return;
+  window.__SNB_SMART_BACK_V4__ = true;
   window.__SNB_SMART_BACK_LOADED__ = true;
 
-  const SESSION_TOKEN = "snb_nav2_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
+  const SESSION_TOKEN = "snb_nav4_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
   const EXIT_MODAL_ID = "snbSmartExitModal";
-  const EXIT_STYLE_ID = "snbSmartBackStylesV2";
-  const TOAST_ID = "snbSmartBackToast";
+  const EXIT_STYLE_ID = "snbSmartBackStylesV4";
+  const FORCE_HIDE_CLASS = "snb-v4-force-hide";
 
   const IGNORED_IDS = new Set([
     EXIT_MODAL_ID,
-    TOAST_ID,
     "snbCutoffAnalysisOverlay",
+    "snbSmartBackToast",
   ]);
 
-  const HOMEPAGE_LANDMARK_TEXTS = [
+  const HOMEPAGE_LANDMARKS = [
     "TRENDING FORMS",
     "BREAKING NEWS",
     "USEFUL TOOLS",
@@ -65,30 +63,35 @@
     "LATEST JOBS",
   ];
 
-  // Runtime state
-  const SAFE_SUBVIEW_STACK = [];     // Option B fallback stack (strictly non-overlay panes only!)
-  const CUSTOM_STEP_STACK = [];      // Optional custom hook stack
-  const OPENED_OVERLAY_ORDER = new Map(); // el -> monotonic open sequence
-  let OVERLAY_SEQ = 0;
-  let CURRENT_HISTORY_DEPTH = 0;
+  // State-machine variables
+  const OVERLAY_OPEN_SEQ = new Map();
+  const CUSTOM_STEP_STACK = [];
+  const FORCE_HIDDEN_SET = new Set();
+  let SEQ_COUNTER = 0;
+  let CURRENT_IDX = 0;
   let ROOT_GUARD_ARMED = false;
   let EXIT_CONFIRMED = false;
   let IS_UNWINDING = false;
   let UNWIND_TIMER = null;
-  let LAST_GESTURE_TS = 0;
+  let HOME_STABLE_SINCE = 0;      // 0 = NOT on home screen; >0 = timestamp when home became clean
   let LAST_POPSTATE_TS = 0;
-  let LAST_BACK_EXEC_TS = 0;
-  let PENDING_TIMERS = [];
-  let LAST_CLICK_SNAP = null;
+  let LAST_BACK_TS = 0;
+  let LAST_PUSH_TS = 0;
+  const MAX_HISTORY_IDX = 25;
 
   // ============================================================================
-  // STYLES & BILINGUAL EXIT CONFIRMATION MODAL (ENGLISH + HINDI)
+  // STYLES & BILINGUAL EXIT MODAL (ENGLISH + HINDI)
   // ============================================================================
   function injectStylesOnce() {
     if (document.getElementById(EXIT_STYLE_ID)) return;
     const style = document.createElement("style");
     style.id = EXIT_STYLE_ID;
     style.textContent = `
+      .${FORCE_HIDE_CLASS} {
+        display: none !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+      }
       #${EXIT_MODAL_ID}, #${EXIT_MODAL_ID} * {
         box-sizing: border-box;
       }
@@ -96,7 +99,7 @@
         position: fixed;
         inset: 0;
         z-index: 2147483647;
-        background: rgba(15, 23, 42, 0.66);
+        background: rgba(15, 23, 42, 0.68);
         backdrop-filter: blur(6px);
         -webkit-backdrop-filter: blur(6px);
         display: flex;
@@ -112,12 +115,12 @@
         background: #FFFFFF;
         border-radius: 18px;
         border: 1.8px solid #CBD5E1;
-        box-shadow: 0 24px 60px rgba(15, 23, 42, 0.44);
+        box-shadow: 0 24px 60px rgba(15, 23, 42, 0.45);
         overflow: hidden;
         color: #0F172A;
-        animation: snbExPop2 0.16s ease-out;
+        animation: snbExPop4 0.16s ease-out;
       }
-      @keyframes snbExPop2 {
+      @keyframes snbExPop4 {
         from { opacity: 0; transform: scale(0.94) translateY(8px); }
         to { opacity: 1; transform: scale(1) translateY(0); }
       }
@@ -181,94 +184,66 @@
         background: linear-gradient(135deg, #DC2626, #B91C1C);
         color: #FFFFFF;
       }
-      #${TOAST_ID} {
-        position: fixed;
-        left: 50%;
-        bottom: 24px;
-        transform: translateX(-50%);
-        z-index: 2147483647;
-        background: rgba(15, 23, 42, 0.92);
-        color: #FFFFFF;
-        padding: 10px 16px;
-        border-radius: 999px;
-        font-size: 12.5px;
-        font-weight: 700;
-        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-        max-width: 92vw;
-        text-align: center;
-      }
     `;
     document.head.appendChild(style);
   }
 
-  function showToast(msg) {
-    const old = document.getElementById(TOAST_ID);
-    if (old && old.parentNode) old.parentNode.removeChild(old);
-    const el = document.createElement("div");
-    el.id = TOAST_ID;
-    el.textContent = msg;
-    document.body.appendChild(el);
-    setTimeout(function () {
-      if (el.parentNode) el.parentNode.removeChild(el);
-    }, 3000);
-  }
-
   // ============================================================================
-  // HISTORY API SYNC & BUFFER GUARD
+  // EXACT HISTORY INDEX SYNCHRONIZER (ZERO DRIFT)
   // ============================================================================
   function initRootSentinel() {
     try {
       if (!window.history || !window.history.replaceState) return;
-      const cur = window.history.state;
-      if (!cur || cur.token !== SESSION_TOKEN) {
-        window.history.replaceState({ __snbRoot: true, snbDepth: 0, token: SESSION_TOKEN }, "");
-        CURRENT_HISTORY_DEPTH = 0;
+      const st = window.history.state;
+      if (!st || st.token !== SESSION_TOKEN) {
+        window.history.replaceState({ __snbRoot: true, idx: 0, token: SESSION_TOKEN }, "");
+        CURRENT_IDX = 0;
+      } else if (typeof st.idx === "number") {
+        CURRENT_IDX = st.idx;
       }
     } catch (e) {}
   }
 
-  function pushHistoryStep(reason) {
+  function pushUserActivatedHistoryFrame(tag) {
     if (EXIT_CONFIRMED) return;
     try {
       if (!window.history || !window.history.pushState) return;
-      // Avoid duplicating snb_cutoff_v9_patch.js's own result history state
       if (window.history.state && window.history.state.__snbCutoffResult) return;
-      // Cap total history buffer safely at 40 entries
-      if (CURRENT_HISTORY_DEPTH >= 40) return;
-      CURRENT_HISTORY_DEPTH += 1;
-      window.history.pushState(
-        { __snbFrame: true, reason: reason || "step", snbDepth: CURRENT_HISTORY_DEPTH, token: SESSION_TOKEN },
-        ""
-      );
+      if (CURRENT_IDX >= MAX_HISTORY_IDX) return;
+      const now = Date.now();
+      if (tag !== "guard" && (now - LAST_PUSH_TS) < 200) return;
+      LAST_PUSH_TS = now;
+      CURRENT_IDX += 1;
+      window.history.pushState({ __snbStep: true, tag: tag || "step", idx: CURRENT_IDX, token: SESSION_TOKEN }, "");
       ROOT_GUARD_ARMED = true;
     } catch (e) {}
   }
 
-  function ensureGuardBuffer(minDepth) {
+  function ensureAtLeastOneGuardFrame() {
     if (EXIT_CONFIRMED) return;
-    const target = Math.max(1, minDepth || 1);
-    while (CURRENT_HISTORY_DEPTH < target) {
-      pushHistoryStep("guard");
+    if (CURRENT_IDX < 1) {
+      pushUserActivatedHistoryFrame("guard");
     }
   }
 
   function beginUnwindLock(ms) {
     IS_UNWINDING = true;
+    HOME_STABLE_SINCE = 0;
     if (UNWIND_TIMER) clearTimeout(UNWIND_TIMER);
     UNWIND_TIMER = setTimeout(function () {
       IS_UNWINDING = false;
       UNWIND_TIMER = null;
-    }, ms || 260);
+      refreshHomeStabilityClock();
+    }, ms || 280);
   }
 
   // ============================================================================
   // MODULE 1: NARROW CLASSIFIER (`NarrowDomClassifier`)
-  // Strict Overlay, Word-Popup, Inner Step-Back Button & True-Home Verification
   // ============================================================================
   const NarrowDomClassifier = {
     isVisible: function (el) {
       if (!el || !el.isConnected || el.nodeType !== 1) return false;
+      if (el.classList && el.classList.contains(FORCE_HIDE_CLASS)) return false;
       if (el.hidden || el.getAttribute("aria-hidden") === "true") return false;
       const cs = window.getComputedStyle(el);
       if (!cs || cs.display === "none" || cs.visibility === "hidden" || parseFloat(cs.opacity) <= 0.02) {
@@ -298,29 +273,65 @@
       ).toLowerCase();
     },
 
+    isRedCircleCloseVisual: function (el) {
+      try {
+        const r = el.getBoundingClientRect();
+        if (r.width < 22 || r.width > 62 || r.height < 22 || r.height > 62) return false;
+        if (Math.abs(r.width - r.height) > 12) return false;
+        const cs = window.getComputedStyle(el);
+        const bgCol = cs.backgroundColor || "";
+        const m = bgCol.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+        if (m) {
+          const red = parseInt(m[1], 10);
+          const green = parseInt(m[2], 10);
+          const blue = parseInt(m[3], 10);
+          if (red >= 175 && green <= 120 && blue <= 120) return true;
+        }
+        // Also detect red linear-gradient close buttons (where backgroundColor is transparent!)
+        const bgImg = (cs.backgroundImage || "").toLowerCase();
+        if (bgImg && bgImg !== "none") {
+          const gm = bgImg.match(/rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+          if (gm && parseInt(gm[1], 10) >= 175 && parseInt(gm[2], 10) <= 120 && parseInt(gm[3], 10) <= 120) {
+            return true;
+          }
+          if (/(#ef4444|#dc2626|#f43f5e|#e11d48|#e53935|#d32f2f|#ff4|crimson|firebrick)/i.test(bgImg)) {
+            return true;
+          }
+        }
+        return false;
+      } catch (e) {
+        return false;
+      }
+    },
+
     isWordPopupElement: function (el) {
       if (!el || el.nodeType !== 1 || !el.isConnected) return false;
       const meta = this.getAttrMeta(el);
-      if (/(word|meaning|dict|vocab|synonym|antonym|lexicon|glossary)/i.test(meta)) {
-        const cs = window.getComputedStyle(el);
-        if (cs.position === "fixed" || cs.position === "absolute" || this.getZ(el) >= 10) {
-          return true;
-        }
-      }
-      // Content-based detection for dynamically built word-meaning popups
       const cs = window.getComputedStyle(el);
-      if (cs.position === "fixed" || (cs.position === "absolute" && this.getZ(el) >= 20)) {
-        const txt = (el.textContent || "").slice(0, 800);
-        if (
-          /hinglish\s+meaning/i.test(txt) &&
-          /synonyms/i.test(txt) &&
-          /antonyms/i.test(txt) &&
-          !/double-tap\s+any\s+english\s+word\s+below/i.test(txt)
-        ) {
-          return true;
+      const isFloating = cs.position === "fixed" || cs.position === "absolute" || this.getZ(el) >= 10;
+
+      if (isFloating && /(word|meaning|dict|vocab|synonym|antonym|lexicon|glossary)/i.test(meta)) {
+        return true;
+      }
+      if (isFloating) {
+        const txt = (el.textContent || "").slice(0, 950);
+        const isNotLessonHint = !/double-tap\s+any\s+english\s+word\s+below/i.test(txt);
+        if (isNotLessonHint) {
+          const hasHinglish = /(hindi\s*\/\s*hinglish\s+meaning|hinglish\s+meaning)\s*:/i.test(txt);
+          const hasMeaningSyn = /\bmeaning\s*:/i.test(txt) && (/\bsynonyms\s*:/i.test(txt) || /\bantonyms\s*:/i.test(txt) || /\[(noun|verb|adjective|adverb)\]/i.test(txt));
+          if (hasHinglish || hasMeaningSyn) return true;
         }
       }
       return false;
+    },
+
+    isHomepageRoot: function (el) {
+      const txt = (el.textContent || "").toUpperCase();
+      let hits = 0;
+      for (let i = 0; i < HOMEPAGE_LANDMARKS.length; i++) {
+        if (txt.indexOf(HOMEPAGE_LANDMARKS[i]) !== -1) hits++;
+      }
+      return hits >= 3;
     },
 
     isOverlayElement: function (el) {
@@ -333,14 +344,7 @@
       if (el.id && IGNORED_IDS.has(el.id)) return false;
       if (el.closest && el.closest("#" + EXIT_MODAL_ID)) return false;
       if (!this.isVisible(el)) return false;
-
-      // Never classify the homepage container itself as an overlay
-      const fullTxt = (el.textContent || "").toUpperCase();
-      let homeHits = 0;
-      for (let i = 0; i < HOMEPAGE_LANDMARK_TEXTS.length; i++) {
-        if (fullTxt.indexOf(HOMEPAGE_LANDMARK_TEXTS[i]) !== -1) homeHits++;
-      }
-      if (homeHits >= 3) return false;
+      if (this.isHomepageRoot(el)) return false;
 
       const cs = window.getComputedStyle(el);
       const r = el.getBoundingClientRect();
@@ -354,7 +358,6 @@
       }
 
       if (r.width < 150 || r.height < 90) return false;
-      // Exclude thin sticky header / bottom navigation bars
       if (r.height < 96 && r.width > vw * 0.8) return false;
 
       const meta = this.getAttrMeta(el);
@@ -362,17 +365,16 @@
 
       if (tag === "DIALOG" && el.hasAttribute("open")) return true;
       if (pos === "fixed") {
-        if (r.width >= vw * 0.55 || r.height >= vh * 0.28 || hasModalHint || z >= 40) {
+        if (r.width >= vw * 0.55 || r.height >= vh * 0.25 || hasModalHint || z >= 25) {
           return true;
         }
       }
-      if (pos === "absolute" && z >= 20 && (hasModalHint || (r.width >= vw * 0.65 && r.height >= vh * 0.35))) {
+      if (pos === "absolute" && z >= 15 && (hasModalHint || (r.width >= vw * 0.65 && r.height >= vh * 0.35))) {
         return true;
       }
       return false;
     },
 
-    // Returns ALL visible active overlay layers sorted INNERMOST/TOPMOST FIRST!
     getActiveOverlayLayers: function () {
       const all = Array.from(document.querySelectorAll("body *"));
       const raw = [];
@@ -382,7 +384,7 @@
           raw.push({
             el: el,
             z: this.getZ(el),
-            seq: OPENED_OVERLAY_ORDER.get(el) || 0,
+            seq: OVERLAY_OPEN_SEQ.get(el) || 0,
             isWord: this.isWordPopupElement(el),
             domOrder: i,
           });
@@ -390,48 +392,47 @@
       }
       if (!raw.length) return [];
 
-      // Collapse backdrop-wrapper + inner-modal-box pairs into a SINGLE logical layer,
-      // while KEEPING genuinely distinct stacked layers (e.g. Word Popup inside/over Book Modal)!
       const distinct = [];
       for (let i = 0; i < raw.length; i++) {
         const item = raw[i];
         const hasSameLayerChild = raw.some(function (other) {
           if (other.el === item.el) return false;
           if (!item.el.contains(other.el)) return false;
-          // If the child is a separate Word Popup, do NOT collapse — keep BOTH layers!
           if (other.isWord && !item.isWord) return false;
-          // If child has significantly higher z-index, keep both
           if (other.z > item.z + 5) return false;
           return true;
         });
-        if (!hasSameLayerChild) {
-          distinct.push(item);
-        }
+        if (!hasSameLayerChild) distinct.push(item);
       }
 
-      // Sort strictly: Word Popup on top > higher z-index > most recently opened > later DOM order
       distinct.sort(function (a, b) {
         if (a.isWord !== b.isWord) return a.isWord ? -1 : 1;
         if (b.z !== a.z) return b.z - a.z;
         if (b.seq !== a.seq) return b.seq - a.seq;
         return b.domOrder - a.domOrder;
       });
-
       return distinct.map(function (x) { return x.el; });
     },
 
-    // Find the REAL root wrapper of a modal (so closing it hides backdrop + box cleanly!)
-    getModalCloseTarget: function (el) {
+    getLayerRootContainer: function (el) {
       if (!el || !el.isConnected) return el;
+      const elIsWord = this.isWordPopupElement(el);
       let cur = el;
       for (let d = 0; d < 4 && cur.parentElement && cur.parentElement !== document.body; d++) {
         const parent = cur.parentElement;
+        if (this.isHomepageRoot(parent)) break;
+        if (elIsWord && !this.isWordPopupElement(parent)) {
+          const pMeta = this.getAttrMeta(parent);
+          const pCs = window.getComputedStyle(parent);
+          const isWordBackdrop = pCs.position === "fixed" && /(word|meaning|dict|vocab)/i.test(pMeta);
+          if (!isWordBackdrop) break;
+        }
         const cs = window.getComputedStyle(parent);
         if (cs.position === "fixed" && this.isVisible(parent)) {
           const pr = parent.getBoundingClientRect();
           const vw = window.innerWidth || 360;
           const vh = window.innerHeight || 640;
-          if (pr.width >= vw * 0.9 && pr.height >= vh * 0.9 && !this.isWordPopupElement(el)) {
+          if (pr.width >= vw * 0.88 && pr.height >= vh * 0.85) {
             cur = parent;
             continue;
           }
@@ -447,14 +448,13 @@
       return window.getComputedStyle(el).pointerEvents !== "none";
     },
 
-    // OPTION A BUTTON DETECTOR: Matches inner step-back buttons ONLY
-    // (e.g. "← All 50 Stories", "← All Books", "← Back", "Back to Lessons", "वापस")
-    // NEVER matches top-right red "✕" close buttons!
+    // OPTION A: High-Precision Inner Step-Back Control Finder
+    // Works on <button>, <a>, [role='button'], [onclick], AND clickable pill <div>/<span>!
     findInnerStepBackButton: function (container) {
       if (!container || !container.querySelectorAll) return null;
       const cRect = container.getBoundingClientRect();
       const nodes = Array.from(
-        container.querySelectorAll("button, a, [role='button'], [onclick], .back-btn, [class*='back'], [id*='back']")
+        container.querySelectorAll("button, a, [role='button'], [onclick], span, div")
       );
 
       let best = null;
@@ -464,33 +464,37 @@
         const el = nodes[i];
         if (!this.isClickable(el)) continue;
         if (el.closest("#" + EXIT_MODAL_ID)) continue;
-        // Skip buttons that belong to a DIFFERENT nested popup inside container
-        const nestedWord = el.closest("[id*='word'], [class*='word-modal'], [class*='word-popup']");
-        if (nestedWord && nestedWord !== container && container.contains(nestedWord)) continue;
+        if (el.children.length > 3) continue;
+        if (this.isRedCircleCloseVisual(el)) continue;
 
+        const tag = (el.tagName || "").toUpperCase();
         const txt = (el.textContent || "").replace(/\s+/g, " ").trim();
+        if (!txt || txt.length > 48) continue;
         const low = txt.toLowerCase();
         const meta = this.getAttrMeta(el);
 
-        // Strictly exclude X / Close / Language / Theme / Audio / Share buttons
+        // For <div>/<span> without onclick, require pointer cursor OR explicit back text
+        if (tag === "DIV" || tag === "SPAN") {
+          const hasExplicitBackText = /^(←|⬅|‹|«|↩|◀)|^\s*all\s+\d+\s*(stories|lessons|books|chapters)|^(back|go\s*back|वापस|पीछे)/i.test(txt);
+          const isCursorPtr = window.getComputedStyle(el).cursor === "pointer";
+          if (!hasExplicitBackText && !isCursorPtr && !el.getAttribute("onclick")) continue;
+        }
+
         if (/^[×✕✖x]$/.test(low)) continue;
         if (/^(close|dismiss|share|listen|english|हिंदी|hinglish|a-|a\+|next|prev\s*lesson|next\s*lesson)$/i.test(low)) continue;
-        if (txt.length > 48) continue;
 
         let score = 0;
         if (el.id === "snbRsBackTop") score += 100;
-
-        // Exact patterns like "← All 50 Stories", "⬅ All Books", "← All 50 Lessons", "← Back"
-        if (/^(←|⬅|‹|«|↩|◀)/i.test(txt)) score += 42;
+        if (/^(←|⬅|‹|«|↩|◀)/i.test(txt)) score += 45;
         if (/(←|⬅|‹|«|↩)/i.test(txt)) score += 20;
-        if (/\ball\s+\d*\s*(stories|story|lessons|lesson|books|book|chapters|chapter|topics|sets|tests)\b/i.test(low)) score += 45;
-        if (/^(back\b|go\s*back|back\s+to\b|return\b|वापस|पीछे|सभी\s+(कहान|पाठ|किताब))/i.test(low)) score += 40;
+        if (/\ball\s+\d*\s*(stories|story|lessons|lesson|books|book|chapters|chapter|topics|sets|tests)\b/i.test(low)) score += 48;
+        if (/^(back\b|go\s*back|back\s+to\b|return\b|वापस|पीछे|सभी\s+(कहान|पाठ|किताब))/i.test(low)) score += 42;
         if (/\bback\b/i.test(low) && !/feedback|background/i.test(low)) score += 24;
         if (/(back|goback|allstories|alllessons|allbooks|showbooks|showstories|showlessons|backtolist)/i.test(meta)) score += 26;
+        if (tag === "BUTTON" || tag === "A") score += 6;
 
-        // Prefer buttons located in top 35% of the container & left side
         const eRect = el.getBoundingClientRect();
-        if (eRect.top - cRect.top < 150) score += 10;
+        if (eRect.top - cRect.top < 165) score += 10;
         if (eRect.left - cRect.left < cRect.width * 0.65) score += 6;
 
         if (score > bestScore) {
@@ -498,10 +502,9 @@
           best = el;
         }
       }
-      return bestScore >= 26 ? best : null;
+      return bestScore >= 30 ? best : null;
     },
 
-    // Finds the top-right "✕" / Close button of a modal or word popup
     findCloseButton: function (container) {
       if (!container || !container.querySelectorAll) return null;
       const cRect = container.getBoundingClientRect();
@@ -522,93 +525,182 @@
         const meta = this.getAttrMeta(el);
         if (txt.length > 24) continue;
 
-        let score = 0;
-        if (/^[×✕✖x]$/.test(low)) score += 45;
-        if (/^(close|बंद|बंद\s*करें|done|ok|got\s*it|dismiss)$/i.test(low)) score += 30;
-        if (/(close|dismiss|hide|cancel)/i.test(meta) && !/(open|show|back)/i.test(meta)) score += 22;
-
         const eRect = el.getBoundingClientRect();
-        if (eRect.top - cRect.top < 120) score += 10;
-        if (eRect.right >= cRect.right - 90) score += 8;
+        const nearTop = (eRect.top - cRect.top) < 125;
+        const nearRight = eRect.right >= (cRect.right - 95);
+
+        let score = 0;
+        if (/^[×✕✖x]$/.test(low)) score += 48;
+        if (this.isRedCircleCloseVisual(el) && nearTop && nearRight) score += 50;
+        if (/^(close|बंद|बंद\s*करें|done|ok|got\s*it|dismiss)$/i.test(low)) score += 30;
+        if (/(close|dismiss|hide|cancel)/i.test(meta) && !/(open|show|back)/i.test(meta)) score += 24;
+
+        if (nearTop) score += 10;
+        if (nearRight) score += 8;
 
         if (score > bestScore) {
           bestScore = score;
           best = el;
         }
       }
-      return bestScore >= 25 ? best : null;
+      return bestScore >= 28 ? best : null;
     },
 
-    // STRICT HOME-SCREEN INVARIANT: Exit Confirmation can ONLY open when this returns TRUE!
+    findAnyVisibleFloatingCloseButton: function () {
+      const btns = Array.from(document.querySelectorAll("button, [role='button'], [onclick], span, div"));
+      const vw = window.innerWidth || 360;
+      for (let i = 0; i < btns.length; i++) {
+        const el = btns[i];
+        if (!this.isClickable(el)) continue;
+        if (el.closest("#" + EXIT_MODAL_ID)) continue;
+        if (el.children.length > 2) continue;
+        const r = el.getBoundingClientRect();
+        const isTopRight = r.top >= 0 && r.top <= 230 && r.right >= vw * 0.65 && r.width <= 64 && r.height <= 64;
+        if (!isTopRight) continue;
+        const txt = (el.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
+        if (/^[×✕✖x]$/.test(txt) || this.isRedCircleCloseVisual(el)) {
+          return el;
+        }
+      }
+      return null;
+    },
+
+    // STRICT 5-GATE LIVE HOME CHECK
     isStrictlyOnHomeScreen: function () {
-      // 1. If ANY modal, book reader, word popup, cut-off screen, or overlay is open -> NOT home!
-      const layers = this.getActiveOverlayLayers();
-      if (layers.length > 0) return false;
-
-      // 2. If ANY visible inner step-back button exists on screen (e.g. non-fixed tool page) -> NOT home!
-      const pageBackBtn = this.findInnerStepBackButton(document.body);
-      if (pageBackBtn) return false;
-
-      // 3. Check what element sits at the center of the viewport — must NOT be a modal/reader/word card!
+      // GATE 1: Zero active overlay/modal/word layers
+      if (this.getActiveOverlayLayers().length > 0) return false;
+      // GATE 2: Zero visible floating top-right close buttons
+      if (this.findAnyVisibleFloatingCloseButton()) return false;
+      // GATE 3: Zero visible inner step-back buttons anywhere
+      if (this.findInnerStepBackButton(document.body)) return false;
+      // GATE 4: Viewport center must NOT sit inside a modal/reader/word popup
       try {
         const vw = window.innerWidth || 360;
         const vh = window.innerHeight || 640;
         const centerEl = document.elementFromPoint(Math.floor(vw / 2), Math.floor(vh / 2));
         if (centerEl) {
           let cur = centerEl;
-          for (let d = 0; d < 8 && cur && cur !== document.body; d++) {
-            if (this.isOverlayElement(cur) || this.isWordPopupElement(cur)) {
-              return false;
-            }
+          for (let d = 0; d < 10 && cur && cur !== document.body; d++) {
+            if (this.isOverlayElement(cur) || this.isWordPopupElement(cur)) return false;
             cur = cur.parentElement;
           }
         }
       } catch (e) {}
-
-      return true;
+      // GATE 5: Homepage landmark text must be present
+      const bodyTxt = (document.body.innerText || "").toUpperCase();
+      for (let i = 0; i < HOMEPAGE_LANDMARKS.length; i++) {
+        if (bodyTxt.indexOf(HOMEPAGE_LANDMARKS[i]) !== -1) return true;
+      }
+      return false;
     },
   };
 
   // ============================================================================
+  // HOME STABILITY MONITOR (THE MATHEMATICAL ANTI-PREMATURE-EXIT INVARIANT!)
+  // ============================================================================
+  function refreshHomeStabilityClock() {
+    if (EXIT_CONFIRMED || document.getElementById(EXIT_MODAL_ID)) return;
+    if (NarrowDomClassifier.isStrictlyOnHomeScreen()) {
+      if (HOME_STABLE_SINCE === 0) {
+        HOME_STABLE_SINCE = Date.now();
+      }
+    } else {
+      HOME_STABLE_SINCE = 0;
+    }
+  }
+
+  function wasStablyOnHomeBeforeBack() {
+    return HOME_STABLE_SINCE > 0 && (Date.now() - HOME_STABLE_SINCE) >= 650;
+  }
+
+  // ============================================================================
   // MODULE 2: DEVINE STATE AUDITOR (`DevineStateAuditor`)
-  // Orphan Word-Popup Cleaner, Scroll-Lock Guard & Stale Frame Pruner
   // ============================================================================
   const DevineStateAuditor = {
-    hideOrRemovePopupSafely: function (el) {
+    fireReliableClick: function (el) {
       if (!el || !el.isConnected) return;
-      const closeBtn = NarrowDomClassifier.findCloseButton(el);
-      if (closeBtn) {
-        try { closeBtn.click(); } catch (e) {}
-      }
-      setTimeout(function () {
-        if (!el.isConnected || !NarrowDomClassifier.isVisible(el)) return;
-        if (el.tagName === "DIALOG" && typeof el.close === "function") {
-          try { el.close(); } catch (e) {}
-        }
-        if (typeof el.className === "string") {
-          el.classList.remove("open", "active", "show", "visible", "is-open", "is-active");
-        }
-        el.style.display = "none";
-      }, 40);
+      try { el.click(); } catch (e) {}
     },
 
-    // Runs whenever user closes a modal (via "✕" OR Back) to prevent orphaned word-screen locks!
-    cleanupOrphanWordPopupsAndLocks: function () {
+    releaseForceHideOnElement: function (el) {
+      if (!el || !el.classList) return;
+      if (el.classList.contains(FORCE_HIDE_CLASS)) {
+        el.classList.remove(FORCE_HIDE_CLASS);
+        FORCE_HIDDEN_SET.delete(el);
+      }
+    },
+
+    releaseAllForceHides: function () {
+      FORCE_HIDDEN_SET.forEach(function (el) {
+        if (el && el.classList) el.classList.remove(FORCE_HIDE_CLASS);
+      });
+      FORCE_HIDDEN_SET.clear();
+    },
+
+    forceHideLayerReversibly: function (layerEl) {
+      if (!layerEl || !layerEl.isConnected) return;
+      const root = NarrowDomClassifier.getLayerRootContainer(layerEl);
+      const targets = root && root !== layerEl ? [root, layerEl] : [layerEl];
+      for (let i = 0; i < targets.length; i++) {
+        const t = targets[i];
+        if (!t || !t.isConnected || NarrowDomClassifier.isHomepageRoot(t)) continue;
+        if (t.tagName === "DIALOG" && typeof t.close === "function") {
+          try { t.close(); } catch (e) {}
+        }
+        if (typeof t.className === "string") {
+          t.classList.remove("open", "active", "show", "visible", "is-open", "is-active");
+        }
+        t.style.display = "none";
+        // Reversible `!important` class beats stubborn `.show { display: flex !important }`
+        t.classList.add(FORCE_HIDE_CLASS);
+        FORCE_HIDDEN_SET.add(t);
+        OVERLAY_OPEN_SEQ.delete(t);
+      }
+    },
+
+    closeLayerSafely: function (layerEl) {
+      if (!layerEl || !layerEl.isConnected) return;
+
+      if (layerEl.id === "snbCutoffResultScreen") {
+        const rsBack = layerEl.querySelector("#snbRsBackTop");
+        if (rsBack) {
+          this.fireReliableClick(rsBack);
+          return;
+        }
+        if (layerEl.parentNode) layerEl.parentNode.removeChild(layerEl);
+        return;
+      }
+
+      const closeBtn = NarrowDomClassifier.findCloseButton(layerEl) ||
+        NarrowDomClassifier.findCloseButton(NarrowDomClassifier.getLayerRootContainer(layerEl));
+      if (closeBtn) {
+        this.fireReliableClick(closeBtn);
+      }
+
+      const self = this;
+      setTimeout(function () {
+        if (layerEl.isConnected && NarrowDomClassifier.isVisible(layerEl)) {
+          self.forceHideLayerReversibly(layerEl);
+        }
+        self.cleanupOrphansAndScrollLock();
+      }, 95);
+    },
+
+    cleanupOrphansAndScrollLock: function () {
       const layers = NarrowDomClassifier.getActiveOverlayLayers();
-      const hasBookOrReader = layers.some(function (el) {
+      const hasMainModal = layers.some(function (el) {
         return !NarrowDomClassifier.isWordPopupElement(el);
       });
 
-      // If no underlying reader/book modal is open anymore, any leftover word popup MUST be closed!
-      if (!hasBookOrReader) {
+      // If no underlying Book/Lesson modal is open, close any orphaned Word Popup immediately!
+      if (!hasMainModal) {
         for (let i = 0; i < layers.length; i++) {
           if (NarrowDomClassifier.isWordPopupElement(layers[i])) {
-            this.hideOrRemovePopupSafely(layers[i]);
+            this.closeLayerSafely(layers[i]);
           }
         }
       }
 
-      // Release body/html scroll-lock cleanly when back on Homepage
       setTimeout(function () {
         if (NarrowDomClassifier.getActiveOverlayLayers().length === 0 && !document.getElementById(EXIT_MODAL_ID)) {
           if (document.body && document.body.style.overflow === "hidden") {
@@ -618,167 +710,60 @@
             document.documentElement.style.overflow = "";
           }
         }
-      }, 75);
-    },
-
-    pruneSafeSubViews: function () {
-      for (let i = SAFE_SUBVIEW_STACK.length - 1; i >= 0; i--) {
-        const s = SAFE_SUBVIEW_STACK[i];
-        if (
-          !s || !s.container || !s.container.isConnected || !NarrowDomClassifier.isVisible(s.container) ||
-          !s.shownEl || !s.shownEl.isConnected || !NarrowDomClassifier.isVisible(s.shownEl)
-        ) {
-          SAFE_SUBVIEW_STACK.splice(i, 1);
-        }
-      }
-    },
-
-    // Strictly validates that an element is a safe non-overlay content pane (NEVER a modal/word popup!)
-    isSafeNonOverlayPane: function (el) {
-      if (!el || !el.isConnected || el.nodeType !== 1) return false;
-      const cs = window.getComputedStyle(el);
-      if (cs.position === "fixed" || cs.position === "absolute") return false;
-      const meta = NarrowDomClassifier.getAttrMeta(el);
-      if (/(modal|popup|overlay|word|meaning|dict|toast|dialog|backdrop|drawer|sheet)/i.test(meta)) {
-        return false;
-      }
-      return true;
+        refreshHomeStabilityClock();
+      }, 90);
     },
   };
 
   // ============================================================================
-  // OPTION B: SAFE NON-OVERLAY SUB-VIEW SNAPSHOTTER (ZERO WORD-POPUP RESURRECTION!)
-  // ============================================================================
-  function getContainerContentSig(container) {
-    if (!container || !container.isConnected) return "";
-    const heads = Array.from(container.querySelectorAll("h1, h2, h3, h4"))
-      .filter(NarrowDomClassifier.isVisible.bind(NarrowDomClassifier))
-      .slice(0, 3)
-      .map(function (h) { return (h.textContent || "").trim().slice(0, 40); })
-      .join("|");
-    const backBtn = NarrowDomClassifier.findInnerStepBackButton(container);
-    const backSig = backBtn ? (backBtn.textContent || "").trim().slice(0, 30) : "";
-    const snippet = (container.textContent || "").replace(/\s+/g, " ").trim().slice(0, 120);
-    return heads + "||" + backSig + "||" + snippet;
-  }
-
-  function captureSafeClickSnapshot(targetEl) {
-    const layers = NarrowDomClassifier.getActiveOverlayLayers();
-    const scope = layers.length ? layers[0] : null;
-    if (!scope || !scope.contains(targetEl)) return null;
-
-    // Track ONLY direct/near non-overlay sibling panes (never fixed/absolute modals or word popups!)
-    const panes = Array.from(scope.querySelectorAll("section, article, div"))
-      .filter(function (el) {
-        if (!DevineStateAuditor.isSafeNonOverlayPane(el)) return false;
-        const r = el.getBoundingClientRect();
-        return el.children.length > 0 && (r.height >= 90 || window.getComputedStyle(el).display === "none");
-      })
-      .slice(0, 30);
-
-    const visMap = new Map();
-    for (let i = 0; i < panes.length; i++) {
-      const p = panes[i];
-      visMap.set(p, {
-        visible: NarrowDomClassifier.isVisible(p),
-        display: p.style.display || "",
-      });
-    }
-
-    return {
-      scope: scope,
-      layerCountBefore: layers.length,
-      sigBefore: getContainerContentSig(scope),
-      scrollTop: scope.scrollTop || 0,
-      visMap: visMap,
-    };
-  }
-
-  function evaluatePostClickDepthChange(snap) {
-    if (!snap || IS_UNWINDING || EXIT_CONFIRMED) return;
-    const layersNow = NarrowDomClassifier.getActiveOverlayLayers();
-    // If a new overlay (like Word Meaning Popup) opened, MutationObserver already pushed history!
-    if (layersNow.length > snap.layerCountBefore) return;
-    if (!snap.scope || !snap.scope.isConnected || !NarrowDomClassifier.isVisible(snap.scope)) return;
-
-    const sigAfter = getContainerContentSig(snap.scope);
-    if (!sigAfter || sigAfter === snap.sigBefore) return;
-
-    // A real forward inner navigation happened inside this tool (e.g. All Books -> Atomic Habits -> 50 Stories -> Lesson 1/50)!
-    pushHistoryStep("inner_step");
-
-    // Record safe non-overlay sibling swap ONLY if both shown & hidden panes share the same parent
-    let shownPane = null;
-    const hiddenSiblings = [];
-    snap.visMap.forEach(function (prev, node) {
-      if (!node.isConnected || !DevineStateAuditor.isSafeNonOverlayPane(node)) return;
-      const nowVis = NarrowDomClassifier.isVisible(node);
-      if (!prev.visible && nowVis) {
-        const r = node.getBoundingClientRect();
-        if (r.width >= 150 && r.height >= 90) shownPane = node;
-      } else if (prev.visible && !nowVis) {
-        hiddenSiblings.push({ el: node, prevDisplay: prev.display });
-      }
-    });
-
-    if (shownPane && hiddenSiblings.length > 0) {
-      const sameParentHidden = hiddenSiblings.filter(function (h) {
-        return h.el.parentElement === shownPane.parentElement;
-      });
-      if (sameParentHidden.length > 0) {
-        SAFE_SUBVIEW_STACK.push({
-          container: snap.scope,
-          shownEl: shownPane,
-          shownPrevDisplay: snap.visMap.get(shownPane).display,
-          hiddenEls: sameParentHidden,
-          prevScrollTop: snap.scrollTop,
-        });
-      }
-    }
-  }
-
-  // ============================================================================
-  // BILINGUAL EXIT CONFIRMATION DIALOG (HOME SCREEN ONLY!)
+  // BILINGUAL EXIT CONFIRMATION & GUARANTEED INSTANT EXIT
   // ============================================================================
   function closeExitModalOnly() {
     const m = document.getElementById(EXIT_MODAL_ID);
     if (m && m.parentNode) m.parentNode.removeChild(m);
   }
 
-  function performRealWebsiteExit() {
+  function performInstantWebsiteExit() {
     EXIT_CONFIRMED = true;
     closeExitModalOnly();
-    const stepsBack = Math.max(1, CURRENT_HISTORY_DEPTH + 1);
+
+    // Tier 1 (0ms, synchronous inside Confirm click): Jump cleanly past our root sentinel
+    const exactBackSteps = Math.max(1, CURRENT_IDX + 1);
     try {
-      window.history.go(-stepsBack);
+      if (exactBackSteps === 1) {
+        window.history.back();
+      } else {
+        window.history.go(-exactBackSteps);
+      }
     } catch (e) {
       try { window.history.back(); } catch (e2) {}
     }
+
+    // Tier 2 (synchronous inside user click): Close PWA / WebView / script-opened tab
+    try { window.close(); } catch (e) {}
+
+    // Tier 3 (180ms): Fresh standalone tab [1] with 0 prior history -> instantly unload site!
     setTimeout(function () {
       if (!document.hidden) {
-        try { window.close(); } catch (e) {}
-        setTimeout(function () {
-          if (!document.hidden) {
-            showToast("Browser tab band karein • Please close this tab to exit");
-            EXIT_CONFIRMED = false;
-            ROOT_GUARD_ARMED = false;
-          }
-        }, 250);
+        try { window.open("", "_self"); window.close(); } catch (e) {}
+        try {
+          window.location.replace("about:blank");
+        } catch (e) {
+          window.location.href = "about:blank";
+        }
       }
-    }, 420);
+    }, 180);
   }
 
   function showBilingualExitConfirm() {
-    // FINAL HARD GATE: NEVER open Exit Confirmation if user is NOT strictly on Home Screen!
-    if (!NarrowDomClassifier.isStrictlyOnHomeScreen()) {
-      ensureGuardBuffer(1);
+    // DOUBLE MATHEMATICAL GUARD: MUST have been stably on Home Screen AND still on Home Screen!
+    if (!wasStablyOnHomeBeforeBack() || !NarrowDomClassifier.isStrictlyOnHomeScreen()) {
+      ensureAtLeastOneGuardFrame();
       return;
     }
 
     injectStylesOnce();
     if (document.getElementById(EXIT_MODAL_ID)) return;
-
-    ensureGuardBuffer(1);
 
     const overlay = document.createElement("div");
     overlay.id = EXIT_MODAL_ID;
@@ -812,11 +797,12 @@
     function onCancel(e) {
       if (e) { e.preventDefault(); e.stopPropagation(); }
       closeExitModalOnly();
-      ensureGuardBuffer(1);
+      ensureAtLeastOneGuardFrame();
+      HOME_STABLE_SINCE = Date.now();
     }
     function onConfirm(e) {
       if (e) { e.preventDefault(); e.stopPropagation(); }
-      performRealWebsiteExit();
+      performInstantWebsiteExit();
     }
 
     cancelBtn.addEventListener("click", onCancel, true);
@@ -827,230 +813,186 @@
   }
 
   // ============================================================================
-  // MODULE 3: AGENTIC NAVIGATION CONTROLLER (`AgenticNavigationController`)
-  // Exact 1-Step-Per-Back Execution — ZERO Step Skipping, ZERO Premature Exit!
+  // MODULE 3: AGENTIC NAVIGATION CONTROLLER (`executeOneStepBack`)
   // ============================================================================
-  function closeSingleOverlay(layerEl) {
-    if (!layerEl || !layerEl.isConnected) return;
-
-    if (layerEl.id === "snbCutoffResultScreen") {
-      const rsBack = layerEl.querySelector("#snbRsBackTop");
-      if (rsBack) {
-        rsBack.click();
-        return;
-      }
-      if (layerEl.parentNode) layerEl.parentNode.removeChild(layerEl);
-      return;
-    }
-
-    const closeBtn = NarrowDomClassifier.findCloseButton(layerEl);
-    if (closeBtn) {
-      closeBtn.click();
-    }
-
-    const modalRoot = NarrowDomClassifier.getModalCloseTarget(layerEl);
-    setTimeout(function () {
-      if (!layerEl.isConnected || !NarrowDomClassifier.isVisible(layerEl)) {
-        DevineStateAuditor.cleanupOrphanWordPopupsAndLocks();
-        return;
-      }
-      if (modalRoot.tagName === "DIALOG" && typeof modalRoot.close === "function") {
-        try { modalRoot.close(); } catch (e) {}
-      }
-      if (typeof modalRoot.className === "string") {
-        modalRoot.classList.remove("open", "active", "show", "visible", "is-open", "is-active");
-      }
-      modalRoot.style.display = "none";
-      if (layerEl !== modalRoot && NarrowDomClassifier.isVisible(layerEl)) {
-        layerEl.style.display = "none";
-      }
-      DevineStateAuditor.cleanupOrphanWordPopupsAndLocks();
-    }, 60);
-  }
-
   function executeOneStepBack(source) {
     if (EXIT_CONFIRMED) return;
 
-    // Anti-Double-Fire Guard: prevent same gesture (Android swipe + touchend) from unwinding 2 steps!
     const now = Date.now();
-    if (source === "swipe" && (now - LAST_POPSTATE_TS < 450 || now - LAST_BACK_EXEC_TS < 350)) {
+    if (source === "swipe" && (now - LAST_POPSTATE_TS < 500 || now - LAST_BACK_TS < 380)) {
       return;
     }
-    if (now - LAST_BACK_EXEC_TS < 170) {
-      return;
-    }
-    LAST_BACK_EXEC_TS = now;
+    if (now - LAST_BACK_TS < 180) return;
+    LAST_BACK_TS = now;
 
-    // PRIORITY 0: If Bilingual Exit Modal is open -> Cancel it (stay on website)
+    // P0: If Exit Confirmation is open -> Back cancels it cleanly
     if (document.getElementById(EXIT_MODAL_ID)) {
       closeExitModalOnly();
-      ensureGuardBuffer(1);
+      ensureAtLeastOneGuardFrame();
       return;
     }
 
-    // PRIORITY 0B: Custom tool steps if explicitly registered
+    // P0B: Custom tool steps if registered
     if (CUSTOM_STEP_STACK.length > 0) {
-      beginUnwindLock(260);
+      beginUnwindLock(280);
       const custom = CUSTOM_STEP_STACK.pop();
       try { custom.onBack(); } catch (e) {}
-      ensureGuardBuffer(1);
+      ensureAtLeastOneGuardFrame();
       return;
     }
 
-    DevineStateAuditor.pruneSafeSubViews();
-
-    // Scan LIVE visible layers from innermost/topmost to outermost
     const layers = NarrowDomClassifier.getActiveOverlayLayers();
 
-    // PRIORITY 1: Multiple stacked layers (e.g. Double-Tap Word Meaning Popup ON TOP OF Book Lesson Modal)
-    // -> Close ONLY the topmost child layer (Word Popup)! Never touch the Book Modal underneath!
+    // P1: Stacked layers (e.g. Double-Tap Word Popup OVER Book Lesson Modal)
+    // -> Close ONLY topmost layer (Word Popup)!
     if (layers.length >= 2) {
       beginUnwindLock(280);
-      closeSingleOverlay(layers[0]);
-      ensureGuardBuffer(2);
+      DevineStateAuditor.closeLayerSafely(layers[0]);
+      ensureAtLeastOneGuardFrame();
       return;
     }
 
-    // PRIORITY 2 [OPTION A]: Single active overlay (or non-overlay tool page) WITH an Inner Step-Back Button
-    // Example: "Atomic Habits • Lesson 1/50" has "← All 50 Stories" -> Click ONLY "← All 50 Stories"!
-    // Example: "All 50 Stories" has "← All Books" -> Click ONLY "← All Books"!
-    const activeScope = layers.length === 1 ? layers[0] : document.body;
-    const innerBackBtn = NarrowDomClassifier.findInnerStepBackButton(activeScope);
-    if (innerBackBtn) {
+    // P2 [OPTION A]: Active container has an Inner Step-Back Button ("← All 50 Stories" -> "← All Books")
+    const scope = layers.length === 1 ? layers[0] : document.body;
+    const innerBack = NarrowDomClassifier.findInnerStepBackButton(scope);
+    if (innerBack) {
       beginUnwindLock(280);
-      // Pop matching Option B snapshot if any so stacks stay clean
-      if (SAFE_SUBVIEW_STACK.length > 0 && SAFE_SUBVIEW_STACK[SAFE_SUBVIEW_STACK.length - 1].container === activeScope) {
-        SAFE_SUBVIEW_STACK.pop();
-      }
-      innerBackBtn.click();
-      // User is STILL inside the tool -> ensure History Guard stays armed!
-      ensureGuardBuffer(2);
+      DevineStateAuditor.fireReliableClick(innerBack);
+      ensureAtLeastOneGuardFrame();
       return;
     }
 
-    // PRIORITY 3 [OPTION B]: Active overlay WITHOUT an inner step-back button
+    // P3 [OPTION B]: Single active overlay with NO inner step-back button -> Close ONLY this modal!
     if (layers.length === 1) {
-      const topLayer = layers[0];
       beginUnwindLock(280);
-
-      // 3A. Check safe non-overlay sibling sub-view swap inside this same container
-      if (SAFE_SUBVIEW_STACK.length > 0) {
-        const topSwap = SAFE_SUBVIEW_STACK[SAFE_SUBVIEW_STACK.length - 1];
-        if (topSwap.container === topLayer && DevineStateAuditor.isSafeNonOverlayPane(topSwap.shownEl)) {
-          SAFE_SUBVIEW_STACK.pop();
-          topSwap.shownEl.style.display = topSwap.shownPrevDisplay || "none";
-          for (let i = 0; i < topSwap.hiddenEls.length; i++) {
-            const h = topSwap.hiddenEls[i];
-            if (h.el && h.el.isConnected && DevineStateAuditor.isSafeNonOverlayPane(h.el)) {
-              h.el.style.display = h.prevDisplay || "";
-              if (!NarrowDomClassifier.isVisible(h.el)) h.el.style.display = "block";
-            }
-          }
-          if (topSwap.container) topSwap.container.scrollTop = topSwap.prevScrollTop || 0;
-          ensureGuardBuffer(1);
-          return;
-        }
-      }
-
-      // 3B. Top-level view of this modal/tool (e.g. All Books grid, Cut-Off Modal, Word Popup) -> Close ONLY this modal!
-      closeSingleOverlay(topLayer);
-      // Re-arm Home Guard so next Back on Homepage shows Bilingual Exit Confirmation (never instant exit!)
-      ensureGuardBuffer(1);
+      DevineStateAuditor.closeLayerSafely(layers[0]);
+      ensureAtLeastOneGuardFrame();
       return;
     }
 
-    // PRIORITY 4: STRICT HOME-SCREEN-ONLY EXIT CONFIRMATION
-    // Only reaches here when layers.length === 0 AND no inner back button exists!
-    if (NarrowDomClassifier.isStrictlyOnHomeScreen()) {
+    // P3B: Safety net if a floating top-right red "✕" button is still visible
+    const strayClose = NarrowDomClassifier.findAnyVisibleFloatingCloseButton();
+    if (strayClose) {
+      beginUnwindLock(280);
+      DevineStateAuditor.fireReliableClick(strayClose);
+      setTimeout(function () { DevineStateAuditor.cleanupOrphansAndScrollLock(); }, 100);
+      ensureAtLeastOneGuardFrame();
+      return;
+    }
+
+    // P4: STRICT HOME-STABILITY-VERIFIED EXIT CONFIRMATION
+    if (wasStablyOnHomeBeforeBack() && NarrowDomClassifier.isStrictlyOnHomeScreen()) {
       showBilingualExitConfirm();
     } else {
-      ensureGuardBuffer(1);
+      // User JUST arrived on Home Screen (e.g. another script closed a modal) -> DO NOT show Exit!
+      HOME_STABLE_SINCE = 0;
+      ensureAtLeastOneGuardFrame();
+      setTimeout(refreshHomeStabilityClock, 150);
     }
   }
 
   // ============================================================================
-  // EVENT WIRING: POPSTATE, USER GESTURES, RED-X AUDIT, DOM OBSERVER & SWIPE
+  // CAPTURE-PHASE `popstate` SUPREMACY (RUNS BEFORE ALL LEGACY HANDLERS!)
   // ============================================================================
   window.addEventListener("popstate", function (ev) {
     if (EXIT_CONFIRMED) return;
     LAST_POPSTATE_TS = Date.now();
 
-    if (ev.state && ev.state.token === SESSION_TOKEN && typeof ev.state.snbDepth === "number") {
-      CURRENT_HISTORY_DEPTH = ev.state.snbDepth;
+    if (ev.state && ev.state.token === SESSION_TOKEN && typeof ev.state.idx === "number") {
+      CURRENT_IDX = ev.state.idx;
     } else {
-      CURRENT_HISTORY_DEPTH = Math.max(0, CURRENT_HISTORY_DEPTH - 1);
+      CURRENT_IDX = Math.max(0, CURRENT_IDX - 1);
     }
 
-    // Co-exist cleanly with snb_cutoff_v9_patch.js's own Result Screen popstate handler!
-    const hadCutoffResult = Boolean(document.getElementById("snbCutoffResultScreen"));
-    if (hadCutoffResult) {
-      setTimeout(function () {
-        if (!document.getElementById("snbCutoffResultScreen")) {
-          // Cut-Off patch already closed Result Screen -> just keep History Guard armed!
-          ensureGuardBuffer(1);
-        } else {
-          executeOneStepBack("popstate");
-        }
-      }, 35);
+    // Capture-phase supremacy: block legacy bubble-phase popstate handlers from nuking whole modals
+    // or skipping steps while we handle exact 1-step unwinding cleanly!
+    const onCutOffResult = Boolean(document.getElementById("snbCutoffResultScreen"));
+    if (!onCutOffResult) {
+      if (typeof ev.stopImmediatePropagation === "function") ev.stopImmediatePropagation();
+      ev.stopPropagation();
+      executeOneStepBack("popstate");
       return;
     }
 
+    // If Cut-Off Result Screen is open, close it cleanly via our unified 1-step handler & block double-close
+    if (typeof ev.stopImmediatePropagation === "function") ev.stopImmediatePropagation();
+    ev.stopPropagation();
     executeOneStepBack("popstate");
-  });
+  }, true);
 
-  // Track user gestures (arm Root Guard inside Chrome's user-activation window!)
-  function onGestureStart() {
-    LAST_GESTURE_TS = Date.now();
-    if (!ROOT_GUARD_ARMED) ensureGuardBuffer(1);
+  // ============================================================================
+  // USER GESTURE & FORWARD NAVIGATION TRACKING
+  // ============================================================================
+  function isNonNavigationControl(target) {
+    if (!target || !target.closest) return true;
+    const tag = (target.tagName || "").toUpperCase();
+    if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || tag === "OPTION") return true;
+
+    const btn = target.closest("button, a, [role='button'], [onclick]");
+    if (!btn) return false;
+
+    const txt = (btn.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
+    const meta = NarrowDomClassifier.getAttrMeta(btn);
+    if (NarrowDomClassifier.isRedCircleCloseVisual(btn)) return true;
+    if (/^[×✕✖x]$/.test(txt)) return true;
+    if (/^(←|⬅|‹|«|back\b|close|cancel|confirm|english|हिंदी|hinglish|a-|a\+|listen|share|refresh|वापस|पीछे|बंद|रद्द)/i.test(txt)) return true;
+    if (/\ball\s+\d*\s*(stories|lessons|books|chapters)\b/i.test(txt)) return true;
+    if (/(theme|dark|light|sepia|font|audio|speak|tts|share|copy|back|close|dismiss)/i.test(meta)) return true;
+    return false;
   }
-  document.addEventListener("pointerdown", onGestureStart, true);
-  document.addEventListener("touchstart", onGestureStart, { capture: true, passive: true });
 
-  function onUserActionClick(e) {
-    LAST_GESTURE_TS = Date.now();
-    if (!ROOT_GUARD_ARMED) ensureGuardBuffer(1);
-    if (IS_UNWINDING) return;
-
+  function handleForwardUserGesture(e, isDoubleTap) {
+    if (EXIT_CONFIRMED || IS_UNWINDING) return;
     const target = e.target;
     if (!target || !target.closest) return;
     if (target.closest("#" + EXIT_MODAL_ID)) return;
 
-    // Check if user manually clicked a red "✕" / Close button on any modal -> run Devine Orphan Cleaner!
-    const clickedBtn = target.closest("button, a, [role='button'], [onclick]");
-    if (clickedBtn) {
-      const txt = (clickedBtn.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
-      const meta = NarrowDomClassifier.getAttrMeta(clickedBtn);
-      if (/^[×✕✖x]$/.test(txt) || (/(close|dismiss)/i.test(meta) && !/back/i.test(meta))) {
+    if (!ROOT_GUARD_ARMED) {
+      ensureAtLeastOneGuardFrame();
+    }
+
+    // Release any prior force-hide class on fresh forward user intent so tools/word popups reopen cleanly!
+    if (FORCE_HIDDEN_SET.size > 0 && !isNonNavigationControl(target)) {
+      DevineStateAuditor.releaseAllForceHides();
+    }
+
+    // Manual red "✕" click -> run Devine Orphan Word-Popup Cleaner
+    const btn = target.closest("button, a, [role='button'], [onclick]");
+    if (btn) {
+      const txt = (btn.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
+      const meta = NarrowDomClassifier.getAttrMeta(btn);
+      if (NarrowDomClassifier.isRedCircleCloseVisual(btn) || /^[×✕✖x]$/.test(txt) || (/(close|dismiss)/i.test(meta) && !/back/i.test(meta))) {
+        HOME_STABLE_SINCE = 0;
         setTimeout(function () {
-          DevineStateAuditor.cleanupOrphanWordPopupsAndLocks();
-          DevineStateAuditor.pruneSafeSubViews();
-        }, 70);
-        return;
-      }
-      // If user clicked an inner Back button manually, don't push a forward step
-      if (
-        /^(←|⬅|‹|«|back\b|वापस|पीछे)/i.test(txt) ||
-        /\ball\s+\d*\s*(stories|lessons|books|chapters)\b/i.test(txt)
-      ) {
+          DevineStateAuditor.cleanupOrphansAndScrollLock();
+        }, 90);
         return;
       }
     }
 
-    // Cancel prior pending transition timers and check for forward inner drilldown
-    for (let i = 0; i < PENDING_TIMERS.length; i++) clearTimeout(PENDING_TIMERS[i]);
-    PENDING_TIMERS = [];
+    if (isDoubleTap) {
+      if (FORCE_HIDDEN_SET.size > 0) DevineStateAuditor.releaseAllForceHides();
+      if (NarrowDomClassifier.getActiveOverlayLayers().length > 0) {
+        HOME_STABLE_SINCE = 0;
+        pushUserActivatedHistoryFrame("dblclick_word");
+      }
+      return;
+    }
 
-    LAST_CLICK_SNAP = captureSafeClickSnapshot(target);
-    if (LAST_CLICK_SNAP) {
-      PENDING_TIMERS.push(
-        setTimeout(function () { evaluatePostClickDepthChange(LAST_CLICK_SNAP); }, 140),
-        setTimeout(function () { evaluatePostClickDepthChange(LAST_CLICK_SNAP); }, 420)
-      );
+    if (isNonNavigationControl(target)) return;
+
+    const interactive = target.closest("button, a, [role='button'], [onclick], [data-book], [data-story], [data-lesson], .card, [class*='book'], [class*='story'], [class*='lesson'], [class*='tool']");
+    if (interactive) {
+      HOME_STABLE_SINCE = 0;
+      pushUserActivatedHistoryFrame("forward_nav");
     }
   }
 
-  document.addEventListener("click", onUserActionClick, true);
-  document.addEventListener("dblclick", onUserActionClick, true);
+  document.addEventListener("pointerdown", function () {
+    if (!ROOT_GUARD_ARMED && !EXIT_CONFIRMED) ensureAtLeastOneGuardFrame();
+  }, true);
+  document.addEventListener("click", function (e) { handleForwardUserGesture(e, false); }, true);
+  document.addEventListener("dblclick", function (e) { handleForwardUserGesture(e, true); }, true);
 
   // Keyboard Escape -> exact 1-step back
   window.addEventListener("keydown", function (e) {
@@ -1062,7 +1004,7 @@
     }
   }, true);
 
-  // Left-edge finger swipe fallback (ONLY fires if OS native popstate did NOT already fire!)
+  // Left-edge finger swipe fallback
   let SWIPE_START = null;
   document.addEventListener("touchstart", function (e) {
     if (!e.touches || e.touches.length !== 1) return;
@@ -1084,57 +1026,60 @@
     if (dx >= 82 && dy < 46 && dt < 600) {
       setTimeout(function () {
         executeOneStepBack("swipe");
-      }, 95);
+      }, 105);
     }
   }, { capture: true, passive: true });
 
-  // MutationObserver: Tracks every new modal / double-tap word screen & pushes a real History step
-  function registerOpenedOverlay(el) {
+  // DOM Observer + 150ms Home-Stability Heartbeat
+  function registerLayerOrder(el) {
     if (!NarrowDomClassifier.isOverlayElement(el)) return;
-    if (OPENED_OVERLAY_ORDER.has(el)) return;
-    const isRecentGesture = (Date.now() - LAST_GESTURE_TS) <= 2400;
-    if (!isRecentGesture && el.id !== "snbCutoffResultScreen") return;
-
-    OVERLAY_SEQ += 1;
-    OPENED_OVERLAY_ORDER.set(el, OVERLAY_SEQ);
-    pushHistoryStep(NarrowDomClassifier.isWordPopupElement(el) ? "word_popup" : "overlay");
+    HOME_STABLE_SINCE = 0;
+    if (OVERLAY_OPEN_SEQ.has(el)) return;
+    SEQ_COUNTER += 1;
+    OVERLAY_OPEN_SEQ.set(el, SEQ_COUNTER);
+    ensureAtLeastOneGuardFrame();
   }
 
-  function startDomObserver() {
+  function startObserver() {
+    injectStylesOnce();
     initRootSentinel();
+    refreshHomeStabilityClock();
+
     const obs = new MutationObserver(function (mutations) {
       if (IS_UNWINDING || EXIT_CONFIRMED) return;
-
       for (let i = 0; i < mutations.length; i++) {
         const m = mutations[i];
         if (m.type === "childList") {
+          // If site updates inner content of a previously force-hidden modal (e.g. new word tapped), unhide it!
+          if (m.target && FORCE_HIDDEN_SET.has(m.target) && m.addedNodes.length > 0) {
+            DevineStateAuditor.releaseForceHideOnElement(m.target);
+          }
           for (let j = 0; j < m.addedNodes.length; j++) {
             const node = m.addedNodes[j];
             if (node && node.nodeType === 1) {
-              registerOpenedOverlay(node);
+              registerLayerOrder(node);
               if (node.querySelectorAll) {
                 const kids = node.querySelectorAll("[role='dialog'], dialog[open], [class*='modal'], [class*='popup'], [class*='overlay'], [class*='word'], [class*='meaning']");
                 for (let k = 0; k < Math.min(kids.length, 6); k++) {
-                  registerOpenedOverlay(kids[k]);
+                  registerLayerOrder(kids[k]);
                 }
               }
             }
           }
           if (m.removedNodes && m.removedNodes.length) {
-            OPENED_OVERLAY_ORDER.forEach(function (_seq, el) {
-              if (!el.isConnected || !NarrowDomClassifier.isVisible(el)) {
-                OPENED_OVERLAY_ORDER.delete(el);
-              }
+            OVERLAY_OPEN_SEQ.forEach(function (_s, el) {
+              if (!el.isConnected || !NarrowDomClassifier.isVisible(el)) OVERLAY_OPEN_SEQ.delete(el);
             });
           }
         } else if (m.type === "attributes" && m.target && m.target.nodeType === 1) {
           if (NarrowDomClassifier.isOverlayElement(m.target)) {
-            registerOpenedOverlay(m.target);
-          } else if (OPENED_OVERLAY_ORDER.has(m.target) && !NarrowDomClassifier.isVisible(m.target)) {
-            OPENED_OVERLAY_ORDER.delete(m.target);
+            registerLayerOrder(m.target);
+          } else if (OVERLAY_OPEN_SEQ.has(m.target) && !NarrowDomClassifier.isVisible(m.target)) {
+            OVERLAY_OPEN_SEQ.delete(m.target);
           }
         }
       }
+      refreshHomeStabilityClock();
     });
 
     obs.observe(document.body || document.documentElement, {
@@ -1143,14 +1088,16 @@
       attributes: true,
       attributeFilter: ["style", "class", "hidden", "aria-hidden", "open"],
     });
+
+    setInterval(refreshHomeStabilityClock, 150);
   }
 
-  // Public API for any custom tool to hook directly if needed
   window.SNB_BACK_ENGINE = {
     pushCustomStep: function (label, onBackCallback) {
       if (typeof onBackCallback !== "function") return;
+      HOME_STABLE_SINCE = 0;
       CUSTOM_STEP_STACK.push({ label: String(label || "step"), onBack: onBackCallback });
-      pushHistoryStep("custom:" + label);
+      pushUserActivatedHistoryFrame("custom");
     },
     stepBack: function () {
       executeOneStepBack("api");
@@ -1162,8 +1109,8 @@
   };
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", startDomObserver);
+    document.addEventListener("DOMContentLoaded", startObserver);
   } else {
-    startDomObserver();
+    startObserver();
   }
 })();
