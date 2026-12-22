@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "22 Dec 2026, 01:31:51 PM IST",
-  "last_2hr_sync_ist": "22 Dec 2026, 01:35:49 PM IST",
+  "updated_at": "22 Dec 2026, 03:32:14 PM IST",
+  "last_2hr_sync_ist": "22 Dec 2026, 03:36:12 PM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -93,12 +93,32 @@
   ],
   "trending_top_6": [
     {
-      "id": "ae73f7fbe4aa",
-      "postId": "ae73f7fbe4aa",
-      "title": "NTA NIFTEE 2027 Exam City Details",
+      "id": "6035138733c4",
+      "postId": "6035138733c4",
+      "title": "HPSC Various Posts Result 2026",
+      "sub": "Result",
+      "url": "https://hpsc.gov.in/Portals/0/Final_Result_SSO_AD_22_12_2026.pdf",
+      "details": "Q1. Is the HPSC Assistant Director and Senior Scientific Officer final result released? Yes. HPSC has released the final result dated 22.12.2026 for Assistant Director (DNA, Lie-Detection) (Advt. No. 07/2025, 08/2025) and Senior Scientific Officer (Scene of Crime, Documents & Physics) (Advt. No. 12/2025).",
+      "rushScore": 80,
+      "active": true
+    },
+    {
+      "id": "b62d8b6df011",
+      "postId": "b62d8b6df011",
+      "title": "Delhi High Court JJA/Restorer Mains Result 2026",
+      "sub": "Result",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/recuritment/112-exams-nj.pdf",
+      "details": "Category and Sub-Category Number of Vacancies Cut-Off Marks Number of Candidates Shortlisted UR 62 78.50 391* EWS 12 66.50 72 OBC-NCL 44 57.50 268* SC 20 59.00 122* ST 14 60.00 84 PH-Cat (A) 4 48.00 24 PH-Cat (B) 3 45.00 8 PH-Cat (C) 1 57.00 6 PH-Cat (D) and Cat (E) 2 46.00 7 Grand Total 982",
+      "rushScore": 80,
+      "active": true
+    },
+    {
+      "id": "f833f2d084a8",
+      "postId": "f833f2d084a8",
+      "title": "BSF Para Medical Staff & Inspector Admit Card 2026",
       "sub": "Admit Card",
-      "url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=tsQM4JSTS5pUIWhAyGdNIw%3D%3D&examAttempt=01",
-      "details": "Application Fee For Gen / OBC / EWS (Single Programme) : ₹ 2000/- For Gen / OBC / EWS (For Two Programme) : ₹ 3000/- For SC / ST / PH (Single Programme) : ₹ 500/- For SC / ST / PH (For Two Programme) : ₹ 750/- For Late Fee : ₹ 5000/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1797856208.pdf",
+      "details": "BSF issued this notice on 18 Dec 2026 for CBT-qualified candidates of the Para Medical Staff and Inspector (Librarian) recruitment. The main facts are listed below.",
       "rushScore": 80,
       "active": true
     }
@@ -182,13 +202,13 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-22T13:35:49+05:30",
+  "last_2hr_sync_iso": "2026-12-22T15:36:12+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 1,
+  "pruned_posts_last_run": 4,
+  "unseen_auto_published_count": 3,
   "category_counts": {
     "latest_jobs": 0,
-    "results": 0,
+    "results": 2,
     "admit_cards": 1,
     "answer_keys": 0,
     "syllabus": 0,
@@ -211,33 +231,33 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1692.6KB",
-      "cutoff_live_feed.json:1696.8KB",
-      "shift_cutoff_20d_db.json:1690.0KB"
+      "jobs_content.json:1756.7KB",
+      "cutoff_live_feed.json:1701.4KB",
+      "shift_cutoff_20d_db.json:1694.6KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 480.5,
-      "jobs_part1_latest.json": 139.2,
-      "jobs_part2_results_admit.json": 231.0,
-      "jobs_part3_keys_syl_adm.json": 110.4,
-      "jobs_dates.json": 231.7,
-      "jobs_links.json": 469.8,
-      "jobs_content.json": 1692.6,
+      "jobs_database.json": 502.3,
+      "jobs_part1_latest.json": 142.8,
+      "jobs_part2_results_admit.json": 242.3,
+      "jobs_part3_keys_syl_adm.json": 117.2,
+      "jobs_dates.json": 241.9,
+      "jobs_links.json": 476.1,
+      "jobs_content.json": 1756.7,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 487.7,
       "editorial_day2.json": 431.3,
       "editorial_day3.json": 433.2,
-      "daily_gk_live.json": 73.2,
-      "cutoff_live_feed.json": 1696.8,
-      "shift_cutoff_20d_db.json": 1690.0,
-      "admin_boxes.json": 15.3,
-      "google_jobs_schema.json": 2.6,
-      "sitemap.xml": 0.9
+      "daily_gk_live.json": 85.5,
+      "cutoff_live_feed.json": 1701.4,
+      "shift_cutoff_20d_db.json": 1694.6,
+      "admin_boxes.json": 16.3,
+      "google_jobs_schema.json": 4.3,
+      "sitemap.xml": 1.3
     },
-    "checked_at_ist": "22 Dec 2026, 01:35:49 PM IST"
+    "checked_at_ist": "22 Dec 2026, 03:36:12 PM IST"
   },
-  "editorial_sync_ist": "22 Dec 2026, 01:35:49 PM IST",
+  "editorial_sync_ist": "22 Dec 2026, 03:36:12 PM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -254,7 +274,7 @@
     "totalArticles": 60
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 141,
+  "review_queue_count": 157,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -268,9 +288,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 416,
-    "published_posts": 275,
-    "review_posts": 141
+    "total_posts": 435,
+    "published_posts": 278,
+    "review_posts": 157
   },
   "deletedPostIds": [
     "4350e71c2ca0",
@@ -624,9 +644,9 @@
     "e755e473ac78",
     "96b9e81b6369"
   ],
-  "posts_last_auto_ist": "22 Dec 2026, 01:35:49 PM IST",
-  "cutoff_last_auto_ist": "22 Dec 2026, 01:35:49 PM IST",
-  "daily_gk_sync_ist": "22 Dec 2026, 01:35:49 PM IST",
+  "posts_last_auto_ist": "22 Dec 2026, 03:36:12 PM IST",
+  "cutoff_last_auto_ist": "22 Dec 2026, 03:36:12 PM IST",
+  "daily_gk_sync_ist": "22 Dec 2026, 03:36:12 PM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "15 Dec 2026, 06:21:54 PM IST",
   "mkb_library_counts": {
