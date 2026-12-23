@@ -1,11 +1,11 @@
 {
-  "last_updated_ist": "23 Dec 2026, 09:20:53 PM IST",
+  "last_updated_ist": "24 Dec 2026, 02:52:23 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "23 Dec 2026, 09:20:53 PM IST",
-    "window": "2026-12-03 .. 2026-12-23",
-    "bing_news_urls": 7,
+    "run_at_ist": "24 Dec 2026, 02:52:23 AM IST",
+    "window": "2026-12-04 .. 2026-12-24",
+    "bing_news_urls": 8,
     "relevant_articles_fetched": 4,
-    "articles_via_md_reader": 2,
+    "articles_via_md_reader": 1,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
@@ -16,16 +16,16 @@
     "sample_titles": [
       "IBPS Clerk Prelims 2026 | IBPS Clerk Prelims Cut Off 2026 Out: Check State-Wise and Categor"
     ],
-    "gemini_calls_used": 4,
-    "active_model": "gemini-flash-lite-latest",
+    "gemini_calls_used": 3,
+    "active_model": "gemini-3.5-flash-lite",
     "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 4,
     "locked_cutoff_shifts": 6,
     "analysis_live_shifts": 4,
     "bundle_errors": [],
-    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
-    "elapsed_sec": 104.3
+    "last_error": "",
+    "elapsed_sec": 72.5
   },
   "quarantined": [
     {
