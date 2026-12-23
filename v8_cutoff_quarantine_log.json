@@ -1,11 +1,11 @@
 {
-  "last_updated_ist": "23 Dec 2026, 06:02:08 AM IST",
+  "last_updated_ist": "23 Dec 2026, 12:48:22 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "23 Dec 2026, 06:02:08 AM IST",
+    "run_at_ist": "23 Dec 2026, 12:48:22 PM IST",
     "window": "2026-12-03 .. 2026-12-23",
-    "bing_news_urls": 8,
-    "relevant_articles_fetched": 4,
-    "articles_via_md_reader": 2,
+    "bing_news_urls": 6,
+    "relevant_articles_fetched": 2,
+    "articles_via_md_reader": 1,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
@@ -13,16 +13,16 @@
       "NICL AO Mains 2026"
     ],
     "sample_titles": [],
-    "gemini_calls_used": 2,
-    "active_model": "gemini-3.5-flash-lite",
+    "gemini_calls_used": 3,
+    "active_model": "gemini-flash-lite-latest",
     "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 4,
     "locked_cutoff_shifts": 6,
     "analysis_live_shifts": 4,
     "bundle_errors": [],
-    "last_error": "",
-    "elapsed_sec": 98.2
+    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+    "elapsed_sec": 94.5
   },
   "quarantined": [
     {
