@@ -1,0 +1,181 @@
+name: Sarkari Naukar Banega - 2-Hour Auto Trending SEO & Admin Radar
+
+on:
+  schedule:
+    # Runs automatically EVERY 2 HOURS at :05 UTC (:35 IST) — zero clash with scraper.yml (:30) or v8_cutoff_guard.yml (:15)
+    - cron: "5 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      site_base_url:
+        description: "Optional custom domain override (leave blank to auto-detect CNAME or .github.io)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sn-seo-trend-2hr
+  cancel-in-progress: false
+
+jobs:
+  run-2hr-trending-seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    env:
+      PORTAL_BRAND_NAME: "Sarkari Naukar Banega"
+      SITE_BASE_URL: ${{ github.event.inputs.site_base_url || vars.SITE_BASE_URL || '' }}
+      SEO_GEMINI_API_KEY: ${{ secrets.SEO_GEMINI_API_KEY || secrets.CUTOFF_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+      INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY || '' }}
+      SEO_RETENTION_DAYS: "30"
+      SEO_MAX_NEW_PAGES_PER_RUN: "6"
+      SEO_MAX_ACTIVE_PAGES: "60"
+      SEO_MAX_GEMINI_CALLS: "6"
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Auto-Discover Active Gemini Model (Safe Fallback)
+        run: |
+          if [ -f gemini_auto_hub.py ] && [ -n "${SEO_GEMINI_API_KEY}" ]; then
+            GEMINI_API_KEY="${SEO_GEMINI_API_KEY}" python -u gemini_auto_hub.py --export-env >> "$GITHUB_ENV" || echo "GEMINI_MODEL=gemini-3.5-flash-lite" >> "$GITHUB_ENV"
+          else
+            echo "GEMINI_MODEL=gemini-3.5-flash-lite" >> "$GITHUB_ENV"
+          fi
+
+      - name: Run 2-Hourly 6-AI Trending SEO & Admin Radar Engine
+        run: |
+          set -euo pipefail
+          python -m py_compile seo_trend_engine.py
+          python -u seo_trend_engine.py
+
+      - name: Zero-Conflict Atomic Commit & Push (SEO Pages, Sitemap, Robots & Admin Radar)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega SEO Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          rm -rf /tmp/sn_seo_stage
+          mkdir -p /tmp/sn_seo_stage
+
+          SEO_ROOT_FILES=(
+            trending_seo_data.json
+            admin_trending_radar.json
+            sitemap.xml
+            robots.txt
+          )
+
+          HAS_CHANGES=0
+          for f in "${SEO_ROOT_FILES[@]}"; do
+            if [ -f "$f" ]; then
+              cp -f "$f" "/tmp/sn_seo_stage/$f"
+              if ! git ls-files --error-unmatch "$f" >/dev/null 2>&1 || ! git diff --quiet -- "$f"; then
+                HAS_CHANGES=1
+              fi
+            fi
+          done
+
+          if [ -d updates ]; then
+            cp -rf updates /tmp/sn_seo_stage/updates
+            if [ -n "$(git status --porcelain -- updates 2>/dev/null || true)" ]; then
+              HAS_CHANGES=1
+            fi
+          fi
+
+          if [ -n "${INDEXNOW_KEY:-}" ] && [ -f "${INDEXNOW_KEY}.txt" ]; then
+            cp -f "${INDEXNOW_KEY}.txt" "/tmp/sn_seo_stage/${INDEXNOW_KEY}.txt"
+            HAS_CHANGES=1
+          fi
+
+          if [ "$HAS_CHANGES" -eq 0 ] && [ ! -f /tmp/sn_seo_admin_patch.json ]; then
+            echo "No new trending SEO changes this cycle - skipping empty commit."
+            exit 0
+          fi
+
+          PUSHED=0
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+            git clean -fd updates 2>/dev/null || true
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            for f in "${SEO_ROOT_FILES[@]}"; do
+              if [ -f "/tmp/sn_seo_stage/$f" ]; then
+                cp -f "/tmp/sn_seo_stage/$f" "$f"
+              fi
+            done
+
+            if [ -d /tmp/sn_seo_stage/updates ]; then
+              rm -rf updates
+              cp -rf /tmp/sn_seo_stage/updates updates
+            fi
+
+            if [ -n "${INDEXNOW_KEY:-}" ] && [ -f "/tmp/sn_seo_stage/${INDEXNOW_KEY}.txt" ]; then
+              cp -f "/tmp/sn_seo_stage/${INDEXNOW_KEY}.txt" "${INDEXNOW_KEY}.txt"
+            fi
+
+            if [ -f /tmp/sn_seo_admin_patch.json ]; then
+              python -u - << 'PYEOF'
+          import json, os
+          with open("/tmp/sn_seo_admin_patch.json", "r", encoding="utf-8") as pf:
+              patch = json.load(pf)
+          cur = {}
+          if os.path.exists("admin_boxes.json"):
+              try:
+                  with open("admin_boxes.json", "r", encoding="utf-8") as af:
+                      loaded = json.load(af)
+                      if isinstance(loaded, dict):
+                          cur = loaded
+              except Exception:
+                  cur = {}
+          cur.update(patch)
+          tmp = "admin_boxes.json.tmp"
+          with open(tmp, "w", encoding="utf-8") as wf:
+              json.dump(cur, wf, ensure_ascii=False, indent=2)
+          os.replace(tmp, "admin_boxes.json")
+          PYEOF
+            fi
+
+            git add -A -- trending_seo_data.json admin_trending_radar.json sitemap.xml robots.txt updates 2>/dev/null || true
+            if [ -f admin_boxes.json ]; then git add -- admin_boxes.json; fi
+            if [ -n "${INDEXNOW_KEY:-}" ] && [ -f "${INDEXNOW_KEY}.txt" ]; then git add -- "${INDEXNOW_KEY}.txt"; fi
+
+            if git diff --cached --quiet; then
+              PUSHED=1
+              break
+            fi
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "2-Hour Trending SEO & Admin Radar Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed SEO updates cleanly on attempt ${attempt}."
+              break
+            fi
+            sleep 4
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "Failed to push after 5 attempts."
+            exit 1
+          fi
