@@ -1,0 +1,101 @@
+name: Sarkari Naukar Banega - Today Trending 2-Hour Engine (cron-job.org Ready)
+
+on:
+  workflow_dispatch:
+    inputs:
+      triggered_by:
+        description: "Trigger source (cron-job.org or manual)"
+        required: false
+        type: string
+        default: "cron-job.org"
+  repository_dispatch:
+    types: [trigger-today-trending]
+  schedule:
+    # Backup schedule every 2 hours at :25 UTC (:55 IST) — zero clash with scraper.yml (:30), cutoff (:15), seo (:05)
+    - cron: "25 */2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sn-today-trending-2hr
+  cancel-in-progress: false
+
+jobs:
+  sync-today-trending:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    env:
+      SNB_TODAY_TRENDING_JSON: "today_trending_2day.json"
+      SNB_CUTOFF_DB_PATH: "v8_cutoff_verified_db.json"
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 2-Hourly Today Trending Engine (Strict 2-Day Permanent Purge)
+        run: |
+          set -euo pipefail
+          python -m py_compile today_trending_engine.py
+          python -u today_trending_engine.py
+
+      - name: Zero-Conflict Atomic Commit & Push (today_trending_2day.json ONLY)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega Trending Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          if [ ! -f today_trending_2day.json ]; then
+            echo "today_trending_2day.json not produced."
+            exit 1
+          fi
+
+          cp -f today_trending_2day.json /tmp/today_trending_2day.json
+
+          PUSHED=0
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            cp -f /tmp/today_trending_2day.json today_trending_2day.json
+            git add -- today_trending_2day.json
+
+            if git diff --cached --quiet; then
+              PUSHED=1
+              echo "No change to commit."
+              break
+            fi
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "Today Trending 2-Day Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed today_trending_2day.json cleanly on attempt ${attempt}."
+              break
+            fi
+            sleep 3
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "Push failed after 5 attempts."
+            exit 1
+          fi
