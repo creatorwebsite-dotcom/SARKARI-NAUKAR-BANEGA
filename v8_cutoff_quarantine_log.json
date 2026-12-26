@@ -1,32 +1,29 @@
 {
-  "last_updated_ist": "26 Dec 2026, 09:57:27 PM IST",
+  "last_updated_ist": "27 Dec 2026, 02:26:24 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "26 Dec 2026, 09:57:27 PM IST",
-    "window": "2026-12-06 .. 2026-12-26",
-    "bing_news_urls": 8,
-    "relevant_articles_fetched": 5,
-    "articles_via_md_reader": 1,
-    "articles_fetch_failed": 0,
+    "run_at_ist": "27 Dec 2026, 02:26:24 AM IST",
+    "window": "2026-12-07 .. 2026-12-27",
+    "bing_news_urls": 7,
+    "relevant_articles_fetched": 2,
+    "articles_via_md_reader": 0,
+    "articles_fetch_failed": 1,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
       "UPSC EPFO APFC 2026",
       "NICL AO Mains 2026",
-      "IBPS Clerk Prelims 2026",
-      "IBPS RRB PO 2026"
+      "IBPS Clerk Prelims 2026"
     ],
-    "sample_titles": [
-      "IBPS RRB PO 2026 | IBPS RRB PO prelims cut off 2026: Check category-wise official qu"
-    ],
-    "gemini_calls_used": 4,
+    "sample_titles": [],
+    "gemini_calls_used": 3,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 0,
-    "purged_total": 0,
+    "newly_saved_or_upgraded_shifts": 6,
+    "purged_total": 4,
     "total_active_exams": 5,
     "locked_cutoff_shifts": 6,
-    "analysis_live_shifts": 10,
+    "analysis_live_shifts": 11,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 72.8
+    "elapsed_sec": 57.5
   },
   "quarantined": [
     {
@@ -209,6 +206,25 @@
     },
     {
       "timestamp_ist": "25 Dec 2026, 11:18:53 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "upsc_epfo_apfc_2026",
+        "exam_date": "2026-12-20",
+        "source_url": "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "27 Dec 2026, 02:26:20 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "upsc_epfo_apfc_2026",

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "retention_days": 20,
-  "window_start_iso": "2026-12-05",
-  "window_end_iso": "2026-12-25",
-  "last_synced_ist": "25 Dec 2026, 11:19:13 PM IST",
+  "window_start_iso": "2026-12-07",
+  "window_end_iso": "2026-12-27",
+  "last_synced_ist": "27 Dec 2026, 02:26:24 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -39,6 +39,17 @@
               "ur_cutoff": null,
               "locked": false,
               "updated_at_ist": "25 Dec 2026, 11:18:45 PM IST"
+            },
+            "shift_2": {
+              "shift_no": 2,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "67-74",
+              "sections_count": 2,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "27 Dec 2026, 02:26:14 AM IST"
             }
           }
         },
@@ -67,34 +78,17 @@
               "ur_cutoff": null,
               "locked": false,
               "updated_at_ist": "25 Dec 2026, 11:18:45 PM IST"
-            }
-          }
-        },
-        "2026-12-06": {
-          "display_date": "06 Dec 2026",
-          "expires_at_ist": "2026-12-26T23:59:59+05:30",
-          "shifts": {
-            "shift_1": {
-              "shift_no": 1,
-              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
-              "has_cutoffs": false,
-              "good_attempts": "64-72",
-              "sections_count": 2,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": null,
-              "locked": false,
-              "updated_at_ist": "25 Dec 2026, 11:18:45 PM IST"
             },
-            "shift_3": {
-              "shift_no": 3,
+            "shift_2": {
+              "shift_no": 2,
               "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
               "has_cutoffs": false,
-              "good_attempts": "61-69",
+              "good_attempts": "67-74",
               "sections_count": 2,
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "25 Dec 2026, 11:18:45 PM IST"
+              "updated_at_ist": "27 Dec 2026, 02:26:11 AM IST"
             }
           }
         },
@@ -123,6 +117,17 @@
               "ur_cutoff": null,
               "locked": false,
               "updated_at_ist": "25 Dec 2026, 11:18:48 PM IST"
+            },
+            "shift_2": {
+              "shift_no": 2,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "67-74",
+              "sections_count": 2,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "27 Dec 2026, 02:26:11 AM IST"
             }
           }
         }
@@ -270,7 +275,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "25 Dec 2026, 11:19:13 PM IST"
+              "updated_at_ist": "27 Dec 2026, 02:26:21 AM IST"
             }
           }
         },
@@ -287,7 +292,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "25 Dec 2026, 11:19:13 PM IST"
+              "updated_at_ist": "27 Dec 2026, 02:26:21 AM IST"
             }
           }
         }
