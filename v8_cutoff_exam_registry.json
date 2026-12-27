@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "retention_days": 20,
-  "window_start_iso": "2026-12-07",
-  "window_end_iso": "2026-12-27",
-  "last_synced_ist": "27 Dec 2026, 12:47:42 PM IST",
+  "window_start_iso": "2026-12-08",
+  "window_end_iso": "2026-12-28",
+  "last_synced_ist": "28 Dec 2026, 02:12:25 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -317,7 +317,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "27 Dec 2026, 12:47:42 PM IST"
+              "updated_at_ist": "28 Dec 2026, 02:12:11 AM IST"
             },
             "shift_2": {
               "shift_no": 2,
@@ -328,7 +328,54 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "27 Dec 2026, 12:47:42 PM IST"
+              "updated_at_ist": "28 Dec 2026, 02:12:06 AM IST"
+            },
+            "shift_3": {
+              "shift_no": 3,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "95–105",
+              "sections_count": 4,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "28 Dec 2026, 02:12:06 AM IST"
+            },
+            "shift_4": {
+              "shift_no": 4,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "95–105",
+              "sections_count": 4,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "28 Dec 2026, 02:12:06 AM IST"
+            }
+          }
+        }
+      }
+    },
+    "ibps_rrb_po_2026": {
+      "exam_id": "ibps_rrb_po_2026",
+      "exam_name": "IBPS RRB PO 2026",
+      "exam_year": 2026,
+      "has_sectional_cutoff": true,
+      "dates": {
+        "2026-12-20": {
+          "display_date": "20 Dec 2026",
+          "expires_at_ist": "2027-01-09T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "116-146",
+              "sections_count": 5,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "28 Dec 2026, 02:12:25 AM IST"
             }
           }
         }
