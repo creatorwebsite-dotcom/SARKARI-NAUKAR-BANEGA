@@ -1,9 +1,9 @@
 {
-  "last_updated_ist": "27 Dec 2026, 12:47:42 PM IST",
+  "last_updated_ist": "27 Dec 2026, 08:53:48 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "27 Dec 2026, 12:47:42 PM IST",
+    "run_at_ist": "27 Dec 2026, 08:53:48 PM IST",
     "window": "2026-12-07 .. 2026-12-27",
-    "bing_news_urls": 9,
+    "bing_news_urls": 10,
     "relevant_articles_fetched": 6,
     "articles_via_md_reader": 1,
     "articles_fetch_failed": 0,
@@ -12,22 +12,22 @@
       "UPSC EPFO APFC 2026",
       "NICL AO Mains 2026",
       "IBPS Clerk Prelims 2026",
-      "IBPS Clerk Mains 2026"
+      "IBPS Clerk Mains 2026",
+      "SIDBI Grade A 2026"
     ],
     "sample_titles": [
-      "IBPS Clerk Mains 2026 | IBPS Clerk Mains Exam Analysis 2026, 27th December All Shifts Exa",
-      "IBPS Clerk Mains 2026 | IBPS Clerk Mains Exam Analysis 2026: Difficulty Level, Good Attem"
+      "SIDBI Grade A 2026 | SIDBI Grade A Exam Analysis 2026, Review for 27th December"
     ],
-    "gemini_calls_used": 4,
+    "gemini_calls_used": 5,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 2,
+    "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 6,
     "locked_cutoff_shifts": 6,
     "analysis_live_shifts": 13,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 74.1
+    "elapsed_sec": 81.0
   },
   "quarantined": [
     {
@@ -239,6 +239,44 @@
         "difficulty": "Moderate",
         "good_attempts": "",
         "max_marks": "",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "27 Dec 2026, 08:53:44 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "27 Dec 2026, 08:53:48 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "sidbi_grade_a_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.oliveboard.in/blog/sidbi-grade-a-exam-analysis/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "TBA",
+        "max_marks": "60",
         "has_sectional_cutoff": false,
         "sectional_good_attempts": [],
         "sectional_cutoffs": [],
