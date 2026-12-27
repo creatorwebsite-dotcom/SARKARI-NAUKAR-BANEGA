@@ -1,12 +1,12 @@
 {
-  "last_updated_ist": "27 Dec 2026, 02:26:24 AM IST",
+  "last_updated_ist": "27 Dec 2026, 06:21:43 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "27 Dec 2026, 02:26:24 AM IST",
+    "run_at_ist": "27 Dec 2026, 06:21:43 AM IST",
     "window": "2026-12-07 .. 2026-12-27",
     "bing_news_urls": 7,
-    "relevant_articles_fetched": 2,
-    "articles_via_md_reader": 0,
-    "articles_fetch_failed": 1,
+    "relevant_articles_fetched": 3,
+    "articles_via_md_reader": 1,
+    "articles_fetch_failed": 0,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
       "UPSC EPFO APFC 2026",
@@ -14,16 +14,16 @@
       "IBPS Clerk Prelims 2026"
     ],
     "sample_titles": [],
-    "gemini_calls_used": 3,
+    "gemini_calls_used": 5,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 6,
-    "purged_total": 4,
+    "newly_saved_or_upgraded_shifts": 0,
+    "purged_total": 0,
     "total_active_exams": 5,
     "locked_cutoff_shifts": 6,
     "analysis_live_shifts": 11,
     "bundle_errors": [],
-    "last_error": "",
-    "elapsed_sec": 57.5
+    "last_error": "HTTP 429 on gemini-flash-latest: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your p",
+    "elapsed_sec": 72.6
   },
   "quarantined": [
     {
