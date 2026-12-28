@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "retention_days": 20,
-  "window_start_iso": "2026-12-08",
-  "window_end_iso": "2026-12-28",
-  "last_synced_ist": "28 Dec 2026, 02:12:25 AM IST",
+  "window_start_iso": "2026-12-09",
+  "window_end_iso": "2026-12-29",
+  "last_synced_ist": "29 Dec 2026, 12:33:50 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -276,6 +276,20 @@
               "ur_cutoff": null,
               "locked": false,
               "updated_at_ist": "27 Dec 2026, 02:26:21 AM IST"
+            },
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "",
+              "sections_count": 0,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 45.25,
+                "max": 86.5
+              },
+              "locked": false,
+              "updated_at_ist": "29 Dec 2026, 12:33:41 AM IST"
             }
           }
         },
@@ -293,6 +307,54 @@
               "ur_cutoff": null,
               "locked": false,
               "updated_at_ist": "27 Dec 2026, 02:26:21 AM IST"
+            },
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "",
+              "sections_count": 0,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 45.25,
+                "max": 86.5
+              },
+              "locked": false,
+              "updated_at_ist": "29 Dec 2026, 12:33:41 AM IST"
+            }
+          }
+        },
+        "2026-12-27": {
+          "display_date": "27 Dec 2026",
+          "expires_at_ist": "2027-01-16T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "",
+              "sections_count": 0,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 45.25,
+                "max": 86.5
+              },
+              "locked": false,
+              "updated_at_ist": "29 Dec 2026, 12:33:50 AM IST"
+            },
+            "shift_2": {
+              "shift_no": 2,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
+              "good_attempts": "",
+              "sections_count": 0,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": {
+                "min": 45.25,
+                "max": 86.5
+              },
+              "locked": false,
+              "updated_at_ist": "29 Dec 2026, 12:33:50 AM IST"
             }
           }
         }
