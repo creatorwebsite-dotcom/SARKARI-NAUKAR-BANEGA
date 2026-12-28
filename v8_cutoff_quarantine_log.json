@@ -1,37 +1,31 @@
 {
-  "last_updated_ist": "28 Dec 2026, 02:12:25 AM IST",
+  "last_updated_ist": "28 Dec 2026, 06:38:14 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "28 Dec 2026, 02:12:25 AM IST",
+    "run_at_ist": "28 Dec 2026, 06:38:14 AM IST",
     "window": "2026-12-08 .. 2026-12-28",
-    "bing_news_urls": 12,
-    "relevant_articles_fetched": 7,
-    "articles_via_md_reader": 0,
-    "articles_fetch_failed": 1,
+    "bing_news_urls": 11,
+    "relevant_articles_fetched": 3,
+    "articles_via_md_reader": 1,
+    "articles_fetch_failed": 0,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
       "UPSC EPFO APFC 2026",
       "NICL AO Mains 2026",
       "IBPS Clerk Prelims 2026",
       "IBPS Clerk Mains 2026",
-      "SIDBI Grade A 2026",
       "IBPS RRB PO 2026"
     ],
-    "sample_titles": [
-      "IBPS Clerk Mains 2026 | IBPS Clerk Mains Exam Analysis 2026, 27th December 2026",
-      "SIDBI Grade A 2026 | SIDBI Grade A Exam Analysis 2026, Review for 27th December",
-      "IBPS Clerk Mains 2026 | IBPS Clerk Mains Expected Cut Off 2026, State-Wise and Category-W",
-      "IBPS RRB PO 2026 | IBPS RRB PO prelims cut off 2026: Check category-wise official qu"
-    ],
-    "gemini_calls_used": 6,
+    "sample_titles": [],
+    "gemini_calls_used": 5,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 7,
+    "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 7,
     "locked_cutoff_shifts": 6,
     "analysis_live_shifts": 16,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 81.1
+    "elapsed_sec": 71.4
   },
   "quarantined": [
     {
@@ -339,6 +333,25 @@
         "good_attempts": "TBA",
         "max_marks": "60",
         "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "28 Dec 2026, 06:38:00 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_rrb_clerk_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
         "sectional_good_attempts": [],
         "sectional_cutoffs": [],
         "cutoffs": {},
