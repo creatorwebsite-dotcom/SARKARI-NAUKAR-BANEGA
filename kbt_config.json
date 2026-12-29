@@ -1,0 +1,30 @@
+{
+  "brand_short": "KBT",
+  "brand_full": "Kaun Banega Topper",
+  "prize_inr": 1000,
+  "apps_script_api_url": "",
+  "pool_json_url": "./kbt_daily_pool.json",
+  "enabled": true,
+  "active_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "winner_day": "Sun",
+  "window_start_ist": "00:00",
+  "window_end_ist": "23:59",
+  "questions_per_quiz": 10,
+  "timer_mode": "per_question",
+  "timer_seconds": 10,
+  "overall_seconds": 120,
+  "gmail_only_login": false,
+  "google_oauth_client_id": "",
+  "auto_send_winner_email": false,
+  "notes": {
+    "apps_script_api_url": "Paste your deployed kbt_backend_apps_script.js Web App /exec URL here",
+    "google_oauth_client_id": "Optional: Paste Google OAuth Web Client ID when you enable Gmail-Only Login from Admin Panel"
+  }
+}
