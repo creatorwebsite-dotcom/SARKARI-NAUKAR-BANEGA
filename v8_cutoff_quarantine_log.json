@@ -1,33 +1,31 @@
 {
-  "last_updated_ist": "29 Dec 2026, 12:33:50 AM IST",
+  "last_updated_ist": "29 Dec 2026, 07:57:14 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "29 Dec 2026, 12:33:50 AM IST",
+    "run_at_ist": "29 Dec 2026, 07:57:14 AM IST",
     "window": "2026-12-09 .. 2026-12-29",
-    "bing_news_urls": 9,
-    "relevant_articles_fetched": 4,
+    "bing_news_urls": 10,
+    "relevant_articles_fetched": 3,
     "articles_via_md_reader": 1,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
       "IBPS RRB Clerk 2026",
       "UPSC EPFO APFC 2026",
       "NICL AO Mains 2026",
+      "IBPS Clerk Prelims 2026",
       "IBPS Clerk Mains 2026",
-      "IBPS RRB PO 2026",
-      "IBPS Clerk Prelims 2026"
+      "IBPS RRB PO 2026"
     ],
-    "sample_titles": [
-      "IBPS Clerk Prelims 2026 | IBPS Clerk Cut Off 2026: State-Wise Mains Expected, Prelims & Pas"
-    ],
+    "sample_titles": [],
     "gemini_calls_used": 5,
     "active_model": "gemini-3.5-flash-lite",
     "newly_saved_or_upgraded_shifts": 5,
     "purged_total": 0,
     "total_active_exams": 7,
     "locked_cutoff_shifts": 10,
-    "analysis_live_shifts": 16,
+    "analysis_live_shifts": 17,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 82.6
+    "elapsed_sec": 88.7
   },
   "quarantined": [
     {
@@ -381,6 +379,44 @@
     },
     {
       "timestamp_ist": "29 Dec 2026, 12:33:37 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "29 Dec 2026, 07:56:55 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "upsc_epfo_apfc_2026",
+        "exam_date": "2026-12-20",
+        "source_url": "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "29 Dec 2026, 07:57:06 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
