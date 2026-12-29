@@ -1,0 +1,83 @@
+name: Sarkari Naukar Banega - 6-AI Smart Scraper Deep Enricher
+
+on:
+  workflow_dispatch:
+    inputs:
+      raw_title:
+        description: "Exam / Post Title to Deep Enrich"
+        required: true
+        type: string
+      category_hint:
+        description: "Detected Category Hint"
+        required: false
+        type: string
+        default: ""
+      source_url:
+        description: "Optional Reference URL"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snb-smart-enrich
+  cancel-in-progress: false
+
+jobs:
+  deep-enrich-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SNB_GEMINI_API_KEY: ${{ secrets.KBT_GEMINI_API_KEY || secrets.SEO_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+      SNB_ENRICH_TITLE: ${{ inputs.raw_title }}
+      SNB_ENRICH_CATEGORY: ${{ inputs.category_hint }}
+      SNB_ENRICH_SOURCE_URL: ${{ inputs.source_url }}
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 6-AI Deep Official Source Enricher
+        run: |
+          set -euo pipefail
+          python -m py_compile snb_deep_scraper_6ai.py
+          python -u snb_deep_scraper_6ai.py
+
+      - name: Zero-Conflict Atomic Commit (snb_smart_review_queue.json)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega Smart Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+          [ ! -f snb_smart_review_queue.json ] && exit 0
+          cp -f snb_smart_review_queue.json /tmp/snb_smart_review_queue.json
+
+          for attempt in 1 2 3 4 5; do
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+            cp -f /tmp/snb_smart_review_queue.json snb_smart_review_queue.json
+            git add -- snb_smart_review_queue.json
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "SNB 6-AI Smart Review Deep Enrich [${STAMP}]"
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              exit 0
+            fi
+            sleep 3
+          done
+          exit 1
