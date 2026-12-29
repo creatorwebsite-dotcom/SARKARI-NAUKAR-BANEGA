@@ -1,0 +1,3337 @@
+{
+  "schema_version": "1.0",
+  "brand_short": "KBT",
+  "brand_full": "Kaun Banega Topper",
+  "pool_date_ist": "2026-12-29",
+  "generated_at_ist": "29 Dec 2026, 07:49:26 AM IST",
+  "questions_per_quiz": 10,
+  "pool_per_slot_target": 10,
+  "total_questions_in_pool": 100,
+  "slots": [
+    {
+      "slot_id": "sports",
+      "name": {
+        "en": "Sports",
+        "hi": "खेल-कूद",
+        "mr": "क्रीडा"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "spor_437cf8deda",
+          "hash": "437cf8dedac5a02e",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which country won the ICC Men's T20 World Cup 2024?",
+            "hi": "आईसीसी पुरुष टी20 विश्व कप 2024 किस देश ने जीता?",
+            "mr": "आंतरराष्ट्रीय क्रिकेट परिषदेचा पुरुष टी२० विश्वचषक २०२४ कोणत्या देशाने जिंकला?"
+          },
+          "options": {
+            "en": [
+              "India",
+              "Australia",
+              "England",
+              "South Africa"
+            ],
+            "hi": [
+              "भारत",
+              "ऑस्ट्रेलिया",
+              "इंग्लैंड",
+              "दक्षिण अफ्रीका"
+            ],
+            "mr": [
+              "भारत",
+              "ऑस्ट्रेलिया",
+              "इंग्लंड",
+              "दक्षिण आफ्रिका"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_3306b0b296",
+          "hash": "3306b0b2961e4a47",
+          "slot_id": "sports",
+          "q": {
+            "en": "Who won the Wimbledon Men's Singles title in 2024?",
+            "hi": "वर्ष 2024 का विंबलडन पुरुष एकल खिताब किसने जीता?",
+            "mr": "वर्ष २०२४ चे विम्बल्डन पुरुष एकेरीचे विजेतेपद को जिंकले?"
+          },
+          "options": {
+            "en": [
+              "Carlos Alcaraz",
+              "Jannik Sinner",
+              "Novak Djokovic",
+              "Daniil Medvedev"
+            ],
+            "hi": [
+              "कार्लोस अल्कराज",
+              "जानिक सिनर",
+              "नोवाक जोकोविच",
+              "दानिल मेदवेदेव"
+            ],
+            "mr": [
+              "कार्लोस अल्कराज",
+              "जानिक सिन्नेर",
+              "नोव्हाक जोकोविच",
+              "डॅनिल मेदवेदेव"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_1ed2ade30a",
+          "hash": "1ed2ade30a721970",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which team won the IPL 2024 title?",
+            "hi": "आईपीएल 2024 का खिताब किस टीम ने जीता?",
+            "mr": "आयपीएल २०२४ चे विजेतेपद कोणत्या संघाने जिंकले?"
+          },
+          "options": {
+            "en": [
+              "Chennai Super Kings",
+              "Sunrisers Hyderabad",
+              "Kolkata Knight Riders",
+              "Mumbai Indians"
+            ],
+            "hi": [
+              "चेन्नई सुपर किंग्स",
+              "सनराइजर्स हैदराबाद",
+              "कोलकाता नाइट राइडर्स",
+              "मुंबई इंडियंस"
+            ],
+            "mr": [
+              "चेन्नई सुपर किंग्स",
+              "सनरायझर्स हैदराबाद",
+              "कोलकाता नाइट रायडर्स",
+              "मुंबई इंडियन्स"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_1d20bdf9ad",
+          "hash": "1d20bdf9ad31e2c0",
+          "slot_id": "sports",
+          "q": {
+            "en": "Who won the 2024 Formula 1 World Drivers' Championship?",
+            "hi": "वर्ष 2024 की फॉर्मूला 1 विश्व ड्राइवर चैंपियनशिप किसने जीती?",
+            "mr": "वर्ष २०२४ ची फॉर्म्युला वन जागतिक ड्रायव्हर्स चॅम्पियनशिप कोणी जिंकली?"
+          },
+          "options": {
+            "en": [
+              "Lewis Hamilton",
+              "Max Verstappen",
+              "Lando Norris",
+              "Charles Leclerc"
+            ],
+            "hi": [
+              "लुईस हैमिल्टन",
+              "मैक्स वर्स्टापेन",
+              "लैंडो नौरिस",
+              "चार्ल्स ले Leclerc"
+            ],
+            "mr": [
+              "लुई हॅमिल्टन",
+              "मॅक्स व्हर्स्टापेन",
+              "लँडो नॉरिस",
+              "चार्ल्स लेक्लर्क"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_f22e3a9e56",
+          "hash": "f22e3a9e56dcc655",
+          "slot_id": "sports",
+          "q": {
+            "en": "Who won the Ballon d'Or for best men's footballer in 2024?",
+            "hi": "वर्ष 2024 का सर्वश्रेष्ठ पुरुष फुटबॉलर का बैलन डी'ओर किसने जीता?",
+            "mr": "वर्ष २०२४ चा सर्वोत्कृष्ट पुरुष फुटबॉलपटूचा बॅलन डी'ओर पुरस्कार कोणी जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Vinicius Junior",
+              "Kylian Mbappe",
+              "Jude Bellingham",
+              "Rodri"
+            ],
+            "hi": [
+              "विनिूसियस जूनियर",
+              "किलियन एम्बाप्पे",
+              "जूड बेलिंगहैम",
+              "रोड्री"
+            ],
+            "mr": [
+              "व्हिनिशियस जुनियर",
+              "किलियन एमबाप्पे",
+              "ज्युड बेलिंगहॅम",
+              "रॉड्री"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_6715ca83d4",
+          "hash": "6715ca83d46a4c5f",
+          "slot_id": "sports",
+          "q": {
+            "en": "Who won the Women's Singles title at the US Open 2024?",
+            "hi": "यूएस ओपन 2024 का महिला एकल खिताब किसने जीता?",
+            "mr": "यूएस ओपन २०२४ चे महिला एकेरीचे विजेतेपद को जिंकले?"
+          },
+          "options": {
+            "en": [
+              "Iga Swiatek",
+              "Coco Gauff",
+              "Jessica Pegula",
+              "Aryna Sabalenka"
+            ],
+            "hi": [
+              "इगा स्वियातेक",
+              "कोको गॉफ",
+              "जेसिका पेगुला",
+              "एरिना सबालेंका"
+            ],
+            "mr": [
+              "इगा स्वातेटेक",
+              "कोको गॉफ",
+              "जेसिका पेगुला",
+              "अरिना सबालेन्का"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_e85736a003",
+          "hash": "e85736a003a104bd",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which country hosted the 2024 Summer Olympic Games?",
+            "hi": "वर्ष 2024 के ग्रीष्मकालीन ओलंपिक खेलों की मेजबानी किस देश ने की?",
+            "mr": "वर्ष २०२४ च्या उन्हाळी ऑलिम्पिक खेळांचे यजमानपद कोणत्या देशाने भूषवले?"
+          },
+          "options": {
+            "en": [
+              "Australia",
+              "Japan",
+              "USA",
+              "France"
+            ],
+            "hi": [
+              "ऑस्ट्रेलिया",
+              "जापान",
+              "यूएसए",
+              "फ्रांस"
+            ],
+            "mr": [
+              "ऑस्ट्रेलिया",
+              "जपान",
+              "युनायटेड स्टेट्स",
+              "फ्रान्स"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_b6166792f3",
+          "hash": "b6166792f3d1ca79",
+          "slot_id": "sports",
+          "q": {
+            "en": "How many gold medals did India win at the Paris 2024 Olympics?",
+            "hi": "पेरिस 2024 ओलंपिक में भारत ने कितने स्वर्ण पदक जीते?",
+            "mr": "पॅरिस २०२४ ऑलिम्पिकमध्ये भारताने किती सुवर्णपदके जिंकली?"
+          },
+          "options": {
+            "en": [
+              "Two",
+              "One",
+              "Three",
+              "Zero"
+            ],
+            "hi": [
+              "दो",
+              "एक",
+              "तीन",
+              "शून्य"
+            ],
+            "mr": [
+              "दोन",
+              "एक",
+              "तीन",
+              "शून्य"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_44b829d620",
+          "hash": "44b829d62031a154",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which country won the 2024 Copa America football tournament?",
+            "hi": "वर्ष 2024 का कोपा अमेरिका फुटबॉल टूर्नामेंट किस देश ने जीता?",
+            "mr": "वर्ष २०२४ ची कोपा अमेरिका फुटबॉल स्पर्धा कोणत्या देशाने जिंकली?"
+          },
+          "options": {
+            "en": [
+              "Uruguay",
+              "Argentina",
+              "Colombia",
+              "Brazil"
+            ],
+            "hi": [
+              "उरुग्वे",
+              "अर्जेंटीना",
+              "कोलंबिया",
+              "ब्राजील"
+            ],
+            "mr": [
+              "उरुग्वे",
+              "अर्जेंटिना",
+              "कोलंबिया",
+              "ब्राझील"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_250b11a5cc",
+          "hash": "250b11a5cc679598",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which country won UEFA Euro 2024 championship?",
+            "hi": "यूईएफए यूरो 2024 चैंपियनशिप किस देश ने जीती?",
+            "mr": "युएफा यूरो २०२४ स्पर्धा कोणत्या देशाने जिंकली?"
+          },
+          "options": {
+            "en": [
+              "France",
+              "England",
+              "Germany",
+              "Spain"
+            ],
+            "hi": [
+              "फ्रांस",
+              "इंग्लैंड",
+              "जर्मनी",
+              "स्पेन"
+            ],
+            "mr": [
+              "फ्रान्स",
+              "इंग्लंड",
+              "जर्मनी",
+              "स्पेन"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "books_authors",
+      "name": {
+        "en": "Books & Authors",
+        "hi": "पुस्तकें व लेखक",
+        "mr": "पुस्तके व लेखक"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "book_b089a761e4",
+          "hash": "b089a761e4a8fdbf",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who is the author of the autobiographical book 'My Experiments with Truth'?",
+            "hi": "आत्मकथा 'माय एक्सपेरिमेंट्स विद ट्रुथ' के लेखक कौन हैं?",
+            "mr": "'माय एक्सपेरिमेंट्स विथ ट्रुथ' या आत्मचरित्राचे लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Subhas Chandra Bose",
+              "Rabindranath Tagore",
+              "Mahatma Gandhi",
+              "Jawaharlal Nehru"
+            ],
+            "hi": [
+              "सुभाष चंद्र बोस",
+              "रविंद्रनाथ टैगोर",
+              "महात्मा गांधी",
+              "जवाहरलाल नेहरू"
+            ],
+            "mr": [
+              "सुभाषचंद्र बोस",
+              "रवींद्रनाथ टागोर",
+              "महात्मा गांधी",
+              "जवाहरलाल नेहरू"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_76d057044a",
+          "hash": "76d057044a449a89",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who wrote the famous epic poem 'Meghaduta'?",
+            "hi": "प्रसिद्ध महाकाव्य 'मेघदूत' के लेखक कौन हैं?",
+            "mr": "प्रसिद्ध महाकाव्य 'मेघदूत' कोणाचे आहे?"
+          },
+          "options": {
+            "en": [
+              "Kalidasa",
+              "Ved Vyasa",
+              "Valmiki",
+              "Tulsidas"
+            ],
+            "hi": [
+              "कालिदास",
+              "वेद व्यास",
+              "वाल्मीकि",
+              "तुलसीदास"
+            ],
+            "mr": [
+              "कालिदास",
+              "वेद व्यास",
+              "वाल्मिकी",
+              "तुलसीदास"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_27acc58348",
+          "hash": "27acc58348c0f77f",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Which Indian leader authored the book 'Discovery of India'?",
+            "hi": "किस भारतीय नेता ने 'डिस्कवरी ऑफ इंडिया' पुस्तक लिखी?",
+            "mr": "'डिस्कवरी ऑफ इंडिया' हे पुस्तक कोणत्या भारतीय नेत्याने लिहिले?"
+          },
+          "options": {
+            "en": [
+              "Sardar Vallabhbhai Patel",
+              "Dr. B. R. Ambedkar",
+              "Jawaharlal Nehru",
+              "Rajendra Prasad"
+            ],
+            "hi": [
+              "सरदार वल्लभभाई पटेल",
+              "डॉ. बी. आर. अंबेडकर",
+              "जवाहरलाल नेहरू",
+              "राजेंद्र प्रसाद"
+            ],
+            "mr": [
+              "सरदार वल्लभभाई पटेल",
+              "डॉ. बी. आर. आंबेडकर",
+              "जवाहरलाल नेहरू",
+              "राजेंद्र प्रसाद"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_4750c632ff",
+          "hash": "4750c632ff89ee46",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who is the author of the novel 'Godan'?",
+            "hi": "उपन्यास 'गोदान' के लेखक कौन हैं?",
+            "mr": "'गोदान' या प्रसिद्ध कादंबरीचे लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Munshi Premchand",
+              "Ramdhari Singh Dinkar",
+              "Jaishankar Prasad",
+              "Harivansh Rai Bachchan"
+            ],
+            "hi": [
+              "मुंशी प्रेमचंद",
+              "रामधारी सिंह दिनकर",
+              "जयशंकर प्रसाद",
+              "हरिवंश राय बच्चन"
+            ],
+            "mr": [
+              "मुंशी प्रेमचंद",
+              "रामधारी सिंह दिनकर",
+              "जयशंकर प्रसाद",
+              "हरिवंश राय बच्चन"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_9d6be46093",
+          "hash": "9d6be460932ea2af",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who wrote the book 'Arthashastra' in ancient India?",
+            "hi": "प्राचीन भारत में 'अर्थशास्त्र' पुस्तक किसने लिखी थी?",
+            "mr": "प्राचीन भारतात 'अर्थशास्त्र' पुस्तक कोणी लिहिले होते?"
+          },
+          "options": {
+            "en": [
+              "Vishakhadatta",
+              "Chanakya",
+              "Kalidasa",
+              "Banabhatta"
+            ],
+            "hi": [
+              "विशाखदत्त",
+              "चाणक्य",
+              "कालिदास",
+              "बाणभट्ट"
+            ],
+            "mr": [
+              "विशाखदत्त",
+              "चाणक्य",
+              "कालिदास",
+              "बाणभट्ट"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_e9759f7830",
+          "hash": "e9759f78302e4c36",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who is the author of the book 'Panchatantra'?",
+            "hi": "पुस्तक 'पंचतंत्र' के लेखक कौन हैं?",
+            "mr": "'पंचतंत्र' या पुस्तकाचे लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Somadeva",
+              "Vishnu Sharma",
+              "Dandin",
+              "Bharavi"
+            ],
+            "hi": [
+              "सोमदेव",
+              "विष्णु शर्मा",
+              "दंडी",
+              "भारवि"
+            ],
+            "mr": [
+              "सोमदेव",
+              "विष्णू शर्मा",
+              "दंडी",
+              "भारवी"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_3c625b4231",
+          "hash": "3c625b4231859961",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who wrote the national anthem of India, 'Jana Gana Mana'?",
+            "hi": "भारत का राष्ट्रगान 'जन गण मन' किसने लिखा था?",
+            "mr": "भारताचे राष्ट्रगीत 'जन गण मन' कोणी लिहिले होते?"
+          },
+          "options": {
+            "en": [
+              "Bankim Chandra Chatterjee",
+              "Sarojini Naidu",
+              "Rabindranath Tagore",
+              "Muhammad Iqbal"
+            ],
+            "hi": [
+              "बंकिम चंद्र चट्टोपाध्याय",
+              "सरोजिनी नायडू",
+              "रविंद्रनाथ टैगोर",
+              "मुहम्मद इकबाल"
+            ],
+            "mr": [
+              "बकीमचंद्र चट्टोपाध्याय",
+              "सरोजिनी नायडू",
+              "रवींद्रनाथ टागोर",
+              "मोहम्मद इक्बाल"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_5193f72ff4",
+          "hash": "5193f72ff4ece3b7",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who is the author of the historical novel 'Rajatarangini'?",
+            "hi": "ऐतिहासिक ग्रंथ 'राजतरंगिणी' के लेखक कौन हैं?",
+            "mr": "ऐतिहासिक ग्रंथ 'राजतरंगिणी' चे लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Kalidasa",
+              "Banabhatta",
+              "Kalhana",
+              "Bilhana"
+            ],
+            "hi": [
+              "कालिदास",
+              "बाणभट्ट",
+              "कल्हण",
+              "बिल्हण"
+            ],
+            "mr": [
+              "कालिदास",
+              "बाणभट्ट",
+              "कल्हण",
+              "बिल्हण"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_e0ede1eb26",
+          "hash": "e0ede1eb269638b1",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who wrote the famous Bengali novel 'Ananda Math'?",
+            "hi": "प्रसिद्ध बंगाली उपन्यास 'आनंद मठ' किसने लिखा था?",
+            "mr": "प्रसिद्ध बंगाली कादंबरी 'आनंद मठ' कोणी लिहिली होती?"
+          },
+          "options": {
+            "en": [
+              "Rabindranath Tagore",
+              "Sarat Chandra Chattopadhyay",
+              "Bankim Chandra Chatterjee",
+              "Kazi Nazrul Islam"
+            ],
+            "hi": [
+              "रविंद्रनाथ टैगोर",
+              "शरद चंद्र चट्टोपाध्याय",
+              "बंकिम चंद्र चट्टोपाध्याय",
+              "काजी नजरुल इस्लाम"
+            ],
+            "mr": [
+              "रवींद्रनाथ टागोर",
+              "शरदचंद्र चट्टोपाध्याय",
+              "बकीमचंद्र चट्टोपाध्याय",
+              "काझी नजरूल इस्लाम"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_2d46a87a11",
+          "hash": "2d46a87a1101bb75",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who is the author of the autobiographical book 'Wings of Fire'?",
+            "hi": "आत्मकथात्मक पुस्तक 'वििंग्स ऑफ फायर' के लेखक कौन हैं?",
+            "mr": "'वििंग्स ऑफ फायर' या आत्मचरित्राचे लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Homi J. Bhabha",
+              "C. V. Raman",
+              "Vikram Sarabhai",
+              "Dr. A. P. J. Abdul Kalam"
+            ],
+            "hi": [
+              "होमी जे. भाभा",
+              "सी. वी. रमन",
+              "विक्रम साराभाई",
+              "डॉ. ए. पी. जे. अब्दुल कलाम"
+            ],
+            "mr": [
+              "होमी जे. भाभा",
+              "सी. व्ही. रामन",
+              "विक्रम साराभाई",
+              "डॉ. ए. पी. जे. अब्दुल कलाम"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "history",
+      "name": {
+        "en": "History",
+        "hi": "इतिहास",
+        "mr": "इतिहास"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "hist_5f3bd02938",
+          "hash": "5f3bd02938b55d4a",
+          "slot_id": "history",
+          "q": {
+            "en": "Who founded the Maurya Empire in ancient India?",
+            "hi": "प्राचीन भारत में मौर्य साम्राज्य की स्थापना किसने की थी?",
+            "mr": "प्राचीन भारतातील मौर्य साम्राज्याची स्थापना कोणी केली?"
+          },
+          "options": {
+            "en": [
+              "Bindusara",
+              "Samudragupta",
+              "Ashoka",
+              "Chandragupta Maurya"
+            ],
+            "hi": [
+              "बिंदुसार",
+              "समुद्रगुप्त",
+              "अशोक",
+              "चंद्रगुप्त मौर्य"
+            ],
+            "mr": [
+              "बिंदुसार",
+              "समुद्रगुप्त",
+              "अशोक",
+              "चंद्रगुप्त मौर्य"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_a0dc2e3abf",
+          "hash": "a0dc2e3abfe53dee",
+          "slot_id": "history",
+          "q": {
+            "en": "In which year did the Battle of Plassey take place?",
+            "hi": "प्लासी का युद्ध किस वर्ष हुआ था?",
+            "mr": "प्लासीची लढाई कोणत्या वर्षी झाली?"
+          },
+          "options": {
+            "en": [
+              "1757",
+              "1857",
+              "1761",
+              "1764"
+            ],
+            "hi": [
+              "1757",
+              "1857",
+              "1761",
+              "1764"
+            ],
+            "mr": [
+              "1757",
+              "1857",
+              "1761",
+              "1764"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_158b77612e",
+          "hash": "158b77612eb797c4",
+          "slot_id": "history",
+          "q": {
+            "en": "Who was the first Governor-General of independent India?",
+            "hi": "स्वतंत्र भारत के पहले गवर्नर-जनरल कौन थे?",
+            "mr": "स्वतंत्र भारताचे पहिले गव्हर्नर-जनरल कोण होते?"
+          },
+          "options": {
+            "en": [
+              "Jawaharlal Nehru",
+              "Lord Mountbatten",
+              "Dr. B. R. Ambedkar",
+              "C. Rajagopalachari"
+            ],
+            "hi": [
+              "जवाहरलाल नेहरू",
+              "लॉर्ड माउंटबेटन",
+              "डॉ. बी. आर. अंबेडकर",
+              "सी. राजगोपालाचारी"
+            ],
+            "mr": [
+              "जवाहरलाल नेहरू",
+              "लॉर्ड माउंटबॅटन",
+              "डॉ. बी. आर. आंबेडकर",
+              "सी. राजगोपालाचारी"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_9167a3a0be",
+          "hash": "9167a3a0befbe8a1",
+          "slot_id": "history",
+          "q": {
+            "en": "Who gave the slogan \"Swaraj is my birthright\"?",
+            "hi": "\"स्वराज मेरा जन्मसिद्ध अधिकार है\" का नारा किसने दिया था?",
+            "mr": "\"स्वराज्य हा माझा জন্মसिद्ध हक्क आहे\" ही घोषणा कोणी दिली?"
+          },
+          "options": {
+            "en": [
+              "Subhas Chandra Bose",
+              "Mahatma Gandhi",
+              "Bal Gangadhar Tilak",
+              "Bhagat Singh"
+            ],
+            "hi": [
+              "सुभाष चंद्र बोस",
+              "महात्मा गांधी",
+              "बाल गंगाधर तिलक",
+              "भगत सिंह"
+            ],
+            "mr": [
+              "सुभाष चंद्र बोस",
+              "महात्मा गांधी",
+              "बाळ गंगाधर टिळक",
+              "भगतसिंग"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_569003a983",
+          "hash": "569003a983851ba9",
+          "slot_id": "history",
+          "q": {
+            "en": "Which Mughal emperor built the Taj Mahal?",
+            "hi": "ताजमहल का निर्माण किस मुगल सम्राट ने करवाया था?",
+            "mr": "ताजमहलची बांधणी कोणत्या मुघल सम्राटाने केली होती?"
+          },
+          "options": {
+            "en": [
+              "Akbar",
+              "Shah Jahan",
+              "Jahangir",
+              "Aurangzeb"
+            ],
+            "hi": [
+              "अकबर",
+              "शाहजहाँ",
+              "जहाँगीर",
+              "औरंगजेब"
+            ],
+            "mr": [
+              "अकबर",
+              "शहाजहान",
+              "जहॉंगीर",
+              "औरंगजेब"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_16f3f944d3",
+          "hash": "16f3f944d382ca65",
+          "slot_id": "history",
+          "q": {
+            "en": "The famous Indus Valley site Harappa is located on which river?",
+            "hi": "प्रसिद्ध सिंधु घाटी स्थल हड़प्पा किस नदी के तट पर स्थित है?",
+            "mr": "प्रसिद्ध सिंधू संस्कृतीचे ठिकाण हप्पा कोणत्या नदीच्या काठावर आहे?"
+          },
+          "options": {
+            "en": [
+              "Beas",
+              "Sutlej",
+              "Ravi",
+              "Indus"
+            ],
+            "hi": [
+              "ब्यास",
+              "सतलुज",
+              "रावी",
+              "सिंधु"
+            ],
+            "mr": [
+              "ब्यास",
+              "सतलज",
+              "रावी",
+              "सिंधू"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_ba7d9f4a36",
+          "hash": "ba7d9f4a36d22c1d",
+          "slot_id": "history",
+          "q": {
+            "en": "Who founded the Arya Samaj in 1875?",
+            "hi": "1875 में आर्य समाज की स्थापना किसने की थी?",
+            "mr": "1875 मध्ये आर्य समाजाची स्थापना कोणी केली?"
+          },
+          "options": {
+            "en": [
+              "Atmaram Pandurang",
+              "Raja Ram Mohan Roy",
+              "Dayanand Saraswati",
+              "Swami Vivekananda"
+            ],
+            "hi": [
+              "आत्माराम पांडुरंग",
+              "राजा राम मोहन राय",
+              "दयानंद सरस्वती",
+              "स्वामी विवेकानंद"
+            ],
+            "mr": [
+              "आत्माराम पांडुरंग",
+              "राजा राम मोहन रॉय",
+              "दयानंद सरस्वती",
+              "स्वामी विवेकानंद"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_9fe3545f4c",
+          "hash": "9fe3545f4c8de69e",
+          "slot_id": "history",
+          "q": {
+            "en": "In which year was the Indian National Congress founded?",
+            "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई थी?",
+            "mr": "भारतीय राष्ट्रीय काँग्रेसची स्थापना कोणत्या वर्षी झाली?"
+          },
+          "options": {
+            "en": [
+              "1905",
+              "1885",
+              "1942",
+              "1920"
+            ],
+            "hi": [
+              "1905",
+              "1885",
+              "1942",
+              "1920"
+            ],
+            "mr": [
+              "1905",
+              "1885",
+              "1942",
+              "1920"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_6918f2d3ec",
+          "hash": "6918f2d3ec121cba",
+          "slot_id": "history",
+          "q": {
+            "en": "Who was known as the 'Iron Man of India'?",
+            "hi": "किसे 'भारत का लौह पुरुष' के रूप में जाना जाता था?",
+            "mr": "'भारताचे लोहपुरुष' म्हणून कोणाला ओळखले जात असे?"
+          },
+          "options": {
+            "en": [
+              "Sardar Vallabhbhai Patel",
+              "Subhas Chandra Bose",
+              "Bal Gangadhar Tilak",
+              "Lal Bahadur Shastri"
+            ],
+            "hi": [
+              "सरदार वल्लभभाई पटेल",
+              "सुभाष चंद्र बोस",
+              "बाल गंगाधर तिलक",
+              "लाल बहादुर शास्त्री"
+            ],
+            "mr": [
+              "सरदार वल्लभभाई पटेल",
+              "सुभाष चंद्र बोस",
+              "बाळ गंगाधर टिळक",
+              "लाल बहादूर शास्त्री"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_16040cf25b",
+          "hash": "16040cf25b8a992c",
+          "slot_id": "history",
+          "q": {
+            "en": "Who wrote the famous ancient Indian treatise 'Arthashastra'?",
+            "hi": "प्रसिद्ध प्राचीन भारतीय ग्रंथ 'अर्थशास्त्र' के लेखक कौन हैं?",
+            "mr": "प्रसिद्ध प्राचीन भारतीय ग्रंथ 'अर्थशास्त्र' चे लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Banabhatta",
+              "Kalidasa",
+              "Visakhadatta",
+              "Chanakya"
+            ],
+            "hi": [
+              "बाणभट्ट",
+              "कालिदास",
+              "विशाखदत्त",
+              "चाणक्य"
+            ],
+            "mr": [
+              "बाणभट्ट",
+              "कालिदास",
+              "विशाखदत्त",
+              "चाणक्य"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "politics",
+      "name": {
+        "en": "Politics & Polity",
+        "hi": "राजनीति व संविधान",
+        "mr": "राजकारण व राज्यघटना"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "poli_fe9b89dad8",
+          "hash": "fe9b89dad885050a",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which constitutional article deals with the amendment procedure of the Constitution?",
+            "hi": "संविधान संशोधन की प्रक्रिया किस अनुच्छेद से संबंधित है?",
+            "mr": "संविधानाच्या दुरुस्तीची प्रक्रिया कोणत्या कलमाशी संबंधित आहे?"
+          },
+          "options": {
+            "en": [
+              "Article 370",
+              "Article 368",
+              "Article 352",
+              "Article 356"
+            ],
+            "hi": [
+              "अनुच्छेद 370",
+              "अनुच्छेद 368",
+              "अनुच्छेद 352",
+              "अनुच्छेद 356"
+            ],
+            "mr": [
+              "कलम 370",
+              "कलम 368",
+              "कलम 352",
+              "कलम 356"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_13c737ca11",
+          "hash": "13c737ca11f6652c",
+          "slot_id": "politics",
+          "q": {
+            "en": "Who acts as the Chairman of the Rajya Sabha in the Indian Parliament?",
+            "hi": "भारतीय संसद में राज्यसभा के सभापति के रूप में कौन कार्य करता है?",
+            "mr": "भारतीय संसदेत राज्यसभेचे अध्यक्ष म्हणून कोण कार्य करते?"
+          },
+          "options": {
+            "en": [
+              "Vice President",
+              "Speaker",
+              "Prime Minister",
+              "President"
+            ],
+            "hi": [
+              "उपराष्ट्रपति",
+              "अध्यक्ष",
+              "प्रधानमंत्री",
+              "राष्ट्रपति"
+            ],
+            "mr": [
+              "उपराष्ट्रपती",
+              "सभापती",
+              "पंतप्रधान",
+              "राष्ट्रपती"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_ef0f751c07",
+          "hash": "ef0f751c07b826c1",
+          "slot_id": "politics",
+          "q": {
+            "en": "Part IV of the Indian Constitution contains which vital provisions?",
+            "hi": "भारतीय संविधान के भाग IV में कौन से महत्वपूर्ण प्रावधान हैं?",
+            "mr": "भारतीय संविधानाच्या भाग IV मध्ये कौनते महत्त्वाचे तरतुदी आहेत?"
+          },
+          "options": {
+            "en": [
+              "Fundamental Rights",
+              "Panchayati Raj",
+              "Citizenship",
+              "Directive Principles"
+            ],
+            "hi": [
+              "मौलिक अधिकार",
+              "पंचायती राज",
+              "नागरिकता",
+              "नीति निर्देशक तत्व"
+            ],
+            "mr": [
+              "मूलभूत हक्क",
+              "पंचायती राज",
+              "नागरिकत्व",
+              "मार्गदर्शक तत्त्वे"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_5900ff5b17",
+          "hash": "5900ff5b17d4d56e",
+          "slot_id": "politics",
+          "q": {
+            "en": "The concept of 'Single Citizenship' in the Indian Constitution is borrowed from?",
+            "hi": "भारतीय संविधान में 'इकहरी नागरिकता' की अवधारणा किस देश से ली गई है?",
+            "mr": "भारतीय संविधानातील 'एकल नागरिकत्व' ही संकल्पना कोणत्या देशाकडून घेतली आहे?"
+          },
+          "options": {
+            "en": [
+              "Britain",
+              "Australia",
+              "Canada",
+              "USA"
+            ],
+            "hi": [
+              "ब्रिटेन",
+              "ऑस्ट्रेलिया",
+              "कनाडा",
+              "यूएसए"
+            ],
+            "mr": [
+              "ब्रिटन",
+              "ऑस्ट्रिया",
+              "कॅनडा",
+              "अमेरिका"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_083282ef00",
+          "hash": "083282ef006040ad",
+          "slot_id": "politics",
+          "q": {
+            "en": "Who appoints the Comptroller and Auditor General (CAG) of India?",
+            "hi": "भारत के नियंत्रक और महालेखा परीक्षक (CAG) की नियुक्ति कौन करता है?",
+            "mr": "भारताच्या नियंत्रक आणि महालेखा परीक्षकांची (CAG) नियुक्ती कोण करतो?"
+          },
+          "options": {
+            "en": [
+              "Chief Justice",
+              "Prime Minister",
+              "Lok Sabha Speaker",
+              "President"
+            ],
+            "hi": [
+              "मुख्य न्यायाधीश",
+              "प्रधानमंत्री",
+              "लोकसभा अध्यक्ष",
+              "राष्ट्रपति"
+            ],
+            "mr": [
+              "सरन्यायाधीश",
+              "पंतप्रधान",
+              "लोकसभा सभापती",
+              "राष्ट्रपती"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_af85a00c80",
+          "hash": "af85a00c8071b9ab",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which writ is issued by the Supreme Court to secure the release of an illegally detained person?",
+            "hi": "अवैध रूप से हिरासत में लिए गए व्यक्ति की रिहाई के लिए सर्वोच्च न्यायालय कौन सी रिट जारी करता है?",
+            "mr": "बेकायदेशीरपणे अटक केलेल्या व्यक्तीच्या सुटकेसाठी सर्वोच्च न्यायालय कोणती रिट जारी करते?"
+          },
+          "options": {
+            "en": [
+              "Quo-Warranto",
+              "Certiorari",
+              "Habeas Corpus",
+              "Mandamus"
+            ],
+            "hi": [
+              "अधिकार पृच्छा",
+              "उत्प्रेषण",
+              "बंदी प्रत्यक्षीकरण",
+              "परमादेश"
+            ],
+            "mr": [
+              "अधिकारपृच्छा",
+              "उत्प्रेषण",
+              "बंदी प्रत्यक्षीकरण",
+              "परमादेश"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_088460a783",
+          "hash": "088460a7831e5296",
+          "slot_id": "politics",
+          "q": {
+            "en": "At what age is a citizen eligible to contest elections for the Lok Sabha?",
+            "hi": "लोकसभा चुनाव लड़ने के लिए नागरिक की न्यूनतम आयु कितनी होनी चाहिए?",
+            "mr": "लोकसभा निवडणूक लढवण्यासाठी नागरिकाचे किमान वय किती असणे आवश्यक आहे?"
+          },
+          "options": {
+            "en": [
+              "35 years",
+              "25 years",
+              "21 years",
+              "30 years"
+            ],
+            "hi": [
+              "35 वर्ष",
+              "25 वर्ष",
+              "21 वर्ष",
+              "30 वर्ष"
+            ],
+            "mr": [
+              "३५ वर्षे",
+              "२५ वर्षे",
+              "२१ वर्षे",
+              "३० वर्षे"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_9121ec64ce",
+          "hash": "9121ec64ce589a32",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which Constitutional Amendment added Fundamental Duties to the Constitution?",
+            "hi": "किस संविधान संशोधन द्वारा संविधान में मौलिक कर्तव्यों को जोड़ा गया?",
+            "mr": "कोणत्या घटनादुरुस्तीद्वारे संविधानात मूलभूत कर्तव्यांचा समावेश करण्यात आला?"
+          },
+          "options": {
+            "en": [
+              "44th Amendment",
+              "73rd Amendment",
+              "86th Amendment",
+              "42nd Amendment"
+            ],
+            "hi": [
+              "44वां संशोधन",
+              "73वां संशोधन",
+              "86वां संशोधन",
+              "42वां संशोधन"
+            ],
+            "mr": [
+              "४४ वी घटनादुरुस्ती",
+              "७३ वी घटनादुरुस्ती",
+              "८६ वी घटनादुरुस्ती",
+              "४२ वी घटनादुरुस्ती"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_e4d0b69354",
+          "hash": "e4d0b693549219fb",
+          "slot_id": "politics",
+          "q": {
+            "en": "Who has the final authority to interpret the Constitution of India?",
+            "hi": "भारतीय संविधान की व्याख्या करने का अंतिम अधिकार किसके पास है?",
+            "mr": "भारतीय संविधानाचा अर्थ लावण्याचा अंतिम अधिकार कोणाकडे आहे?"
+          },
+          "options": {
+            "en": [
+              "Supreme Court",
+              "Parliament",
+              "Law Ministry",
+              "President"
+            ],
+            "hi": [
+              "सर्वोच्च न्यायालय",
+              "संसद",
+              "कानून मंत्रालय",
+              "राष्ट्रपति"
+            ],
+            "mr": [
+              "सर्वोच्च न्यायालय",
+              "संसद",
+              "कायदा मंत्रालय",
+              "राष्ट्रपती"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_2894d76511",
+          "hash": "2894d7651136e28f",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which schedule of the Indian Constitution contains the list of recognized languages?",
+            "hi": "भारतीय संविधान की किस अनुसूची में मान्यता प्राप्त भाषाओं की सूची है?",
+            "mr": "भारतीय संविधानाच्या कोणत्या अनुसूचीमध्ये मान्यताप्राप्त भाषांची सूची आहे?"
+          },
+          "options": {
+            "en": [
+              "10th Schedule",
+              "9th Schedule",
+              "8th Schedule",
+              "7th Schedule"
+            ],
+            "hi": [
+              "दसवीं अनुसूची",
+              "नौवीं अनुसूची",
+              "आठवीं अनुसूची",
+              "सातवीं अनुसूची"
+            ],
+            "mr": [
+              "१० वी अनुसूची",
+              "९ वी अनुसूची",
+              "८ वी अनुसूची",
+              "७ वी अनुसूची"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "awards_movies",
+      "name": {
+        "en": "Awards & Movies",
+        "hi": "पुरस्कार व सिनेमा",
+        "mr": "पुरस्कार व चित्रपट"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "awar_a5df137a60",
+          "hash": "a5df137a602c13b9",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Who won the Dadasaheb Phalke Award for the year 2021?",
+            "hi": "वर्ष 2021 के लिए दादा साहब फाल्के पुरस्कार किसने जीता?",
+            "mr": "वर्ष 2021 साठी दादासाहेब फाळके पुरस्कार कोणी जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Amitabh Bachchan",
+              "Asha Parekh",
+              "Rajinikanth",
+              "Waheeda Rehman"
+            ],
+            "hi": [
+              "अमिताभ बच्चन",
+              "आशा Parekh",
+              "रजनीकांत",
+              "वहीदा रहमान"
+            ],
+            "mr": [
+              "अमिताभ बच्चन",
+              "आशा पारेख",
+              "रजनीकांत",
+              "वहीदा रहमान"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_3f71dd11f8",
+          "hash": "3f71dd11f8ccf920",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which film won the Best Feature Film award at the 69th National Film Awards?",
+            "hi": "69वें राष्ट्रीय फिल्म पुरस्कारों में किस फिल्म ने सर्वश्रेष्ठ फीचर फिल्म का पुरस्कार जीता?",
+            "mr": "69 व्या राष्ट्रीय चित्रपट पुरस्कारांमध्ये कोणत्या चित्रपटाने सर्वोत्कृष्ट फीचर फिल्मचा पुरस्कार जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Pushpa",
+              "Shershaah",
+              "Rocketry",
+              "Kantara"
+            ],
+            "hi": [
+              "पुष्पा",
+              "शेरशाह",
+              "रॉकेट्री",
+              "कांतारा"
+            ],
+            "mr": [
+              "पुष्पा",
+              "शेरशाह",
+              "रॉकेट्री",
+              "कांतारा"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_b7c9a16493",
+          "hash": "b7c9a16493df9aab",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Who received the 53rd Dadasaheb Phalke Award?",
+            "hi": "53वां दादा साहब फाल्के पुरस्कार किसे मिला?",
+            "mr": "53 वा दादासाहेब फाळके पुरस्कार कोणाला मिळाला?"
+          },
+          "options": {
+            "en": [
+              "Asha Parekh",
+              "Vinod Khanna",
+              "Waheeda Rehman",
+              "Lata Mangeshkar"
+            ],
+            "hi": [
+              "आशा पारेख",
+              "विनोद खन्ना",
+              "वहीदा रहमान",
+              "लता मंगेशकर"
+            ],
+            "mr": [
+              "आशा पारेख",
+              "विनोद खन्ना",
+              "वहीदा रहमान",
+              "लता मंगेशकर"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_ae53ad01ad",
+          "hash": "ae53ad01ad888fa0",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which Indian song won the Oscar for Best Original Song in 2023?",
+            "hi": "किस भारतीय गाने ने 2023 में सर्वश्रेष्ठ मूल गाने का ऑस्कर जीता?",
+            "mr": "कोणत्या भारतीय गाण्याने 2023 मध्ये सर्वोत्कृष्ट मूळ गाण्याचा ऑस्कर जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Naatu Naatu",
+              "Chaleya",
+              "Jai Ho",
+              "Gully Boy"
+            ],
+            "hi": [
+              "नाटू नाटू",
+              "चलेगा",
+              "जय हो",
+              "गली बॉय"
+            ],
+            "mr": [
+              "नाटू नाटू",
+              "चलेगा",
+              "जय हो",
+              "गल्ली बॉय"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_4bb1ba9026",
+          "hash": "4bb1ba90263c3619",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Who won the Best Actor award at the 69th National Film Awards?",
+            "hi": "69वें राष्ट्रीय फिल्म पुरस्कार में सर्वश्रेष्ठ अभिनेता का पुरस्कार किसने जीता?",
+            "mr": "69 व्या राष्ट्रीय चित्रपट पुरस्कारात सर्वोत्कृष्ट अभिनेत्याचा पुरस्कार कोणी जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Allu Arjun",
+              "Pankaj Tripathi",
+              "Shah Rukh Khan",
+              "Ranbir Kapoor"
+            ],
+            "hi": [
+              "अल्लू अर्जुन",
+              "पंकज त्रिपाठी",
+              "शाहरुख खान",
+              "रणबीर कपूर"
+            ],
+            "mr": [
+              "अल्लू अर्जुन",
+              "पंकज त्रिपाठी",
+              "शाहरुख खान",
+              "रणबीर कपूर"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_c50b18380e",
+          "hash": "c50b18380e311510",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which documentary won the Oscar at the 95th Academy Awards?",
+            "hi": "95वें अकादमी पुरस्कारों में किस डॉक्यूमेंट्री ने ऑस्कर जीता?",
+            "mr": "95 व्या अकादमी पुरस्कारांमध्ये कोणत्या माहितीपटाने ऑस्कर जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Period. End of Sentence.",
+              "The Elephant Whisperers",
+              "All That Breathes",
+              "Writing with Fire"
+            ],
+            "hi": [
+              "पीरियड. एंड ऑफ सेंटेंस.",
+              "द एलिफेंट व्हिस्परर्स",
+              "ऑल दैट ब्रीथ्स",
+              "राइटिंग विद फायर"
+            ],
+            "mr": [
+              "पिरेड. एंड ऑफ सेंटन्स.",
+              "द एलिफेंट व्हिस्परर्स",
+              "ऑल दॅट ब्रीथ्स",
+              "राइटिंग विथ फायर"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_d2eb230642",
+          "hash": "d2eb230642d6d4ea",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Who won the Filmfare Award for Best Actor in 2024 (69th Edition)?",
+            "hi": "2024 में (69वें संस्करण) सर्वश्रेष्ठ अभिनेता का फिल्मफेयर पुरस्कार किसने जीता?",
+            "mr": "2024 मध्ये (69 व्या आवृत्तीत) सर्वोत्कृष्ट अभिनेत्याचा फिल्मफेअर पुरस्कार कोणी जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Ranveer Singh",
+              "Ranbir Kapoor",
+              "Shah Rukh Khan",
+              "Vicky Kaushal"
+            ],
+            "hi": [
+              "रणवीर सिंह",
+              "रणबीर कपूर",
+              "शाहरुख खान",
+              "विकी कौशल"
+            ],
+            "mr": [
+              "रणवीर सिंग",
+              "रणबीर कपूर",
+              "शाहरुख खान",
+              "विकी कौशल"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_0a1f40337f",
+          "hash": "0a1f40337f1a6e05",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which movie won Best Film at the 69th Filmfare Awards in 2024?",
+            "hi": "2024 में 69वें फिल्मफेयर पुरस्कारों में किस फिल्म ने सर्वश्रेष्ठ फिल्म का पुरस्कार जीता?",
+            "mr": "2024 मधील 69 व्या फिल्मफेअर पुरस्कारांमध्ये कोणत्या चित्रपटाने सर्वोत्कृष्ट चित्रपटाचा पुरस्कार जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Jawan",
+              "12th Fail",
+              "Animal",
+              "Pathaan"
+            ],
+            "hi": [
+              "जवान",
+              "12वीं फेल",
+              "एनिमल",
+              "पठान"
+            ],
+            "mr": [
+              "जवान",
+              "12 वी फेल",
+              "ॲनिमल",
+              "पठाण"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_9fb0475485",
+          "hash": "9fb0475485a0fbc5",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Who directed the critically acclaimed Hindi film '12th Fail' (2023)?",
+            "hi": "समीक्षकों द्वारा प्रशंसित हिंदी फिल्म '12वीं फेल' (2023) का निर्देशन किसने किया?",
+            "mr": "समीक्षकांची प्रशंसा मिळालेल्या '12th फेल' (2023) या हिंदी चित्रपटाचे दिग्दर्शन कोणी केले?"
+          },
+          "options": {
+            "en": [
+              "Vidhu Vinod Chopra",
+              "Karan Johar",
+              "Rajkumar Hirani",
+              "Anurag Kashyap"
+            ],
+            "hi": [
+              "विधु विनोद चोपड़ा",
+              "करण जौहर",
+              "राजकुमार हिरानी",
+              "अनुराग कश्यप"
+            ],
+            "mr": [
+              "विधु विनोद चोप्रा",
+              "करण जोहर",
+              "राजकुमार हिरानी",
+              "अनुराग कश्यप"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_f35a760509",
+          "hash": "f35a760509a30be5",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Who won the Best Actress award at the 69th National Film Awards?",
+            "hi": "69वें राष्ट्रीय फिल्म पुरस्कार में सर्वश्रेष्ठ अभिनेत्री का पुरस्कार किसने जीता?",
+            "mr": "69 व्या राष्ट्रीय चित्रपट पुरस्कारात सर्वोत्कृष्ट अभिनेत्रीचा पुरस्कार कोणी जिंकला?"
+          },
+          "options": {
+            "en": [
+              "Tabu",
+              "Alia Bhatt and Kriti Sanon",
+              "Deepika Padukone",
+              "Kangana Ranaut"
+            ],
+            "hi": [
+              "तब्बू",
+              "आलिया भट्ट और कृति सनोन",
+              "दीपिका पादुकोण",
+              "कंगना रनौत"
+            ],
+            "mr": [
+              "टब्बू",
+              "आलिया भट्ट आणि क्रिती सेनॉन",
+              "दीपिका पदुकोण",
+              "कंगना राणौत"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "govt_schemes",
+      "name": {
+        "en": "Government Schemes",
+        "hi": "सरकारी योजनाएं",
+        "mr": "सरकारी योजना"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "govt_20bb191ece",
+          "hash": "20bb191ecee493fd",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "How many non-fossil power GW has India crossed as per MNRE Year-End Review 2026?",
+            "hi": "MNRE वर्ष-अंत समीक्षा 2026 के अनुसार भारत ने कितने GW गैर-जीवाश्म ऊर्जा को पार किया है?",
+            "mr": "MNRE वर्ष-अखेर पुनरावलोकन २०२६ नुसार भारताने किती GW गैर-जीवाश्म ऊर्जा पार केली आहे?"
+          },
+          "options": {
+            "en": [
+              "250 GW",
+              "300 GW",
+              "150 GW",
+              "200 GW"
+            ],
+            "hi": [
+              "250 GW",
+              "300 GW",
+              "150 GW",
+              "200 GW"
+            ],
+            "mr": [
+              "२५० GW",
+              "३०० GW",
+              "१५० GW",
+              "२०० GW"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_181768db16",
+          "hash": "181768db167f9adf",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "Which scheme is considering battery storage for solar power after sunset?",
+            "hi": "सूर्यास्त के बाद सौर ऊर्जा के लिए कौन सी योजना बैटरी स्टोरेज पर विचार कर रही है?",
+            "mr": "सूर्यास्तानंतर सौर ऊर्जेसाठी कोणती योजना बॅटरी स्टोरेजचा विचार करत आहे?"
+          },
+          "options": {
+            "en": [
+              "PM Surya Ghar 2.0",
+              "National Solar Mission",
+              "PM Kusum Yojana",
+              "Solar Roof Scheme"
+            ],
+            "hi": [
+              "PM Surya Ghar 2.0",
+              "National Solar Mission",
+              "PM Kusum Yojana",
+              "Solar Roof Scheme"
+            ],
+            "mr": [
+              "PM Surya Ghar 2.0",
+              "National Solar Mission",
+              "PM Kusum Yojana",
+              "Solar Roof Scheme"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_e0cca02a2c",
+          "hash": "e0cca02a2ce1297f",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "How many houses are targeted to get free electricity under the Muft Bijli Yojana?",
+            "hi": "मुफ्त बिजली योजना के तहत कितने घरों को मुफ्त बिजली देने का लक्ष्य है?",
+            "mr": "मुफ्त वीज योजनेअंतर्गत किती घरांना मोफत वीज देण्याचे लक्ष्य आहे?"
+          },
+          "options": {
+            "en": [
+              "2 Crore",
+              "50 Lakh",
+              "3 Crore",
+              "1 Crore"
+            ],
+            "hi": [
+              "2 करोड़",
+              "50 लाख",
+              "3 करोड़",
+              "1 करोड़"
+            ],
+            "mr": [
+              "२ कोटी",
+              "५० लाख",
+              "३ कोटी",
+              "१ कोटी"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_e1920e5501",
+          "hash": "e1920e55012b1a22",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "Which state cabinet approved a Rs 10 lakh cashless health cover under Swasthya Bima?",
+            "hi": "किस राज्य मंत्रिमंडल ने स्वास्थ्य बीमा के तहत 10 लाख रुपये के नकदी रहित स्वास्थ्य कवर को मंजूरी दी?",
+            "mr": "कोणत्या राज्याच्या मंत्रिमंडळाने आरोग्य विम्यांतर्गत १० लाख रुपयांच्या कॅशलेस आरोग्य कव्हरला मंजुरी दिली?"
+          },
+          "options": {
+            "en": [
+              "Gujarat",
+              "Madhya Pradesh",
+              "Uttar Pradesh",
+              "Himachal Pradesh"
+            ],
+            "hi": [
+              "गुजरात",
+              "मध्य प्रदेश",
+              "उत्तर प्रदेश",
+              "हिमाचल प्रदेश"
+            ],
+            "mr": [
+              "गुजरात",
+              "मध्य प्रदेश",
+              "उत्तर प्रदेश",
+              "हिमाचल प्रदेश"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_a6d9817adc",
+          "hash": "a6d9817adc290043",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "What is the outlay approved by the Cabinet for floating solar power projects?",
+            "hi": "फ्लोटिंग सोलर पावर प्रोजेक्ट्स के लिए कैबिनेट द्वारा स्वीकृत परिव्यय कितना है?",
+            "mr": "फ्लोटिंग सोलर पॉवर प्रकल्पांसाठी मंत्रिमंडळाने मंजूर केलेली तरतूद किती आहे?"
+          },
+          "options": {
+            "en": [
+              "₹4,070 crore",
+              "₹6,070 crore",
+              "₹5,070 crore",
+              "₹3,070 crore"
+            ],
+            "hi": [
+              "₹4,070 करोड़",
+              "₹6,070 करोड़",
+              "₹5,070 करोड़",
+              "₹3,070 करोड़"
+            ],
+            "mr": [
+              "₹४,०७० कोटी",
+              "₹६,०७० कोटी",
+              "₹५,०७० कोटी",
+              "₹३,०७० कोटी"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_4e9280f9d6",
+          "hash": "4e9280f9d6bbd9af",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "Roughly how many first-time employees received job incentives under PM Viksit Bharat Rojgar Yojana?",
+            "hi": "पीएम विकसित भारत रोजगार योजना के तहत लगभग कितने पहली बार के कर्मचारियों को नौकरी प्रोत्साहन मिला?",
+            "mr": "पीएम विकसित भारत रोजगार योजनेअंतर्गत अंदाजे किती प्रथमच नोकरी करणाऱ्या कर्मचाऱ्यांना प्रोत्साहन मिळाले?"
+          },
+          "options": {
+            "en": [
+              "15 Lakh",
+              "20 Lakh",
+              "10 Lakh",
+              "25 Lakh"
+            ],
+            "hi": [
+              "15 लाख",
+              "20 लाख",
+              "10 लाख",
+              "25 लाख"
+            ],
+            "mr": [
+              "१५ लाख",
+              "२० लाख",
+              "१० लाख",
+              "२५ लाख"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_a8c13f0e35",
+          "hash": "a8c13f0e353e7e75",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "The Cabinet was likely to approve how many additional houses in PM Gramin Awas Yojana?",
+            "hi": "कैबिनेट ने पीएम ग्रामीण आवास योजना में कितने अतिरिक्त घरों को मंजूरी देने की संभावना जताई?",
+            "mr": "कॅबिनेटने पीएम ग्रामीण आवास योजनेत किती अतिरिक्त घरांना मंजुरी देण्याची शक्यता वर्तवली?"
+          },
+          "options": {
+            "en": [
+              "3 Crore",
+              "2 Crore",
+              "1 Crore",
+              "4 Crore"
+            ],
+            "hi": [
+              "3 करोड़",
+              "2 करोड़",
+              "1 करोड़",
+              "4 करोड़"
+            ],
+            "mr": [
+              "३ कोटी",
+              "२ कोटी",
+              "१ कोटी",
+              "४ कोटी"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_8ac9390e3f",
+          "hash": "8ac9390e3f24d4db",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "How much amount was credited to 1 crore women's accounts under CM KAMAL Yojana?",
+            "hi": "सीएम कमल योजना के तहत 1 करोड़ महिलाओं के खातों में कितनी राशि जमा की गई?",
+            "mr": "मुख्यमंत्री कमल योजनेअंतर्गत १ कोटी महिलांच्या खात्यात किती रक्कम जमा करण्यात आली?"
+          },
+          "options": {
+            "en": [
+              "₹5,000",
+              "₹10,000",
+              "₹1,000",
+              "₹25,000"
+            ],
+            "hi": [
+              "₹5,000",
+              "₹10,000",
+              "₹1,000",
+              "₹25,000"
+            ],
+            "mr": [
+              "₹५,०००",
+              "₹१०,०००",
+              "₹१,०००",
+              "₹२५,०००"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_1d84aa3a1f",
+          "hash": "1d84aa3a1f5807a6",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "In which city did PM Modi participate in Nari Samman Karyakram and launch CM Kamal Yojana?",
+            "hi": "पीएम मोदी ने किस शहर में नारी सम्मान कार्यक्रम में भाग लिया और सीएम कमल योजना शुरू की?",
+            "mr": "पंतप्रधान मोदींनी कोणत्या शहरात नारी सन्मान कार्यक्रमात सहभाग घेतला आणि सीएम कमल योजना सुरू केली?"
+          },
+          "options": {
+            "en": [
+              "Varanasi",
+              "Patna",
+              "Lucknow",
+              "Bhopal"
+            ],
+            "hi": [
+              "वाराणसी",
+              "पटना",
+              "लखनऊ",
+              "भोपाल"
+            ],
+            "mr": [
+              "वाराणसी",
+              "पाटणा",
+              "लखनौ",
+              "भोपाळ"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_43ba635194",
+          "hash": "43ba63519437095a",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "The PM Surya Ghar scheme crossed which household milestone, adding 22 GW rooftop solar?",
+            "hi": "पीएम सूर्य घर योजना ने 22 GW रूफटॉप सोलर जोड़ते हुए किस घरेलू मील के पत्थर को पार किया?",
+            "mr": "पीएम सूर्य घर योजनेने २२ GW रूफटॉप सोलर जोडत कोणता कौटुंबिक टप्पा पार केला?"
+          },
+          "options": {
+            "en": [
+              "25 Lakh",
+              "75 Lakh",
+              "100 Lakh",
+              "50 Lakh"
+            ],
+            "hi": [
+              "25 लाख",
+              "75 लाख",
+              "100 लाख",
+              "50 लाख"
+            ],
+            "mr": [
+              "२५ लाख",
+              "७५ लाख",
+              "१०० लाख",
+              "५० लाख"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "famous_places",
+      "name": {
+        "en": "Famous Places",
+        "hi": "प्रसिद्ध स्थान",
+        "mr": "प्रसिद्ध ठिकाणे"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "famo_820cffd48f",
+          "hash": "820cffd48fe57bc8",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Where is the famous Sun Temple located?",
+            "hi": "प्रसिद्ध सूर्य मंदिर कहाँ स्थित है?",
+            "mr": "प्रसिद्ध सूर्य मंदिर कुठे स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Konark",
+              "Cuttack",
+              "Bhubaneswar",
+              "Puri"
+            ],
+            "hi": [
+              "कोणार्क",
+              "कटक",
+              "भुवनश्वर",
+              "पुरी"
+            ],
+            "mr": [
+              "कोणार्क",
+              "कटक",
+              "भुवनेश्वर",
+              "पुरी"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_3e76855f05",
+          "hash": "3e76855f05145219",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "The Gateway of India is situated in which city?",
+            "hi": "गेटवे ऑफ़ इंडिया किस शहर में स्थित है?",
+            "mr": "गेटवे ऑफ इंडिया कोणत्या शहरात स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Mumbai",
+              "Kolkata",
+              "New Delhi",
+              "Chennai"
+            ],
+            "hi": [
+              "मुंबई",
+              "कोलकाता",
+              "नई दिल्ली",
+              "चेन्नई"
+            ],
+            "mr": [
+              "मुंबई",
+              "कोलकाता",
+              "नवी दिल्ली",
+              "चेन्नई"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_1e03765ba5",
+          "hash": "1e03765ba5ec960b",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "In which city is the Taj Mahal situated?",
+            "hi": "ताजमहल किस शहर में स्थित है?",
+            "mr": "ताजमहल कोणत्या शहरात स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Delhi",
+              "Lucknow",
+              "Agra",
+              "Jaipur"
+            ],
+            "hi": [
+              "दिल्ली",
+              "लखनऊ",
+              "आगरा",
+              "जयपुर"
+            ],
+            "mr": [
+              "दिल्ली",
+              "लखनऊ",
+              "आग्रा",
+              "जयपूर"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_9f52a3e49b",
+          "hash": "9f52a3e49bba8811",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Victoria Memorial is a landmark located in?",
+            "hi": "विक्टोरिया मेमोरियल कहाँ स्थित एक स्मारक है?",
+            "mr": "व्हिक्टोरिया मेमोरियल हे ठिकाण कुठे स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Mumbai",
+              "Chennai",
+              "Kolkata",
+              "Bengaluru"
+            ],
+            "hi": [
+              "मुंबई",
+              "चेन्नई",
+              "कोलकाता",
+              "बेंगलुरु"
+            ],
+            "mr": [
+              "मुंबई",
+              "चेन्नई",
+              "कोलकाता",
+              "बंगळुरू"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_07033feb6a",
+          "hash": "07033feb6a72aac1",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Charminar is a historical monument located in?",
+            "hi": "चारमीनार एक ऐतिहासिक स्मारक कहाँ स्थित है?",
+            "mr": "चारमीनार हे ऐतिहासिक स्मारक कुठे स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Lucknow",
+              "Ahmedabad",
+              "Bhopal",
+              "Hyderabad"
+            ],
+            "hi": [
+              "लखनऊ",
+              "अहमदाबाद",
+              "भोपाल",
+              "हैदराबाद"
+            ],
+            "mr": [
+              "लखनऊ",
+              "अहमदाबाद",
+              "भोपाळ",
+              "हैदराबाद"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_9d8e5b1f2a",
+          "hash": "9d8e5b1f2ab1eccd",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Hawa Mahal, the Palace of Winds, is in?",
+            "hi": "हवा महल, हवाओं का महल, कहाँ स्थित है?",
+            "mr": "हवा महल कुठे स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Ajmer",
+              "Udaipur",
+              "Jaipur",
+              "Jodhpur"
+            ],
+            "hi": [
+              "अजमेर",
+              "उदयपुर",
+              "जयपुर",
+              "जोधपुर"
+            ],
+            "mr": [
+              "अजमेर",
+              "उदयपूर",
+              "जयपूर",
+              "जोधपूर"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_97bde9fb30",
+          "hash": "97bde9fb30d0b4b2",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Red Fort is situated in which Indian city?",
+            "hi": "लाल किला किस भारतीय शहर में स्थित है?",
+            "mr": "लाल किल्ला कोणत्या भारतीय शहरात स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Agra",
+              "New Delhi",
+              "Jaipur",
+              "Lahore"
+            ],
+            "hi": [
+              "आगरा",
+              "नई दिल्ली",
+              "जयपुर",
+              "लाहौर"
+            ],
+            "mr": [
+              "आग्रा",
+              "नवी दिल्ली",
+              "जयपूर",
+              "लाहोर"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_6d9d89a4e0",
+          "hash": "6d9d89a4e09275fd",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Mysore Palace is the official residence of which dynasty?",
+            "hi": "मैसूर पैलेस किस राजवंश का आधिकारिक निवास था?",
+            "mr": "म्हैसूर पॅलेस हे कोणत्या राजघराण्याचे अधिकृत निवासस्थान आहे?"
+          },
+          "options": {
+            "en": [
+              "Peshwas",
+              "Cholas",
+              "Wadiyars",
+              "Hoysalas"
+            ],
+            "hi": [
+              "पेशवा",
+              "चोल",
+              "वाडियार",
+              "होयसल"
+            ],
+            "mr": [
+              "पेशवे",
+              "चोल",
+              "वाडियार",
+              "होयसळ"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_046f578ebc",
+          "hash": "046f578ebc7b32dc",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "The Ajanta and Ellora caves are located near which city?",
+            "hi": "अजंता और एलोरा की गुफाएँ किस शहर के पास स्थित हैं?",
+            "mr": "अजिंठा आणि एलोरा लेण्या कोणत्या शहरा जवळ आहेत?"
+          },
+          "options": {
+            "en": [
+              "Chhatrapati Sambhajinagar",
+              "Mumbai",
+              "Pune",
+              "Nashik"
+            ],
+            "hi": [
+              "छत्रपति संभाजीनगर",
+              "मुंबई",
+              "पुणे",
+              "नासिक"
+            ],
+            "mr": [
+              "छत्रपती संभाजीनगर",
+              "मुंबई",
+              "पुणे",
+              "नाशिक"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_82db2bdbdd",
+          "hash": "82db2bdbdd852252",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Golden Temple (Sri Harmandir Sahib) is located in?",
+            "hi": "स्वर्ण मंदिर (श्री हरमंदिर साहिब) कहाँ स्थित है?",
+            "mr": "सुवर्ण मंदिर (श्री हरमंदिर साहेब) कुठे स्थित आहे?"
+          },
+          "options": {
+            "en": [
+              "Ludhiana",
+              "Amritsar",
+              "Chandigarh",
+              "Jalandhar"
+            ],
+            "hi": [
+              "लुधियाना",
+              "अमृतसर",
+              "चंडीगढ़",
+              "जालंधर"
+            ],
+            "mr": [
+              "लुधियाना",
+              "अमृतसर",
+              "चंदीगड",
+              "जालंधर"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "current_affairs",
+      "name": {
+        "en": "Current Affairs",
+        "hi": "करंट अफेयर्स",
+        "mr": "चालू घडामोडी"
+      },
+      "kind": "category",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "curr_aa696c1736",
+          "hash": "aa696c17363c3965",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Who announced the full list of National Sports Awards 2025 Arjuna Award winners?",
+            "hi": "राष्ट्रीय खेल पुरस्कार 2025 के अर्जुन पुरस्कार विजेताओं की पूरी सूची की घोषणा किसने की?",
+            "mr": "राष्ट्रीय क्रीडा पुरस्कार 2025 च्या अर्जुन पुरस्कार विजेत्यांची संपूर्ण यादी कोणी जाहीर केली?"
+          },
+          "options": {
+            "en": [
+              "BCCI",
+              "Prime Minister Office",
+              "Ministry of Home Affairs",
+              "Sports Ministry"
+            ],
+            "hi": [
+              "बीसीसीआई",
+              "प्रधान मंत्री कार्यालय",
+              "गृह मंत्रालय",
+              "खेल मंत्रालय"
+            ],
+            "mr": [
+              "बीसीसीआय",
+              "पंतप्रधान कार्यालय",
+              "गृह मंत्रालय",
+              "क्रीडा मंत्रालय"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_c1e1b8519a",
+          "hash": "c1e1b8519a25e471",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "On which day are the National Sports Awards 2025 scheduled to be given?",
+            "hi": "राष्ट्रीय खेल पुरस्कार 2025 किस दिन दिए जाने निर्धारित हैं?",
+            "mr": "राष्ट्रीय क्रीडा पुरस्कार 2025 कोणत्या दिवशी प्रदान केले जाणार आहेत?"
+          },
+          "options": {
+            "en": [
+              "Thursday",
+              "Saturday",
+              "Sunday",
+              "Friday"
+            ],
+            "hi": [
+              "गुरुवार",
+              "शनिवार",
+              "रविवार",
+              "शुक्रवार"
+            ],
+            "mr": [
+              "गुरुवार",
+              "शनिवार",
+              "रविवार",
+              "शुक्रवार"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_332cfff5e5",
+          "hash": "332cfff5e5b620c5",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "For which exam do Physics Wallah's top videos cover International and National Current Affairs?",
+            "hi": "फिजिक्सवाला के शीर्ष वीडियो किस परीक्षा के लिए राष्ट्रीय और अंतर्राष्ट्रीय करंट अफेयर्स कवर करते हैं?",
+            "mr": "फिजिक्सवालाचे शीर्ष व्हिडिओ कोणत्या परीक्षेसाठी राष्ट्रीय आणि आंतरराष्ट्रीय चालू घडामोडी कव्हर करतात?"
+          },
+          "options": {
+            "en": [
+              "CSEET",
+              "IBPS PO",
+              "SSC CGL",
+              "UPSC"
+            ],
+            "hi": [
+              "CSEET",
+              "IBPS PO",
+              "SSC CGL",
+              "UPSC"
+            ],
+            "mr": [
+              "CSEET",
+              "IBPS PO",
+              "SSC CGL",
+              "UPSC"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_235e687b57",
+          "hash": "235e687b5701161a",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Which Ministry officially announced the National Sports Awards 2025 winners?",
+            "hi": "किस मंत्रालय ने आधिकारिक तौर पर राष्ट्रीय खेल पुरस्कार 2025 विजेताओं की घोषणा की?",
+            "mr": "कोणत्या मंत्रालयाने अधिकृतपणे राष्ट्रीय क्रीडा पुरस्कार 2025 विजेत्यांची घोषणा केली?"
+          },
+          "options": {
+            "en": [
+              "Ministry of Finance",
+              "Ministry of Culture",
+              "Ministry of Youth Affairs and Sports",
+              "Ministry of Education"
+            ],
+            "hi": [
+              "वित्त मंत्रालय",
+              "संस्कृति मंत्रालय",
+              "युवा मामले और खेल मंत्रालय",
+              "शिक्षा मंत्रालय"
+            ],
+            "mr": [
+              "वित्त मंत्रालय",
+              "संस्कृती मंत्रालय",
+              "युवा व्यवहार आणि क्रीडा मंत्रालय",
+              "शिक्षण मंत्रालय"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_5a92aefdfe",
+          "hash": "5a92aefdfea75a42",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Which prestigious awards list was recently announced by the Sports Ministry for 2025?",
+            "hi": "खेल मंत्रालय द्वारा हाल ही में 2025 के लिए किस प्रतिष्ठित पुरस्कार सूची की घोषणा की गई?",
+            "mr": "क्रीडा मंत्रालयाद्वारे नुकतीच 2025 साठी कोणती प्रतिष्ठित पुरस्कार यादी जाहीर करण्यात आली?"
+          },
+          "options": {
+            "en": [
+              "Sahitya Akademi Awards",
+              "Padma Awards",
+              "National Sports Awards",
+              "National Film Awards"
+            ],
+            "hi": [
+              "साहित्य अकादमी पुरस्कार",
+              "पद्म पुरस्कार",
+              "राष्ट्रीय खेल पुरस्कार",
+              "राष्ट्रीय फिल्म पुरस्कार"
+            ],
+            "mr": [
+              "साहित्य अकादमी पुरस्कार",
+              "पद्म पुरस्कार",
+              "राष्ट्रीय क्रीडा पुरस्कार",
+              "राष्ट्रीय चित्रपट पुरस्कार"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_b7c94aaaf0",
+          "hash": "b7c94aaaf044de13",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Which specific award winners list was highlighted in the National Sports Awards 2025 announcement?",
+            "hi": "राष्ट्रीय खेल पुरस्कार 2025 की घोषणा में किस विशिष्ट पुरस्कार विजेताओं की सूची को उजागर किया गया था?",
+            "mr": "राष्ट्रीय क्रीडा पुरस्कार 2025 च्या घोषणेमध्ये कोणत्या विशिष्ट पुरस्कार विजेत्यांच्या यादीवर प्रकाश टाकला गेला?"
+          },
+          "options": {
+            "en": [
+              "Maulana Abul Kalam Azad Trophy",
+              "Tenzing Norgay Award",
+              "Dhyan Chand Award",
+              "Arjuna Award"
+            ],
+            "hi": [
+              "मौलाना ابुल कलाम आज़ाद ट्रॉफी",
+              "तेनजिंग नोर्गे पुरस्कार",
+              "ध्यानचंद पुरस्कार",
+              "अर्जुन पुरस्कार"
+            ],
+            "mr": [
+              "मौलाना आझाद ट्रॉफी",
+              "तेनझिंग नोर्गे पुरस्कार",
+              "ध्यानचंद पुरस्कार",
+              "अर्जुन पुरस्कार"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_9c46abbddd",
+          "hash": "9c46abbdddbb04ae",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "What is the primary focus of the PW current affairs videos mentioned for competitive exams?",
+            "hi": "प्रतियोगी परीक्षाओं के लिए उल्लिखित पीडब्ल्यू करंट अफेयर्स वीडियो का प्राथमिक फोकस क्या है?",
+            "mr": "स्पर्धा परीक्षांसाठी उल्लेख केलेल्या पीडब्ल्यू चालू घडामोडींच्या व्हिडिओंचे प्राथमिक फोकस काय आहे?"
+          },
+          "options": {
+            "en": [
+              "International and National Current Affairs",
+              "Quantum Physics",
+              "Ancient History",
+              "State Budget Analysis"
+            ],
+            "hi": [
+              "अंतर्राष्ट्रीय और राष्ट्रीय करंट अफेयर्स",
+              "क्वांटम भौतिकी",
+              "प्राचीन इतिहास",
+              "राज्य बजट विश्लेषण"
+            ],
+            "mr": [
+              "आंतरराष्ट्रीय आणि राष्ट्रीय चालू घडामोडी",
+              "क्वांटम भौतिकी",
+              "प्राचीन इतिहास",
+              "राज्य अर्थसंकल्प विश्लेषण"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_c9d4b7f61b",
+          "hash": "c9d4b7f61bdc61b7",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Who are the recipients featured in the Sports Ministry's full list for the 2025 National Sports Awards?",
+            "hi": "2025 के राष्ट्रीय खेल पुरस्कार के लिए खेल मंत्रालय की पूरी सूची में किसे शामिल किया गया है?",
+            "mr": "2025 च्या राष्ट्रीय क्रीडा पुरस्कारासाठी क्रीडा मंत्रालयाच्या संपूर्ण यादीत कोणाचा समावेश आहे?"
+          },
+          "options": {
+            "en": [
+              "Corporate CEOs",
+              "Civil Servants",
+              "Bollywood Actors",
+              "Athletes and Sports Persons"
+            ],
+            "hi": [
+              "कॉर्पोरेट सीईओ",
+              "सिविल सेवक",
+              "बॉलीवुड अभिनेता",
+              "एथलीट और खिलाड़ी"
+            ],
+            "mr": [
+              "कॉर्पोरेट सीईओ",
+              "सनदी अधिकारी",
+              "बॉलिवूड अभिनेते",
+              "थलीट आणि क्रीडा व्यक्ती"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_973bc63428",
+          "hash": "973bc634289dabab",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "What details along with winners are included in the National Sports Awards 2025 announcements?",
+            "hi": "राष्ट्रीय खेल पुरस्कार 2025 की घोषणा में विजेताओं के साथ और क्या विवरण शामिल हैं?",
+            "mr": "राष्ट्रीय क्रीडा पुरस्कार 2025 च्या घोषणेमध्ये विजेत्यांसह आणखी कोणती तपशील समाविष्ट आहेत?"
+          },
+          "options": {
+            "en": [
+              "Stadium locations",
+              "Prize money and what athletes get",
+              "Brand endorsement deals",
+              "Coach biographies"
+            ],
+            "hi": [
+              "स्टेडियम के स्थान",
+              "इनामी राशि और एथलीटों को क्या मिलता है",
+              "ब्रांड एंडोर्समेंट सौदे",
+              "कोच की जीवनियाँ"
+            ],
+            "mr": [
+              "स्टेडियमची ठिकाणे",
+              "बक्षीस रक्कम आणि क्रीडाडूंना काय मिळते",
+              "ब्रँड कराराचे सौदे",
+              "प्रशिक्षकांचे चरित्र"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_701009ab96",
+          "hash": "701009ab96080d63",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Which educational platform provides top videos on International and National Current Affairs for CSEET?",
+            "hi": "कौन सा शैक्षिक मंच CSEET के लिए अंतर्राष्ट्रीय और राष्ट्रीय करंट अफेयर्स पर शीर्ष वीडियो प्रदान करता है?",
+            "mr": "कोणते शैक्षणिक व्यासपीठ CSEET साठी आंतरराष्ट्रीय आणि राष्ट्रीय चालू घडामोडींवर शीर्ष व्हिडिओ प्रदान करते?"
+          },
+          "options": {
+            "en": [
+              "Physics Wallah",
+              "Adda247",
+              "Unacademy",
+              "Byju's"
+            ],
+            "hi": [
+              "फिजिक्स वाला",
+              "अड्डा247",
+              "अनअकैडमी",
+              "बायजू"
+            ],
+            "mr": [
+              "फिजिक्स वाला",
+              "अड्डा247",
+              "अनअकॅडमी",
+              "बायजू"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "simple_1",
+      "name": {
+        "en": "Simple GK I",
+        "hi": "सरल सामान्य ज्ञान I",
+        "mr": "सोपे सामान्य ज्ञान I"
+      },
+      "kind": "simple",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "simp_5efb50719e",
+          "hash": "5efb50719eb80a11",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which animal is known as the Ship of the Desert?",
+            "hi": "किस जानवर को रेगिस्तान का जहाज कहा जाता है?",
+            "mr": "कोणत्या प्राण्याला वाळवंटातील जहाज म्हटले जाते?"
+          },
+          "options": {
+            "en": [
+              "Horse",
+              "Elephant",
+              "Donkey",
+              "Camel"
+            ],
+            "hi": [
+              "घोड़ा",
+              "हाथी",
+              "गधा",
+              "ऊँट"
+            ],
+            "mr": [
+              "घोडा",
+              "हत्ती",
+              "गाढव",
+              "उंट"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_53f85110c9",
+          "hash": "53f85110c9426476",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "How many days are there in a leap year?",
+            "hi": "लीप वर्ष में कितने दिन होते हैं?",
+            "mr": "लीप वर्षामध्ये किती दिवस असतात?"
+          },
+          "options": {
+            "en": [
+              "364",
+              "366",
+              "367",
+              "365"
+            ],
+            "hi": [
+              "364",
+              "366",
+              "367",
+              "365"
+            ],
+            "mr": [
+              "३६४",
+              "३६६",
+              "३६७",
+              "३६५"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_8cb0f8b364",
+          "hash": "8cb0f8b36408e523",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "What is the national fruit of India?",
+            "hi": "भारत का राष्ट्रीय फल क्या है?",
+            "mr": "भारताचे राष्ट्रीय फळ कोणते आहे?"
+          },
+          "options": {
+            "en": [
+              "Banana",
+              "Apple",
+              "Mango",
+              "Guava"
+            ],
+            "hi": [
+              "केला",
+              "सेब",
+              "आम",
+              "अमरूद"
+            ],
+            "mr": [
+              "केळी",
+              "सफरचंद",
+              "आंबा",
+              "पेरू"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_18b4cfe1ed",
+          "hash": "18b4cfe1ed470cf2",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which organ pumps blood in the human body?",
+            "hi": "मानव शरीर में कौन सा अंग खून पंप करता है?",
+            "mr": "मानवी शरीरात कोणते अंग रक्ताचे पंपिंग करते?"
+          },
+          "options": {
+            "en": [
+              "Lungs",
+              "Kidney",
+              "Heart",
+              "Brain"
+            ],
+            "hi": [
+              "फेफड़े",
+              "गुर्दा",
+              "दिल",
+              "दिमाग"
+            ],
+            "mr": [
+              "फुफ्फुस",
+              "मूत्रपिंड",
+              "हृदय",
+              "दूध"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_e53f9b737f",
+          "hash": "e53f9b737f55e699",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which is the largest continent in the world?",
+            "hi": "दुनिया का सबसे बड़ा महाद्वीप कौन सा है?",
+            "mr": "जगातील सर्वात मोठा खंड कोणता आहे?"
+          },
+          "options": {
+            "en": [
+              "Asia",
+              "Europe",
+              "Africa",
+              "Australia"
+            ],
+            "hi": [
+              "एशिया",
+              "यूरोप",
+              "अफ़्रीका",
+              "ऑस्ट्रेलिया"
+            ],
+            "mr": [
+              "आशिया",
+              "युरोप",
+              "आफ्रिका",
+              "ऑस्ट्रेलियन"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_f0dd88b1b8",
+          "hash": "f0dd88b1b8ae9d96",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "How many colors are there in the Indian National Flag?",
+            "hi": "भारतीय राष्ट्रीय ध्वज में कितने रंग होते हैं?",
+            "mr": "भारतीय राष्ट्रध्वजात किती रंगांचे पट्टे असतात?"
+          },
+          "options": {
+            "en": [
+              "Five",
+              "Three",
+              "Two",
+              "Four"
+            ],
+            "hi": [
+              "पाँच",
+              "तीन",
+              "दो",
+              "चार"
+            ],
+            "mr": [
+              "पाच",
+              "तीन",
+              "दोन",
+              "चार"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_dca11e94a0",
+          "hash": "dca11e94a0415865",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "What is the boiling point of water in Celsius?",
+            "hi": "सेल्सियस में पानी का क्वथनांक कितना होता है?",
+            "mr": "सेल्सियसमध्ये पाण्याचा उत्कलन बिंदू किती असतो?"
+          },
+          "options": {
+            "en": [
+              "50°C",
+              "0°C",
+              "212°C",
+              "100°C"
+            ],
+            "hi": [
+              "50°C",
+              "0°C",
+              "212°C",
+              "100°C"
+            ],
+            "mr": [
+              "५०°C",
+              "०°C",
+              "२१२°C",
+              "१००°C"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_ede3dfdaca",
+          "hash": "ede3dfdaca15bec3",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which planet is known as the Red Planet?",
+            "hi": "किस ग्रह को लाल ग्रह के रूप में जाना जाता है?",
+            "mr": "कोणत्या ग्रहाला लाल ग्रह म्हणून ओळखले जाते?"
+          },
+          "options": {
+            "en": [
+              "Venus",
+              "Jupiter",
+              "Saturn",
+              "Mars"
+            ],
+            "hi": [
+              "शुक्र",
+              "बृहस्पति",
+              "शनि",
+              "मंगल"
+            ],
+            "mr": [
+              "शुक्र",
+              "गुरु",
+              "शनि",
+              "मंगळ"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_a55f7444ec",
+          "hash": "a55f7444eca9fc63",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which is the national bird of India?",
+            "hi": "भारत का राष्ट्रीय पक्षी कौन सा है?",
+            "mr": "भारताचा राष्ट्रपक्ष कोणता आहे?"
+          },
+          "options": {
+            "en": [
+              "Sparrow",
+              "Crow",
+              "Peacock",
+              "Pigeon"
+            ],
+            "hi": [
+              "गौरैया",
+              "कौआ",
+              "मोर",
+              "कबूतर"
+            ],
+            "mr": [
+              "चिमणी",
+              "कावळा",
+              "मोर",
+              "कबुतर"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_c97fab8eaa",
+          "hash": "c97fab8eaaf031c2",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "How many players are in a standard cricket team on the field?",
+            "hi": "मैदान पर मानक क्रिकेट टीम में कितने खिलाड़ी होते हैं?",
+            "mr": "मैदानावर एका मानक क्रिकेट संघात किती खेळाडू असतात?"
+          },
+          "options": {
+            "en": [
+              "11",
+              "12",
+              "9",
+              "10"
+            ],
+            "hi": [
+              "11",
+              "12",
+              "9",
+              "10"
+            ],
+            "mr": [
+              "११",
+              "१२",
+              "९",
+              "१०"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        }
+      ]
+    },
+    {
+      "slot_id": "simple_2",
+      "name": {
+        "en": "Simple GK II",
+        "hi": "सरल सामान्य ज्ञान II",
+        "mr": "सोपे सामान्य ज्ञान II"
+      },
+      "kind": "simple",
+      "count": 10,
+      "questions": [
+        {
+          "qid": "simp_aee112f325",
+          "hash": "aee112f325a3a2f0",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "Which is the national fruit of India?",
+            "hi": "भारत का राष्ट्रीय फल कौन सा है?",
+            "mr": "भारताचे राष्ट्रीय फळ कोणते आहे?"
+          },
+          "options": {
+            "en": [
+              "Mango",
+              "Orange",
+              "Banana",
+              "Apple"
+            ],
+            "hi": [
+              "आम",
+              "संतरा",
+              "केला",
+              "सेब"
+            ],
+            "mr": [
+              "आंबा",
+              "संत्रा",
+              "केळी",
+              "सफरचंद"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_a679e9a63f",
+          "hash": "a679e9a63f26cea7",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "Which festival is known as the Festival of Lights?",
+            "hi": "किस त्योहार को प्रकाश का त्योहार कहा जाता है?",
+            "mr": "कोणता सण दिव्यांचा सण म्हणून ओळखला जातो?"
+          },
+          "options": {
+            "en": [
+              "Eid",
+              "Christmas",
+              "Holi",
+              "Diwali"
+            ],
+            "hi": [
+              "ईद",
+              "क्रिसमस",
+              "होली",
+              "दीपावली"
+            ],
+            "mr": [
+              "ईद",
+              "नाताळ",
+              "होळी",
+              "दिवाळी"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_11331cb881",
+          "hash": "11331cb8815c8eeb",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital of India?",
+            "hi": "भारत की राजधानी क्या है?",
+            "mr": "भारताची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "New Delhi",
+              "Mumbai",
+              "Chennai",
+              "Kolkata"
+            ],
+            "hi": [
+              "नई दिल्ली",
+              "मुंबई",
+              "चेन्नई",
+              "कोलकाता"
+            ],
+            "mr": [
+              "नवी दिल्ली",
+              "मुंबई",
+              "चेन्नई",
+              "कोलकाता"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_a9f7eaf6d5",
+          "hash": "a9f7eaf6d5286725",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "Which is the largest mammal on Earth?",
+            "hi": "पृथ्वी पर सबसे बड़ा स्तनधारी जीव कौन सा है?",
+            "mr": "पृथ्वीवरील सर्वात मोठा सस्तन प्राणी कोणता आहे?"
+          },
+          "options": {
+            "en": [
+              "Shark",
+              "Blue Whale",
+              "Elephant",
+              "Giraffe"
+            ],
+            "hi": [
+              "शार्क",
+              "नीली व्हेल",
+              "हाथी",
+              "जिराफ"
+            ],
+            "mr": [
+              "शार्क",
+              "ब्लू व्हेल",
+              "हत्ती",
+              "जिराफ"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_aa4d6c47f6",
+          "hash": "aa4d6c47f69eacce",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "Which gas do humans need to breathe in to live?",
+            "hi": "जीवित रहने के लिए मनुष्यों को किस गैस की आवश्यकता होती है?",
+            "mr": "जिवंत राहण्यासाठी माणसांना कोणत्या वायूची गरज असते?"
+          },
+          "options": {
+            "en": [
+              "Hydrogen",
+              "Nitrogen",
+              "Carbon Dioxide",
+              "Oxygen"
+            ],
+            "hi": [
+              "हाइड्रोजन",
+              "नाइट्रोजन",
+              "कार्बन डाइऑक्साइड",
+              "ऑक्सीजन"
+            ],
+            "mr": [
+              "हायड्रोजन",
+              "नायट्रोजन",
+              "कार्बन डायऑक्साइड",
+              "ऑक्सिजन"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_79812204f6",
+          "hash": "79812204f6dc5952",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "Which is the smallest continent in the world?",
+            "hi": "दुनिया का सबसे छोटा महाद्वीप कौन सा है?",
+            "mr": "जगातील सर्वात लहान खंड कोणता आहे?"
+          },
+          "options": {
+            "en": [
+              "Asia",
+              "Australia",
+              "Europe",
+              "Antarctica"
+            ],
+            "hi": [
+              "एशिया",
+              "ऑस्ट्रेलिया",
+              "यूरोप",
+              "अंटार्कटिका"
+            ],
+            "mr": [
+              "आशिया",
+              "ऑस्ट्रेलिया",
+              "युरोप",
+              "अंटार्क्टिका"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_8730e35b90",
+          "hash": "8730e35b90031de2",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the boiling point of pure water in Celsius?",
+            "hi": "शुद्ध पानी का क्वथनांक सेल्सियस में कितना होता है?",
+            "mr": "शुद्ध पाण्याचा उकळण्याचा बिंदू सेल्सिअसमध्ये किती असतो?"
+          },
+          "options": {
+            "en": [
+              "212°C",
+              "50°C",
+              "0°C",
+              "100°C"
+            ],
+            "hi": [
+              "212°C",
+              "50°C",
+              "0°C",
+              "100°C"
+            ],
+            "mr": [
+              "२१२°से",
+              "५०°से",
+              "०°से",
+              "१००°से"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_fcc530037c",
+          "hash": "fcc530037c00dd0c",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "Which direction does the sun rise from?",
+            "hi": "सूर्य किस दिशा से उगता है?",
+            "mr": "सूर्य कोणत्या दिशेने उगवतो?"
+          },
+          "options": {
+            "en": [
+              "West",
+              "North",
+              "East",
+              "South"
+            ],
+            "hi": [
+              "पश्चिम",
+              "उत्तर",
+              "पूर्व",
+              "दक्षिण"
+            ],
+            "mr": [
+              "पश्चिम",
+              "उत्तर",
+              "पूर्व",
+              "दक्षिण"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_4156e65bf6",
+          "hash": "4156e65bf6f0199c",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Niue?",
+            "hi": "निउए देश की राजधानी क्या है?",
+            "mr": "न्युए या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Basseterre",
+              "Dublin",
+              "Washington, D.C.",
+              "Alofi"
+            ],
+            "hi": [
+              "बासेटेयर",
+              "डबलिन",
+              "वॉशिंगटन डी॰ सी॰",
+              "अलोफ़ी"
+            ],
+            "mr": [
+              "बासेतेर",
+              "डब्लिन",
+              "वॉशिंग्टन",
+              "अलोफी"
+            ]
+          },
+          "answer_index": 3,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_b9ca513752",
+          "hash": "b9ca5137522d8d3c",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Croatia?",
+            "hi": "क्रोएशिया देश की राजधानी क्या है?",
+            "mr": "क्रोएशिया या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Tehran",
+              "Zagreb",
+              "Kingstown",
+              "Bandar Lengeh"
+            ],
+            "hi": [
+              "तेहरान",
+              "ज़ाग्रेब",
+              "किंग्सटाउन",
+              "Bandar Lengeh"
+            ],
+            "mr": [
+              "तेहरान",
+              "झाग्रेब",
+              "किंग्सटाउन",
+              "Bandar Lengeh"
+            ]
+          },
+          "answer_index": 1,
+          "source": "WikidataVerified"
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "active_model": "gemini-flash-lite-latest",
+    "gemini_calls": 13,
+    "elapsed_sec": 110.2
+  }
+}
