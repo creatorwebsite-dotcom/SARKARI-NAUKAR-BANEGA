@@ -1,0 +1,111 @@
+name: Sarkari Naukar Banega - KBT Daily 100-Question Pool Generator
+
+on:
+  schedule:
+    # Runs every night at 18:00 UTC (11:30 PM IST) to build fresh next-day pool (EN + HI + MR)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+    inputs:
+      triggered_by:
+        description: "Trigger source (manual / admin-panel / cron-job.org)"
+        required: false
+        type: string
+        default: "manual"
+  repository_dispatch:
+    types: [trigger-kbt-pool]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sn-kbt-daily-pool
+  cancel-in-progress: false
+
+jobs:
+  build-kbt-daily-pool:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    env:
+      KBT_GEMINI_API_KEY: ${{ secrets.KBT_GEMINI_API_KEY || secrets.SEO_GEMINI_API_KEY || secrets.CUTOFF_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+      KBT_POOL_PER_SLOT: "10"
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Auto-Discover Active Gemini Model (Safe Fallback)
+        run: |
+          if [ -f gemini_auto_hub.py ] && [ -n "${KBT_GEMINI_API_KEY}" ]; then
+            GEMINI_API_KEY="${KBT_GEMINI_API_KEY}" python -u gemini_auto_hub.py --export-env >> "$GITHUB_ENV" || echo "GEMINI_MODEL=gemini-3.5-flash-lite" >> "$GITHUB_ENV"
+          else
+            echo "GEMINI_MODEL=gemini-3.5-flash-lite" >> "$GITHUB_ENV"
+          fi
+
+      - name: Generate Verified Trilingual KBT Question Pool (8 Categories + 2 Simple)
+        run: |
+          set -euo pipefail
+          python -m py_compile kbt_question_engine.py
+          python -u kbt_question_engine.py
+
+      - name: Zero-Conflict Atomic Commit & Push (kbt_daily_pool.json + kbt_used_hashes.json)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega KBT Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          if [ ! -f kbt_daily_pool.json ]; then
+            echo "kbt_daily_pool.json not found; skipping commit."
+            exit 0
+          fi
+
+          cp -f kbt_daily_pool.json /tmp/kbt_daily_pool.json
+          [ -f kbt_used_hashes.json ] && cp -f kbt_used_hashes.json /tmp/kbt_used_hashes.json
+
+          PUSHED=0
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            cp -f /tmp/kbt_daily_pool.json kbt_daily_pool.json
+            [ -f /tmp/kbt_used_hashes.json ] && cp -f /tmp/kbt_used_hashes.json kbt_used_hashes.json
+            git add -- kbt_daily_pool.json kbt_used_hashes.json 2>/dev/null || true
+
+            if git diff --cached --quiet; then
+              PUSHED=1
+              echo "No pool changes to commit."
+              break
+            fi
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "KBT Daily Trilingual Question Pool Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed KBT daily pool cleanly on attempt ${attempt}."
+              break
+            fi
+            sleep 4
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "Push failed after 5 attempts."
+            exit 1
+          fi
