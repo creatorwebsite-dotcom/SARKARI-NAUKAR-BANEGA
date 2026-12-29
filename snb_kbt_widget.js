@@ -1,30 +1,35 @@
 /**
- * Sarkari Naukar Banega — KBT (Kaun Banega Topper) Frontend Arena (v1.0)
- * ======================================================================
- * Upload to GitHub repo root as: snb_kbt_widget.js
- * Add ONLY ONE line before </body> in index.html (0ms startup lag via idle loader!):
- *   <script>(function(){var s=document.createElement("script");s.src="./snb_kbt_widget.js?t="+Math.floor(Date.now()/300000);s.defer=true;document.body.appendChild(s);})();</script>
+ * Sarkari Naukar Banega — KBT (Kaun Banega Topper) Frontend Arena v2.0
+ * ====================================================================
+ * Upload directly to GitHub repo root as: snb_kbt_widget.js (Overwrite existing file!)
+ * (Zero edits needed in index.html — instant drop-in upgrade!)
  *
- * Features:
- *   - Secondary Spot mount ONLY: Full-width golden-royal card inside USEFUL TOOLS & PREPARATION HUB.
- *   - Brand: "KBT" on top, "Kaun Banega Topper" below, copyright-safe original game-show spotlight stage.
- *   - Book-open small-to-big zoom animation + 3s studio welcome + original Web Audio API sound effects.
- *   - 100% Trilingual (English / हिंदी / मराठी) across Rules, Login, Alerts, Quiz, Scoreboard & Leaderboard.
- *   - Server-verified IST window & daily Mobile/Email duplicate lock (+ optional Admin-toggled @gmail.com OAuth).
- *   - Anti-Cheat: App-switch / Tab-switch / Back -> Auto-Submit | Split-Screen / Floating Window -> BLOCKED (No Auto-Submit).
- *   - Mon–Sat Day-Wise Scorecard + Name & 36 States/UTs ranking form + Top 10 Board + 3-Second "My Rank" Peek.
- *   - Saturday Last-12h Countdown + Sunday Official Top 10 Winners Board (#1 Big Bold Green Highlight).
+ * V2.0 Major Upgrades:
+ *   1. Exact Placement: Mounts IMMEDIATELY ABOVE "USEFUL TOOLS & PREPARATION HUB"
+ *      using innermost-DOM detection (never mounts at top of homepage!).
+ *   2. Sleek Compact Horizontal Bar (matches "Open TWO ASPIRANTS" pill size):
+ *      - Clean & uncluttered: ONLY dopamine-attractive animated KBT emblem + "KBT"
+ *        on top + "Kaun Banega Topper" below + sleek arrow (zero bulky clutter).
+ *   3. 6-Second Goosebumps Game-Show Studio Intro & Original Copyright-Safe Lighting:
+ *      - Distinct Obsidian-Teal + Electric Cyan + Solar Gold + Emerald stadium palette
+ *        (zero purple KBC trade-dress conflict, 100% original CSS/Web-Audio art).
+ *      - 6s multi-phase choreographed spotlights, horizon grid, rotating energy rings,
+ *        rising gold sparks, cinematic sub-bass riser + brass fanfare + drum impact.
+ *      - Dynamic in-quiz spotlight lighting (shifts to crimson-amber urgency in last 3s!).
+ *   4. Live Leaderboard & Name/Rank Sync:
+ *      - Fresh server fetch on every Leaderboard open + instant rank refresh on Save Profile.
  */
 (function () {
   "use strict";
 
-  if (window.__SNB_KBT_WIDGET_V1__) return;
+  if (window.__SNB_KBT_WIDGET_V2__) return;
+  window.__SNB_KBT_WIDGET_V2__ = true;
   window.__SNB_KBT_WIDGET_V1__ = true;
 
   const CONFIG_URL = "./kbt_config.json";
   const CARD_ID = "snbKbtToolsCard";
   const STAGE_ID = "snbKbtStageModal";
-  const STYLE_ID = "snbKbtStylesV1";
+  const STYLE_ID = "snbKbtStylesV2";
   const LS_LANG = "snb_kbt_lang_v1";
   const LS_USER_KEY = "snb_kbt_user_key_v1";
 
@@ -39,15 +44,15 @@
   ];
 
   // ============================================================================
-  // COMPLETE TRILINGUAL DICTIONARY (EN / HI / MR)
+  // TRILINGUAL DICTIONARY (ENGLISH / HINDI / MARATHI)
   // ============================================================================
   const I18N = {
     en: {
-      welcome: "Welcome to",
+      welcome: "WELCOME TO",
+      get_ready: "GET READY • LIVE ARENA",
       prize_badge: "Win ₹{PRIZE} Every Sunday • Free",
       payment_note: "Winner will receive an official email regarding UPI payment.",
       play_cta: "Play Today's KBT →",
-      view_winners_cta: "🏆 View Sunday Winners →",
       rules_title: "Official KBT Rules & Instructions",
       rules: [
         "{QCOUNT} daily one-liner questions across 8 GK categories + 2 Simple questions.",
@@ -85,12 +90,11 @@
       top_ranking_btn: "🏆 Winner Top Ranking",
       leaderboard_title: "KBT Top 10 Winners Leaderboard",
       sunday_board_title: "🏆 Sunday Official Top 10 Winners",
-      countdown_prefix: "Winner list announced in",
+      countdown_prefix: "Winner in",
       starts_in_prefix: "Starts in",
       my_rank_label: "Your Current Rank",
       tap_peek: "Tap to Peek (3s)",
       no_players: "No participants recorded yet for this week.",
-      close_btn: "Close",
       days: { Mon: "Mon", Tue: "Tue", Wed: "Wed", Thu: "Thu", Fri: "Fri", Sat: "Sat" },
       err_mobile: "Please enter a valid 10-digit mobile number.",
       err_email: "Please enter a valid Email ID.",
@@ -98,10 +102,10 @@
     },
     hi: {
       welcome: "स्वागत है",
+      get_ready: "तैयार हो जाइए • लाइव अरीना",
       prize_badge: "हर रविवार ₹{PRIZE} जीतें • बिल्कुल मुफ्त",
       payment_note: "विजेता को UPI भुगतान के लिए आधिकारिक ईमेल प्राप्त होगा।",
       play_cta: "आज का KBT खेलें →",
-      view_winners_cta: "🏆 रविवार विजेता सूची देखें →",
       rules_title: "KBT के आधिकारिक नियम और निर्देश",
       rules: [
         "प्रतिदिन {QCOUNT} वन-लाइनर प्रश्न (8 प्रमुख श्रेणियां + 2 सरल प्रश्न)।",
@@ -139,12 +143,11 @@
       top_ranking_btn: "🏆 शीर्ष विजेता रैंकिंग",
       leaderboard_title: "KBT शीर्ष 10 विजेता रैंकिंग",
       sunday_board_title: "🏆 रविवार आधिकारिक शीर्ष 10 विजेता",
-      countdown_prefix: "विजेता सूची की घोषणा में शेष समय",
-      starts_in_prefix: "शुरू होने में समय",
+      countdown_prefix: "विजेता सूची",
+      starts_in_prefix: "शुरू",
       my_rank_label: "आपकी वर्तमान रैंक",
       tap_peek: "3 सेकंड देखने के लिए टैप करें",
       no_players: "इस सप्ताह अभी तक कोई प्रतिभागी दर्ज नहीं है।",
-      close_btn: "बंद करें",
       days: { Mon: "सोम", Tue: "मंगल", Wed: "बुध", Thu: "गुरु", Fri: "शुक्र", Sat: "शनि" },
       err_mobile: "कृपया सही 10 अंकों का मोबाइल नंबर दर्ज करें।",
       err_email: "कृपया सही ईमेल आईडी दर्ज करें।",
@@ -152,10 +155,10 @@
     },
     mr: {
       welcome: "स्वागत आहे",
+      get_ready: "तयार व्हा • लाईव्ह अरीना",
       prize_badge: "दर रविवारी ₹{PRIZE} जिंका • मोफत",
       payment_note: "विजेत्याला UPI पेमेंटसाठी अधिकृत ईमेल प्राप्त होईल.",
       play_cta: "आजचा KBT खेळा →",
-      view_winners_cta: "🏆 रविवार विजेते यादी पहा →",
       rules_title: "KBT अधिकृत नियम व सूचना",
       rules: [
         "दररोज {QCOUNT} वन-लाइनर प्रश्न (8 प्रमुख विभाग + 2 सोपे प्रश्न).",
@@ -193,12 +196,11 @@
       top_ranking_btn: "🏆 टॉप विजेते रँकिंग",
       leaderboard_title: "KBT टॉप 10 विजेते यादी",
       sunday_board_title: "🏆 रविवार अधिकृत टॉप 10 विजेते",
-      countdown_prefix: "विजेते यादी जाहीर होण्यास उरलेला वेळ",
-      starts_in_prefix: "सुरू होण्यास वेळ",
+      countdown_prefix: "विजेते यादी",
+      starts_in_prefix: "सुरू",
       my_rank_label: "तुमची सध्याची रँक",
       tap_peek: "3 सेकंद पाहण्यासाठी टॅप करा",
       no_players: "या आठवड्यात अद्याप कोणीही खेळलेले नाही.",
-      close_btn: "बंद करा",
       days: { Mon: "सोम", Tue: "मंगळ", Wed: "बुध", Thu: "गुरु", Fri: "शुक्र", Sat: "शनि" },
       err_mobile: "कृपया योग्य 10 अंकी मोबाईल नंबर टाका.",
       err_email: "कृपया योग्य ईमेल आयडी टाका.",
@@ -220,7 +222,7 @@
   let SOUND_MUTED = false;
   let AUDIO_CTX = null;
 
-  let ACTIVE_SCREEN = "CLOSED"; // CLOSED | INTRO | RULES | LOGIN | QUIZ | RESULT | LEADERBOARD
+  let ACTIVE_SCREEN = "CLOSED";
   let SESSION_TOKEN = "";
   let USER_KEY = "";
   try { USER_KEY = localStorage.getItem(LS_USER_KEY) || ""; } catch (e) {}
@@ -241,6 +243,7 @@
   let LAST_RESULT = null;
   let COUNTDOWN_TICK_ID = null;
   let GOOGLE_ID_TOKEN = "";
+  let INTRO_TIMEOUT_ID = null;
 
   function tr(key, vars) {
     const pack = I18N[LANG] || I18N.en;
@@ -268,7 +271,7 @@
   }
 
   // ============================================================================
-  // ORIGINAL WEB AUDIO API STUDIO SOUND SYNTHESIZER (ZERO COPYRIGHT MP3s!)
+  // 6-SECOND CINEMATIC GOOSEBUMPS WEB AUDIO ENGINE (100% ORIGINAL SYNTHESIS)
   // ============================================================================
   function getAudioCtx() {
     if (SOUND_MUTED) return null;
@@ -281,24 +284,83 @@
     } catch (e) { return null; }
   }
 
-  function playStudioIntroFanfare() {
+  function play6SecCinematicIntroAudio() {
     const ctx = getAudioCtx();
     if (!ctx) return;
     const now = ctx.currentTime;
-    // Deep dramatic royal studio chord + rising shimmer (original synth)
-    const notes = [196.0, 293.66, 392.0, 493.88, 587.33];
-    notes.forEach(function (freq, idx) {
+
+    // 1. Deep Arena Sub-Bass Drone & Swell (0.0s -> 4.8s)
+    const subOsc = ctx.createOscillator();
+    const subGain = ctx.createGain();
+    subOsc.type = "sine";
+    subOsc.frequency.setValueAtTime(55, now);
+    subOsc.frequency.exponentialRampToValueAtTime(110, now + 3.2);
+    subOsc.frequency.setValueAtTime(73.42, now + 3.4);
+    subGain.gain.setValueAtTime(0.001, now);
+    subGain.gain.linearRampToValueAtTime(0.18, now + 1.4);
+    subGain.gain.linearRampToValueAtTime(0.14, now + 4.4);
+    subGain.gain.exponentialRampToValueAtTime(0.001, now + 5.7);
+    subOsc.connect(subGain);
+    subGain.connect(ctx.destination);
+    subOsc.start(now);
+    subOsc.stop(now + 5.8);
+
+    // 2. Heartbeat Timpani Pulses (0.4s, 1.0s, 1.6s, 2.2s, 2.7s, 3.1s)
+    [0.35, 0.95, 1.55, 2.1, 2.6, 3.0].forEach(function (tOff, idx) {
+      const drum = ctx.createOscillator();
+      const dGain = ctx.createGain();
+      drum.type = "triangle";
+      drum.frequency.setValueAtTime(125 + idx * 8, now + tOff);
+      drum.frequency.exponentialRampToValueAtTime(42, now + tOff + 0.28);
+      dGain.gain.setValueAtTime(0.16 + idx * 0.015, now + tOff);
+      dGain.gain.exponentialRampToValueAtTime(0.001, now + tOff + 0.34);
+      drum.connect(dGain);
+      dGain.connect(ctx.destination);
+      drum.start(now + tOff);
+      drum.stop(now + tOff + 0.36);
+    });
+
+    // 3. Heroic Rising Brass-Synth Fanfare Chord (1.4s -> 5.5s — Original Harmonic Motif!)
+    const motif = [
+      { f: 220.0, t: 1.4, d: 1.4, g: 0.07 },
+      { f: 277.18, t: 1.75, d: 1.4, g: 0.07 },
+      { f: 329.63, t: 2.1, d: 1.6, g: 0.08 },
+      { f: 440.0, t: 2.55, d: 2.0, g: 0.09 },
+      { f: 554.37, t: 3.1, d: 2.1, g: 0.08 },
+      { f: 659.25, t: 3.45, d: 2.2, g: 0.09 },
+      { f: 880.0, t: 3.85, d: 1.8, g: 0.06 }
+    ];
+    motif.forEach(function (n) {
       const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = idx < 2 ? "triangle" : "sine";
-      osc.frequency.setValueAtTime(freq, now + idx * 0.14);
-      gain.gain.setValueAtTime(0.001, now + idx * 0.14);
-      gain.gain.exponentialRampToValueAtTime(0.11, now + idx * 0.14 + 0.08);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.14 + 1.35);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now + idx * 0.14);
-      osc.stop(now + idx * 0.14 + 1.4);
+      const flt = ctx.createBiquadFilter();
+      const gn = ctx.createGain();
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(n.f, now + n.t);
+      flt.type = "lowpass";
+      flt.frequency.setValueAtTime(650, now + n.t);
+      flt.frequency.exponentialRampToValueAtTime(2400, now + n.t + 0.45);
+      flt.frequency.exponentialRampToValueAtTime(900, now + n.t + n.d);
+      gn.gain.setValueAtTime(0.001, now + n.t);
+      gn.gain.linearRampToValueAtTime(n.g, now + n.t + 0.14);
+      gn.gain.exponentialRampToValueAtTime(0.001, now + n.t + n.d);
+      osc.connect(flt);
+      flt.connect(gn);
+      gn.connect(ctx.destination);
+      osc.start(now + n.t);
+      osc.stop(now + n.t + n.d + 0.05);
+    });
+
+    // 4. Final Spotlight Impact Chime (4.9s)
+    [587.33, 880.0, 1174.66].forEach(function (freq) {
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = "sine";
+      o.frequency.setValueAtTime(freq, now + 4.85);
+      g.gain.setValueAtTime(0.001, now + 4.85);
+      g.gain.linearRampToValueAtTime(0.075, now + 4.92);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 5.9);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(now + 4.85); o.stop(now + 5.95);
     });
   }
 
@@ -308,34 +370,32 @@
     const now = ctx.currentTime;
     const osc = ctx.createOscillator();
     const gain = ctx.createGain();
-    osc.type = "sine";
-    osc.frequency.setValueAtTime(urgent ? 980 : 620, now);
-    gain.gain.setValueAtTime(0.06, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
-    osc.connect(gain);
-    gain.connect(ctx.destination);
-    osc.start(now);
-    osc.stop(now + 0.1);
+    osc.type = urgent ? "triangle" : "sine";
+    osc.frequency.setValueAtTime(urgent ? 1040 : 660, now);
+    gain.gain.setValueAtTime(urgent ? 0.085 : 0.055, now);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.095);
+    osc.connect(gain); gain.connect(ctx.destination);
+    osc.start(now); osc.stop(now + 0.1);
   }
 
   function playLockSound() {
     const ctx = getAudioCtx();
     if (!ctx) return;
     const now = ctx.currentTime;
-    [523.25, 659.25].forEach(function (f, i) {
+    [523.25, 783.99].forEach(function (f, i) {
       const osc = ctx.createOscillator();
       const g = ctx.createGain();
       osc.type = "triangle";
       osc.frequency.setValueAtTime(f, now + i * 0.06);
-      g.gain.setValueAtTime(0.08, now + i * 0.06);
-      g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.06 + 0.22);
+      g.gain.setValueAtTime(0.09, now + i * 0.06);
+      g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.06 + 0.24);
       osc.connect(g); g.connect(ctx.destination);
-      osc.start(now + i * 0.06); osc.stop(now + i * 0.06 + 0.25);
+      osc.start(now + i * 0.06); osc.stop(now + i * 0.06 + 0.26);
     });
   }
 
   // ============================================================================
-  // API CLIENT (CORS-SAFE TEXT/PLAIN POST TO GOOGLE APPS SCRIPT)
+  // API CLIENT
   // ============================================================================
   function getApiUrl() {
     return String((LOCAL_CFG && LOCAL_CFG.apps_script_api_url) || "").trim();
@@ -369,264 +429,428 @@
   }
 
   // ============================================================================
-  // STYLES (COPYRIGHT-SAFE REALISTIC GAME-SHOW SPOTLIGHT STAGE + BOOK ZOOM!)
+  // STYLES:
+  //   1. SLEEK HORIZONTAL DOPAMINE PILL (EXACT "TWO ASPIRANTS" SIZE!)
+  //   2. 6-SECOND GOOSEBUMPS STADIUM LIGHTING ARENA (ORIGINAL TEAL-CYAN-GOLD!)
   // ============================================================================
   function injectStyles() {
     if (document.getElementById(STYLE_ID)) return;
+    const oldV1 = document.getElementById("snbKbtStylesV1");
+    if (oldV1) oldV1.remove();
     const s = document.createElement("style");
     s.id = STYLE_ID;
     s.textContent = `
       #${CARD_ID}, #${CARD_ID} *, #${STAGE_ID}, #${STAGE_ID} * { box-sizing: border-box; }
 
-      /* SECONDARY SPOT FULL-WIDTH ROYAL FEATURE CARD INSIDE USEFUL TOOLS HUB */
+      /* COMPACT HORIZONTAL DOPAMINE PILL — EXACTLY ABOVE PREPARATION HUB */
       #${CARD_ID} {
         position: relative;
         overflow: hidden;
-        margin: 10px 0 12px 0;
-        padding: 14px 15px;
-        border-radius: 16px;
-        border: 2px solid #F59E0B;
-        background:
-          radial-gradient(circle at 18% 0%, rgba(250, 204, 21, 0.24), transparent 52%),
-          radial-gradient(circle at 85% 100%, rgba(56, 189, 248, 0.22), transparent 55%),
-          linear-gradient(135deg, #070B28 0%, #17124A 52%, #24135E 100%);
+        width: 100%;
+        min-height: 58px;
+        margin: 8px 0 10px 0;
+        padding: 8px 14px;
+        border-radius: 14px;
+        border: 2px solid #F5B700;
+        background: linear-gradient(95deg, #031B26 0%, #063842 48%, #042535 100%);
         color: #FFFFFF;
         cursor: pointer;
-        box-shadow: 0 10px 26px rgba(15, 23, 42, 0.30);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        box-shadow: 0 6px 18px rgba(3, 27, 38, 0.34), 0 0 14px rgba(0, 245, 212, 0.16);
         font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-        transition: transform 0.16s ease, box-shadow 0.16s ease;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      #${CARD_ID}::after {
+        content: "";
+        position: absolute; top: 0; left: -120%; width: 60%; height: 100%;
+        background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.18) 50%, transparent 100%);
+        animation: kbtPillSheen 3.6s ease-in-out infinite;
+        pointer-events: none;
+      }
+      @keyframes kbtPillSheen {
+        0%, 60% { left: -120%; }
+        100% { left: 160%; }
       }
       #${CARD_ID}:active { transform: scale(0.985); }
-      #${CARD_ID} .kbt-c-row {
-        display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+
+      #${CARD_ID} .kbt-p-left {
+        display: flex; align-items: center; gap: 11px; position: relative; z-index: 2; min-width: 0;
       }
-      #${CARD_ID} .kbt-c-brand { display: flex; align-items: center; gap: 11px; }
-      #${CARD_ID} .kbt-c-emblem {
-        width: 52px; height: 52px; border-radius: 50%; flex-shrink: 0;
-        display: flex; flex-direction: column; align-items: center; justify-content: center;
-        background: radial-gradient(circle, #FEF08A 0%, #F59E0B 55%, #B45309 100%);
-        color: #0F172A; font-weight: 900; font-size: 16px; letter-spacing: 1px;
-        box-shadow: 0 0 18px rgba(250, 204, 21, 0.65), inset 0 0 8px rgba(255,255,255,0.65);
-        border: 2px solid #FEF9C3;
+      /* DOPAMINE-ATTRACTIVE VIBRANT ANIMATED EMBLEM LOGO */
+      #${CARD_ID} .kbt-p-logo {
+        width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+        display: flex; align-items: center; justify-content: center;
+        font-weight: 900; font-size: 14.5px; letter-spacing: 0.8px; color: #04131D;
+        background: conic-gradient(from 0deg, #00F5D4, #FFD700, #FF3D81, #00E5FF, #00F5D4);
+        padding: 2.5px;
+        box-shadow: 0 0 16px rgba(0, 245, 212, 0.72), 0 0 24px rgba(255, 215, 0, 0.55);
+        animation: kbtDopaminePulse 2.4s ease-in-out infinite;
       }
-      #${CARD_ID} .kbt-c-short {
-        font-size: 20px; font-weight: 900; letter-spacing: 1.5px; color: #FDE047; line-height: 1.05;
-        text-shadow: 0 2px 10px rgba(250, 204, 21, 0.4);
+      #${CARD_ID} .kbt-p-logo-in {
+        width: 100%; height: 100%; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        background: radial-gradient(circle at 32% 28%, #FFFBEB 0%, #FFD700 45%, #FF8C00 100%);
+        color: #031522; font-weight: 900; font-size: 13.5px; letter-spacing: 0.8px;
+        text-shadow: 0 1px 0 rgba(255,255,255,0.6);
       }
-      #${CARD_ID} .kbt-c-full {
-        font-size: 12.5px; font-weight: 800; color: #E2E8F0; letter-spacing: 0.4px; margin-top: 2px;
+      @keyframes kbtDopaminePulse {
+        0%, 100% { box-shadow: 0 0 12px rgba(0, 245, 212, 0.65), 0 0 20px rgba(255, 215, 0, 0.45); transform: scale(1); }
+        50% { box-shadow: 0 0 20px rgba(255, 61, 129, 0.72), 0 0 28px rgba(0, 245, 212, 0.85); transform: scale(1.05); }
       }
-      #${CARD_ID} .kbt-c-prize {
-        display: inline-block; margin-top: 5px;
-        background: linear-gradient(135deg, #16A34A, #15803D);
-        color: #FFFFFF; font-size: 11px; font-weight: 800;
-        padding: 3px 9px; border-radius: 99px; border: 1px solid #86EFAC;
+      #${CARD_ID} .kbt-p-titles { min-width: 0; }
+      #${CARD_ID} .kbt-p-short {
+        font-size: 17px; font-weight: 900; letter-spacing: 1.6px; line-height: 1.05;
+        background: linear-gradient(90deg, #FFF59D, #FFD700, #00F5D4);
+        -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       }
-      #${CARD_ID} .kbt-c-cta {
-        background: linear-gradient(135deg, #FACC15, #F59E0B);
-        color: #0F172A; font-weight: 900; font-size: 12.5px;
-        padding: 9px 14px; border-radius: 11px; border: none; cursor: pointer;
-        box-shadow: 0 4px 14px rgba(250, 204, 21, 0.35);
+      #${CARD_ID} .kbt-p-full {
+        font-size: 12px; font-weight: 800; color: #E2F8F5; letter-spacing: 0.3px;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px;
       }
-      #${CARD_ID} .kbt-c-foot {
-        margin-top: 9px; padding-top: 7px; border-top: 1px solid rgba(255, 255, 255, 0.15);
-        display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
-        font-size: 11.2px; color: #CBD5E1; font-weight: 600;
+      #${CARD_ID} .kbt-p-right {
+        display: flex; align-items: center; gap: 7px; flex-shrink: 0; position: relative; z-index: 2;
       }
-      #${CARD_ID} .kbt-c-cd {
-        color: #FEF08A; font-weight: 800; background: rgba(250, 204, 21, 0.14);
-        padding: 2px 8px; border-radius: 99px; border: 1px solid rgba(250, 204, 21, 0.4);
+      #${CARD_ID} .kbt-p-cd {
+        font-size: 10.5px; font-weight: 900; color: #FEF08A;
+        background: rgba(255, 215, 0, 0.16); border: 1px solid rgba(255, 215, 0, 0.55);
+        padding: 3px 7px; border-radius: 99px; white-space: nowrap;
+      }
+      #${CARD_ID} .kbt-p-arrow {
+        width: 30px; height: 30px; border-radius: 50%;
+        background: linear-gradient(135deg, #FFD700, #00F5D4);
+        color: #031522; font-size: 16px; font-weight: 900;
+        display: inline-flex; align-items: center; justify-content: center;
+        box-shadow: 0 0 12px rgba(0, 245, 212, 0.5);
       }
 
-      /* FULL-SCREEN REALISTIC GAME-SHOW STUDIO STAGE (ORIGINAL COPYRIGHT-SAFE ART) */
+      /* ===================================================================== */
+      /* FULL-SCREEN GOOSEBUMPS STADIUM ARENA (OBSIDIAN-TEAL + CYAN + GOLD!)   */
+      /* 100% Original Copyright-Safe Visual Identity                          */
+      /* ===================================================================== */
       #${STAGE_ID} {
         position: fixed; inset: 0; z-index: 2147483640;
         background:
-          radial-gradient(ellipse at 50% 0%, rgba(56, 189, 248, 0.25) 0%, transparent 55%),
-          radial-gradient(circle at 50% 45%, rgba(250, 204, 21, 0.14) 0%, transparent 60%),
-          conic-gradient(from 180deg at 50% 0%, rgba(250, 204, 21, 0.08), transparent 22deg, rgba(168, 85, 247, 0.14) 45deg, transparent 70deg, rgba(56, 189, 248, 0.10) 110deg, transparent 150deg, rgba(250, 204, 21, 0.08) 180deg),
-          linear-gradient(180deg, #05071E 0%, #100E3D 48%, #1A104F 100%);
+          radial-gradient(ellipse at 50% 0%, rgba(0, 245, 212, 0.22) 0%, transparent 52%),
+          radial-gradient(circle at 50% 48%, rgba(255, 215, 0, 0.12) 0%, transparent 60%),
+          linear-gradient(180deg, #020A13 0%, #031B29 46%, #052836 100%);
         color: #FFFFFF;
         display: flex; flex-direction: column;
         font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
         overflow: hidden;
         user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
-        animation: kbtBookZoomIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        animation: kbtBookZoomIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
       @keyframes kbtBookZoomIn {
-        0% { opacity: 0.15; transform: scale(0.18) perspective(900px) rotateY(-12deg); border-radius: 28px; }
-        65% { opacity: 1; transform: scale(1.02) perspective(900px) rotateY(0deg); border-radius: 8px; }
+        0% { opacity: 0.12; transform: scale(0.16) perspective(950px) rotateY(-14deg); border-radius: 26px; }
+        65% { opacity: 1; transform: scale(1.02) perspective(950px) rotateY(0deg); border-radius: 6px; }
         100% { opacity: 1; transform: scale(1); border-radius: 0; }
       }
-      #${STAGE_ID}::before {
-        content: ""; position: absolute; inset: -40%; pointer-events: none;
-        background: repeating-radial-gradient(circle at 50% 50%, rgba(250, 204, 21, 0.045) 0px, rgba(250, 204, 21, 0.045) 1px, transparent 1px, transparent 42px);
-        animation: kbtRingPulse 6s ease-in-out infinite;
+
+      /* LIVE VOLUMETRIC STADIUM SPOTLIGHT BEAMS LAYER */
+      #${STAGE_ID} .kbt-lights-layer {
+        position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden;
       }
-      @keyframes kbtRingPulse {
-        0%, 100% { opacity: 0.55; transform: scale(1); }
-        50% { opacity: 0.95; transform: scale(1.04); }
+      #${STAGE_ID} .kbt-beam {
+        position: absolute; top: -18%; width: 42%; height: 145%;
+        transform-origin: 50% 0%; filter: blur(16px); opacity: 0.55;
+      }
+      #${STAGE_ID} .kbt-beam.b1 {
+        left: -6%;
+        background: linear-gradient(180deg, rgba(0, 245, 212, 0.65) 0%, rgba(0, 245, 212, 0.14) 55%, transparent 100%);
+        clip-path: polygon(44% 0%, 56% 0%, 100% 100%, 0% 100%);
+        animation: kbtSweepL 4.4s ease-in-out infinite alternate;
+      }
+      #${STAGE_ID} .kbt-beam.b2 {
+        right: -6%;
+        background: linear-gradient(180deg, rgba(255, 215, 0, 0.65) 0%, rgba(255, 166, 0, 0.14) 55%, transparent 100%);
+        clip-path: polygon(44% 0%, 56% 0%, 100% 100%, 0% 100%);
+        animation: kbtSweepR 4.8s ease-in-out infinite alternate;
+      }
+      #${STAGE_ID} .kbt-beam.b3 {
+        left: 22%;
+        background: linear-gradient(180deg, rgba(16, 185, 129, 0.52) 0%, rgba(56, 189, 248, 0.10) 58%, transparent 100%);
+        clip-path: polygon(46% 0%, 54% 0%, 96% 100%, 4% 100%);
+        animation: kbtSweepMid 3.6s ease-in-out infinite alternate;
+      }
+      #${STAGE_ID} .kbt-beam.b4 {
+        right: 22%;
+        background: linear-gradient(180deg, rgba(255, 61, 129, 0.38) 0%, rgba(255, 215, 0, 0.10) 58%, transparent 100%);
+        clip-path: polygon(46% 0%, 54% 0%, 96% 100%, 4% 100%);
+        animation: kbtSweepMidR 4.0s ease-in-out infinite alternate;
+      }
+      @keyframes kbtSweepL { 0% { transform: rotate(-28deg); } 100% { transform: rotate(24deg); } }
+      @keyframes kbtSweepR { 0% { transform: rotate(28deg); } 100% { transform: rotate(-24deg); } }
+      @keyframes kbtSweepMid { 0% { transform: rotate(-16deg) scaleY(0.95); } 100% { transform: rotate(18deg) scaleY(1.06); } }
+      @keyframes kbtSweepMidR { 0% { transform: rotate(18deg) scaleY(1.04); } 100% { transform: rotate(-16deg) scaleY(0.95); } }
+
+      /* URGENT LAST-3-SECONDS CRIMSON STADIUM LIGHT SHIFT */
+      #${STAGE_ID}.urgent-lights .kbt-beam.b1,
+      #${STAGE_ID}.urgent-lights .kbt-beam.b2,
+      #${STAGE_ID}.urgent-lights .kbt-beam.b3,
+      #${STAGE_ID}.urgent-lights .kbt-beam.b4 {
+        background: linear-gradient(180deg, rgba(239, 68, 68, 0.78) 0%, rgba(245, 158, 11, 0.18) 58%, transparent 100%);
+        opacity: 0.85;
       }
 
+      /* STADIUM FLOOR LIGHT GRID */
+      #${STAGE_ID} .kbt-floor-grid {
+        position: fixed; left: -20%; right: -20%; bottom: -8%; height: 34%;
+        pointer-events: none; z-index: 1;
+        background-image:
+          linear-gradient(rgba(0, 245, 212, 0.16) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 215, 0, 0.14) 1px, transparent 1px);
+        background-size: 38px 26px;
+        transform: perspective(360px) rotateX(62deg);
+        mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.85) 100%);
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.85) 100%);
+      }
+
+      /* 6-SECOND CHOREOGRAPHED INTRO ELEMENTS */
+      #${STAGE_ID} .kbt-intro-wrap {
+        flex: 1; width: 100%; position: relative; z-index: 5;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        text-align: center; padding: 18px;
+      }
+      #${STAGE_ID} .kbt-intro-flash {
+        position: fixed; inset: 0; pointer-events: none; z-index: 20;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.92) 0%, rgba(0, 245, 212, 0.45) 40%, transparent 75%);
+        opacity: 0;
+        animation: kbtFlashBurst 6s ease-out forwards;
+      }
+      @keyframes kbtFlashBurst {
+        0%, 22% { opacity: 0; }
+        26% { opacity: 0.78; }
+        34% { opacity: 0; }
+        78% { opacity: 0; }
+        82% { opacity: 0.48; }
+        92%, 100% { opacity: 0; }
+      }
+      #${STAGE_ID} .kbt-orb-stage {
+        position: relative; width: 230px; height: 230px;
+        display: flex; align-items: center; justify-content: center;
+      }
+      #${STAGE_ID} .kbt-ring {
+        position: absolute; border-radius: 50%; pointer-events: none;
+      }
+      #${STAGE_ID} .kbt-ring.r1 {
+        inset: 0; border: 2.5px dashed rgba(0, 245, 212, 0.78);
+        animation: kbtSpinCW 7s linear infinite;
+      }
+      #${STAGE_ID} .kbt-ring.r2 {
+        inset: 16px; border: 2.5px solid rgba(255, 215, 0, 0.72);
+        border-left-color: transparent; border-right-color: transparent;
+        animation: kbtSpinCCW 4.2s linear infinite;
+      }
+      #${STAGE_ID} .kbt-ring.r3 {
+        inset: -14px; border: 1.5px solid rgba(255, 61, 129, 0.55);
+        animation: kbtShockwave 2.1s ease-out infinite;
+      }
+      @keyframes kbtSpinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes kbtSpinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes kbtShockwave {
+        0% { transform: scale(0.86); opacity: 0.85; }
+        100% { transform: scale(1.32); opacity: 0; }
+      }
+      #${STAGE_ID} .kbt-intro-orb {
+        width: 158px; height: 158px; border-radius: 50%;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        background: conic-gradient(from 45deg, #00F5D4, #FFD700, #FF3D81, #00E5FF, #FFD700, #00F5D4);
+        padding: 5px;
+        box-shadow: 0 0 60px rgba(0, 245, 212, 0.85), 0 0 110px rgba(255, 215, 0, 0.55);
+        animation: kbtOrbEpic 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      #${STAGE_ID} .kbt-intro-orb-in {
+        width: 100%; height: 100%; border-radius: 50%;
+        background: radial-gradient(circle at 35% 28%, #073848 0%, #031724 68%, #010912 100%);
+        border: 2px solid #FEF08A;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+      }
+      @keyframes kbtOrbEpic {
+        0% { transform: scale(0.15) rotate(-35deg); opacity: 0; }
+        55% { transform: scale(1.12) rotate(4deg); opacity: 1; }
+        100% { transform: scale(1) rotate(0deg); opacity: 1; }
+      }
+      #${STAGE_ID} .kbt-intro-orb .big {
+        font-size: 46px; font-weight: 900; letter-spacing: 3px; line-height: 1;
+        background: linear-gradient(180deg, #FFFBEB 0%, #FFD700 55%, #00F5D4 100%);
+        -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      }
+      #${STAGE_ID} .kbt-intro-orb .sub {
+        font-size: 10.5px; font-weight: 900; color: #99F6E4; letter-spacing: 1.4px; margin-top: 5px; text-transform: uppercase;
+      }
+      #${STAGE_ID} .kbt-intro-welcome {
+        font-size: 15px; font-weight: 900; letter-spacing: 4px; color: #00F5D4;
+        text-transform: uppercase; margin-bottom: 18px; opacity: 0;
+        animation: kbtFadeRise 0.8s ease 0.5s forwards;
+      }
+      #${STAGE_ID} .kbt-intro-title {
+        font-size: 25px; font-weight: 900; letter-spacing: 1px; margin-top: 20px; opacity: 0;
+        background: linear-gradient(90deg, #FFFBEB, #FFD700, #00F5D4, #FFD700);
+        -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        animation: kbtFadeRise 0.9s ease 2.1s forwards;
+      }
+      #${STAGE_ID} .kbt-intro-prize {
+        display: inline-block; margin-top: 10px; padding: 6px 15px; border-radius: 99px;
+        background: linear-gradient(135deg, rgba(16, 185, 129, 0.35), rgba(0, 245, 212, 0.22));
+        border: 1.5px solid #00F5D4; color: #FEF08A; font-size: 13px; font-weight: 900;
+        opacity: 0; animation: kbtFadeRise 0.8s ease 3.1s forwards;
+      }
+      #${STAGE_ID} .kbt-intro-ready {
+        margin-top: 16px; font-size: 12.5px; font-weight: 900; letter-spacing: 2.5px; color: #FFFFFF;
+        text-shadow: 0 0 14px #00F5D4; opacity: 0;
+        animation: kbtFadeRise 0.7s ease 4.4s forwards;
+      }
+      #${STAGE_ID} .kbt-intro-bar {
+        width: 210px; height: 5px; border-radius: 99px; background: rgba(255,255,255,0.16);
+        overflow: hidden; margin-top: 14px;
+      }
+      #${STAGE_ID} .kbt-intro-bar-fill {
+        height: 100%; width: 0%;
+        background: linear-gradient(90deg, #00F5D4, #FFD700, #FF3D81);
+        animation: kbtBar6s 6s linear forwards;
+      }
+      @keyframes kbtBar6s { from { width: 0%; } to { width: 100%; } }
+      @keyframes kbtFadeRise {
+        from { opacity: 0; transform: translateY(14px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      /* TOP BAR & PANELS */
       #${STAGE_ID} .kbt-topbar {
-        position: relative; z-index: 5;
+        position: relative; z-index: 8;
         display: flex; align-items: center; justify-content: space-between; gap: 8px;
-        padding: 10px 13px; background: rgba(5, 7, 30, 0.72);
-        border-bottom: 1.5px solid rgba(250, 204, 21, 0.38);
+        padding: 10px 13px; background: rgba(2, 10, 19, 0.78);
+        border-bottom: 1.5px solid rgba(0, 245, 212, 0.42);
         backdrop-filter: blur(8px);
       }
       #${STAGE_ID} .kbt-lang-group { display: flex; gap: 4px; }
       #${STAGE_ID} .kbt-lang-btn {
-        border: 1px solid rgba(250, 204, 21, 0.45); background: rgba(255,255,255,0.08);
-        color: #E2E8F0; font-size: 11.5px; font-weight: 800; padding: 5px 9px;
+        border: 1px solid rgba(0, 245, 212, 0.5); background: rgba(255,255,255,0.08);
+        color: #E2F8F5; font-size: 11.5px; font-weight: 800; padding: 5px 9px;
         border-radius: 99px; cursor: pointer;
       }
       #${STAGE_ID} .kbt-lang-btn.active {
-        background: linear-gradient(135deg, #FACC15, #F59E0B); color: #0F172A; border-color: #FEF08A;
+        background: linear-gradient(135deg, #FFD700, #00F5D4); color: #031522; border-color: #FEF08A;
       }
       #${STAGE_ID} .kbt-top-right { display: flex; align-items: center; gap: 7px; }
       #${STAGE_ID} .kbt-icon-btn {
-        width: 34px; height: 34px; border-radius: 50%; border: 1.3px solid rgba(255,255,255,0.3);
+        width: 34px; height: 34px; border-radius: 50%; border: 1.3px solid rgba(0, 245, 212, 0.45);
         background: rgba(255,255,255,0.12); color: #FFFFFF; font-size: 15px; font-weight: 900;
         cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
       }
       #${STAGE_ID} .kbt-icon-btn.close { background: #EF4444; border-color: #FCA5A5; }
 
       #${STAGE_ID} .kbt-body {
-        position: relative; z-index: 4; flex: 1; overflow-y: auto;
+        position: relative; z-index: 5; flex: 1; overflow-y: auto;
         padding: 16px 14px 28px; display: flex; flex-direction: column; align-items: center;
       }
       #${STAGE_ID} .kbt-panel {
         width: 100%; max-width: 560px;
-        background: rgba(9, 13, 44, 0.86);
-        border: 1.8px solid rgba(250, 204, 21, 0.58);
+        background: rgba(3, 19, 30, 0.88);
+        border: 1.8px solid rgba(0, 245, 212, 0.52);
         border-radius: 20px; padding: 18px 16px;
-        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 0 24px rgba(250, 204, 21, 0.08);
+        box-shadow: 0 20px 55px rgba(0, 0, 0, 0.58), inset 0 0 26px rgba(0, 245, 212, 0.08);
       }
 
-      /* 3-SECOND STUDIO INTRO SCREEN */
-      #${STAGE_ID} .kbt-intro-wrap {
-        flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-        text-align: center; padding: 20px;
-      }
-      #${STAGE_ID} .kbt-intro-orb {
-        width: 156px; height: 156px; border-radius: 50%;
-        display: flex; flex-direction: column; align-items: center; justify-content: center;
-        background: radial-gradient(circle, #FEF9C3 0%, #FACC15 40%, #B45309 88%);
-        border: 4px solid #FEF08A; color: #0F172A;
-        box-shadow: 0 0 55px rgba(250, 204, 21, 0.85), 0 0 110px rgba(56, 189, 248, 0.45);
-        animation: kbtOrbGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-      }
-      @keyframes kbtOrbGrow {
-        from { transform: scale(0.35); opacity: 0; }
-        to { transform: scale(1); opacity: 1; }
-      }
-      #${STAGE_ID} .kbt-intro-orb .big { font-size: 46px; font-weight: 900; letter-spacing: 3px; line-height: 1; }
-      #${STAGE_ID} .kbt-intro-orb .sub { font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.7px; margin-top: 4px; }
-
-      /* GOLD BUTTONS & INPUTS */
       #${STAGE_ID} .kbt-gold-btn {
         width: 100%; padding: 13px 16px; border-radius: 13px; border: 1.5px solid #FEF08A;
-        background: linear-gradient(135deg, #FACC15, #EA580C);
-        color: #0F172A; font-size: 14.5px; font-weight: 900; cursor: pointer;
-        box-shadow: 0 8px 24px rgba(245, 158, 11, 0.38);
+        background: linear-gradient(135deg, #FFD700, #F59E0B);
+        color: #031522; font-size: 14.5px; font-weight: 900; cursor: pointer;
+        box-shadow: 0 8px 24px rgba(255, 215, 0, 0.35);
       }
       #${STAGE_ID} .kbt-gold-btn:disabled { opacity: 0.6; cursor: not-allowed; }
       #${STAGE_ID} .kbt-sec-btn {
         width: 100%; padding: 11px 14px; border-radius: 12px;
-        border: 1.4px solid rgba(250, 204, 21, 0.55); background: rgba(255,255,255,0.09);
-        color: #FEF08A; font-size: 13.5px; font-weight: 800; cursor: pointer;
+        border: 1.4px solid rgba(0, 245, 212, 0.55); background: rgba(0, 245, 212, 0.10);
+        color: #99F6E4; font-size: 13.5px; font-weight: 800; cursor: pointer;
       }
       #${STAGE_ID} .kbt-inp {
         width: 100%; padding: 12px 13px; border-radius: 11px;
-        border: 1.6px solid rgba(250, 204, 21, 0.5);
-        background: rgba(15, 23, 42, 0.9); color: #FFFFFF;
+        border: 1.6px solid rgba(0, 245, 212, 0.48);
+        background: rgba(2, 12, 22, 0.92); color: #FFFFFF;
         font-size: 14.5px; font-weight: 700; outline: none; margin-bottom: 11px;
       }
-      #${STAGE_ID} .kbt-inp:focus { border-color: #FACC15; box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.25); }
+      #${STAGE_ID} .kbt-inp:focus { border-color: #FFD700; box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.25); }
       #${STAGE_ID} label.kbt-lbl {
-        display: block; font-size: 12px; font-weight: 800; color: #FDE047; margin-bottom: 5px;
+        display: block; font-size: 12px; font-weight: 800; color: #99F6E4; margin-bottom: 5px;
       }
 
-      /* GAME-SHOW HEX-STYLE QUESTION & 4 OPTIONS */
+      /* GAME-SHOW METALLIC QUESTION & 4 OPTIONS */
       #${STAGE_ID} .kbt-timer-ring {
         width: 66px; height: 66px; border-radius: 50%;
-        border: 4px solid #FACC15; background: rgba(15, 23, 42, 0.92);
+        border: 4px solid #00F5D4; background: rgba(2, 12, 22, 0.94);
         display: flex; align-items: center; justify-content: center;
         font-size: 22px; font-weight: 900; color: #FEF08A;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.55);
+        box-shadow: 0 0 24px rgba(0, 245, 212, 0.6);
       }
       #${STAGE_ID} .kbt-timer-ring.urgent {
         border-color: #EF4444; color: #FCA5A5;
-        box-shadow: 0 0 26px rgba(239, 68, 68, 0.8);
+        box-shadow: 0 0 30px rgba(239, 68, 68, 0.9);
       }
       #${STAGE_ID} .kbt-q-box {
-        background: linear-gradient(135deg, #0D164B, #1E1B5E);
-        border: 2px solid #F59E0B; border-radius: 16px;
+        background: linear-gradient(135deg, #042030, #07394A);
+        border: 2px solid #FFD700; border-radius: 16px;
         padding: 16px 14px; margin: 12px 0 14px; text-align: center;
         font-size: 16.5px; font-weight: 800; line-height: 1.45; color: #FFFFFF;
-        box-shadow: 0 0 24px rgba(245, 158, 11, 0.2);
+        box-shadow: 0 0 26px rgba(0, 245, 212, 0.18);
       }
-      #${STAGE_ID} .kbt-opt-grid {
-        display: grid; grid-template-columns: 1fr; gap: 10px;
-      }
+      #${STAGE_ID} .kbt-opt-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
       #${STAGE_ID} .kbt-opt-btn {
         width: 100%; text-align: left; padding: 13px 14px; border-radius: 13px;
-        border: 1.8px solid rgba(250, 204, 21, 0.65);
-        background: linear-gradient(135deg, rgba(15, 23, 66, 0.95), rgba(30, 27, 94, 0.95));
+        border: 1.8px solid rgba(0, 245, 212, 0.62);
+        background: linear-gradient(135deg, rgba(4, 24, 38, 0.96), rgba(7, 45, 58, 0.96));
         color: #FFFFFF; font-size: 14.5px; font-weight: 800; cursor: pointer;
         display: flex; align-items: center; gap: 10px;
         transition: transform 0.1s ease, background 0.15s ease;
       }
       #${STAGE_ID} .kbt-opt-btn:active { transform: scale(0.985); }
       #${STAGE_ID} .kbt-opt-btn.selected {
-        background: linear-gradient(135deg, #F59E0B, #D97706);
-        color: #0F172A; border-color: #FEF9C3;
-        box-shadow: 0 0 20px rgba(250, 204, 21, 0.65);
+        background: linear-gradient(135deg, #FFD700, #F59E0B);
+        color: #031522; border-color: #FFFBEB;
+        box-shadow: 0 0 24px rgba(255, 215, 0, 0.72);
       }
       #${STAGE_ID} .kbt-opt-key {
         width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;
-        background: rgba(250, 204, 21, 0.2); border: 1.3px solid #FACC15;
-        color: #FDE047; font-size: 13px; font-weight: 900;
+        background: rgba(0, 245, 212, 0.18); border: 1.3px solid #00F5D4;
+        color: #99F6E4; font-size: 13px; font-weight: 900;
         display: inline-flex; align-items: center; justify-content: center;
       }
       #${STAGE_ID} .kbt-opt-btn.selected .kbt-opt-key {
-        background: #0F172A; color: #FACC15; border-color: #0F172A;
+        background: #031522; color: #FFD700; border-color: #031522;
       }
 
-      /* DAY-WISE MON-SAT GRID */
       #${STAGE_ID} .kbt-days-grid {
         display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin: 12px 0;
       }
       #${STAGE_ID} .kbt-day-cell {
-        background: rgba(255,255,255,0.08); border: 1px solid rgba(250, 204, 21, 0.35);
+        background: rgba(0, 245, 212, 0.08); border: 1px solid rgba(0, 245, 212, 0.35);
         border-radius: 10px; padding: 7px 3px; text-align: center;
       }
       #${STAGE_ID} .kbt-day-cell span { display: block; font-size: 10.5px; color: #CBD5E1; font-weight: 700; }
-      #${STAGE_ID} .kbt-day-cell b { display: block; font-size: 15px; color: #FDE047; font-weight: 900; margin-top: 2px; }
+      #${STAGE_ID} .kbt-day-cell b { display: block; font-size: 15px; color: #FFD700; font-weight: 900; margin-top: 2px; }
 
-      /* LEADERBOARD ROWS + RANK #1 BIG GREEN HIGHLIGHT */
       #${STAGE_ID} .kbt-lb-row {
         display: flex; align-items: center; justify-content: space-between; gap: 8px;
         padding: 10px 12px; border-radius: 12px; margin-bottom: 7px;
-        background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
+        background: rgba(255,255,255,0.08); border: 1px solid rgba(0, 245, 212, 0.22);
       }
       #${STAGE_ID} .kbt-lb-row.rank1 {
         background: linear-gradient(135deg, #15803D, #16A34A);
-        border: 2px solid #86EFAC;
-        padding: 14px 14px;
-        box-shadow: 0 0 24px rgba(34, 197, 94, 0.45);
+        border: 2px solid #86EFAC; padding: 14px 14px;
+        box-shadow: 0 0 26px rgba(34, 197, 94, 0.5);
       }
       #${STAGE_ID} .kbt-lb-row.rank1 .kbt-lb-name { font-size: 18px; color: #FFFFFF; }
       #${STAGE_ID} .kbt-lb-row.rank1 .kbt-lb-score { font-size: 19px; color: #FEF08A; }
       #${STAGE_ID} .kbt-lb-name { font-size: 13.8px; font-weight: 900; color: #FFFFFF; }
       #${STAGE_ID} .kbt-lb-state { font-size: 11.2px; color: #CBD5E1; font-weight: 600; }
-      #${STAGE_ID} .kbt-lb-score { font-size: 15px; font-weight: 900; color: #FDE047; white-space: nowrap; }
+      #${STAGE_ID} .kbt-lb-score { font-size: 15px; font-weight: 900; color: #FFD700; white-space: nowrap; }
 
-      /* SPLIT-SCREEN BLOCKER (BLOCKS WITHOUT AUTO-SUBMITTING!) */
       #${STAGE_ID} .kbt-split-blocker {
         position: fixed; inset: 0; z-index: 2147483646;
-        background: #05071E; color: #FFFFFF;
+        background: #020A13; color: #FFFFFF;
         display: flex; flex-direction: column; align-items: center; justify-content: center;
         text-align: center; padding: 24px;
       }
@@ -639,34 +863,41 @@
       #${STAGE_ID} .kbt-peek-toast {
         position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
         z-index: 2147483647; width: calc(100% - 32px); max-width: 420px;
-        background: linear-gradient(135deg, #1E3A8A, #0D9488);
-        border: 2px solid #FDE047; border-radius: 14px; padding: 13px 15px;
-        color: #FFFFFF; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.6);
+        background: linear-gradient(135deg, #064E3B, #0D9488);
+        border: 2px solid #FFD700; border-radius: 14px; padding: 13px 15px;
+        color: #FFFFFF; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
         display: flex; align-items: center; justify-content: space-between; gap: 10px;
       }
       #${STAGE_ID} .kbt-alert-box {
-        background: rgba(220, 38, 38, 0.22); border: 1.5px solid #F87171;
-        color: #FEE2E2; padding: 11px 12px; border-radius: 11px;
-        font-size: 13px; font-weight: 800; margin-bottom: 11px; text-align: center;
+        background: rgba(220, 38, 38, 0.25); border: 1.8px solid #F87171;
+        color: #FEE2E2; padding: 12px 13px; border-radius: 12px;
+        font-size: 13.2px; font-weight: 800; margin-bottom: 12px; text-align: center;
       }
     `;
     document.head.appendChild(s);
   }
 
   // ============================================================================
-  // SECONDARY SPOT MOUNT: FULL-WIDTH CARD INSIDE "USEFUL TOOLS & PREPARATION HUB"
+  // EXACT PLACEMENT: INNERMOST "USEFUL TOOLS & PREPARATION HUB" BOX
+  // Mounts KBT compact horizontal bar IMMEDIATELY ABOVE that box!
   // ============================================================================
-  function findToolsHubContainer() {
+  function findInnermostToolsHubBox() {
     const nodes = Array.from(document.querySelectorAll("section, div, article"));
+    let best = null;
+    let bestLen = Infinity;
     for (let i = 0; i < nodes.length; i++) {
       const el = nodes[i];
       if (el.id === CARD_ID || el.closest("#" + STAGE_ID)) continue;
+      if (el === document.body || el === document.documentElement) continue;
       const txt = (el.textContent || "").toUpperCase();
       if (txt.indexOf("USEFUL TOOLS") !== -1 && txt.indexOf("PHOTO RESIZE") !== -1 && txt.indexOf("AGE CALCULATOR") !== -1) {
-        if (el.children.length >= 2 && el.children.length <= 12) return el;
+        if (txt.length < bestLen && txt.length < 2400) {
+          best = el;
+          bestLen = txt.length;
+        }
       }
     }
-    return null;
+    return best;
   }
 
   function renderHomepageCard() {
@@ -678,20 +909,20 @@
     }
 
     let card = document.getElementById(CARD_ID);
+    const hubBox = findInnermostToolsHubBox();
+    if (!hubBox || !hubBox.parentNode) return;
+
     if (!card) {
-      const hub = findToolsHubContainer();
-      if (!hub) return;
       card = document.createElement("div");
       card.id = CARD_ID;
       card.setAttribute("role", "button");
       card.setAttribute("tabindex", "0");
-      // Insert cleanly right after the "USEFUL TOOLS & PREPARATION HUB" heading, BEFORE the 4x2 grid!
-      if (hub.firstElementChild && hub.firstElementChild.nextSibling) {
-        hub.insertBefore(card, hub.firstElementChild.nextSibling);
-      } else {
-        hub.appendChild(card);
-      }
       card.onclick = function () { openKbtStage(); };
+    }
+
+    // Ensure card sits IMMEDIATELY ABOVE USEFUL TOOLS & PREPARATION HUB!
+    if (card.nextElementSibling !== hubBox) {
+      hubBox.parentNode.insertBefore(card, hubBox);
     }
 
     const isSun = Boolean(SERVER_STATUS && SERVER_STATUS.is_sunday);
@@ -701,35 +932,30 @@
 
     let cdHtml = "";
     if (isSun) {
-      cdHtml = '<span class="kbt-c-cd">🏆 ' + esc(tr("sunday_board_title")) + "</span>";
+      cdHtml = '<span class="kbt-p-cd">🏆 Winners</span>';
     } else if (isLast12h && secsSun > 0) {
-      cdHtml = '<span class="kbt-c-cd" id="kbtCardCountdown">⏳ ' + esc(tr("countdown_prefix")) + " " + formatHMS(secsSun) + "</span>";
+      cdHtml = '<span class="kbt-p-cd" id="kbtCardCountdown">⏳ ' + formatHMS(secsSun) + "</span>";
     } else if (secsWin > 0) {
-      cdHtml = '<span class="kbt-c-cd" id="kbtCardCountdown">⏰ ' + esc(tr("starts_in_prefix")) + " " + formatHMS(secsWin) + "</span>";
-    } else {
-      cdHtml = '<span class="kbt-c-cd">🟢 LIVE • ' + esc(cfg.window_start_ist) + "–" + esc(cfg.window_end_ist) + " IST</span>";
+      cdHtml = '<span class="kbt-p-cd" id="kbtCardCountdown">⏰ ' + formatHMS(secsWin) + "</span>";
     }
 
+    // CLEAN COMPACT HORIZONTAL BAR: ONLY DOPAMINE LOGO + KBT / KAUN BANEGA TOPPER + ARROW!
     card.innerHTML =
-      '<div class="kbt-c-row">' +
-        '<div class="kbt-c-brand">' +
-          '<div class="kbt-c-emblem">KBT</div>' +
-          '<div>' +
-            '<div class="kbt-c-short">KBT</div>' +
-            '<div class="kbt-c-full">Kaun Banega Topper</div>' +
-            '<span class="kbt-c-prize">🏆 ' + esc(tr("prize_badge", { PRIZE: cfg.prize_inr })) + "</span>" +
-          "</div>" +
+      '<div class="kbt-p-left">' +
+        '<div class="kbt-p-logo"><div class="kbt-p-logo-in">KBT</div></div>' +
+        '<div class="kbt-p-titles">' +
+          '<div class="kbt-p-short">KBT</div>' +
+          '<div class="kbt-p-full">Kaun Banega Topper</div>' +
         "</div>" +
-        '<button type="button" class="kbt-c-cta">' + esc(isSun ? tr("view_winners_cta") : tr("play_cta")) + "</button>" +
       "</div>" +
-      '<div class="kbt-c-foot">' +
-        "<span>📩 " + esc(tr("payment_note")) + "</span>" +
+      '<div class="kbt-p-right">' +
         cdHtml +
+        '<span class="kbt-p-arrow">→</span>' +
       "</div>";
   }
 
   // ============================================================================
-  // STAGE MANAGER + BOOK-ZOOM INTRO (3 SECONDS HOLD -> RULES / SUNDAY BOARD)
+  // STAGE MANAGER + 6-SECOND GOOSEBUMPS STUDIO INTRO
   // ============================================================================
   function openKbtStage() {
     if (document.getElementById(STAGE_ID)) return;
@@ -739,6 +965,13 @@
     const stage = document.createElement("div");
     stage.id = STAGE_ID;
     stage.innerHTML =
+      '<div class="kbt-lights-layer">' +
+        '<div class="kbt-beam b1"></div>' +
+        '<div class="kbt-beam b2"></div>' +
+        '<div class="kbt-beam b3"></div>' +
+        '<div class="kbt-beam b4"></div>' +
+      "</div>" +
+      '<div class="kbt-floor-grid"></div>' +
       '<div class="kbt-topbar">' +
         '<div class="kbt-lang-group">' +
           '<button type="button" class="kbt-lang-btn' + (LANG === "en" ? " active" : "") + '" data-lang="en">English</button>' +
@@ -754,7 +987,6 @@
 
     document.body.appendChild(stage);
 
-    // Block copy & right-click inside KBT stage
     stage.addEventListener("contextmenu", function (e) { e.preventDefault(); });
     stage.addEventListener("copy", function (e) { e.preventDefault(); });
 
@@ -783,29 +1015,29 @@
       closeKbtStage();
     };
 
-    // Push a history sentinel so back press during quiz triggers anti-cheat auto-submit cleanly
     try { window.history.pushState({ __snbKbtStage: true }, ""); } catch (e) {}
 
-    // Show 3-second cinematic welcome intro with studio sound!
-    playStudioIntroFanfare();
+    // Launch 6-Second Goosebumps Studio Intro + Audio!
+    play6SecCinematicIntroAudio();
     ACTIVE_SCREEN = "INTRO";
     renderIntroScreen();
-
-    // Refresh live server status in parallel during 3s intro!
     refreshServerStatus();
 
-    setTimeout(function () {
+    if (INTRO_TIMEOUT_ID) clearTimeout(INTRO_TIMEOUT_ID);
+    INTRO_TIMEOUT_ID = setTimeout(function () {
       if (!document.getElementById(STAGE_ID) || ACTIVE_SCREEN !== "INTRO") return;
       if (SERVER_STATUS && SERVER_STATUS.is_sunday) {
         ACTIVE_SCREEN = "LEADERBOARD";
+        openLeaderboardFresh();
       } else {
         ACTIVE_SCREEN = "RULES";
+        renderRulesScreen();
       }
-      rerenderCurrentScreen();
-    }, 3000);
+    }, 6000);
   }
 
   function closeKbtStage() {
+    if (INTRO_TIMEOUT_ID) { clearTimeout(INTRO_TIMEOUT_ID); INTRO_TIMEOUT_ID = null; }
     stopQuizTimer();
     detachAntiCheatListeners();
     QUIZ_ACTIVE = false;
@@ -829,14 +1061,24 @@
     if (!body) return;
     const cfg = getEffectiveConfig();
     body.innerHTML =
+      '<div class="kbt-intro-flash"></div>' +
       '<div class="kbt-intro-wrap">' +
-        '<div style="font-size:15px;font-weight:800;letter-spacing:2px;color:#BFDBFE;text-transform:uppercase;margin-bottom:14px;">✨ ' + esc(tr("welcome")) + " ✨</div>" +
-        '<div class="kbt-intro-orb">' +
-          '<div class="big">KBT</div>' +
-          '<div class="sub">Topper League</div>' +
+        '<div class="kbt-intro-welcome">✦ ' + esc(tr("welcome")) + " ✦</div>" +
+        '<div class="kbt-orb-stage">' +
+          '<div class="kbt-ring r3"></div>' +
+          '<div class="kbt-ring r1"></div>' +
+          '<div class="kbt-ring r2"></div>' +
+          '<div class="kbt-intro-orb">' +
+            '<div class="kbt-intro-orb-in">' +
+              '<div class="big">KBT</div>' +
+              '<div class="sub">Topper Arena</div>' +
+            "</div>" +
+          "</div>" +
         "</div>" +
-        '<div style="font-size:24px;font-weight:900;color:#FDE047;margin-top:18px;letter-spacing:0.6px;">Kaun Banega Topper</div>' +
-        '<div style="font-size:13.5px;color:#E2E8F0;font-weight:700;margin-top:8px;">🏆 ' + esc(tr("prize_badge", { PRIZE: cfg.prize_inr })) + "</div>" +
+        '<div class="kbt-intro-title">Kaun Banega Topper</div>' +
+        '<div class="kbt-intro-prize">🏆 ' + esc(tr("prize_badge", { PRIZE: cfg.prize_inr })) + "</div>" +
+        '<div class="kbt-intro-ready">⚡ ' + esc(tr("get_ready")) + " ⚡</div>" +
+        '<div class="kbt-intro-bar"><div class="kbt-intro-bar-fill"></div></div>' +
       "</div>";
   }
 
@@ -865,13 +1107,13 @@
     body.innerHTML =
       '<div class="kbt-panel">' +
         '<div style="text-align:center;margin-bottom:12px;">' +
-          '<div style="font-size:24px;font-weight:900;color:#FDE047;letter-spacing:1.5px;">KBT</div>' +
-          '<div style="font-size:12.5px;font-weight:800;color:#BFDBFE;">Kaun Banega Topper</div>' +
+          '<div style="font-size:24px;font-weight:900;color:#FFD700;letter-spacing:1.5px;">KBT</div>' +
+          '<div style="font-size:12.5px;font-weight:800;color:#99F6E4;">Kaun Banega Topper</div>' +
           '<div style="font-size:16px;font-weight:900;color:#FFFFFF;margin-top:8px;">📜 ' + esc(tr("rules_title")) + "</div>" +
         "</div>" +
         '<ul style="list-style:none;padding:0;margin:0 0 16px;">' + rulesList + "</ul>" +
         '<button type="button" class="kbt-gold-btn" id="kbtRulesOkBtn">✅ ' + esc(tr("read_rules_btn")) + "</button>" +
-        '<div style="margin-top:10px;display:flex;gap:8px;">' +
+        '<div style="margin-top:10px;">' +
           '<button type="button" class="kbt-sec-btn" id="kbtRulesLbBtn">' + esc(tr("top_ranking_btn")) + "</button>" +
         "</div>" +
         '<div style="text-align:center;font-size:11.5px;color:#CBD5E1;margin-top:11px;font-weight:600;">📩 ' + esc(tr("payment_note")) + "</div>" +
@@ -881,10 +1123,7 @@
       ACTIVE_SCREEN = "LOGIN";
       renderLoginScreen("");
     };
-    body.querySelector("#kbtRulesLbBtn").onclick = function () {
-      ACTIVE_SCREEN = "LEADERBOARD";
-      renderLeaderboardScreen();
-    };
+    body.querySelector("#kbtRulesLbBtn").onclick = openLeaderboardFresh;
   }
 
   function renderLoginScreen(alertMsg) {
@@ -910,21 +1149,18 @@
     body.innerHTML =
       '<div class="kbt-panel">' +
         '<div style="text-align:center;margin-bottom:14px;">' +
-          '<div style="font-size:22px;font-weight:900;color:#FDE047;letter-spacing:1.5px;">KBT</div>' +
-          '<div style="font-size:12px;color:#BFDBFE;font-weight:700;">Kaun Banega Topper</div>' +
+          '<div style="font-size:22px;font-weight:900;color:#FFD700;letter-spacing:1.5px;">KBT</div>' +
+          '<div style="font-size:12px;color:#99F6E4;font-weight:700;">Kaun Banega Topper</div>' +
           '<div style="font-size:16px;font-weight:900;margin-top:8px;">' + esc(tr("login_title")) + "</div>" +
         "</div>" +
-        (alertMsg ? ('<div class="kbt-alert-box" id="kbtAlertBox">⚠️ ' + esc(alertMsg) + "</div>") : '<div id="kbtAlertBox"></div>') +
+        (alertMsg ? ('<div class="kbt-alert-box" id="kbtAlertBox">🚫 ' + esc(alertMsg) + "</div>") : '<div id="kbtAlertBox"></div>') +
         formInner +
         '<div style="margin-top:10px;">' +
           '<button type="button" class="kbt-sec-btn" id="kbtLoginLbBtn">' + esc(tr("top_ranking_btn")) + "</button>" +
         "</div>" +
       "</div>";
 
-    body.querySelector("#kbtLoginLbBtn").onclick = function () {
-      ACTIVE_SCREEN = "LEADERBOARD";
-      renderLeaderboardScreen();
-    };
+    body.querySelector("#kbtLoginLbBtn").onclick = openLeaderboardFresh;
 
     if (gmailMode) {
       initGoogleSignInButton(cfg.google_oauth_client_id, body.querySelector("#kbtStartBtn"));
@@ -957,8 +1193,9 @@
 
         if (!res || !res.ok) {
           let errText = (res && res.message) || "Unable to start KBT.";
-          if (res && res.already_played) errText = tr("already_played");
-          else if (res && res.error_code === "OUTSIDE_WINDOW") {
+          if (res && (res.already_played || res.error_code === "ALREADY_PLAYED_TODAY")) {
+            errText = tr("already_played");
+          } else if (res && res.error_code === "OUTSIDE_WINDOW") {
             errText = tr("outside_window", { START: res.window_start_ist || cfg.window_start_ist, END: res.window_end_ist || cfg.window_end_ist });
           } else if (res && res.error_code === "SUNDAY_WINNER_DAY") {
             errText = tr("sunday_closed");
@@ -967,7 +1204,6 @@
           return;
         }
 
-        // Start Live Quiz!
         SESSION_TOKEN = res.session_token;
         USER_KEY = res.user_key || "";
         try { if (USER_KEY) localStorage.setItem(LS_USER_KEY, USER_KEY); } catch (e2) {}
@@ -1009,9 +1245,7 @@
         }
       });
       const wrap = document.getElementById("kbtGsiButtonWrap");
-      if (wrap) {
-        window.google.accounts.id.renderButton(wrap, { theme: "filled_blue", size: "large", width: 280 });
-      }
+      if (wrap) window.google.accounts.id.renderButton(wrap, { theme: "filled_blue", size: "large", width: 280 });
     }
     if (window.google && window.google.accounts) { mountGsi(); return; }
     const sc = document.createElement("script");
@@ -1022,42 +1256,45 @@
   }
 
   // ============================================================================
-  // ACTIVE QUIZ ENGINE (10s PER QUESTION / OVERALL / UNLIMITED — ZERO PAUSE!)
+  // ACTIVE QUIZ ENGINE + DYNAMIC STADIUM LIGHT SHIFT ON LAST 3 SECONDS!
   // ============================================================================
+  function setStageUrgentLights(isUrgent) {
+    const st = document.getElementById(STAGE_ID);
+    if (st) st.classList.toggle("urgent-lights", Boolean(isUrgent));
+  }
+
   function stopQuizTimer() {
     if (QUIZ_TIMER_ID) { clearInterval(QUIZ_TIMER_ID); QUIZ_TIMER_ID = null; }
+    setStageUrgentLights(false);
   }
 
   function startQuizTimer(mode, perQSec, overallSec) {
     stopQuizTimer();
-    if (mode === "unlimited") {
-      QUIZ_REMAINING = -1;
-      return;
-    }
+    if (mode === "unlimited") { QUIZ_REMAINING = -1; return; }
     QUIZ_REMAINING = mode === "overall" ? overallSec : perQSec;
 
     QUIZ_TIMER_ID = setInterval(function () {
       if (!QUIZ_ACTIVE || QUIZ_SUBMITTING) return;
       QUIZ_REMAINING -= 1;
+      const isUrg = QUIZ_REMAINING > 0 && QUIZ_REMAINING <= 3;
+      setStageUrgentLights(isUrg);
       const ring = document.getElementById("kbtTimerRing");
       if (ring) {
         ring.textContent = Math.max(0, QUIZ_REMAINING) + tr("sec_short");
-        ring.classList.toggle("urgent", QUIZ_REMAINING <= 3);
+        ring.classList.toggle("urgent", isUrg);
       }
-      if (QUIZ_REMAINING > 0) playTickSound(QUIZ_REMAINING <= 3);
+      if (QUIZ_REMAINING > 0) playTickSound(isUrg);
 
       if (QUIZ_REMAINING <= 0) {
+        setStageUrgentLights(false);
         if (mode === "overall") {
           submitActiveQuiz("OVERALL_TIMEOUT");
+        } else if (QUIZ_INDEX + 1 < QUIZ_QUESTIONS.length) {
+          QUIZ_INDEX += 1;
+          QUIZ_REMAINING = perQSec;
+          renderQuizQuestion();
         } else {
-          // Advance automatically to next question every 10 seconds!
-          if (QUIZ_INDEX + 1 < QUIZ_QUESTIONS.length) {
-            QUIZ_INDEX += 1;
-            QUIZ_REMAINING = perQSec;
-            renderQuizQuestion();
-          } else {
-            submitActiveQuiz("NONE");
-          }
+          submitActiveQuiz("NONE");
         }
       }
     }, 1000);
@@ -1094,8 +1331,8 @@
       '<div class="kbt-panel" style="position:relative;z-index:7;">' +
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">' +
           '<div>' +
-            '<div style="font-size:12px;font-weight:800;color:#FDE047;">' + esc(tr("q_label")) + " " + (QUIZ_INDEX + 1) + " / " + QUIZ_QUESTIONS.length + "</div>" +
-            '<div style="font-size:11.5px;color:#BFDBFE;font-weight:700;margin-top:2px;">🎯 ' + esc(catName) + "</div>" +
+            '<div style="font-size:12px;font-weight:800;color:#FFD700;">' + esc(tr("q_label")) + " " + (QUIZ_INDEX + 1) + " / " + QUIZ_QUESTIONS.length + "</div>" +
+            '<div style="font-size:11.5px;color:#99F6E4;font-weight:700;margin-top:2px;">🎯 ' + esc(catName) + "</div>" +
           "</div>" +
           '<div class="kbt-timer-ring' + (QUIZ_REMAINING >= 0 && QUIZ_REMAINING <= 3 ? " urgent" : "") + '" id="kbtTimerRing">' + esc(timerTxt) + "</div>" +
         "</div>" +
@@ -1106,7 +1343,7 @@
       (SPLIT_BLOCKED
         ? '<div class="kbt-split-blocker" id="kbtSplitBlocker">' +
             '<div style="font-size:44px;margin-bottom:10px;">🚫</div>' +
-            '<div style="font-size:20px;font-weight:900;color:#FDE047;margin-bottom:8px;">' + esc(tr("split_block_title")) + "</div>" +
+            '<div style="font-size:20px;font-weight:900;color:#FFD700;margin-bottom:8px;">' + esc(tr("split_block_title")) + "</div>" +
             '<div style="font-size:14px;color:#E2E8F0;max-width:360px;line-height:1.55;">' + esc(tr("split_block_msg")) + "</div>" +
           "</div>"
         : "");
@@ -1137,25 +1374,18 @@
   }
 
   // ============================================================================
-  // ANTI-CHEAT GUARD:
-  //   - App Switch / Tab Switch / Window Blur / Back -> AUTO-SUBMIT!
-  //   - Split-Screen / Half-Screen / Floating Window -> BLOCK ONLY (NO AUTO-SUBMIT!)
+  // ANTI-CHEAT: APP-SWITCH / BACK -> AUTO-SUBMIT | SPLIT-SCREEN -> BLOCK ONLY
   // ============================================================================
   function onVisibilityOrBlur() {
     if (!QUIZ_ACTIVE || QUIZ_SUBMITTING) return;
-    if (document.hidden) {
-      submitActiveQuiz("APP_SWITCH");
-    }
+    if (document.hidden) submitActiveQuiz("APP_SWITCH");
   }
 
   function onWindowBlur() {
     if (!QUIZ_ACTIVE || QUIZ_SUBMITTING || SPLIT_BLOCKED) return;
-    // Small 180ms grace check to distinguish split-screen resize from true app switch
     setTimeout(function () {
       if (!QUIZ_ACTIVE || QUIZ_SUBMITTING || SPLIT_BLOCKED) return;
-      if (document.hidden || !document.hasFocus()) {
-        submitActiveQuiz("EXTERNAL_APP");
-      }
+      if (document.hidden || !document.hasFocus()) submitActiveQuiz("EXTERNAL_APP");
     }, 180);
   }
 
@@ -1176,14 +1406,12 @@
     const sw = (window.screen && window.screen.availWidth) || BASELINE_W;
     const sh = (window.screen && window.screen.availHeight) || BASELINE_H;
 
-    // Detect half-screen / split-screen / pop-up floating window (no keyboard open during MCQ!)
     const shrunkWidth = cw < BASELINE_W * 0.84 || (sw > 0 && cw < sw * 0.80);
     const shrunkHeight = ch < BASELINE_H * 0.78 || (sh > 0 && ch < sh * 0.62);
     const nowBlocked = shrunkWidth || shrunkHeight;
-
     if (nowBlocked !== SPLIT_BLOCKED) {
       SPLIT_BLOCKED = nowBlocked;
-      renderQuizQuestion(); // Shows/hides blocker overlay WITHOUT auto-submitting!
+      renderQuizQuestion();
     }
   }
 
@@ -1213,7 +1441,7 @@
       body.innerHTML =
         '<div class="kbt-intro-wrap">' +
           '<div style="font-size:36px;margin-bottom:10px;">⏳</div>' +
-          '<div style="font-size:15px;font-weight:800;color:#FDE047;">' +
+          '<div style="font-size:15px;font-weight:800;color:#FFD700;">' +
             esc(cheatFlag !== "NONE" ? tr("auto_submitting") : "Calculating your official KBT score...") +
           "</div>" +
         "</div>";
@@ -1229,19 +1457,23 @@
         state: PREFILL_STATE
       });
       LAST_RESULT = res;
+      if (res && res.user_key) {
+        USER_KEY = res.user_key;
+        try { localStorage.setItem(LS_USER_KEY, USER_KEY); } catch (e) {}
+      }
       if (res && res.leaderboard) {
         SERVER_STATUS = Object.assign({}, SERVER_STATUS || {}, { leaderboard: res.leaderboard });
       }
       ACTIVE_SCREEN = "RESULT";
       renderResultScreen();
     } catch (err) {
-      ACTIVE_SCREEN = "RULES";
+      ACTIVE_SCREEN = "LOGIN";
       renderLoginScreen("Submission error: " + err.message);
     }
   }
 
   // ============================================================================
-  // END SCREEN: TODAY MARKS + MON–SAT DAY-WISE BREAKDOWN + NAME & STATE FORM
+  // END SCREEN: TODAY MARKS + MON–SAT DAY-WISE + NAME & STATE FORM
   // ============================================================================
   function renderResultScreen() {
     const body = document.getElementById("kbtStageBody");
@@ -1270,26 +1502,26 @@
     body.innerHTML =
       '<div class="kbt-panel">' +
         '<div style="text-align:center;">' +
-          '<div style="font-size:20px;font-weight:900;color:#FDE047;">🎉 ' + esc(tr("end_title")) + "</div>" +
+          '<div style="font-size:20px;font-weight:900;color:#FFD700;">🎉 ' + esc(tr("end_title")) + "</div>" +
           '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0;">' +
-            '<div style="background:rgba(250,204,21,0.14);border:1.5px solid #FACC15;border-radius:12px;padding:10px;">' +
+            '<div style="background:rgba(255,215,0,0.14);border:1.5px solid #FFD700;border-radius:12px;padding:10px;">' +
               '<div style="font-size:11px;color:#FEF08A;font-weight:800;">' + esc(tr("today_score")) + "</div>" +
               '<div style="font-size:26px;font-weight:900;color:#FFFFFF;">' + esc(res.today_score || 0) + " / " + esc(res.total_q || cfg.questions_per_quiz) + "</div>" +
             "</div>" +
-            '<div style="background:rgba(16,185,129,0.18);border:1.5px solid #34D399;border-radius:12px;padding:10px;">' +
-              '<div style="font-size:11px;color:#A7F3D0;font-weight:800;">' + esc(tr("weekly_total")) + "</div>" +
+            '<div style="background:rgba(0,245,212,0.14);border:1.5px solid #00F5D4;border-radius:12px;padding:10px;">' +
+              '<div style="font-size:11px;color:#99F6E4;font-weight:800;">' + esc(tr("weekly_total")) + "</div>" +
               '<div style="font-size:26px;font-weight:900;color:#FFFFFF;">' + esc(res.weekly_total || 0) + " / " + weekMax + "</div>" +
             "</div>" +
           "</div>" +
         "</div>" +
         '<div class="kbt-days-grid">' + daysHtml + "</div>" +
-        (myRank ? ('<div style="text-align:center;font-size:12.5px;font-weight:800;color:#FDE047;margin-bottom:10px;">🏅 ' + esc(tr("my_rank_label")) + ": #" + myRank + "</div>") : "") +
-        '<div style="border-top:1px solid rgba(255,255,255,0.16);padding-top:12px;margin-top:6px;">' +
+        (myRank ? ('<div id="kbtResRankLine" style="text-align:center;font-size:13px;font-weight:900;color:#00F5D4;margin-bottom:10px;">🏅 ' + esc(tr("my_rank_label")) + ": #" + myRank + "</div>") : '<div id="kbtResRankLine"></div>') +
+        '<div style="border-top:1px solid rgba(0,245,212,0.22);padding-top:12px;margin-top:6px;">' +
           '<div style="font-size:13.5px;font-weight:800;color:#FEF08A;margin-bottom:9px;text-align:center;">' + esc(tr("fill_profile_title")) + "</div>" +
           '<input type="text" class="kbt-inp" id="kbtResName" value="' + esc(PREFILL_NAME || (res.name !== "Topper Aspirant" ? res.name : "")) + '" placeholder="' + esc(tr("name_ph")) + '" />' +
           '<select class="kbt-inp" id="kbtResState">' + stateOpts + "</select>" +
           '<button type="button" class="kbt-gold-btn" id="kbtSaveProfBtn">' + esc(tr("save_profile_btn")) + "</button>" +
-          '<div id="kbtSaveMsg" style="text-align:center;font-size:12px;font-weight:800;color:#86EFAC;margin-top:6px;"></div>' +
+          '<div id="kbtSaveMsg" style="text-align:center;font-size:12.5px;font-weight:800;color:#86EFAC;margin-top:7px;"></div>' +
         "</div>" +
         '<div style="margin-top:10px;">' +
           '<button type="button" class="kbt-sec-btn" id="kbtResLbBtn">' + esc(tr("top_ranking_btn")) + "</button>" +
@@ -1304,6 +1536,7 @@
       const st = (body.querySelector("#kbtResState").value || "").trim();
       if (!nm || !st) { alert(tr("fill_profile_title")); return; }
       btn.disabled = true;
+      btn.textContent = "⏳ Saving...";
       try {
         const upd = await apiCall({
           action: "update_profile",
@@ -1318,22 +1551,30 @@
           if (upd.leaderboard) {
             LAST_RESULT.leaderboard = upd.leaderboard;
             SERVER_STATUS = Object.assign({}, SERVER_STATUS || {}, { leaderboard: upd.leaderboard });
+            const rLine = body.querySelector("#kbtResRankLine");
+            if (rLine && upd.leaderboard.my_rank) {
+              rLine.textContent = "🏅 " + tr("my_rank_label") + ": #" + upd.leaderboard.my_rank.rank;
+            }
           }
           body.querySelector("#kbtSaveMsg").textContent = "✅ " + tr("saved_ok");
         }
       } catch (err) {}
       btn.disabled = false;
+      btn.textContent = tr("save_profile_btn");
     };
 
-    body.querySelector("#kbtResLbBtn").onclick = function () {
-      ACTIVE_SCREEN = "LEADERBOARD";
-      renderLeaderboardScreen();
-    };
+    body.querySelector("#kbtResLbBtn").onclick = openLeaderboardFresh;
   }
 
   // ============================================================================
-  // LEADERBOARD SCREEN: TOP 10 ONLY + BIG GREEN #1 + 3-SECOND "MY RANK" PEEK!
+  // LEADERBOARD SCREEN (ALWAYS LIVE-FETCHED FROM SERVER!)
   // ============================================================================
+  async function openLeaderboardFresh() {
+    ACTIVE_SCREEN = "LEADERBOARD";
+    renderLeaderboardScreen();
+    await refreshServerStatus();
+  }
+
   function renderLeaderboardScreen() {
     const body = document.getElementById("kbtStageBody");
     if (!body) return;
@@ -1363,7 +1604,7 @@
       : '<div style="text-align:center;padding:22px;color:#CBD5E1;font-weight:700;">' + esc(tr("no_players")) + "</div>";
 
     const countdownBanner = isLast12h && secsSun > 0
-      ? '<div style="background:rgba(250,204,21,0.18);border:1.5px solid #FACC15;border-radius:11px;padding:9px;text-align:center;margin-bottom:12px;font-weight:900;color:#FEF08A;" id="kbtModalCountdown">⏳ ' + esc(tr("countdown_prefix")) + " " + formatHMS(secsSun) + "</div>"
+      ? '<div style="background:rgba(255,215,0,0.18);border:1.5px solid #FFD700;border-radius:11px;padding:9px;text-align:center;margin-bottom:12px;font-weight:900;color:#FEF08A;" id="kbtModalCountdown">⏳ ' + esc(tr("countdown_prefix")) + " " + formatHMS(secsSun) + "</div>"
       : "";
 
     const myRankPill = myRank
@@ -1373,8 +1614,8 @@
     body.innerHTML =
       '<div class="kbt-panel">' +
         '<div style="text-align:center;margin-bottom:12px;">' +
-          '<div style="font-size:20px;font-weight:900;color:#FDE047;">' + esc(isSun ? tr("sunday_board_title") : tr("leaderboard_title")) + "</div>" +
-          '<div style="font-size:12px;color:#BFDBFE;font-weight:700;margin-top:3px;">🏆 ' + esc(tr("prize_badge", { PRIZE: cfg.prize_inr })) + "</div>" +
+          '<div style="font-size:20px;font-weight:900;color:#FFD700;">' + esc(isSun ? tr("sunday_board_title") : tr("leaderboard_title")) + "</div>" +
+          '<div style="font-size:12px;color:#99F6E4;font-weight:700;margin-top:3px;">🏆 ' + esc(tr("prize_badge", { PRIZE: cfg.prize_inr })) + "</div>" +
         "</div>" +
         countdownBanner +
         myRankPill +
@@ -1396,7 +1637,7 @@
             '<div style="font-size:11px;color:#FEF08A;font-weight:800;">' + esc(tr("my_rank_label")) + " (3s Preview)</div>" +
             '<div style="font-size:17px;font-weight:900;">#' + esc(myRank.rank) + " &nbsp;" + esc(myRank.name) + " (" + esc(myRank.state) + ")</div>" +
           "</div>" +
-          '<div style="font-size:18px;font-weight:900;color:#FDE047;">' + esc(myRank.total_marks) + "/" + weekMax + "</div>";
+          '<div style="font-size:18px;font-weight:900;color:#FFD700;">' + esc(myRank.total_marks) + "/" + weekMax + "</div>";
         const stg = document.getElementById(STAGE_ID);
         if (stg) stg.appendChild(toast);
         setTimeout(function () { if (toast && toast.parentNode) toast.parentNode.removeChild(toast); }, 3000);
@@ -1413,7 +1654,7 @@
   }
 
   // ============================================================================
-  // STATUS SYNC & 1-SECOND LIVE COUNTDOWN TICKER
+  // STATUS SYNC & 1-SECOND COUNTDOWN TICKER
   // ============================================================================
   async function refreshServerStatus() {
     try {
@@ -1432,15 +1673,14 @@
       if (!SERVER_STATUS) return;
       if (SERVER_STATUS.secs_to_sunday > 0) {
         SERVER_STATUS.secs_to_sunday -= 1;
-        const txt = "⏳ " + tr("countdown_prefix") + " " + formatHMS(SERVER_STATUS.secs_to_sunday);
         const c1 = document.getElementById("kbtCardCountdown");
         const c2 = document.getElementById("kbtModalCountdown");
-        if (c1) c1.textContent = txt;
-        if (c2) c2.textContent = txt;
+        if (c1) c1.textContent = "⏳ " + formatHMS(SERVER_STATUS.secs_to_sunday);
+        if (c2) c2.textContent = "⏳ " + tr("countdown_prefix") + " " + formatHMS(SERVER_STATUS.secs_to_sunday);
       } else if (SERVER_STATUS.secs_until_window_open > 0) {
         SERVER_STATUS.secs_until_window_open -= 1;
         const c1 = document.getElementById("kbtCardCountdown");
-        if (c1) c1.textContent = "⏰ " + tr("starts_in_prefix") + " " + formatHMS(SERVER_STATUS.secs_until_window_open);
+        if (c1) c1.textContent = "⏰ " + formatHMS(SERVER_STATUS.secs_until_window_open);
       }
     }, 1000);
   }
@@ -1453,6 +1693,8 @@
       .then(function (cfg) {
         LOCAL_CFG = cfg || {};
         renderHomepageCard();
+        // Re-check once after late dynamic sections settle
+        setTimeout(renderHomepageCard, 900);
         startGlobalCountdownTicker();
         if (getApiUrl()) refreshServerStatus();
       })
@@ -1466,7 +1708,7 @@
     if (typeof window.requestIdleCallback === "function") {
       window.requestIdleCallback(bootIdle, { timeout: 2200 });
     } else {
-      setTimeout(bootIdle, 650);
+      setTimeout(bootIdle, 550);
     }
   }
 
