@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "30 Dec 2026, 03:31:38 AM IST",
-  "last_2hr_sync_ist": "30 Dec 2026, 03:34:24 AM IST",
+  "updated_at": "30 Dec 2026, 05:32:08 AM IST",
+  "last_2hr_sync_ist": "30 Dec 2026, 05:35:46 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -73,7 +73,28 @@
       "active": true
     }
   ],
-  "trending_top_6": [],
+  "trending_top_6": [
+    {
+      "id": "ca15d166fddc",
+      "postId": "ca15d166fddc",
+      "title": "5 DAYS LEFT UP Police SI Online Form 2026 (1668 Vacancies)",
+      "sub": "Closing Soon",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+      "details": "UPPRPB Quick Summary 2026 · 1,668 Posts COMPANY NAME Uttar Pradesh Police Recruitment and Promotion Board POST NAME Sub Inspector QUALIFICATION Graduate VACANCY 1,668 Posts AGE LIMIT 21 - 28 Years LAST DATE 04-01-2027",
+      "rushScore": 80,
+      "active": true
+    },
+    {
+      "id": "6af1c7ed0546",
+      "postId": "6af1c7ed0546",
+      "title": "UP Police SI Online Form 2027 (1668 Vacancies)",
+      "sub": "Closing Soon",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+      "details": "UPPRPB Quick Summary 2026 · 1,668 Posts COMPANY NAME Uttar Pradesh Police Recruitment and Promotion Board POST NAME Sub Inspector QUALIFICATION Graduate VACANCY 1,668 Posts AGE LIMIT 21 - 28 Years LAST DATE 04-01-2027",
+      "rushScore": 80,
+      "active": true
+    }
+  ],
   "dynamicCategories": [],
   "custom_boxes": [],
   "sidebarCustomButtons": [],
@@ -153,12 +174,12 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-30T03:34:24+05:30",
+  "last_2hr_sync_iso": "2026-12-30T05:35:46+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 3,
-  "unseen_auto_published_count": 0,
+  "pruned_posts_last_run": 2,
+  "unseen_auto_published_count": 2,
   "category_counts": {
-    "latest_jobs": 0,
+    "latest_jobs": 2,
     "results": 0,
     "admit_cards": 0,
     "answer_keys": 0,
@@ -182,33 +203,33 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1480.8KB",
-      "cutoff_live_feed.json:1957.5KB",
-      "shift_cutoff_20d_db.json:1945.8KB"
+      "jobs_content.json:1531.5KB",
+      "cutoff_live_feed.json:1957.2KB",
+      "shift_cutoff_20d_db.json:1945.5KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 410.4,
-      "jobs_part1_latest.json": 142.3,
-      "jobs_part2_results_admit.json": 175.8,
-      "jobs_part3_keys_syl_adm.json": 92.2,
-      "jobs_dates.json": 195.9,
-      "jobs_links.json": 306.2,
-      "jobs_content.json": 1480.8,
+      "jobs_database.json": 422.3,
+      "jobs_part1_latest.json": 148.7,
+      "jobs_part2_results_admit.json": 178.1,
+      "jobs_part3_keys_syl_adm.json": 95.6,
+      "jobs_dates.json": 201.7,
+      "jobs_links.json": 313.2,
+      "jobs_content.json": 1531.5,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 422.8,
       "editorial_day2.json": 404.3,
       "editorial_day3.json": 469.7,
-      "daily_gk_live.json": 94.0,
-      "cutoff_live_feed.json": 1957.5,
-      "shift_cutoff_20d_db.json": 1945.8,
-      "admin_boxes.json": 13.9,
-      "google_jobs_schema.json": 1.5,
-      "sitemap.xml": 0.7
+      "daily_gk_live.json": 98.6,
+      "cutoff_live_feed.json": 1957.2,
+      "shift_cutoff_20d_db.json": 1945.5,
+      "admin_boxes.json": 15.1,
+      "google_jobs_schema.json": 3.5,
+      "sitemap.xml": 1.1
     },
-    "checked_at_ist": "30 Dec 2026, 03:34:24 AM IST"
+    "checked_at_ist": "30 Dec 2026, 05:35:46 AM IST"
   },
-  "editorial_sync_ist": "30 Dec 2026, 03:34:24 AM IST",
+  "editorial_sync_ist": "30 Dec 2026, 05:35:46 AM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -225,7 +246,7 @@
     "totalArticles": 59
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 195,
+  "review_queue_count": 203,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -239,9 +260,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 355,
-    "published_posts": 160,
-    "review_posts": 195
+    "total_posts": 365,
+    "published_posts": 162,
+    "review_posts": 203
   },
   "deletedPostIds": [
     "1b3487247bcd",
@@ -595,9 +616,9 @@
     "ca0622ea4591",
     "8656bf049d81"
   ],
-  "posts_last_auto_ist": "30 Dec 2026, 03:34:24 AM IST",
-  "cutoff_last_auto_ist": "30 Dec 2026, 03:34:24 AM IST",
-  "daily_gk_sync_ist": "30 Dec 2026, 03:34:24 AM IST",
+  "posts_last_auto_ist": "30 Dec 2026, 05:35:46 AM IST",
+  "cutoff_last_auto_ist": "30 Dec 2026, 05:35:46 AM IST",
+  "daily_gk_sync_ist": "30 Dec 2026, 05:35:46 AM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "15 Dec 2026, 06:21:54 PM IST",
   "mkb_library_counts": {
