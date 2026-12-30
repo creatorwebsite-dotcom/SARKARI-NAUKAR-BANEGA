@@ -1,10 +1,10 @@
 {
-  "last_updated_ist": "30 Dec 2026, 01:27:17 PM IST",
+  "last_updated_ist": "30 Dec 2026, 09:39:02 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "30 Dec 2026, 01:27:17 PM IST",
+    "run_at_ist": "30 Dec 2026, 09:39:02 PM IST",
     "window": "2026-12-10 .. 2026-12-30",
-    "bing_news_urls": 7,
-    "relevant_articles_fetched": 3,
+    "bing_news_urls": 8,
+    "relevant_articles_fetched": 6,
     "articles_via_md_reader": 0,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
@@ -15,13 +15,15 @@
       "IBPS Clerk Mains 2026",
       "IBPS RRB PO 2026",
       "Jk Police Si 2026",
-      "Kerala Psc Electrical Supervisor Selection Process Exam 2027"
+      "Kerala Psc Electrical Supervisor Selection Process Exam 2027",
+      "Kdrb Assistant Engineer Electrical Selection Process Exam 2027"
     ],
     "sample_titles": [
       "Jk Police Si 2026 | JK Police SI Cut Off 2026-27, Expected & Previous Marks",
-      "Kerala Psc Electrical Supervisor Selection Process Exam 2027 | Kerala PSC Electrical Supervisor Selection Process 2027: Exam, Cu"
+      "Kerala Psc Electrical Supervisor Selection Process Exam 2027 | Kerala PSC Electrical Supervisor Selection Process 2027: Exam, Cu",
+      "Kdrb Assistant Engineer Electrical Selection Process Exam 2027 | KDRB Assistant Engineer Electrical Selection Process 2027: Exam, "
     ],
-    "gemini_calls_used": 7,
+    "gemini_calls_used": 8,
     "active_model": "gemini-3.5-flash-lite",
     "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
@@ -30,7 +32,7 @@
     "analysis_live_shifts": 17,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 92.9
+    "elapsed_sec": 99.5
   },
   "quarantined": [
     {
@@ -441,6 +443,25 @@
     },
     {
       "timestamp_ist": "30 Dec 2026, 06:10:57 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "30 Dec 2026, 09:38:42 PM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
