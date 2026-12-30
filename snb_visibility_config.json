@@ -1,11 +1,20 @@
 {
   "schema_version": "1.0",
-  "updated_at_ist": "30/12/2026, 5:55:02 pm IST",
+  "updated_at_ist": "30/12/2026, 6:41:10 pm IST",
   "realtime_scraper_bridge_url": "",
   "hidden_main_elements": {},
   "custom_main_selectors": [],
   "discovered_elements": [],
-  "post_section_overrides": {},
+  "post_section_overrides": {
+    "creatorwebsite_dotcom_sarkari_naukar_banega": {
+      "qualification": true,
+      "selection": true,
+      "exam_pattern": true,
+      "highlights": true,
+      "roadmap_90": true,
+      "revision_30": true
+    }
+  },
   "polarity_notes": {
     "hidden_main_elements": "true = HIDE on Website Main Screen | false = SHOW on Website Main Screen",
     "post_section_overrides": "true = SHOW inside that Post | false = HIDE inside that Post (default all 6 true)"
