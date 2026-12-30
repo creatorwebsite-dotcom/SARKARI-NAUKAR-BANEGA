@@ -1,8 +1,8 @@
 {
-  "last_updated_ist": "30 Dec 2026, 09:39:02 PM IST",
+  "last_updated_ist": "31 Dec 2026, 03:38:43 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "30 Dec 2026, 09:39:02 PM IST",
-    "window": "2026-12-10 .. 2026-12-30",
+    "run_at_ist": "31 Dec 2026, 03:38:43 AM IST",
+    "window": "2026-12-11 .. 2026-12-31",
     "bing_news_urls": 8,
     "relevant_articles_fetched": 6,
     "articles_via_md_reader": 0,
@@ -23,16 +23,16 @@
       "Kerala Psc Electrical Supervisor Selection Process Exam 2027 | Kerala PSC Electrical Supervisor Selection Process 2027: Exam, Cu",
       "Kdrb Assistant Engineer Electrical Selection Process Exam 2027 | KDRB Assistant Engineer Electrical Selection Process 2027: Exam, "
     ],
-    "gemini_calls_used": 8,
-    "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 0,
+    "gemini_calls_used": 9,
+    "active_model": "gemini-flash-lite-latest",
+    "newly_saved_or_upgraded_shifts": 6,
     "purged_total": 0,
     "total_active_exams": 7,
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 17,
     "bundle_errors": [],
-    "last_error": "",
-    "elapsed_sec": 99.5
+    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+    "elapsed_sec": 102.4
   },
   "quarantined": [
     {
@@ -462,6 +462,44 @@
     },
     {
       "timestamp_ist": "30 Dec 2026, 09:38:42 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "31 Dec 2026, 03:38:09 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "upsc_epfo_apfc_2026",
+        "exam_date": "2026-12-20",
+        "source_url": "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "31 Dec 2026, 03:38:20 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
