@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "30 Dec 2026, 09:31:29 AM IST",
-  "last_2hr_sync_ist": "30 Dec 2026, 09:34:37 AM IST",
+  "updated_at": "30 Dec 2026, 11:31:31 AM IST",
+  "last_2hr_sync_ist": "30 Dec 2026, 11:35:21 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -75,13 +75,23 @@
   ],
   "trending_top_6": [
     {
-      "id": "4de1c64232ce",
-      "postId": "4de1c64232ce",
-      "title": "CGSSB Constable Online Form 2026 (5659 Vacancy)",
-      "sub": "Latest Jobs",
-      "url": "https://cgssb.cgstate.gov.in/",
-      "details": "Chhattisgarh Staff Selection Board (CGSSB), Raipur has released the CGSSB Group 4 Recruitment 2026 notification for 5,659 posts under the Group-4, Class III (Uniformed Services) recruitment examination (G40027). The recruitment includes Constable (General Duty), Jail Prahari, Excise Constable, Band Constable, Mounted Constable, Dog Squad Constable and Class IV Sipahi posts in various Chhattisgarh Government departments.",
-      "rushScore": 116,
+      "id": "e5250bc2c433",
+      "postId": "e5250bc2c433",
+      "title": "UPSC CDS I Final Result 2026 Out",
+      "sub": "Result",
+      "url": "https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
+      "details": "OTA course Qualified candidates Vacancies intimated by the Government 125th Short Service Commission Course (Men) (Non-Technical) 334 275 125th Short Service Commission Women (Non-Technical) Course 26 18 Total 360 293",
+      "rushScore": 100,
+      "active": true
+    },
+    {
+      "id": "c84537d97c0f",
+      "postId": "c84537d97c0f",
+      "title": "MHRB Assam Food Safety Officer Result 2026",
+      "sub": "Result",
+      "url": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job245-doc-2.pdf",
+      "details": "The result notification points candidates to https://nhm.assam.gov.in, under Recruitment, then National Health Mission, Assam LATEST. Follow these steps to find your roll number.",
+      "rushScore": 78,
       "active": true
     }
   ],
@@ -164,13 +174,13 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2026-12-30T09:34:37+05:30",
+  "last_2hr_sync_iso": "2026-12-30T11:35:21+05:30",
   "window_days": 15,
   "pruned_posts_last_run": 3,
   "unseen_auto_published_count": 2,
   "category_counts": {
-    "latest_jobs": 2,
-    "results": 0,
+    "latest_jobs": 0,
+    "results": 2,
     "admit_cards": 0,
     "answer_keys": 0,
     "syllabus": 0,
@@ -193,33 +203,33 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1710.8KB",
-      "cutoff_live_feed.json:1962.6KB",
-      "shift_cutoff_20d_db.json:1950.1KB"
+      "jobs_content.json:1791.6KB",
+      "cutoff_live_feed.json:1962.8KB",
+      "shift_cutoff_20d_db.json:1949.5KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 483.5,
-      "jobs_part1_latest.json": 153.1,
-      "jobs_part2_results_admit.json": 225.7,
-      "jobs_part3_keys_syl_adm.json": 104.6,
-      "jobs_dates.json": 231.5,
-      "jobs_links.json": 402.5,
-      "jobs_content.json": 1710.8,
+      "jobs_database.json": 503.1,
+      "jobs_part1_latest.json": 156.6,
+      "jobs_part2_results_admit.json": 236.0,
+      "jobs_part3_keys_syl_adm.json": 110.6,
+      "jobs_dates.json": 240.7,
+      "jobs_links.json": 411.5,
+      "jobs_content.json": 1791.6,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 428.5,
       "editorial_day2.json": 404.3,
       "editorial_day3.json": 469.7,
-      "daily_gk_live.json": 91.3,
-      "cutoff_live_feed.json": 1962.6,
-      "shift_cutoff_20d_db.json": 1950.1,
-      "admin_boxes.json": 14.6,
-      "google_jobs_schema.json": 2.7,
-      "sitemap.xml": 0.9
+      "daily_gk_live.json": 91.6,
+      "cutoff_live_feed.json": 1962.8,
+      "shift_cutoff_20d_db.json": 1949.5,
+      "admin_boxes.json": 14.9,
+      "google_jobs_schema.json": 3.3,
+      "sitemap.xml": 1.1
     },
-    "checked_at_ist": "30 Dec 2026, 09:34:37 AM IST"
+    "checked_at_ist": "30 Dec 2026, 11:35:21 AM IST"
   },
-  "editorial_sync_ist": "30 Dec 2026, 09:34:37 AM IST",
+  "editorial_sync_ist": "30 Dec 2026, 11:35:21 AM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -236,7 +246,7 @@
     "totalArticles": 60
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 216,
+  "review_queue_count": 231,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -250,9 +260,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 420,
-    "published_posts": 204,
-    "review_posts": 216
+    "total_posts": 437,
+    "published_posts": 206,
+    "review_posts": 231
   },
   "deletedPostIds": [
     "1b3487247bcd",
@@ -606,9 +616,9 @@
     "ca0622ea4591",
     "8656bf049d81"
   ],
-  "posts_last_auto_ist": "30 Dec 2026, 09:34:37 AM IST",
-  "cutoff_last_auto_ist": "30 Dec 2026, 09:34:37 AM IST",
-  "daily_gk_sync_ist": "30 Dec 2026, 09:34:37 AM IST",
+  "posts_last_auto_ist": "30 Dec 2026, 11:35:21 AM IST",
+  "cutoff_last_auto_ist": "30 Dec 2026, 11:35:21 AM IST",
+  "daily_gk_sync_ist": "30 Dec 2026, 11:35:21 AM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "15 Dec 2026, 06:21:54 PM IST",
   "mkb_library_counts": {
