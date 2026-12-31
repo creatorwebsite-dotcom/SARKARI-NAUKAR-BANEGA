@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "01 Jan 2027, 03:47:09 AM IST",
+  "last_updated_ist": "01 Jan 2027, 04:47:02 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "01 Jan 2027, 03:47:09 AM IST",
+    "run_at_ist": "01 Jan 2027, 04:47:02 AM IST",
     "window": "2026-12-12 .. 2027-01-01",
     "bing_news_urls": 6,
     "relevant_articles_fetched": 5,
@@ -19,16 +19,16 @@
     "sample_titles": [
       "Kerala Cseb Junior Clerk 2026 | Kerala CSEB Junior Clerk Exam Analysis: Marks Split and Topics"
     ],
-    "gemini_calls_used": 7,
-    "active_model": "gemini-flash-lite-latest",
-    "newly_saved_or_upgraded_shifts": 0,
+    "gemini_calls_used": 6,
+    "active_model": "gemini-3.5-flash-lite",
+    "newly_saved_or_upgraded_shifts": 6,
     "purged_total": 0,
     "total_active_exams": 7,
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 17,
     "bundle_errors": [],
-    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
-    "elapsed_sec": 74.0
+    "last_error": "",
+    "elapsed_sec": 62.5
   },
   "quarantined": [
     {
@@ -724,6 +724,63 @@
     },
     {
       "timestamp_ist": "01 Jan 2027, 03:47:00 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "01 Jan 2027, 04:46:46 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "upsc_epfo_apfc_2026",
+        "exam_date": "2026-12-20",
+        "source_url": "https://www.bankersadda.com/upsc-epfo-apfc-exam-analysis-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "01 Jan 2027, 04:46:50 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_prelims_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.msn.com/en-in/money/general/ibps-clerk-prelims-cut-off-2026-out-check-state-wise-and-category-wise-cut-off-marks/ar-AA2kd4Sg",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "01 Jan 2027, 04:46:54 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
