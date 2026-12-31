@@ -1,0 +1,1120 @@
+{
+  "schema_version": "1.0",
+  "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
+  "last_synced_ist": "31 Dec 2026, 04:30:15 PM IST",
+  "last_synced_epoch_ms": 1798714815171,
+  "trigger_source": "cron-job.org",
+  "total_pending_review": 15,
+  "added_this_run": 15,
+  "remaining_unpublished_backlog": 31,
+  "scan_stats": {
+    "total_trending_raw": 240,
+    "skipped_live": 21,
+    "skipped_in_review": 18,
+    "skipped_blog": 13,
+    "skipped_processed": 0
+  },
+  "items": [
+    {
+      "id": "rev_6f162582a857c5d0",
+      "trend_hash": "6f162582a857c5d0",
+      "slug": "osssc-recruitment-2026-apply-online-for-1712-junior-assistant-posts",
+      "title": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "OSSSC Recruitment 2026",
+      "state": "All India",
+      "short_summary": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "30 December 2026",
+        "apply_start_date": "18 January 2027",
+        "last_date": "18 February 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "2026",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "21 years",
+        "maximum_age": "42 years",
+        "age_as_on": "1 January 2026",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": "10 years"
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://img2.freejobalert.com/news/2026/12/741258-6b35d0fbda18645937909.pdf",
+          "official_website": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx"
+        },
+        "official_links": [
+          {
+            "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
+            "label": "osssc.gov.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://img2.freejobalert.com/news/2026/12/741258-6b35d0fbda18645937909.pdf",
+            "label": "Check the OSSSC Recruitment News section",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": false,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": true,
+        "verification_score": 90,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 1,
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_fees"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 78,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:29:56 PM IST",
+        "verified_epoch_ms": 1798714796790,
+        "trace": [
+          "Hop0 crawled source (22137 chars, 2 official links)",
+          "Verified 1 working official links + 1 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_94e75b3be3190a9d",
+      "trend_hash": "94e75b3be3190a9d",
+      "slug": "37-762-shortlisted-in-upsssc-je-result-2026-check-cut-off",
+      "title": "37,762 Shortlisted in UPSSSC JE Result 2026, Check Cut-Off",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "37,762 Shortlisted in",
+      "state": "All India",
+      "short_summary": "37,762 Shortlisted in UPSSSC JE Result 2026, Check Cut-Off — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:29:58 PM IST",
+        "verified_epoch_ms": 1798714798053,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_24747d2f2c7a1818",
+      "trend_hash": "24747d2f2c7a1818",
+      "slug": "karnataka-pu-lecturer-recruitment-2026-last-date-extended-to-31-december-apply-for-814-posts",
+      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Karnataka PU Lecturer",
+      "state": "All India",
+      "short_summary": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "814",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:29:59 PM IST",
+        "verified_epoch_ms": 1798714799362,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_2b89720ae7a2ddbf",
+      "trend_hash": "2b89720ae7a2ddbf",
+      "slug": "osssc-pharmacist-officer-recruitment-2027-notification-out-for-1108-posts-apply-online",
+      "title": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "OSSSC Pharmacist Officer",
+      "state": "All India",
+      "short_summary": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1108",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:00 PM IST",
+        "verified_epoch_ms": 1798714800691,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_11a29f56de0ed4aa",
+      "trend_hash": "11a29f56de0ed4aa",
+      "slug": "indiaai-general-manager",
+      "title": "IndiaAI General Manager",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "IndiaAI General Manager",
+      "state": "All India",
+      "short_summary": "IndiaAI General Manager – Compute Recruitment 2026 — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:01 PM IST",
+        "verified_epoch_ms": 1798714801970,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_90964d1ab6ec56de",
+      "trend_hash": "90964d1ab6ec56de",
+      "slug": "zp-latur-part-time-lady-attendant-recruitment-2026",
+      "title": "ZP Latur Part Time Lady Attendant Recruitment 2026",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "ZP Latur Part",
+      "state": "All India",
+      "short_summary": "ZP Latur Part Time Lady Attendant Recruitment 2026 — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "35",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:03 PM IST",
+        "verified_epoch_ms": 1798714803279,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_8d12db8d070bf1af",
+      "trend_hash": "8d12db8d070bf1af",
+      "slug": "iim-visakhapatnam-admission-policy-2027-29-out-check-cat-2026-cutoff-and-selection-criteria",
+      "title": "IIM Visakhapatnam Admission Policy 2027-29 OUT: Check CAT 2026 Cutoff and Selection Criteria",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "IIM Visakhapatnam Admission",
+      "state": "All India",
+      "short_summary": "IIM Visakhapatnam Admission Policy 2027-29 OUT: Check CAT 2026 Cutoff and Selection Criteria — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:04 PM IST",
+        "verified_epoch_ms": 1798714804488,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_50b8128a615d8e0a",
+      "trend_hash": "50b8128a615d8e0a",
+      "slug": "upsc-epfo-apfc-2026-shift-wise-expected-cut-off-analysis",
+      "title": "UPSC EPFO APFC 2026 Shift-Wise Expected Cut-Off & Analysis",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "UPSC EPFO APFC",
+      "state": "All India",
+      "short_summary": "UPSC EPFO APFC 2026 Shift-Wise Expected Cut-Off & Analysis — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:05 PM IST",
+        "verified_epoch_ms": 1798714805705,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_b45a8d9c09b48d5e",
+      "trend_hash": "b45a8d9c09b48d5e",
+      "slug": "ibps-rrb-clerk-2026-shift-wise-expected-cut-off-analysis",
+      "title": "IBPS RRB Clerk 2026 Shift-Wise Expected Cut-Off & Analysis",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "IBPS RRB Clerk",
+      "state": "All India",
+      "short_summary": "IBPS RRB Clerk 2026 Shift-Wise Expected Cut-Off & Analysis — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:06 PM IST",
+        "verified_epoch_ms": 1798714806897,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_a655c9e511308abe",
+      "trend_hash": "a655c9e511308abe",
+      "slug": "cgssb-group-4-recruitment-2026-27-notification-vacancy-eligibility-and-apply-online",
+      "title": "CGSSB Group 4 Recruitment 2026-27: Notification, Vacancy, Eligibility and Apply Online",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "CGSSB Group 4",
+      "state": "All India",
+      "short_summary": "CGSSB Group 4 Recruitment 2026-27: Notification, Vacancy, Eligibility and Apply Online — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 78,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:08 PM IST",
+        "verified_epoch_ms": 1798714808304,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_4b8d48ee2779ae5a",
+      "trend_hash": "4b8d48ee2779ae5a",
+      "slug": "telangana-assistant-professor-vacancy-2026-out-for-526-posts-notification-on-1-december",
+      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Telangana Assistant Professor",
+      "state": "All India",
+      "short_summary": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "526",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:09 PM IST",
+        "verified_epoch_ms": 1798714809650,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_4b616825bead5a9a",
+      "trend_hash": "4b616825bead5a9a",
+      "slug": "ossc-junior-executive-assistant-recruitment-2027-notification-out-for-128-jea-posts-apply-online",
+      "title": "OSSC Junior Executive Assistant Recruitment 2027 Notification Out For 128 JEA Posts, Apply Online",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "OSSC Junior Executive",
+      "state": "All India",
+      "short_summary": "OSSC Junior Executive Assistant Recruitment 2027 Notification Out For 128 JEA Posts, Apply Online — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 66,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:10 PM IST",
+        "verified_epoch_ms": 1798714810826,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_af3c4c3750b37c45",
+      "trend_hash": "af3c4c3750b37c45",
+      "slug": "ap-district-court-notification-2027-out-for-2060-office-subordinate-typist-more-posts-apply-onli",
+      "title": "AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "AP District Court",
+      "state": "All India",
+      "short_summary": "AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 66,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:12 PM IST",
+        "verified_epoch_ms": 1798714812048,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_8d3c6a9def4b3030",
+      "trend_hash": "8d3c6a9def4b3030",
+      "slug": "neet-pa-2026-result-declared-956-candidates-clear-first-pre-ayurveda-entrance-exam-details-here",
+      "title": "NEET-PA 2026 result declared: 956 candidates clear first Pre-Ayurveda entrance exam; details here",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "NEET-PA 2026 result",
+      "state": "All India",
+      "short_summary": "NEET-PA 2026 result declared: 956 candidates clear first Pre-Ayurveda entrance exam; details here — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 66,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:13 PM IST",
+        "verified_epoch_ms": 1798714813345,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_6c4a38f6c7ca9aa6",
+      "trend_hash": "6c4a38f6c7ca9aa6",
+      "slug": "cuet-exam-date-2027-notification-registration-important-dates",
+      "title": "CUET Exam Date 2027: Notification, Registration & Important Dates",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "CUET Exam Date",
+      "state": "All India",
+      "short_summary": "CUET Exam Date 2027: Notification, Registration & Important Dates — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 60,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 04:30:14 PM IST",
+        "verified_epoch_ms": 1798714814565,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    }
+  ],
+  "processed_hashes": {
+    "6f162582a857c5d0": 1798714796,
+    "94e75b3be3190a9d": 1798714798,
+    "24747d2f2c7a1818": 1798714799,
+    "2b89720ae7a2ddbf": 1798714800,
+    "11a29f56de0ed4aa": 1798714801,
+    "90964d1ab6ec56de": 1798714803,
+    "8d12db8d070bf1af": 1798714804,
+    "50b8128a615d8e0a": 1798714805,
+    "b45a8d9c09b48d5e": 1798714806,
+    "a655c9e511308abe": 1798714808,
+    "4b8d48ee2779ae5a": 1798714809,
+    "4b616825bead5a9a": 1798714810,
+    "af3c4c3750b37c45": 1798714812,
+    "8d3c6a9def4b3030": 1798714813,
+    "6c4a38f6c7ca9aa6": 1798714814
+  }
+}
