@@ -1,0 +1,140 @@
+name: Sarkari Naukar Banega - 6-AI Trending to Pending Review Engine (Zero-Delay)
+
+on:
+  # 1. INSTANT AUTO-CHAIN: Fires immediately when Today Trending 2-Hour Engine finishes!
+  workflow_run:
+    workflows:
+      - "Sarkari Naukar Banega - Today Trending 2-Hour Engine (cron-job.org Ready)"
+    types:
+      - completed
+
+  # 2. ZERO-DELAY CRON-JOB.ORG + GITHUB MANUAL INSTANT RUN
+  workflow_dispatch:
+    inputs:
+      triggered_by:
+        description: "Trigger source (cron-job.org / manual / admin-panel)"
+        required: false
+        type: string
+        default: "manual"
+      max_batch:
+        description: "Max unpublished trends to deep-verify in this run (1-40)"
+        required: false
+        type: string
+        default: "15"
+      target_title:
+        description: "Optional: specific exam title keyword to scan immediately"
+        required: false
+        type: string
+        default: ""
+
+  # 3. WEBHOOK DISPATCH (Alternate cron-job.org endpoint)
+  repository_dispatch:
+    types:
+      - trigger-trending-to-review
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sn-trending-to-review-ai
+  cancel-in-progress: false
+
+jobs:
+  deep-verify-trending-to-review:
+    # Skip auto-chain only if upstream workflow explicitly failed
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+
+    env:
+      SNB_TODAY_TRENDING_JSON: "today_trending_2day.json"
+      SNB_TRENDING_REVIEW_JSON: "snb_trending_review_queue.json"
+      SNB_MAX_BATCH: ${{ github.event.inputs.max_batch || '15' }}
+      SNB_TARGET_TITLE: ${{ github.event.inputs.target_title || '' }}
+      SNB_TRIGGER_SOURCE: ${{ github.event.inputs.triggered_by || github.event_name }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY_BACKUP }}
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: ${{ github.event.repository.default_branch || 'main' }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Lightweight Scraping & PDF Verification Packages
+        run: |
+          python -m pip install --upgrade pip -q
+          pip install -q requests beautifulsoup4 lxml pypdf
+
+      - name: Auto-Discover Live Active Gemini Model (Central Hub - Zero 404)
+        run: |
+          if [ -f gemini_auto_hub.py ] && [ -n "${GEMINI_API_KEY}" ]; then
+            python -m py_compile gemini_auto_hub.py
+            python -u gemini_auto_hub.py --export-env >> "$GITHUB_ENV" || echo "GEMINI_MODEL=gemini-2.5-flash" >> "$GITHUB_ENV"
+          else
+            echo "GEMINI_MODEL=gemini-2.5-flash" >> "$GITHUB_ENV"
+          fi
+
+      - name: Run 6-AI Deep Verification Engine (Option A -> Option B Failover)
+        run: |
+          set -euo pipefail
+          python -m py_compile snb_trending_deep_review_engine.py
+          python -u snb_trending_deep_review_engine.py
+
+      - name: Zero-Conflict Atomic Commit & Push (snb_trending_review_queue.json ONLY)
+        run: |
+          set -euo pipefail
+          git config user.name "Sarkari Naukar Banega Deep Review Bot"
+          git config user.email "actions-bot@users.noreply.github.com"
+
+          TARGET_BRANCH="${{ github.event.repository.default_branch || 'main' }}"
+
+          if [ ! -f snb_trending_review_queue.json ]; then
+            echo "snb_trending_review_queue.json not produced."
+            exit 1
+          fi
+
+          cp -f snb_trending_review_queue.json /tmp/snb_trending_review_queue.json
+
+          PUSHED=0
+          for attempt in 1 2 3 4 5; do
+            git rebase --abort 2>/dev/null || true
+            git merge --abort 2>/dev/null || true
+            git reset --hard HEAD 2>/dev/null || true
+
+            git fetch --depth=1 origin "${TARGET_BRANCH}"
+            git checkout -f -B "${TARGET_BRANCH}" "origin/${TARGET_BRANCH}"
+            git reset --hard "origin/${TARGET_BRANCH}"
+
+            cp -f /tmp/snb_trending_review_queue.json snb_trending_review_queue.json
+            git add -- snb_trending_review_queue.json
+
+            if git diff --cached --quiet; then
+              PUSHED=1
+              echo "No new review queue changes to commit."
+              break
+            fi
+
+            STAMP=$(TZ='Asia/Kolkata' date +'%d %b %Y %I:%M %p IST')
+            git commit -m "6-AI Trending->Review Double-Verified Sync [${STAMP}]"
+
+            if git push origin "HEAD:refs/heads/${TARGET_BRANCH}"; then
+              PUSHED=1
+              echo "Pushed snb_trending_review_queue.json cleanly on attempt ${attempt}."
+              break
+            fi
+            sleep 3
+          done
+
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "Push failed after 5 attempts."
+            exit 1
+          fi
