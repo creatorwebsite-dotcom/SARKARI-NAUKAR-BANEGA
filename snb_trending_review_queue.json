@@ -1,64 +1,47 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "31 Dec 2026, 09:40:25 PM IST",
-  "last_synced_epoch_ms": 1798732906573,
-  "trigger_source": "workflow_run",
-  "total_pending_review": 66,
-  "added_this_run": 10,
+  "last_synced_ist": "31 Dec 2026, 10:05:30 PM IST",
+  "last_synced_epoch_ms": 1798734930764,
+  "trigger_source": "cron-job.org",
+  "total_pending_review": 67,
+  "added_this_run": 2,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
     "skipped_live": 24,
-    "skipped_in_review": 18,
+    "skipped_in_review": 16,
     "skipped_blog": 10,
-    "skipped_processed": 48
+    "skipped_processed": 58
   },
   "items": [
     {
-      "id": "rev_df991c390b4328a3",
-      "trend_hash": "df991c390b4328a3",
-      "slug": "wbpsc-sub-inspector-of-schools-recruitment-2026",
-      "title": "WBPSC Sub-Inspector of Schools Recruitment 2026",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "WBPSC Sub-Inspector of",
+      "id": "rev_1364e13a4ce58c3e",
+      "trend_hash": "1364e13a4ce58c3e",
+      "slug": "sbi-po-final-result-2026-out-check-merit-list-pdf-selected-roll-numbers-sbi-bank-in",
+      "title": "SBI PO Final Result 2026 Out, Check Merit List PDF, Selected Roll Numbers @sbi.bank.in",
+      "category": "Result",
+      "intent": "final_result",
+      "primary_cta": "Download Final Result / Selection List",
+      "organization": "SBI PO Final",
       "state": "All India",
-      "short_summary": "WBPSC Sub-Inspector of Schools Recruitment 2026 — Verified official update queued for admin review.",
+      "short_summary": "SBI PO Final Result 2026 Out, Check Merit List PDF, Selected Roll Numbers @sbi.bank.in — Verified official update queued for admin review.",
       "status": "pending_review",
       "published": false,
       "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
         "prelims_exam_date": "",
-        "mains_exam_date": ""
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": "",
+        "interview_date": ""
       },
-      "total_posts": "296",
+      "total_posts": "",
       "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
       "document_verification_requirements": [],
       "verified_links": {
         "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
+          "result_url": "",
+          "result_pdf_url": "",
           "official_website": ""
         },
         "official_links": [],
@@ -72,16 +55,73 @@
         "verified_pdfs_count": 0,
         "needs_manual_check": [
           "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
+          "total_posts",
           "official_links"
         ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
         "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 09:31:17 PM IST",
-        "verified_epoch_ms": 1798732877749,
+        "verified_at_ist": "31 Dec 2026, 10:05:28 PM IST",
+        "verified_epoch_ms": 1798734928975,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_11683b74db1d3727",
+      "trend_hash": "11683b74db1d3727",
+      "slug": "sbi-po-final-result-2026-out-sbi-co-in-1-501-candidates-provisionally-selected-check-merit-list",
+      "title": "SBI PO Final Result 2026 Out @sbi.co.in; 1,501 Candidates Provisionally Selected; Check Merit List",
+      "category": "Result",
+      "intent": "final_result",
+      "primary_cta": "Download Final Result / Selection List",
+      "organization": "SBI PO Final",
+      "state": "All India",
+      "short_summary": "SBI PO Final Result 2026 Out @sbi.co.in; 1,501 Candidates Provisionally Selected; Check Merit List — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": "",
+        "interview_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 10:05:30 PM IST",
+        "verified_epoch_ms": 1798734930140,
         "trace": [
           "Verified 0 working official links + 0 official PDFs",
           "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
@@ -4669,6 +4709,8 @@
     "a5f32dc4e8c32b6d": 1798732895,
     "89bad5d1da7a41b6": 1798732898,
     "d6a6a5c1a9b383b0": 1798732904,
-    "39a7bca9a8625b75": 1798732905
+    "39a7bca9a8625b75": 1798732905,
+    "1364e13a4ce58c3e": 1798734928,
+    "11683b74db1d3727": 1798734930
   }
 }
