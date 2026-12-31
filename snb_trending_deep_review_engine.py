@@ -60,8 +60,9 @@ PDF_MAX_BYTES = 7 * 1024 * 1024  # 7 MB safety cap
 
 GEMINI_API_KEY = (os.environ.get("GEMINI_API_KEY") or "").strip()
 GEMINI_API_KEY_BACKUP = (os.environ.get("GEMINI_API_KEY_BACKUP") or "").strip()
-PRIMARY_MODELS = ["gemini-2.5-flash"]
-BACKUP_MODELS = ["gemini-2.5-flash-lite", "gemini-2.0-flash"]
+HUB_GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "").strip()
+FALLBACK_MODELS = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest"]
+_DISCOVERED_MODELS_CACHE: Dict[str, List[str]] = {}
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
@@ -1010,38 +1011,106 @@ def narrow_extract_facts(evidence_text: str, verified_links: List[Dict[str, Any]
 # ==============================================================================
 # OPTION A (PRIMARY LLM) & OPTION B (BACKUP LLM -> ZERO-LLM DETERMINISTIC)
 # ==============================================================================
-def call_gemini_json(prompt: str, api_key: str, model_name: str) -> Tuple[bool, Optional[Dict[str, Any]], str]:
+def discover_live_gemini_models(api_key: str) -> List[str]:
+    """Dynamically queries Gemini /v1beta/models for this key so deprecated/old models never cause 404."""
+    if not api_key:
+        return []
+    cache_k = api_key[:10]
+    if cache_k in _DISCOVERED_MODELS_CACHE:
+        return _DISCOVERED_MODELS_CACHE[cache_k]
+
+    found: List[str] = []
+    if HUB_GEMINI_MODEL:
+        found.append(HUB_GEMINI_MODEL.replace("models/", ""))
+    try:
+        r = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": api_key},
+            timeout=12,
+        )
+        if r.status_code == 200:
+            models = r.json().get("models") or []
+            flash_cands: List[str] = []
+            for m in models:
+                if not isinstance(m, dict):
+                    continue
+                methods = m.get("supportedGenerationMethods") or []
+                if "generateContent" not in methods:
+                    continue
+                name = str(m.get("name") or "").replace("models/", "").strip()
+                nl = name.lower()
+                if "flash" in nl and not any(x in nl for x in ("image", "audio", "tts", "thinking", "exp", "vision", "001")):
+                    flash_cands.append(name)
+            # Prefer newest version numbers first (e.g. 3.x -> 2.5 -> 2.0)
+            flash_cands.sort(reverse=True)
+            for fc in flash_cands:
+                if fc not in found:
+                    found.append(fc)
+            print(f"[Gemini Auto-Discovery] Live available Flash models ({len(found)}): {found[:5]}")
+        else:
+            print(f"[Gemini Auto-Discovery] ListModels HTTP {r.status_code} -> using fallback list")
+    except Exception as exc:
+        print(f"[Gemini Auto-Discovery] ListModels error ({str(exc)[:60]}) -> using fallback list")
+
+    for fb in FALLBACK_MODELS:
+        if fb not in found:
+            found.append(fb)
+    _DISCOVERED_MODELS_CACHE[cache_k] = found[:6]
+    return _DISCOVERED_MODELS_CACHE[cache_k]
+
+
+def call_gemini_json(prompt: str, api_key: str, model_name: str, use_search: bool = True) -> Tuple[bool, Optional[Dict[str, Any]], str]:
     if not api_key:
         return False, None, "NO_API_KEY"
     endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
-    try:
-        r = requests.post(
-            endpoint,
-            headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-            json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
-            },
-            timeout=28,
-        )
-        if r.status_code != 200:
-            return False, None, f"{model_name} HTTP {r.status_code}"
-        body = r.json()
-        txt = (
-            body.get("candidates", [{}])[0]
-            .get("content", {})
-            .get("parts", [{}])[0]
-            .get("text", "")
-        )
-        if not txt:
-            return False, None, f"{model_name} empty text"
-        txt = re.sub(r"```(?:json)?|```", "", txt).strip()
-        parsed = json.loads(txt)
-        if isinstance(parsed, dict):
-            return True, parsed, model_name
-        return False, None, "non-dict json"
-    except Exception as exc:
-        return False, None, f"{model_name} err: {str(exc)[:80]}"
+    payloads = []
+    if use_search:
+        payloads.append({
+            "contents": [{"parts": [{"text": prompt}]}],
+            "tools": [{"google_search": {}}],
+            "generationConfig": {"temperature": 0.1},
+        })
+    payloads.append({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
+    })
+
+    last_err = f"{model_name} unknown"
+    for idx_p, body_req in enumerate(payloads):
+        try:
+            r = requests.post(
+                endpoint,
+                headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                json=body_req,
+                timeout=30,
+            )
+            if r.status_code != 200:
+                last_err = f"{model_name} HTTP {r.status_code}"
+                # If grounded search call failed with 400 (unsupported tool), try plain JSON payload next
+                if idx_p == 0 and r.status_code == 400:
+                    continue
+                return False, None, last_err
+            body = r.json()
+            txt = (
+                body.get("candidates", [{}])[0]
+                .get("content", {})
+                .get("parts", [{}])[0]
+                .get("text", "")
+            )
+            if not txt:
+                last_err = f"{model_name} empty text"
+                continue
+            txt = re.sub(r"```(?:json)?|```", "", txt).strip()
+            m_obj = re.search(r"\{[\s\S]*\}", txt)
+            if m_obj:
+                txt = m_obj.group(0)
+            parsed = json.loads(txt)
+            if isinstance(parsed, dict):
+                return True, parsed, model_name + ("+Search" if (use_search and idx_p == 0) else "")
+            last_err = f"{model_name} non-dict json"
+        except Exception as exc:
+            last_err = f"{model_name} err: {str(exc)[:80]}"
+    return False, None, last_err
 
 
 def build_intent_prompt(clean_title: str, sky: Dict[str, Any], narrow: Dict[str, Any], evidence: str, v_links: List[Dict[str, Any]], v_pdfs: List[Dict[str, Any]]) -> str:
@@ -1094,24 +1163,34 @@ def run_option_a_then_b(clean_title: str, sky: Dict[str, Any], narrow: Dict[str,
     )
     log: List[str] = []
 
-    # OPTION A (Primary Engine): Gemini Primary Model
+    # OPTION A (Primary Engine): Live Auto-Discovered Primary Gemini Model
     if GEMINI_API_KEY:
-        for mdl in PRIMARY_MODELS:
-            ok, data, info = call_gemini_json(prompt, GEMINI_API_KEY, mdl)
+        live_primary = discover_live_gemini_models(GEMINI_API_KEY)
+        for mdl in live_primary[:2]:
+            ok, data, info = call_gemini_json(prompt, GEMINI_API_KEY, mdl, use_search=True)
             if ok and data:
-                log.append(f"Option A Primary succeeded ({info})")
+                msg = f"Option A Primary succeeded ({info})"
+                print(f"      [Option A] {msg}")
+                log.append(msg)
                 return data, f"OptionA_6AI_{info}", log
-            log.append(f"Option A failed ({info}) -> switching to Option B")
+            msg = f"Option A failed ({info}) -> trying next live model / Option B"
+            print(f"      [Option A] {msg}")
+            log.append(msg)
 
-    # OPTION B Tier 1 (Backup Failover): Secondary Gemini Models / Backup Key
+    # OPTION B Tier 1 (Backup Failover): Backup Key + Remaining Auto-Discovered Live Models
     backup_keys = [k for k in [GEMINI_API_KEY_BACKUP, GEMINI_API_KEY] if k]
     for bkey in backup_keys:
-        for mdl in BACKUP_MODELS:
-            ok, data, info = call_gemini_json(prompt, bkey, mdl)
+        live_backup = discover_live_gemini_models(bkey)
+        for mdl in live_backup[1:4] if bkey == GEMINI_API_KEY else live_backup[:3]:
+            ok, data, info = call_gemini_json(prompt, bkey, mdl, use_search=False)
             if ok and data:
-                log.append(f"Option B Backup LLM succeeded ({info})")
+                msg = f"Option B Backup LLM succeeded ({info})"
+                print(f"      [Option B] {msg}")
+                log.append(msg)
                 return data, f"OptionB_BackupLLM_{info}", log
-            log.append(f"Option B LLM attempt failed ({info})")
+            msg = f"Option B LLM attempt failed ({info})"
+            print(f"      [Option B] {msg}")
+            log.append(msg)
 
     # OPTION B Tier 2 (Zero-LLM Pure Deterministic Failover — 100% Real Data Only)
     log.append("Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)")
