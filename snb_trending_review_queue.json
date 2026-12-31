@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "31 Dec 2026, 07:41:41 PM IST",
-  "last_synced_epoch_ms": 1798725740850,
-  "trigger_source": "workflow_run",
-  "total_pending_review": 57,
-  "added_this_run": 15,
+  "last_synced_ist": "31 Dec 2026, 08:05:26 PM IST",
+  "last_synced_epoch_ms": 1798727726348,
+  "trigger_source": "cron-job.org",
+  "total_pending_review": 56,
+  "added_this_run": 0,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
     "skipped_live": 22,
     "skipped_in_review": 19,
     "skipped_blog": 11,
-    "skipped_processed": 39
+    "skipped_processed": 54
   },
   "items": [
     {
@@ -216,60 +216,6 @@
         "trend_date_display": "31 Dec 2026",
         "verified_at_ist": "31 Dec 2026, 07:31:25 PM IST",
         "verified_epoch_ms": 1798725685180,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
-          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
-          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
-          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
-          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_2f2124a6a9c85fed",
-      "trend_hash": "2f2124a6a9c85fed",
-      "slug": "csir-net-answer-key-december-2026-out-challenge-by-jan-3",
-      "title": "CSIR NET Answer Key December 2026 Out: Challenge by Jan 3",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "CSIR NET Answer",
-      "state": "All India",
-      "short_summary": "CSIR NET Answer Key December 2026 Out: Challenge by Jan 3 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 07:31:26 PM IST",
-        "verified_epoch_ms": 1798725686287,
         "trace": [
           "Verified 0 working official links + 0 official PDFs",
           "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
