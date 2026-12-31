@@ -1,20 +1,823 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "31 Dec 2026, 05:31:32 PM IST",
-  "last_synced_epoch_ms": 1798718492045,
-  "trigger_source": "workflow_run",
-  "total_pending_review": 30,
-  "added_this_run": 15,
-  "remaining_unpublished_backlog": 13,
+  "last_synced_ist": "31 Dec 2026, 06:06:17 PM IST",
+  "last_synced_epoch_ms": 1798720577474,
+  "trigger_source": "cron-job.org",
+  "total_pending_review": 42,
+  "added_this_run": 12,
+  "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
     "skipped_live": 22,
-    "skipped_in_review": 19,
+    "skipped_in_review": 20,
     "skipped_blog": 12,
-    "skipped_processed": 15
+    "skipped_processed": 30
   },
   "items": [
+    {
+      "id": "rev_47b8738a27aada42",
+      "trend_hash": "47b8738a27aada42",
+      "slug": "icar-technical-assistant-recruitment-2026-1393-posts-last-date-extended",
+      "title": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "ICAR Technical Assistant",
+      "state": "All India",
+      "short_summary": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1393",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:29 PM IST",
+        "verified_epoch_ms": 1798720529589,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_151c687cdb1761e5",
+      "trend_hash": "151c687cdb1761e5",
+      "slug": "nits-cutoff-2026-for-b-tech-cse-computer-science-and-engineering",
+      "title": "NITs Cutoff 2026 for B.Tech CSE (Computer Science and Engineering)",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "NITs Cutoff 2026",
+      "state": "All India",
+      "short_summary": "NITs Cutoff 2026 for B.Tech CSE (Computer Science and Engineering) — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:30 PM IST",
+        "verified_epoch_ms": 1798720530962,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0e62872c7d43cd11",
+      "trend_hash": "0e62872c7d43cd11",
+      "slug": "du-cuet-cut-off-2026-for-b-sc-courses-out-check-category-wise-cut-off-marks-for-du-colleges",
+      "title": "DU CUET Cut Off 2026 for B.Sc Courses (OUT): Check Category-Wise Cut Off Marks for DU Colleges",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "DU CUET Cut",
+      "state": "All India",
+      "short_summary": "DU CUET Cut Off 2026 for B.Sc Courses (OUT): Check Category-Wise Cut Off Marks for DU Colleges — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:32 PM IST",
+        "verified_epoch_ms": 1798720532050,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_866f65cf17a24a23",
+      "trend_hash": "866f65cf17a24a23",
+      "slug": "rbi-grade-b-final-result-2026-declared-check-selection-list",
+      "title": "RBI Grade B Final Result 2026 Declared: Check Selection List",
+      "category": "Result",
+      "intent": "final_result",
+      "primary_cta": "Download Final Result / Selection List",
+      "organization": "RBI Grade B",
+      "state": "All India",
+      "short_summary": "RBI Grade B Final Result 2026 Declared: Check Selection List — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": "",
+        "interview_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:33 PM IST",
+        "verified_epoch_ms": 1798720533124,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_78c016498373104b",
+      "trend_hash": "78c016498373104b",
+      "slug": "87-subjects-ugc-net-answer-key-out-challenge-by-dec-29",
+      "title": "87 Subjects: UGC NET Answer Key Out, Challenge by Dec 29",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "87 Subjects: UGC",
+      "state": "All India",
+      "short_summary": "87 Subjects: UGC NET Answer Key Out, Challenge by Dec 29 — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "mains_exam_date": "",
+        "answer_key_date": "",
+        "last_date": ""
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:34 PM IST",
+        "verified_epoch_ms": 1798720534186,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_519e7f12062f1e82",
+      "trend_hash": "519e7f12062f1e82",
+      "slug": "pstcl-recruitment-2027-out-apply-online-for-637-je-electrician-assa-other-posts-from-5-january",
+      "title": "PSTCL Recruitment 2027 Out, Apply Online for 637 JE, Electrician, ASSA, & Other Posts from 5 January",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "PSTCL Recruitment 2027",
+      "state": "All India",
+      "short_summary": "PSTCL Recruitment 2027 Out, Apply Online for 637 JE, Electrician, ASSA, & Other Posts from 5 January — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:35 PM IST",
+        "verified_epoch_ms": 1798720535253,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0eeef4347d3b93ee",
+      "trend_hash": "0eeef4347d3b93ee",
+      "slug": "oav-entrance-test-admit-card-2027-link-today-at-oav-edu-in",
+      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "OAV Entrance Test",
+      "state": "All India",
+      "short_summary": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:36 PM IST",
+        "verified_epoch_ms": 1798720536263,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0c52409bc93d91b2",
+      "trend_hash": "0c52409bc93d91b2",
+      "slug": "total-registration-in-jee-main-2027-till-now-check-how-many-people-registered-for-jee",
+      "title": "Total Registration in JEE Main 2027 Till Now - Check How Many People Registered for JEE",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Total Registration in",
+      "state": "All India",
+      "short_summary": "Total Registration in JEE Main 2027 Till Now - Check How Many People Registered for JEE — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:37 PM IST",
+        "verified_epoch_ms": 1798720537328,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_95fa16f757c36914",
+      "trend_hash": "95fa16f757c36914",
+      "slug": "cuet-ug-2027-registration-nta-application-link-for-ug-admissions-soon-eligibility-criteria-exam-",
+      "title": "CUET UG 2027 Registration NTA application link for UG admissions soon; eligibility criteria, exam dates",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "CUET UG 2027",
+      "state": "All India",
+      "short_summary": "CUET UG 2027 Registration NTA application link for UG admissions soon; eligibility criteria, exam dates — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:38 PM IST",
+        "verified_epoch_ms": 1798720538368,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_7b88c9dbb9183b1a",
+      "trend_hash": "7b88c9dbb9183b1a",
+      "slug": "sainik-school-admission-2027-aissac-counselling-schedule-out-for-class-vi-and-ix-registration-be",
+      "title": "Sainik School Admission 2027: AISSAC counselling schedule out for class VI and IX, registration begins soon",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Sainik School Admission",
+      "state": "All India",
+      "short_summary": "Sainik School Admission 2027: AISSAC counselling schedule out for class VI and IX, registration begins soon — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:39 PM IST",
+        "verified_epoch_ms": 1798720539381,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_09cdc52171298650",
+      "trend_hash": "09cdc52171298650",
+      "slug": "gsssb-mphw-admit-card-2026-at-gsssb-gujarat-gov-in-download-multi-purpose-health-worker-admit-ca",
+      "title": "GSSSB MPHW Admit Card 2026 at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link soon",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "GSSSB MPHW Admit",
+      "state": "All India",
+      "short_summary": "GSSSB MPHW Admit Card 2026 at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link soon — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:05:50 PM IST",
+        "verified_epoch_ms": 1798720550817,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_fe4467bdd9fb8369",
+      "trend_hash": "fe4467bdd9fb8369",
+      "slug": "wbprb-constable-recruitment-2026",
+      "title": "WBPRB Constable Recruitment 2026",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "WBPRB Constable Recruitment",
+      "state": "All India",
+      "short_summary": "WBPRB Constable Recruitment 2026 — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "15 January 2027",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "2026",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 32,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 31,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 06:06:16 PM IST",
+        "verified_epoch_ms": 1798720576851,
+        "trace": [
+          "Hop0 crawled source (22215 chars, 2 official links)",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (gemini-2.5-flash HTTP 404) -> switching to Option B",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.5-flash-lite HTTP 404)",
+          "Option B LLM attempt failed (gemini-2.0-flash HTTP 404)",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
     {
       "id": "rev_82fadde9fe01807c",
       "trend_hash": "82fadde9fe01807c",
@@ -2107,6 +2910,18 @@
     "ee69292c8fc9cd80": 1798718488,
     "3f4cb352ec72d011": 1798718489,
     "622926aeb63f8ca6": 1798718490,
-    "82dd8693da0ace4a": 1798718491
+    "82dd8693da0ace4a": 1798718491,
+    "47b8738a27aada42": 1798720529,
+    "151c687cdb1761e5": 1798720530,
+    "0e62872c7d43cd11": 1798720532,
+    "866f65cf17a24a23": 1798720533,
+    "78c016498373104b": 1798720534,
+    "519e7f12062f1e82": 1798720535,
+    "0eeef4347d3b93ee": 1798720536,
+    "0c52409bc93d91b2": 1798720537,
+    "95fa16f757c36914": 1798720538,
+    "7b88c9dbb9183b1a": 1798720539,
+    "09cdc52171298650": 1798720550,
+    "fe4467bdd9fb8369": 1798720576
   }
 }
