@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "31 Dec 2026, 07:48:18 PM IST",
+  "last_updated_ist": "31 Dec 2026, 08:47:38 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "31 Dec 2026, 07:48:18 PM IST",
+    "run_at_ist": "31 Dec 2026, 08:47:38 PM IST",
     "window": "2026-12-11 .. 2026-12-31",
     "bing_news_urls": 7,
     "relevant_articles_fetched": 5,
@@ -19,16 +19,16 @@
     "sample_titles": [
       "Kerala Cseb Junior Clerk 2026 | Kerala CSEB Junior Clerk Exam Analysis: Marks Split and Topics"
     ],
-    "gemini_calls_used": 6,
-    "active_model": "gemini-3.5-flash-lite",
+    "gemini_calls_used": 7,
+    "active_model": "gemini-flash-lite-latest",
     "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 7,
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 17,
     "bundle_errors": [],
-    "last_error": "",
-    "elapsed_sec": 68.3
+    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+    "elapsed_sec": 86.9
   },
   "quarantined": [
     {
@@ -553,6 +553,25 @@
     },
     {
       "timestamp_ist": "31 Dec 2026, 07:48:12 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "31 Dec 2026, 08:47:25 PM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
