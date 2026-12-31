@@ -2,12 +2,12 @@
   "schema_version": "2.0",
   "brand_short": "KBT",
   "brand_full": "Kaun Banega Topper",
-  "pool_date_ist": "2026-12-31",
-  "enforced_year_non_history": 2026,
-  "generated_at_ist": "31 Dec 2026, 11:34:20 PM IST",
+  "pool_date_ist": "2027-01-01",
+  "enforced_year_non_history": 2027,
+  "generated_at_ist": "01 Jan 2027, 04:34:24 AM IST",
   "questions_per_quiz": 10,
   "pool_per_slot_target": 10,
-  "total_questions_in_pool": 98,
+  "total_questions_in_pool": 100,
   "slots": [
     {
       "slot_id": "sports",
@@ -20,323 +20,323 @@
       "count": 10,
       "questions": [
         {
-          "qid": "spor_3650067ffb",
-          "hash": "3650067ffb96177c",
+          "qid": "spor_2f7c9c7d87",
+          "hash": "2f7c9c7d872ab9ad",
           "slot_id": "sports",
           "q": {
-            "en": "Which double Asian Games medallist announced a tryout for WWE in December 2026?",
-            "hi": "दिसंबर 2026 में किस डबल एशियाई खेल पदक विजेता ने WWE के लिए ट्राईआउट की घोषणा की?",
-            "mr": "डिसेंबर 2026 मध्ये कोणत्या दुहेरी आशियाई क्रीडा पदकविजेत्याने WWE साठी ट्रायलची घोषणा केली?"
+            "en": "Which major event heads India's 2027 sports calendar alongside LA28 qualification?",
+            "hi": "LA28 योग्यता के अलावा भारत के 2027 खेल कैलेंडर में कौन सी प्रमुख प्रतियोगिता शामिल है?",
+            "mr": "LA28 पात्रतेसोबत भारताच्या 2027 क्रीडा कॅलेंडरमध्ये कोणती प्रमुख स्पर्धा समाविष्ट आहे?"
           },
           "options": {
             "en": [
-              "Harmilan Bains",
-              "Vinesh Phogat",
-              "Nikhat Zareen",
-              "Sakshi Malik"
+              "Asian Youth Games",
+              "Commonwealth Games",
+              "FIFA World Cup",
+              "Cricket World Cup"
             ],
             "hi": [
-              "हरमिलन बैंस",
-              "विनेश फोगट",
-              "निकहत जरीन",
-              "साक्षी मलिक"
+              "एशियाई युवा खेल",
+              "राष्ट्रमंडल खेल",
+              "फीफा विश्व कप",
+              "क्रिकेट विश्व कप"
             ],
             "mr": [
-              "हर्मिलन बैन्स",
-              "विनेश फोगट",
-              "निकहत जरीन",
-              "साक्षी मलिक"
+              "आशियाई युवा खेळ",
+              "राष्ट्रमंडळ खेळ",
+              "फिफा विश्वचषक",
+              "क्रिकेट विश्वचषक"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_8d31858029",
+          "hash": "8d3185802970e910",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which stadium hosted the opening of the 24th National Para Athletics Championship?",
+            "hi": "24वीं राष्ट्रीय पैरा एथलेटिक्स चैंपियनशिप की शुरुआत किस स्टेडियम में हुई?",
+            "mr": "24 व्या राष्ट्रीय पॅरा अथलेटिक्स चॅम्पियनशिपची सुरुवात कोणत्या स्टेडियमवर झाली?"
+          },
+          "options": {
+            "en": [
+              "Kalinga Stadium",
+              "Jawaharlal Nehru Stadium",
+              "Wankhede Stadium",
+              "Sardar Vallabhbhai Stadium"
+            ],
+            "hi": [
+              "कलिंगा स्टेडियम",
+              "जवाहरलाल नेहरू स्टेडियम",
+              "वानखेड़े स्टेडियम",
+              "सरदार वल्लभभाई स्टेडियम"
+            ],
+            "mr": [
+              "कलिंगा स्टेडियम",
+              "जवाहरलाल नेहरू स्टेडियम",
+              "वानखेडे स्टेडियम",
+              "सरदार वल्लभभाई स्टेडियम"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "spor_1d7c560b34",
-          "hash": "1d7c560b34e671e5",
+          "qid": "spor_962d819104",
+          "hash": "962d81910468239b",
           "slot_id": "sports",
           "q": {
-            "en": "Who is recognized as Indian badminton's new sensation in December 2026?",
-            "hi": "दिसंबर 2026 में भारतीय बैडमिंटन की नई सनसनी के रूप में किसे पहचाना जाता है?",
-            "mr": "डिसेंबर 2026 मध्ये भारतीय बॅडमिंटनची नवीन सनसनाटी म्हणून कोणाला ओळखले जाते?"
+            "en": "Which country's friendship unit arrived first in Kolkata for World Girmitiya Games 2027?",
+            "hi": "विश्व गिरमिटिया गेम्स 2027 के लिए किस देश की मैत्री इकाई सबसे पहले कोलकाता पहुँची?",
+            "mr": "जगातील गिरमिटिया गेम्स 2027 साठी कोणत्या देशाचे मैत्री पथक सर्वात आधी कोलकात्याला पोहोचले?"
           },
           "options": {
             "en": [
-              "Malvika Bansod",
-              "PV Sindhu",
-              "Anmol Kharb",
-              "Aakarshi Kashyap"
+              "South Africa",
+              "Trinidad & Tobago",
+              "Fiji",
+              "Mauritius"
             ],
             "hi": [
-              "मालvika बंसोड",
-              "पीवी सिंधु",
-              "अनमोल खरब",
-              "आकर्षी कश्यप"
+              "दक्षिण अफ्रीका",
+              "त्रिनिदाद और टोबैगो",
+              "फिजी",
+              "मॉरीशस"
             ],
             "mr": [
-              "मालविका बनसोड",
-              "पी. व्ही. सिंधू",
-              "अनमोल खरब",
-              "आकर्षी कश्यप"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "spor_e2de7be74e",
-          "hash": "e2de7be74e950a16",
-          "slot_id": "sports",
-          "q": {
-            "en": "Who retained the compound title at the Asian Youth Archery Championships 2026?",
-            "hi": "एशियाई यूथ आर्चरी चैंपियनशिप 2026 में कंपाउंड खिताब किसने बरकरार रखा?",
-            "mr": "आशियाई युथ आर्चरी चॅम्पियनशिप 2026 मध्ये कंपाऊंड किताब कोणी कायम ठेवला?"
-          },
-          "options": {
-            "en": [
-              "Ojas Pravin",
-              "Ganesh Mani Ratnam",
-              "Abhishek Verma",
-              "Prathmesh Jawkar"
-            ],
-            "hi": [
-              "ओजस प्रवीण",
-              "गणेश मणि रत्नम",
-              "अभिषेक वर्मा",
-              "प्रथमेेश जावकर"
-            ],
-            "mr": [
-              "ओजस प्रवीण",
-              "गणेश मणी रत्नम",
-              "अभिषेक वर्मा",
-              "प्रथमेेश जावकर"
+              "दक्षिण आफ्रिका",
+              "त्रिनिदाद आणि टोबॅगो",
+              "फिजी",
+              "मॉरिशस"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "spor_27787d5e8b",
-          "hash": "27787d5e8b138727",
+          "qid": "spor_00e914159d",
+          "hash": "00e914159d98ab5d",
           "slot_id": "sports",
           "q": {
-            "en": "Where did javelin star Neeraj Chopra resume training in December 2026?",
-            "hi": "दिसंबर 2026 में भाला फेंक स्टार नीरज चोपड़ा ने कहाँ प्रशिक्षण फिर से शुरू किया?",
-            "mr": "डिसेंबर 2026 मध्ये भालाफेक स्टार नीरज चोप्राने कुठे पुन्हा प्रशिक्षण सुरू केले?"
+            "en": "With focus on LA28, which body restructured its 2027 domestic calendar?",
+            "hi": "LA28 पर ध्यान केंद्रित करते हुए किस निकाय ने अपना 2027 घरेलू कैलेंडर पुनर्गठित किया है?",
+            "mr": "LA28 वर लक्ष केंद्रित करून कोणत्या संस्थेने आपले 2027 चे देशांतर्गत कॅलेंडर पुनर्रचित केले आहे?"
           },
           "options": {
             "en": [
-              "Australia",
-              "Germany",
-              "Finland",
-              "South Africa"
+              "Athletics Federation of India",
+              "IOA",
+              "Sports Authority of India",
+              "BCCI"
             ],
             "hi": [
-              "ऑस्ट्रेलिया",
-              "जर्मनी",
-              "फिनलैंड",
-              "दक्षिण अफ्रीका"
+              "भारतीय एथलेटिक्स महासंघ",
+              "आईओए",
+              "भारतीय खेल प्राधिकरण",
+              "बीसीसीआई"
             ],
             "mr": [
-              "ऑस्ट्रेलिया",
-              "जर्मनी",
-              "फिनलंड",
-              "दक्षिण आफ्रिका"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "spor_fcd2ab304f",
-          "hash": "fcd2ab304f6b3e3b",
-          "slot_id": "sports",
-          "q": {
-            "en": "Which Indian shuttler beat world champion Lanier at the BWF World Tour Finals 2026?",
-            "hi": "BWF वर्ल्ड टूर फाइनल्स 2026 में किस भारतीय शटलर ने विश्व चैंपियन लानियर को हराया?",
-            "mr": "BWF वर्ल्ड टूर फायनल्स 2026 मध्ये कोणत्या भारतीय शटलरने जागतिक विजेत्या लानियरचा पराभव केला?"
-          },
-          "options": {
-            "en": [
-              "Lakshya Sen",
-              "HS Prannoy",
-              "Lakshya Pradhan",
-              "Kidambi Srikanth"
-            ],
-            "hi": [
-              "लक्ष्य सेन",
-              "एचएस प्रणय",
-              "लक्ष्य प्रधान",
-              "किदांबी श्रीकांत"
-            ],
-            "mr": [
-              "लक्ष्य सेन",
-              "एच. एस. प्रणॉय",
-              "लक्ष्य प्रधान",
-              "किदांबी श्रीकांत"
+              "अथलेटिक्स फेडरेशन ऑफ इंडिया",
+              "आयओए",
+              "भारतीय क्रीडा प्राधिकरण",
+              "बीसीसीआय"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "spor_5cd7526fce",
-          "hash": "5cd7526fce1cb3ab",
+          "qid": "spor_5ff0048661",
+          "hash": "5ff00486610e1a82",
           "slot_id": "sports",
           "q": {
-            "en": "How many medals did India win at the Asian Rowing Championships in December 2026?",
-            "hi": "दिसंबर 2026 में एशियाई नौकायन चैंपियनशिप में भारत ने कितने पदक जीते?",
-            "mr": "डिसेंबर 2026 मध्ये आशियाई रोइंग चॅम्पियनशिपमध्ये भारताने किती पदके जिंकली?"
+            "en": "Christian Coleman matched which legend's five World Championships relay medals?",
+            "hi": "क्रिश्चियन कोलमैन ने किस दिग्गज के पांच विश्व चैंपियनशिप रिले पदकों की बराबरी की?",
+            "mr": "क्रिश्चियन कोलमॅनने कोणत्या दिग्गजाच्या पाच जागतिक अजिंक्यपद रिले पदकांची बरोबरी केली?"
           },
           "options": {
             "en": [
-              "Five",
-              "Nine",
-              "Eleven",
-              "Seven"
+              "Usain Bolt",
+              "Justin Gatlin",
+              "Michael Johnson",
+              "Carl Lewis"
             ],
             "hi": [
-              "पाँच",
-              "नौ",
-              "ग्यारह",
-              "सात"
+              "उसैन बोल्ट",
+              "जस्टिन गैटलिन",
+              "माइकल जॉनसन",
+              "कार्ल लुईस"
             ],
             "mr": [
-              "पाच",
-              "नऊ",
-              "अकरा",
-              "सात"
+              "उसेन बोल्ट",
+              "जस्टिन गॅटलिन",
+              "मायकेल जॉनसन",
+              "कार्ल लुईस"
             ]
           },
-          "answer_index": 3,
+          "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "spor_9b362cc7bc",
-          "hash": "9b362cc7bc5ffdd2",
+          "qid": "spor_bca893f7e6",
+          "hash": "bca893f7e64899b1",
           "slot_id": "sports",
           "q": {
-            "en": "How many total medals did India secure at the Commonwealth Wrestling Championships 2026?",
-            "hi": "राष्ट्रमंडल कुश्ती चैंपियनशिप 2026 में भारत ने कुल कितने पदक हासिल किए?",
-            "mr": "कॉमनवेल्थ कुस्ती चॅम्पियनशिप 2026 मध्ये भारताने एकूण किती पदके जिंकली?"
+            "en": "Which city is hosting the arrival of the first international delegation for World Girmitiya Games 2027?",
+            "hi": "विश्व गिरमिटिया गेम्स 2027 के लिए पहले अंतरराष्ट्रीय प्रतिनिधिमंडल का स्वागत कौन सा शहर कर रहा है?",
+            "mr": "जगातील गिरमिटिया गेम्स 2027 साठी पहिल्या आंतरराष्ट्रीय शिष्टमंडळाचे स्वागत कोणते शहर करत आहे?"
           },
           "options": {
             "en": [
-              "25",
-              "30",
-              "20",
-              "35"
+              "Mumbai",
+              "Kolkata",
+              "New Delhi",
+              "Chennai"
             ],
             "hi": [
-              "25",
-              "30",
-              "20",
-              "35"
+              "मुंबई",
+              "कोलकाता",
+              "नई दिल्ली",
+              "चेन्नई"
             ],
             "mr": [
-              "25",
-              "30",
-              "20",
-              "35"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "spor_58fbd9523f",
-          "hash": "58fbd9523fe80d2a",
-          "slot_id": "sports",
-          "q": {
-            "en": "Who were crowned champions at the Commonwealth Wrestling Championships 2026?",
-            "hi": "राष्ट्रमंडल कुश्ती चैंपियनशिप 2026 में कौन चैंपियन बने?",
-            "mr": "कॉमनवेल्थ कुस्ती चॅम्पियनशिप 2026 मध्ये कोणते कुस्तीपट्टू चॅम्पियन बनले?"
-          },
-          "options": {
-            "en": [
-              "Amit Kumar and Yogeshwar Dutt",
-              "Aman Sehrawat and Sujeet Kalkal",
-              "Bajrang Punia and Ravi Kumar",
-              "Deepak Punia and Deepak Dahiya"
-            ],
-            "hi": [
-              "अमित कुमार और योगेश्वर दत्त",
-              "अमन सेहरावत और सुजीत कलकल",
-              "बजरंग पुनिया और रवि कुमार",
-              "दीपक पुनिया और दीपक दहिया"
-            ],
-            "mr": [
-              "अमित कुमार आणि योगेश्वर दत्त",
-              "अमन सहरावत आणि सुजित कलकल",
-              "बजरंग पुनिया आणि रवी कुमार",
-              "दीपक पुनिया आणि दीपक दहिया"
+              "मुंबई",
+              "कोलकाता",
+              "नवी दिल्ली",
+              "चेन्नई"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "spor_e4ab4309e5",
-          "hash": "e4ab4309e59b9683",
+          "qid": "spor_1402cf6534",
+          "hash": "1402cf653488273c",
           "slot_id": "sports",
           "q": {
-            "en": "Who secured gold at the National Wrestling Championships in December 2026?",
-            "hi": "दिसंबर 2026 में राष्ट्रीय कुश्ती चैंपियनशिप में किसने स्वर्ण पदक जीता?",
-            "mr": "डिसेंबर 2026 मध्ये राष्ट्रीय कुस्ती चॅम्पियनशिपमध्ये कोणी सुवर्णपदक जिंकले?"
+            "en": "Which edition of the National Para Athletics Championship kicked off at Kalinga Stadium?",
+            "hi": "कलिंगा स्टेडियम में राष्ट्रीय पैरा एथलेटिक्स चैंपियनशिप का कौन सा संस्करण शुरू हुआ?",
+            "mr": "कलिंगा स्टेडियमवर राष्ट्रीय पॅरा अथलेटिक्स चॅम्पियनशिपची कितवी आवृत्ती सुरू झाली?"
           },
           "options": {
             "en": [
-              "Ravi, Bajrang and Amit",
-              "Aman, Sujeet and Deepak",
-              "Nitesh Siwach, Sunil Kumar and Prince",
-              "Vikas, Naveen and Yogesh"
+              "24th",
+              "22nd",
+              "25th",
+              "23rd"
             ],
             "hi": [
-              "रवि, बजरंग और अमित",
-              "अमन, सुजीत और दीपक",
-              "नितेश सिवाच, सुनील कुमार और प्रिंस",
-              "विकास, नवीन और योगेश"
+              "24वां",
+              "22वां",
+              "25वां",
+              "23वां"
             ],
             "mr": [
-              "रवी, बजरंग आणि अमित",
-              "अमन, सुजित आणि दीपक",
-              "नितेश सिवाच, सुनील कुमार आणि प्रिन्स",
-              "विकास, नवीन आणि योगेश"
+              "24 वी",
+              "22 वी",
+              "25 वी",
+              "23 वी"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_ee653af660",
+          "hash": "ee653af6605f892f",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which tournament is included in India's women's 2027 sports calendar alongside the ODI World Cup?",
+            "hi": "एकदिवसीय विश्व कप के साथ भारत के 2027 महिला खेल कैलेंडर में कौन सी प्रतियोगिता शामिल है?",
+            "mr": "एकदिवसीय विश्वचषकासोबत भारताच्या 2027 महिला क्रीडा कॅलेंडरमध्ये कोणती स्पर्धा समाविष्ट आहे?"
+          },
+          "options": {
+            "en": [
+              "Womens World Series",
+              "Womens Champions Trophy",
+              "Womens T20 League",
+              "Womens Asia Cup"
+            ],
+            "hi": [
+              "महिला विश्व सीरीज",
+              "महिला चैंपियंस ट्रॉफी",
+              "महिला टी20 लीग",
+              "महिला एशिया कप"
+            ],
+            "mr": [
+              "महिला विश्व मालिका",
+              "महिला चॅम्पियन्स ट्रॉफी",
+              "महिला टी20 लीग",
+              "महिला आशिया कप"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "spor_acbb909812",
+          "hash": "acbb9098121c02d4",
+          "slot_id": "sports",
+          "q": {
+            "en": "Which sport features world champion Manisha aiming for the LA28 Olympics?",
+            "hi": "विश्व चैंपियन मनीषा किस खेल में LA28 ओलंपिक को लक्षित कर रही हैं?",
+            "mr": "विश्वविजेती मनिषा कोणत्या खेळात LA28 ऑलिम्पिकचे लक्ष्य डोळ्यासमोर ठेवून आहे?"
+          },
+          "options": {
+            "en": [
+              "Weightlifting",
+              "Badminton",
+              "Boxing / Wrestling",
+              "Shooting"
+            ],
+            "hi": [
+              "भारोत्तोलन",
+              "बैडमिंटन",
+              "मुक्केबाजी / कुश्ती",
+              "शूटिंग"
+            ],
+            "mr": [
+              "वेटलिफ्टिंग",
+              "बॅडमिंटन",
+              "बॉक्सिंग / कुस्ती",
+              "शूटिंग"
             ]
           },
           "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "spor_24e5f69ed6",
-          "hash": "24e5f69ed6ef444e",
+          "qid": "spor_df94001a3d",
+          "hash": "df94001a3d7e5bf7",
           "slot_id": "sports",
           "q": {
-            "en": "How many medals did India claim at the Asian Youth Archery Championships 2026?",
-            "hi": "एशियाई यूथ आर्चरी चैंपियनशिप 2026 में भारत ने कुल कितने पदक जीते?",
-            "mr": "आशियाई युथ आर्चरी चॅम्पियनशिप 2026 मध्ये भारताने एकूण किती पदके जिंकली?"
+            "en": "Which legendary sportsperson was remembered alongside Jaspal Rana in the 2026 Year-Ender tributes?",
+            "hi": "2026 के इयर-एंडर श्रद्धांजलि में जसपाल राणा के साथ किस महान खेल हस्ती को याद किया गया?",
+            "mr": "2026 च्या इयर-एंडर आदरांजलीमध्ये जसपाल राणा यांच्यासह कोणत्या महान खेळाडूची आठवण काढण्यात आली?"
           },
           "options": {
             "en": [
-              "21",
-              "17",
-              "15",
-              "19"
+              "Garry Sobers",
+              "Pelé",
+              "Diego Maradona",
+              "Shane Warne"
             ],
             "hi": [
-              "21",
-              "17",
-              "15",
-              "19"
+              "गैरी सोबर्स",
+              "पेले",
+              "डिएगो माराडोना",
+              "शेन वार्न"
             ],
             "mr": [
-              "21",
-              "17",
-              "15",
-              "19"
+              "गॅरी सोबर्स",
+              "पेले",
+              "डिगो मॅराडोना",
+              "शेन वार्न"
             ]
           },
-          "answer_index": 3,
+          "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -352,323 +352,323 @@
       "count": 10,
       "questions": [
         {
-          "qid": "book_af3db712e2",
-          "hash": "af3db712e2fa0a77",
+          "qid": "book_884c3a8da0",
+          "hash": "884c3a8da0819fe3",
           "slot_id": "books_authors",
           "q": {
-            "en": "Which author's book 'The Unbecoming' was shortlisted for the 2027 India Bestseller Awards?",
-            "hi": "किस लेखक की पुस्तक 'द अनबेकमिंग' को 2027 इंडिया बेस्टसेलर अवार्ड्स के लिए शॉर्टलिस्ट किया गया?",
-            "mr": "कोणत्या लेखकाचे 'द अनबेकमिंग' हे पुस्तक 2027 इंडिया बेस्टसेलर पुरस्कारांसाठी शॉर्टलिस्ट झाले?"
+            "en": "Who among the following prominent authors is featured on the longlist for the BLF Book Awards 2027?",
+            "hi": "बीएलएफ बुक अवार्ड्स 2027 की लंबी सूची में निम्नलिखित में से कौन सा प्रमुख लेखक शामिल है?",
+            "mr": "खालीलपैकी कोणता प्रमुख लेखक BLF बुक अवॉर्ड्स 2027 च्या लाँगलिस्टमध्ये समाविष्ट आहे?"
           },
           "options": {
             "en": [
-              "Kartikeya Vajpai",
-              "Avni Doshi",
-              "Vikram Seth",
-              "Jerry Pinto"
+              "Salman Rushdie",
+              "Arundhati Roy",
+              "Chetan Bhagat",
+              "Vikram Seth"
             ],
             "hi": [
-              "कार्तिकेय वाजपेयी",
-              "अवनी दोशी",
-              "विक्रम सेठ",
-              "जेरी पिंटो"
+              "सलमान रुश्दी",
+              "अरुंधति रॉय",
+              "चेतन भगत",
+              "विक्रम सेठ"
             ],
             "mr": [
-              "कार्तिकेय वाजपेयी",
-              "अवनी दोशी",
-              "विक्रम सेठ",
-              "जेरी पिंटो"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "book_846f5bf911",
-          "hash": "846f5bf9117cd16b",
-          "slot_id": "books_authors",
-          "q": {
-            "en": "Which authors are included in the longlist for the 2027 Banaras Lit Fest Book Awards?",
-            "hi": "2027 बनारस लिट फेस्ट बुक अवार्ड्स की लंबी सूची में कौन से लेखक शामिल हैं?",
-            "mr": "2027 च्या बनारस लिट फेस्ट बुक अवॉर्ड्सच्या लाँगलिस्टमध्ये कोणकोणते लेखक समाविष्ट आहेत?"
-          },
-          "options": {
-            "en": [
-              "Devdutt Pattanaik, Ashwin Sanghi, Sudha Murty",
-              "Arundhati Roy, Chetan Bhagat, Amitav Ghosh",
-              "Vikram Seth, Avni Doshi, Jerry Pinto",
-              "Salman Rushdie, Jhumpa Lahiri, Kiran Desai"
-            ],
-            "hi": [
-              "देवदत्त पट्टनायक, अश्विन सांघी, सुधा मूर्ति",
-              "अरुंधति रॉय, चेतन भगत, अमिताभ घोष",
-              "विक्रम सेठ, अवनी दोशी, जेरी पिंटो",
-              "सलमान रुश्दी, झुम्पा लाहिड़ी, किरण देसाई"
-            ],
-            "mr": [
-              "देवदत्त पट्टनायक, अश्विन सांघी, सुधा मूर्ती",
-              "अरुंधती रॉय, चेतन भगत, अमिताभ घोष",
-              "विक्रम सेठ, अवनी दोशी, जेरी पिंटो",
-              "सलमान रुश्दी, झुम्पा लाहिरी, किरण देसाई"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "book_23e4ce86b1",
-          "hash": "23e4ce86b18ba7da",
-          "slot_id": "books_authors",
-          "q": {
-            "en": "Whose book launch in Chennai recently gathered prominent literary heavyweights?",
-            "hi": "चेन्नई में हाल ही में किस हस्ती के पुस्तक विमोचन में प्रमुख साहित्यिक दिग्गज एकत्र हुए?",
-            "mr": "चेन्नईमध्ये नुकतेच कोणत्या व्यक्तीच्या पुस्तक प्रकाशन सोहळ्यात साहित्यिक दिग्गज जमले होते?"
-          },
-          "options": {
-            "en": [
-              "Jahnavi Mehta",
-              "Kartikeya Vajpai",
-              "Avni Doshi",
-              "Santhakumari Sivakadaksham"
-            ],
-            "hi": [
-              "जाह्नवी मेहता",
-              "कार्तिकेय वाजपेयी",
-              "अवनी दोशी",
-              "संथाकुमारी शिवकदाक्षम"
-            ],
-            "mr": [
-              "जाह्नवी मेहता",
-              "कार्तिकेय वाजपेयी",
-              "अवनी दोशी",
-              "संथाकुमारी शिवकदाक्षम"
+              "सलमान रुश्दी",
+              "अरुंधती रॉय",
+              "चेतन भगत",
+              "विक्रम सेठ"
             ]
           },
           "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "book_68fcac70e8",
-          "hash": "68fcac70e808799a",
+          "qid": "book_b8576b207d",
+          "hash": "b8576b207db06fcb",
           "slot_id": "books_authors",
           "q": {
-            "en": "Major literary AI scandals in 2026 plagued awards ranging from the Goncourt to which Australian award?",
-            "hi": "2026 के प्रमुख साहित्यिक AI घोटालों ने गोंकूर से लेकर किस ऑस्ट्रेलियाई पुरस्कार को प्रभावित किया?",
-            "mr": "2026 मधील प्रमुख साहित्यिक AI घोटाळ्यांनी गॉन्कूरपासून कोणत्या ऑस्ट्रेलियन पुरस्काराला प्रभावित केले?"
+            "en": "Which prominent author is also featured alongside Vikram Seth on the BLF Book Awards 2027 longlist?",
+            "hi": "बीएलएफ बुक अवार्ड्स 2027 की लंबी सूची में विक्रम सेठ के साथ कौन सा अन्य प्रसिद्ध लेखक शामिल है?",
+            "mr": "BLF बुक अवॉर्ड्स 2027 च्या लाँगलिस्टमध्ये विक्रम सेठ यांच्या बरोबर कोणता प्रख्यात लेखक समाविष्ट आहे?"
           },
           "options": {
             "en": [
-              "The Miles Franklin",
-              "The Furphy",
-              "The Walkley",
-              "The Prime Minister's Literary Award"
+              "Jhumpa Lahiri",
+              "Avni Doshi",
+              "Kiran Desai",
+              "Amitav Ghosh"
             ],
             "hi": [
-              "द माइल्स फ्रैंकलिन",
-              "द फरफी",
-              "द वॉक्ली",
-              "द प्राइम मिनिस्टर लिटरेरी अवार्ड"
+              "झुम्पा लाहिड़ी",
+              "अवनी दोशी",
+              "किरण देसाई",
+              "अमिताभ घोष"
             ],
             "mr": [
-              "द माइल्स फ्रँकलिन",
-              "द फरफी",
-              "द वॉक्ली",
-              "द प्राइम मिनिस्टर लिटरेरी अवॉर्ड"
+              "झुम्पा लाहिरी",
+              "अवनी दोशी",
+              "किरण देसाई",
+              "अमिताभ घोष"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "book_d2c6ce0524",
-          "hash": "d2c6ce05242fec3c",
+          "qid": "book_79112998ac",
+          "hash": "79112998ac41ba02",
           "slot_id": "books_authors",
           "q": {
-            "en": "Who wrote the N+1 piece titled 'Children of a Lesser God' published recently?",
-            "hi": "हाल ही में प्रकाशित N+1 लेख 'चिल्ड्रन ऑफ़ ए लेसर गॉड' के लेखक कौन हैं?",
-            "mr": "नुकत्याच प्रकाशित झालेल्या N+1 लेख 'चिल्ड्रन ऑफ ए लेसर गॉड' चे लेखक कोण आहेत?"
+            "en": "Which other notable writer joins Vikram Seth and Avni Doshi on the BLF Book Awards 2027 longlist?",
+            "hi": "बीएलएफ बुक अवार्ड्स 2027 की लंबी सूची में विक्रम सेठ और अवनी दोशी के साथ कौन सा लेखक शामिल है?",
+            "mr": "BLF बुक अवॉर्ड्स 2027 च्या लाँगलिस्टमध्ये विक्रम सेठ आणि अवनी दोशी व्यतिरिक्त कोणता लेखक आहे?"
           },
           "options": {
             "en": [
+              "Jerry Pinto",
+              "Shashi Tharoor",
+              "Devdutt Pattanaik",
+              "Ruskin Bond"
+            ],
+            "hi": [
+              "जेरी पिंटो",
+              "शशि थरूर",
+              "देवदत्त पट्टनायक",
+              "रस्किन बॉन्ड"
+            ],
+            "mr": [
+              "जेरी पिंटो",
+              "शशी थरूर",
+              "देवदत्त पटनायक",
+              "रस्किन बॉन्ड"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_f06506eb5a",
+          "hash": "f06506eb5afb232b",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who emphasized that children's literature can build emotional resilience and bridge cultures?",
+            "hi": "किसने इस बात पर जोर दिया कि बच्चों का साहित्य भावनात्मक लचीलापन बना सकता है?",
+            "mr": "मुलांचे साहित्य भावनिक लवचिकता निर्माण करू शकते आणि संस्कृतींना जोडू शकते, असे कोणी सांगितले?"
+          },
+          "options": {
+            "en": [
+              "Dr. Sunita Rao",
+              "Dr. Julia Theresa Kanhai",
+              "Dr. Anita Sharma",
+              "Dr. Meena Iyer"
+            ],
+            "hi": [
+              "डॉ. सुनीता राव",
+              "डॉ. जूलिया थेरेसा कन्हाई",
+              "डॉ. अनीता शर्मा",
+              "डॉ. मीना अय्यर"
+            ],
+            "mr": [
+              "डॉ. सुनीता राव",
+              "डॉ. ज्युलिया तेरेसा कन्हाई",
+              "डॉ. अनिता शर्मा",
+              "डॉ. मीना अय्यर"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_d642ba6559",
+          "hash": "d642ba6559e981db",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Whose recent book launch in Chennai was attended by several literary heavyweights?",
+            "hi": "चेन्नई में संथाकुमारी शिवकदाक्षम के किस पुस्तक लॉन्च में कई साहित्य दिग्गज शामिल हुए?",
+            "mr": "चेन्नईमध्ये संथाकुमारी शिवकदाक्षम यांच्या कोणत्या पुस्तक प्रकाशन सोहळ्यात अनेक साहित्यिक दिग्गज उपस्थित होते?"
+          },
+          "options": {
+            "en": [
+              "Bama Faustina",
+              "Ismat Chughtai",
+              "Santhakumari Sivakadaksham",
+              "Kamala Das"
+            ],
+            "hi": [
+              "बामा फौस्तिना",
+              "इस्मत चुगताई",
+              "संथाकुमारी शिवकदाक्षम",
+              "कमला दास"
+            ],
+            "mr": [
+              "बामा फौस्तिना",
+              "इस्मत चुगताई",
+              "संथाकुमारी शिवकदाक्षम",
+              "कमला दास"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_7c25351d95",
+          "hash": "7c25351d952869c2",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Who is the author associated with the N+1 publication piece titled 'Children of a Lesser God'?",
+            "hi": "'चिल्ड्रेन ऑफ ए लेसर गॉड' नामक एन+1 प्रकाशन कृति से जुड़े लेखक कौन हैं?",
+            "mr": "'चिल्ड्रेन ऑफ ए लेसर गॉड' या N+1 मधील लेखनाशी संबंधित लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "Divya Sharma",
               "Jahnavi Mehta",
-              "Jhumpa Lahiri",
-              "Kiran Desai",
-              "Arundhati Roy"
+              "Ananya Roy",
+              "Priya Kumar"
             ],
             "hi": [
+              "दिव्या शर्मा",
               "जाह्नवी मेहता",
-              "झुम्पा लाहिड़ी",
-              "किरण देसाई",
-              "अरुंधति रॉय"
+              "अनन्या रॉय",
+              "प्रिया कुमार"
             ],
             "mr": [
+              "दिव्या शर्मा",
               "जाह्नवी मेहता",
-              "झुम्पा लाहिरी",
-              "किरण देसाई",
-              "अरुंधती रॉय"
+              "अनन्या रॉय",
+              "प्रिया कुमार"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_facb4b38d7",
+          "hash": "facb4b38d7237f7f",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Major literary scandals involving what technology plagued the literary world through 2026?",
+            "hi": "किस तकनीक से जुड़े प्रमुख साहित्यिक घोटालों ने 2026 के दौरान साहित्यिक दुनिया को परेशान किया?",
+            "mr": "कोणत्या तंत्रज्ञानाशी संबंधित प्रमुख साहित्यिक घोटाळ्यांनी 2026 मध्ये साहित्यिक जगताला त्रस्त केले?"
+          },
+          "options": {
+            "en": [
+              "Virtual Reality",
+              "Artificial Intelligence",
+              "Quantum Computing",
+              "Blockchain"
+            ],
+            "hi": [
+              "वर्चुअल रियलिटी",
+              "आर्टिफिशियल इंटेलिजेंस",
+              "क्वांटम कंप्यूटिंग",
+              "ब्लॉकचेन"
+            ],
+            "mr": [
+              "व्हर्च्युअल रिअॅलिटी",
+              "आर्टिफिशियल इंटेलिजन्स",
+              "क्वांटम कंप्युटिंग",
+              "ब्लॉकचेन"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_24161776df",
+          "hash": "24161776df416a47",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Which country's award-winning writer faced AI allegations prompting a magazine to remove stories?",
+            "hi": "किस देश के पुरस्कार विजेता लेखक को एआई आरोपों का सामना करना पड़ा जिसके बाद पत्रिका ने कहानियां हटाईं?",
+            "mr": "कोणत्या देशाच्या पुरस्कार विजेत्या लेखकाला AI आरोपांचा सामना करावा लागल्याने मासिकाने कथा काढून टाकल्या?"
+          },
+          "options": {
+            "en": [
+              "Australia",
+              "New Zealand",
+              "Canada",
+              "United Kingdom"
+            ],
+            "hi": [
+              "ऑस्ट्रेलिया",
+              "न्यूजीलैंड",
+              "कनाडा",
+              "यूनाइटेड किंगडम"
+            ],
+            "mr": [
+              "ऑस्ट्रेलिया",
+              "न्युझीलंड",
+              "कॅनडा",
+              "युनायटेड किंगडम"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "book_a16bcb13c3",
-          "hash": "a16bcb13c36cfd09",
+          "qid": "book_3336957ad3",
+          "hash": "3336957ad39622aa",
           "slot_id": "books_authors",
           "q": {
-            "en": "The 2027 Banaras Lit Fest Book Awards announced longlists across how many categories?",
-            "hi": "2027 बनारस लिट फेस्ट बुक अवार्ड्स ने कितनी श्रेणियों में लंबी सूचियों की घोषणा की है?",
-            "mr": "2027 च्या बनारस लिट फेस्ट बुक अवॉर्ड्सने किती श्रेणींमध्ये लाँगलिस्टची घोषणा केली आहे?"
+            "en": "Which prominent author is among the anticipated book releases expected through 2027?",
+            "hi": "2027 के दौरान अपेक्षित पुस्तक विमोचन में कौन सा प्रमुख लेखक शामिल है?",
+            "mr": "2027 मध्ये अपेक्षित असलेल्या पुस्तक प्रकाशन सूचीमध्ये कोणता प्रमुख लेखक समाविष्ट आहे?"
           },
           "options": {
             "en": [
-              "Five",
-              "Ten",
-              "Eight",
-              "Six"
+              "George R.R. Martin",
+              "Kazuo Ishiguro",
+              "J.K. Rowling",
+              "Stephen King"
             ],
             "hi": [
-              "पाँच",
-              "दस",
-              "आठ",
-              "छह"
+              "जॉर्ज आर.आर. मार्टिन",
+              "काजुओ इशिगुरो",
+              "जे.के. राउलिंग",
+              "स्टीफन किंग"
             ],
             "mr": [
-              "पाच",
-              "दहा",
-              "आठ",
-              "सहा"
+              "जॉर्ज आर.आर. मार्टिन",
+              "काझुओ इशिगुरो",
+              "जे.के. रोलिंग",
+              "स्टीफन किंग"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "book_2f3c8ad654",
+          "hash": "2f3c8ad6549c57e6",
+          "slot_id": "books_authors",
+          "q": {
+            "en": "Another major author featured among the anticipated new book releases to watch out for in 2027 is:",
+            "hi": "2027 में ध्यान देने योग्य नए पुस्तक विमोचन में शामिल एक अन्य प्रमुख लेखक कौन हैं?",
+            "mr": "2027 मध्ये लक्ष वेधून घेणाऱ्या नवीन पुस्तक प्रकाशन सूचीमधील आणखी एक प्रमुख लेखक कोण आहेत?"
+          },
+          "options": {
+            "en": [
+              "John Grisham",
+              "Haruki Murakami",
+              "Percival Everett",
+              "Dan Brown"
+            ],
+            "hi": [
+              "जॉन ग्रिशम",
+              "हारुकी मुराकामी",
+              "परसीवल एवरेट",
+              "डैन ब्राउन"
+            ],
+            "mr": [
+              "जॉन ग्रिशम",
+              "हारुकी मुराकामी",
+              "पर्सीव्हल एव्हरेट",
+              "डॅन ब्राऊन"
             ]
           },
           "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "book_2988d3a4d9",
-          "hash": "2988d3a4d94c637a",
-          "slot_id": "books_authors",
-          "q": {
-            "en": "Which famous non-fiction book subject featured prominently in the best books list of late 2026?",
-            "hi": "2026 के अंत की सर्वश्रेष्ठ पुस्तकों की सूची में किस प्रसिद्ध गैर-फिक्शन हस्ती का विषय प्रमुखता से रहा?",
-            "mr": "2026 च्या उत्तरार्धातील सर्वोत्कृष्ट पुस्तकांच्या यादीत कोणत्या प्रसिद्ध नॉन-फिक्शन व्यक्तीचा विषय प्रमुख होता?"
-          },
-          "options": {
-            "en": [
-              "Indira Gandhi",
-              "Jawaharlal Nehru",
-              "Sonia Gandhi",
-              "Mahatma Gandhi"
-            ],
-            "hi": [
-              "इंदिरा गांधी",
-              "जवाहरलाल नेहरू",
-              "सोनिया गांधी",
-              "महात्मा गांधी"
-            ],
-            "mr": [
-              "इंदिरा गांधी",
-              "जवाहरलाल नेहरू",
-              "सोनीया गांधी",
-              "महात्मा गांधी"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "book_2f74e23335",
-          "hash": "2f74e23335cbfa8a",
-          "slot_id": "books_authors",
-          "q": {
-            "en": "The 2027 BLF Book Awards longlist features works in English and which other language?",
-            "hi": "2027 बीएलएफ बुक अवार्ड्स की लंबी सूची में अंग्रेजी के अलावा किस अन्य भाषा की कृतियां हैं?",
-            "mr": "2027 च्या बीएलएफ बुक अवॉर्ड्सच्या लाँगलिस्टमध्ये इंग्रजीशिवाय इतर कोणत्या भाषेतील कृतींचा समावेश आहे?"
-          },
-          "options": {
-            "en": [
-              "Bengali",
-              "Marathi",
-              "Tamil",
-              "Hindi"
-            ],
-            "hi": [
-              "बंगाली",
-              "मराठी",
-              "तमिल",
-              "हिंदी"
-            ],
-            "mr": [
-              "बंगाली",
-              "मराठी",
-              "तमिळ",
-              "हिंदी"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "book_af4a343415",
-          "hash": "af4a343415d5191c",
-          "slot_id": "books_authors",
-          "q": {
-            "en": "Which literary region's narratives were prominently highlighted by Indian Printer & Publisher in late 2026?",
-            "hi": "भारतीय प्रिंटर और पब्लिशर द्वारा 2026 के अंत में किस क्षेत्र के आख्यानों को प्रमुखता से उजागर किया गया?",
-            "mr": "भारतीय प्रिंटर आणि पब्लिशरद्वारे 2026 च्या शेवटी कोणत्या क्षेत्रातील वर्णनांना प्रमुखतेने हायलाइट केले गेले?"
-          },
-          "options": {
-            "en": [
-              "Himalayan",
-              "Western Ghats",
-              "Aravalli",
-              "Vindhyan"
-            ],
-            "hi": [
-              "हिमालयी",
-              "पश्चिमी घाट",
-              "अरावली",
-              "विंध्यन"
-            ],
-            "mr": [
-              "हिमालयीन",
-              "पश्चिम घाट",
-              "अरवली",
-              "विंध्यन"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "book_d7d4ca1274",
-          "hash": "d7d4ca1274a1831c",
-          "slot_id": "books_authors",
-          "q": {
-            "en": "Which award-winning writer faced magazine story removals due to AI allegations in late 2026?",
-            "hi": "2026 के अंत में किस पुरस्कार विजेता लेखक को AI आरोपों के कारण पत्रिका से अपनी कहानियाँ हटवानी पड़ीं?",
-            "mr": "2026 च्या शेवटी कोणत्या पुरस्कारविजेत्या लेखकाला AI आरोपांमुळे मासिकातून आपल्या कथा काढून टाकाव्या लागल्या?"
-          },
-          "options": {
-            "en": [
-              "An Australian writer",
-              "A British writer",
-              "A Canadian writer",
-              "An American writer"
-            ],
-            "hi": [
-              "एक ऑस्ट्रेलियाई लेखक",
-              "एक ब्रिटिश लेखक",
-              "एक कनाडाई लेखक",
-              "एक अमेरिकी लेखक"
-            ],
-            "mr": [
-              "एक ऑस्ट्रेलियन लेखक",
-              "एक ब्रिटिश लेखक",
-              "एक कॅनेडियन लेखक",
-              "एक अमेरिकन लेखक"
-            ]
-          },
-          "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -681,262 +681,326 @@
         "mr": "इतिहास"
       },
       "kind": "category",
-      "count": 8,
+      "count": 10,
       "questions": [
         {
-          "qid": "hist_f6c32b8a9f",
-          "hash": "f6c32b8a9f994ff5",
+          "qid": "hist_5e9455109e",
+          "hash": "5e9455109ecc23ac",
           "slot_id": "history",
           "q": {
-            "en": "Who wrote the book 'Arthashastra'?",
-            "hi": "'अर्थशास्त्र' पुस्तक के लेखक कौन थे?",
-            "mr": "'अर्थशास्त्र' या पुस्तकाचे लेखक कोण होते?"
+            "en": "Who founded the Satavahana dynasty?",
+            "hi": "सातवाहन वंश की स्थापना किसने की थी?",
+            "mr": "सातवाहन घराण्याची स्थापना कोणी केली?"
           },
           "options": {
             "en": [
-              "Megasthenes",
-              "Bana Bhatta",
-              "Kalidasa",
-              "Chanakya"
+              "Gautamiputra Satakarni",
+              "Simuka",
+              "Krishna",
+              "Hal"
             ],
             "hi": [
-              "मेगस्थनीज",
-              "बाणभट्ट",
-              "कालिदास",
-              "चाणक्य"
+              "गौतमीपुत्र सातकर्णि",
+              "सिमुक",
+              "कृष्ण",
+              "हाल"
             ],
             "mr": [
-              "मेगॅस्थनीज",
-              "बाणभट्ट",
-              "कालिदास",
-              "चाणक्य"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "hist_e6df7e9937",
-          "hash": "e6df7e9937db1fea",
-          "slot_id": "history",
-          "q": {
-            "en": "Who gave the slogan 'Do or Die' during the Quit India Movement?",
-            "hi": "भारत छोड़ो आंदोलन के दौरान ' करो या मरो' का नारा किसने दिया था?",
-            "mr": "चलो जाव आंदोलनादरम्यान 'करा किंवा मरा' ही घोषणा कोणी दिली?"
-          },
-          "options": {
-            "en": [
-              "Jawaharlal Nehru",
-              "Subhas Chandra Bose",
-              "Mahatma Gandhi",
-              "Sardar Patel"
-            ],
-            "hi": [
-              "जवाहरलाल नेहरू",
-              "सुभाष चंद्र बोस",
-              "महात्मा गांधी",
-              "सरदार पटेल"
-            ],
-            "mr": [
-              "जवाहरलाल नेहरू",
-              "सुभाष चंद्र बोस",
-              "महात्मा गांधी",
-              "सरदार पटेल"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "hist_5106393be0",
-          "hash": "5106393be0af3e71",
-          "slot_id": "history",
-          "q": {
-            "en": "Which Mughal emperor abolished Jizya tax?",
-            "hi": "किस मुगल सम्राट ने जजिया कर समाप्त कर दिया था?",
-            "mr": "कोणत्या मुघल सम्राटाने जिझिया कर रद्द केला होता?"
-          },
-          "options": {
-            "en": [
-              "Jahangir",
-              "Humayun",
-              "Aurangzeb",
-              "Akbar"
-            ],
-            "hi": [
-              "जहांगीर",
-              "हुमायूं",
-              "औरंगजेब",
-              "अकबर"
-            ],
-            "mr": [
-              "जहांगीर",
-              "हुमायूं",
-              "औरंगजेब",
-              "अकबर"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "hist_f1e564ecb5",
-          "hash": "f1e564ecb55a13e7",
-          "slot_id": "history",
-          "q": {
-            "en": "In which year was the Muslim League founded?",
-            "hi": "मुस्लिम लीग की स्थापना किस वर्ष हुई थी?",
-            "mr": "मुस्लिम लीगची स्थापना कोणत्या वर्षी झाली?"
-          },
-          "options": {
-            "en": [
-              "1906",
-              "1916",
-              "1919",
-              "1905"
-            ],
-            "hi": [
-              "1906",
-              "1916",
-              "1919",
-              "1905"
-            ],
-            "mr": [
-              "1906",
-              "1916",
-              "1919",
-              "1905"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "hist_e8a747dc04",
-          "hash": "e8a747dc044a06ac",
-          "slot_id": "history",
-          "q": {
-            "en": "The Third Battle of Panipat was fought in which year?",
-            "hi": "पानीपत का तीसरा युद्ध किस वर्ष लड़ा गया था?",
-            "mr": "पाणिपतची तिसरी लढाई कोणत्या वर्षी लढली गेली?"
-          },
-          "options": {
-            "en": [
-              "1556",
-              "1761",
-              "1757",
-              "1526"
-            ],
-            "hi": [
-              "1556",
-              "1761",
-              "1757",
-              "1526"
-            ],
-            "mr": [
-              "1556",
-              "1761",
-              "1757",
-              "1526"
+              "गौतमीपुत्र सातकर्णी",
+              "सिमुक",
+              "कृष्ण",
+              "हाल"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "hist_ae54a10061",
-          "hash": "ae54a100612debb6",
+          "qid": "hist_c0ff5dd10c",
+          "hash": "c0ff5dd10c17d539",
           "slot_id": "history",
           "q": {
-            "en": "Who wrote the epic poem 'Meghaduta'?",
-            "hi": "महाकाव्य 'मेघदूत' के रचयिता कौन थे?",
-            "mr": "'मेघदूत' या महाकाव्याचे रचनाकार कोण होते?"
+            "en": "Who gave the slogan 'Do or Die' during the freedom struggle?",
+            "hi": "स्वतंत्रता संग्राम के दौरान 'करो या मरो' का नारा किसने दिया था?",
+            "mr": "स्वातंत्र्य लढादरम्यान 'करो या मरो' ही घोषणा कोणी दिली?"
           },
           "options": {
             "en": [
-              "Kalidasa",
-              "Valmiki",
-              "Tulsidas",
-              "Surdas"
+              "Jawaharlal Nehru",
+              "Bhagat Singh",
+              "Subhas Chandra Bose",
+              "Mahatma Gandhi"
             ],
             "hi": [
-              "कालिदास",
-              "वाल्मीकि",
-              "तुलसीदास",
-              "सूरदास"
+              "जवाहरलाल नेहरू",
+              "भगत सिंह",
+              "सुभाष चंद्र बोस",
+              "महात्मा गांधी"
             ],
             "mr": [
-              "कालिदास",
+              "जवाहरलाल नेहरू",
+              "भगत सिंह",
+              "सुभाष चंद्र बोस",
+              "महात्मा गांधी"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_ff858c4bb1",
+          "hash": "ff858c4bb1442922",
+          "slot_id": "history",
+          "q": {
+            "en": "In which year did the Dandi March begin?",
+            "hi": "दांडी यात्रा किस वर्ष शुरू हुई थी?",
+            "mr": "दांडी यात्रा कोणत्या वर्षी सुरू झाली?"
+          },
+          "options": {
+            "en": [
+              "1942",
+              "1930",
+              "1928",
+              "1920"
+            ],
+            "hi": [
+              "1942",
+              "1930",
+              "1928",
+              "1920"
+            ],
+            "mr": [
+              "1942",
+              "1930",
+              "1928",
+              "1920"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_9a0d586c77",
+          "hash": "9a0d586c77956131",
+          "slot_id": "history",
+          "q": {
+            "en": "Who built the Iron Pillar of Delhi?",
+            "hi": "दिल्ली का लौह स्तंभ किसने बनवाया था?",
+            "mr": "दिल्लीचा लोहस्तंभ कोणी बांधला?"
+          },
+          "options": {
+            "en": [
+              "Harshavardhana",
+              "Ashoka",
+              "Chandragupta II",
+              "Kanishka"
+            ],
+            "hi": [
+              "हर्षवर्धन",
+              "अशोक",
+              "चंद्रगुप्त द्वितीय",
+              "कनिष्क"
+            ],
+            "mr": [
+              "हर्षवर्धन",
+              "अशोक",
+              "चंद्रगुप्त द्वितीय",
+              "कनिष्क"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_bd4b6f9fcd",
+          "hash": "bd4b6f9fcd2845a5",
+          "slot_id": "history",
+          "q": {
+            "en": "The epic poem 'Ramcharitmanas' was written by whom?",
+            "hi": "महाकाव्य 'रामचरितमानस' किसके द्वारा लिखा गया था?",
+            "mr": "'रामचरितमानस' हा महाकाव्य ग्रंथ कोणी लिहिला?"
+          },
+          "options": {
+            "en": [
+              "Surdas",
+              "Valmiki",
+              "Tulsidas",
+              "Kabir"
+            ],
+            "hi": [
+              "सूरदास",
+              "वाल्मीकि",
+              "तुलसीदास",
+              "कबीर"
+            ],
+            "mr": [
+              "सूरदास",
               "वाल्मिकी",
               "तुलसीदास",
-              "सूरदास"
+              "कबीर"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_9c9de8aa63",
+          "hash": "9c9de8aa63f39acd",
+          "slot_id": "history",
+          "q": {
+            "en": "Who was the founder of the Brahmo Samaj?",
+            "hi": "ब्रह्म समाज के संस्थापक कौन थे?",
+            "mr": "ब्रह्म समाजाचे संस्थापक कोण होते?"
+          },
+          "options": {
+            "en": [
+              "Swami Vivekananda",
+              "Atmaram Pandurang",
+              "Raja Ram Mohan Roy",
+              "Dayanand Saraswati"
+            ],
+            "hi": [
+              "स्वामी विवेकानंद",
+              "आत्माराम पांडुरंग",
+              "राजा राम मोहन राय",
+              "दयानंद सरस्वती"
+            ],
+            "mr": [
+              "स्वामी विवेकानंद",
+              "आत्माराम पांडुरंग",
+              "राजा राममोहन रॉय",
+              "दयानंद सरस्वती"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_90afd53778",
+          "hash": "90afd537782b0571",
+          "slot_id": "history",
+          "q": {
+            "en": "When was the Partition of Bengal officially annulled?",
+            "hi": "बंगाल का विभाजन आधिकारिक रूप से कब रद्द किया गया था?",
+            "mr": "बंगालची फाळणी अधिकृतपणे कधी रद्द करण्यात आली?"
+          },
+          "options": {
+            "en": [
+              "1911",
+              "1905",
+              "1912",
+              "1906"
+            ],
+            "hi": [
+              "1911",
+              "1905",
+              "1912",
+              "1906"
+            ],
+            "mr": [
+              "1911",
+              "1905",
+              "1912",
+              "1906"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "hist_766574f83b",
-          "hash": "766574f83be8defc",
+          "qid": "hist_12fe819778",
+          "hash": "12fe819778231caa",
           "slot_id": "history",
           "q": {
-            "en": "Who wrote the famous ancient treatise 'Arthashastra'?",
-            "hi": "प्रसिद्ध प्राचीन ग्रंथ 'अर्थशास्त्र' के रचयिता कौन हैं?",
-            "mr": "प्रसिद्ध प्राचीन ग्रंथ 'अर्थशास्त्र' चे रचनाकार कोण आहेत?"
+            "en": "Who founded the Forward Bloc in 1939?",
+            "hi": "1939 में 'फॉरवर्ड ब्लॉक' की स्थापना किसने की थी?",
+            "mr": "1939 मध्ये 'फॉरवर्ड ब्लॉक'ची स्थापना कोणी केली?"
           },
           "options": {
             "en": [
-              "Kalidasa",
-              "Valmiki",
-              "Kautilya",
-              "Banabhatta"
+              "Ras Behari Bose",
+              "Mahatma Gandhi",
+              "Subhas Chandra Bose",
+              "Jawaharlal Nehru"
             ],
             "hi": [
-              "कालिदास",
-              "वाल्मीकि",
-              "कौटिल्य",
-              "बाणभट्ट"
+              "रास बिहारी बोस",
+              "महात्मा गांधी",
+              "सुभाष चंद्र बोस",
+              "जवाहरलाल नेहरू"
             ],
             "mr": [
-              "कालिदास",
-              "वाल्मीकि",
-              "कौटिल्य",
-              "बाणभट्ट"
+              "रास बिहारी बोस",
+              "महात्मा गांधी",
+              "सुभाष चंद्र बोस",
+              "जवाहरलाल नेहरू"
             ]
           },
           "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "hist_67b7d2b24a",
-          "hash": "67b7d2b24aa384d4",
+          "qid": "hist_83dff71b6c",
+          "hash": "83dff71b6cf9eb78",
           "slot_id": "history",
           "q": {
-            "en": "In which year did the Dandi March led by Mahatma Gandhi start?",
-            "hi": "महात्मा गांधी के नेतृत्व में दांडी मार्च किस वर्ष शुरू हुआ था?",
-            "mr": "महात्मा गांधींच्या नेतृत्वाखाली दांडी यात्रा कोणत्या वर्षी सुरू झाली?"
+            "en": "Which Mughal Emperor shifted the capital from Agra to Delhi?",
+            "hi": "किस मुगल सम्राट ने राजधानी आगरा से दिल्ली स्थानांतरित की थी?",
+            "mr": "कोणत्या मुघल सम्राटाने राजधानी आगրाहून दिल्लीला हलवली?"
           },
           "options": {
             "en": [
-              "1942",
-              "1920",
-              "1930",
-              "1915"
+              "Jahangir",
+              "Shah Jahan",
+              "Aurangzeb",
+              "Akbar"
             ],
             "hi": [
-              "1942",
-              "1920",
-              "1930",
-              "1915"
+              "जहाँगीर",
+              "शाहजहाँ",
+              "औरंगजेब",
+              "अकबर"
             ],
             "mr": [
-              "1942",
-              "1920",
-              "1930",
-              "1915"
+              "जहाँगीर",
+              "शाहजहाँ",
+              "औरंगजेब",
+              "अकबर"
             ]
           },
-          "answer_index": 2,
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "hist_1f17aac08d",
+          "hash": "1f17aac08dbcdc6e",
+          "slot_id": "history",
+          "q": {
+            "en": "Who presided over the historic Lahore session of INC in 1929?",
+            "hi": "1929 के ऐतिहासिक लाहौर कांग्रेस अधिवेशन की अध्यक्षता किसने की थी?",
+            "mr": "1929 च्या ऐतिहासिक लाहोर काँग्रेस अधिवेशनाचे अध्यक्षीय पद कोणी भूषवले?"
+          },
+          "options": {
+            "en": [
+              "Mahatma Gandhi",
+              "Vallabhbhai Patel",
+              "Subhas Chandra Bose",
+              "Jawaharlal Nehru"
+            ],
+            "hi": [
+              "महात्मा गांधी",
+              "वल्लभभाई पटेल",
+              "सुभाष चंद्र बोस",
+              "जवाहरलाल नेहरू"
+            ],
+            "mr": [
+              "महात्मा गांधी",
+              "वल्लभभाई पटेल",
+              "सुभाष चंद्र बोस",
+              "जवाहरलाल नेहरू"
+            ]
+          },
+          "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -952,159 +1016,191 @@
       "count": 10,
       "questions": [
         {
-          "qid": "poli_f7f6be7fc2",
-          "hash": "f7f6be7fc29bbc73",
+          "qid": "poli_7c0dcf688e",
+          "hash": "7c0dcf688e0a5ec6",
           "slot_id": "politics",
           "q": {
-            "en": "Who has been appointed to chair the newly constituted Delimitation Commission in 2026?",
-            "hi": "2026 में नवगठित परिसीमन आयोग के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
-            "mr": "2026 मध्ये नव्याने स्थापन झालेल्या सीमांकन आयोगाचे अध्यक्ष म्हणून कोणाची नियुक्ती करण्यात आली आहे?"
+            "en": "Who took charge as the head of the Delimitation Commission?",
+            "hi": "परिमसीमन आयोग के प्रमुख के रूप में किसने कार्यभार संभाला?",
+            "mr": "सीमांकन आयोगाचे प्रमुख म्हणून कोणी पदभार स्वीकारला?"
           },
           "options": {
             "en": [
-              "Justice Surya Kant",
-              "Justice Dhananjaya Y. Chandrachud",
-              "Justice Satish Chandra Sharma",
-              "Justice Sanjiv Khanna"
+              "Satish Chandra Sharma",
+              "Rekha Gupta",
+              "Manoj Sinha",
+              "Aparajita Sarangi"
             ],
             "hi": [
-              "न्यायमूर्ति सूर्यकांत",
-              "न्यायमूर्ति धनंजय वाई. चंद्रचूड",
-              "न्यायमूर्ति सतीश चंद्र शर्मा",
-              "न्यायमूर्ति संजीव खन्ना"
+              "सतीश चंद्र शर्मा",
+              "रेखा गुप्ता",
+              "मनोज सिन्हा",
+              "अपराजिता सारंगी"
             ],
             "mr": [
-              "न्यायमूर्ती सूर्यकांत",
-              "न्यायमूर्ती धनंजय वाय. चंद्रचूड",
-              "न्यायमूर्ती सतीश चंद्र शर्मा",
-              "न्यायमूर्ती संजीव खन्ना"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "poli_e329e7790c",
-          "hash": "e329e7790c2af27b",
-          "slot_id": "politics",
-          "q": {
-            "en": "For how many years has the Delimitation Commission been officially constituted?",
-            "hi": "परिसीमन आयोग का गठन आधिकारिक तौर पर कितने वर्षों के लिए किया गया है?",
-            "mr": "सीमांकन आयोगाची अधिकृतपणे किती वर्षांसाठी स्थापना करण्यात आली आहे?"
-          },
-          "options": {
-            "en": [
-              "Two years",
-              "Five years",
-              "One year",
-              "Three years"
-            ],
-            "hi": [
-              "दो वर्ष",
-              "पाँच वर्ष",
-              "एक वर्ष",
-              "तीन वर्ष"
-            ],
-            "mr": [
-              "दोन वर्षे",
-              "पाच वर्षे",
-              "एक वर्ष",
-              "तीन वर्षे"
+              "सतीश चंद्र शर्मा",
+              "रेखा गुप्ता",
+              "मनोज सिन्हा",
+              "अपराजिता सारंगी"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "poli_12e7e06d5c",
-          "hash": "12e7e06d5c055be0",
+          "qid": "poli_33241413ff",
+          "hash": "33241413ff7f3961",
           "slot_id": "politics",
           "q": {
-            "en": "Who questioned the CEC's appointment regarding the 2026 Delimitation Commission?",
-            "hi": "2026 के परिसीमन आयोग के संबंध में मुख्य चुनाव आयुक्त की नियुक्ति पर किसने सवाल उठाया?",
-            "mr": "2026 च्या सीमांकन आयोगाच्या संदर्भात मुख्य निवडणूक आयुक्तांच्या नियुक्तीवर कोणी प्रश्न उपस्थित केला?"
+            "en": "Which state's Chief Minister announced the implementation of the UCC in 2027?",
+            "hi": "किस राज्य के मुख्यमंत्री ने 2027 में यूसीसी लागू करने की घोषणा की?",
+            "mr": "कोणत्या राज्याच्या मुख्यमंत्र्यांनी २०२७ मध्ये यूसीसी लागू करण्याची घोषणा केली?"
           },
           "options": {
             "en": [
-              "Kapil Sibal",
-              "Rahul Gandhi",
-              "P. Chidambaram",
-              "Mallikarjun Kharge"
+              "Gujarat",
+              "Delhi",
+              "Uttar Pradesh",
+              "Uttarakhand"
             ],
             "hi": [
-              "कपिल सिब्बल",
-              "राहुल गांधी",
-              "पी. चिदंबरम",
-              "मल्लिकाअर्जुन खड़गे"
+              "गुजरात",
+              "दिल्ली",
+              "उत्तर प्रदेश",
+              "उत्तराखंड"
             ],
             "mr": [
-              "कपिल सिब्बल",
-              "राहुल गांधी",
-              "पी. चिदंबरम",
-              "मल्लिकार्जुन खर्गे"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "poli_cc0424b5ec",
-          "hash": "cc0424b5ec6992bb",
-          "slot_id": "politics",
-          "q": {
-            "en": "Who is the Chief Election Commissioner (CEC) whose appointment was questioned in late 2026?",
-            "hi": "2026 के अंत में मुख्य चुनाव आयुक्त (CEC) कौन हैं जिनकी नियुक्ति पर सवाल उठाया गया था?",
-            "mr": "2026 च्या उत्तरार्धात मुख्य निवडणूक आयुक्त (CEC) कोण आहेत ज्यांच्या नियुक्तीवर प्रश्न उपस्थित करण्यात आला होता?"
-          },
-          "options": {
-            "en": [
-              "Sushil Chandra",
-              "Gyanesh Kumar",
-              "Sunil Arora",
-              "Rajiv Kumar"
-            ],
-            "hi": [
-              "सुशील चंद्र",
-              "ज्ञानेश कुमार",
-              "सुनील अरोड़ा",
-              "राजीव कुमार"
-            ],
-            "mr": [
-              "सुशील चंद्र",
-              "ज्ञानेश कुमार",
-              "सुनील अरोरा",
-              "राजीव कुमार"
+              "गुजरात",
+              "दिल्ली",
+              "उत्तर प्रदेश",
+              "उत्तराखंड"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "poli_8bfdc1939f",
-          "hash": "8bfdc1939f7fa759",
+          "qid": "poli_cf633fe865",
+          "hash": "cf633fe8651703c7",
           "slot_id": "politics",
           "q": {
-            "en": "Which state cabinet approved the proposed Mahanadi river water sharing agreement with Odisha in 2026?",
-            "hi": "2026 में किस राज्य के मंत्रिमंडल ने ओडिशा के साथ प्रस्तावित महानदी जल बंटवारे के समझौते को मंजूरी दी?",
-            "mr": "2026 मध्ये कोणत्या राज्याच्या मंत्रिमंडळाने ओडिशामधील प्रस्तावित महानदी पाणी वाटप करारास मंजुरी दिली?"
+            "en": "Who is the Chief Minister of Delhi announced the UCC rollout?",
+            "hi": "दिल्ली की मुख्यमंत्री कौन हैं जिन्होंने यूसीसी लागू करने की घोषणा की?",
+            "mr": "दिल्लीच्या मुख्यमंत्री कोण आहेत ज्यांनी यूसीसी लागू करण्याची घोषणा केली?"
+          },
+          "options": {
+            "en": [
+              "Atishi",
+              "Rekha Gupta",
+              "Aparajita Sarangi",
+              "Sheila Dikshit"
+            ],
+            "hi": [
+              "आतिशी",
+              "रेखा गुप्ता",
+              "अपराजिता सारंगी",
+              "शीला दीक्षित"
+            ],
+            "mr": [
+              "आतिशी",
+              "रेखा गुप्ता",
+              "अपराजिता सारंगी",
+              "शीला दीक्षित"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_4813382942",
+          "hash": "4813382942c3f028",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which BJP leader criticized the Congress on the Delimitation Commission?",
+            "hi": "किस भाजपा नेता ने परिसीमन आयोग पर कांग्रेस की आलोचना की?",
+            "mr": "कोणत्या भाजपा नेत्याने सीमांकन आयोगावरून काँग्रेसवर टीका केली?"
+          },
+          "options": {
+            "en": [
+              "Aparajita Sarangi",
+              "Devendra Fadnavis",
+              "Manoj Sinha",
+              "Rekha Gupta"
+            ],
+            "hi": [
+              "अपराजिता सारंगी",
+              "देवेंद्र फडणवीस",
+              "मनोज सिन्हा",
+              "रेखा गुप्ता"
+            ],
+            "mr": [
+              "अपराजिता सारंगी",
+              "देवेंद्र फडणवीस",
+              "मनोज सिन्हा",
+              "रेखा गुप्ता"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_2527613f8b",
+          "hash": "2527613f8b69ef4f",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which political leader stated that Congress has become an opponent of the Constitution?",
+            "hi": "किस राजनीतिक नेता ने कहा कि कांग्रेस संविधान की विरोधी बन गई है?",
+            "mr": "कोणत्या राजकीय नेत्याने म्हटले की काँग्रेस संविधानाची विरोधक बनली आहे?"
+          },
+          "options": {
+            "en": [
+              "Rekha Gupta",
+              "Aparajita Sarangi",
+              "Devendra Fadnavis",
+              "Manoj Sinha"
+            ],
+            "hi": [
+              "रेखा गुप्ता",
+              "अपराजिता सारंगी",
+              "देवेंद्र फडणवीस",
+              "मनोज सिन्हा"
+            ],
+            "mr": [
+              "रेखा गुप्ता",
+              "अपराजिता सारंगी",
+              "देवेंद्र फडणवीस",
+              "मनोज सिन्हा"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "poli_03c92877a0",
+          "hash": "03c92877a0266a1d",
+          "slot_id": "politics",
+          "q": {
+            "en": "Which state cabinet approved the Mahanadi river water sharing agreement with Odisha?",
+            "hi": "किस राज्य के मंत्रिमंडल ने ओडिशा के साथ महान नदी जल समझौते को मंजूरी दी?",
+            "mr": "कोणत्या राज्याच्या मंत्रिमंडळाने ओडिशासोबतच्या महानदी जल वाटप करारास मंजुरी दिली?"
           },
           "options": {
             "en": [
               "Madhya Pradesh",
-              "West Bengal",
               "Jharkhand",
+              "West Bengal",
               "Chhattisgarh"
             ],
             "hi": [
               "मध्य प्रदेश",
-              "पश्चिम बंगाल",
               "झारखंड",
+              "पश्चिम बंगाल",
               "छत्तीसगढ़"
             ],
             "mr": [
               "मध्य प्रदेश",
-              "पश्चिम बंगाल",
               "झारखंड",
+              "पश्चिम बंगाल",
               "छत्तीसगड"
             ]
           },
@@ -1112,163 +1208,131 @@
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "poli_b363f4a42a",
-          "hash": "b363f4a42a992a00",
+          "qid": "poli_5c01c9a1a5",
+          "hash": "5c01c9a1a5d7d228",
           "slot_id": "politics",
           "q": {
-            "en": "Who serves as the Lieutenant Governor (L-G) of Jammu and Kashmir involved in the MLA nominations row?",
-            "hi": "जम्मू-कश्मीर के उपराज्यपाल (L-G) कौन हैं जो विधायक नामांकन विवाद में शामिल हैं?",
-            "mr": "जम्मू आणि काश्मीरचे उपराज्यपाल (L-G) कोण आहेत जे आमदार नामाङ्कन वादात सामील आहेत?"
+            "en": "Who is the Lieutenant Governor of Jammu and Kashmir involved in MLA nominations?",
+            "hi": "विधायक नामांकन में शामिल जम्मू और कश्मीर के उपराज्यपाल कौन हैं?",
+            "mr": "आमदार नामांकनात सहभागी असलेले जम्मू आणि काश्मीरचे नायब राज्यपाल कोण आहेत?"
           },
           "options": {
             "en": [
-              "Manoj Tiwari",
-              "G. C. Murmu",
+              "Rekha Gupta",
+              "Devendra Fadnavis",
               "Manoj Sinha",
-              "Sinha Kumar"
+              "Satish Chandra Sharma"
             ],
             "hi": [
-              "मनोज तिवारी",
-              "जी. सी. मुर्मू",
+              "रेखा गुप्ता",
+              "देवेंद्र फडणवीस",
               "मनोज सिन्हा",
-              "सिन्हा कुमार"
+              "सतीश चंद्र शर्मा"
             ],
             "mr": [
-              "मनोज तिवारी",
-              "जी. सी. मुर्मू",
+              "रेखा गुप्ता",
+              "देवेंद्र फडणवीस",
               "मनोज सिन्हा",
-              "सिन्हा कुमार"
+              "सतीश चंद्र शर्मा"
             ]
           },
           "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "poli_ec92c1136a",
-          "hash": "ec92c1136a41c415",
+          "qid": "poli_4ea03c455e",
+          "hash": "4ea03c455e76d00a",
           "slot_id": "politics",
           "q": {
-            "en": "How many members/MLAs were nominated by the J&K L-G, triggering a legal challenge in late 2026?",
-            "hi": "जम्मू-कश्मीर के उपराज्यपाल द्वारा कितने विधायकों को नामित किया गया, जिससे 2026 के अंत में कानूनी चुनौती पैदा हुई?",
-            "mr": "जम्मू आणि काश्मीरच्या उपराज्यपालांनी किती आमदारांना नामित केले, ज्यामुळे 2026 च्या उत्तरार्धात कायदेशीर आव्हान निर्माण झाले?"
+            "en": "How many members' nomination by the LG was challenged in the J&K High Court?",
+            "hi": "एलजी द्वारा कितने सदस्यों के नामांकन को जेएंडके हाईकोर्ट में चुनौती दी गई?",
+            "mr": "एलजीद्वारे किती सदस्यांच्या नामांकनाला जे अँड के उच्च न्यायालयात आव्हान देण्यात आले?"
           },
           "options": {
             "en": [
-              "7 MLAs",
-              "2 MLAs",
-              "3 MLAs",
-              "5 MLAs"
+              "7",
+              "10",
+              "3",
+              "5"
             ],
             "hi": [
-              "7 विधायक",
-              "2 विधायक",
-              "3 विधायक",
-              "5 विधायक"
+              "7",
+              "10",
+              "3",
+              "5"
             ],
             "mr": [
-              "7 आमदार",
-              "2 आमदार",
-              "3 आमदार",
-              "5 आमदार"
+              "७",
+              "१०",
+              "३",
+              "५"
             ]
           },
           "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "poli_34a7d39caa",
-          "hash": "34a7d39caa13abd9",
+          "qid": "poli_2d09d48f27",
+          "hash": "2d09d48f27107c3c",
           "slot_id": "politics",
           "q": {
-            "en": "Which court declined interim relief and refused to stay the J&K L-G's nomination of five MLAs in Dec 2026?",
-            "hi": "दिसंबर 2026 में किस अदालत ने पांच विधायकों के नामांकन पर रोक लगाने से इनकार कर दिया?",
-            "mr": "डिसेंबर 2026 मध्ये कोणत्या न्यायालयाने पाच आमदारांच्या नामांकनाला स्थगिती देण्यास नकार दिला?"
+            "en": "Which High Court declined interim relief on the plea challenging LG's MLA nominations?",
+            "hi": "किस उच्च न्यायालय ने एलजी के विधायक नामांकन को चुनौती देने वाली याचिका पर राहत देने से इनकार किया?",
+            "mr": "कोणत्या उच्च न्यायालयाने एलजीच्या आमदार नामांकनाला आव्हान देणाऱ्या याचिकेवर अंतरिम दिलासा देण्यास नकार दिला?"
           },
           "options": {
             "en": [
-              "Punjab and Haryana High Court",
-              "J&K High Court",
-              "Supreme Court of India",
-              "Delhi High Court"
+              "Calcutta High Court",
+              "Bombay High Court",
+              "Delhi High Court",
+              "J&K High Court"
             ],
             "hi": [
-              "पंजाब और हरियाणा उच्च न्यायालय",
-              "जम्मू-कश्मीर उच्च न्यायालय",
-              "भारत का सर्वोच्च न्यायालय",
-              "दिल्ली उच्च न्यायालय"
+              "कलकत्ता उच्च न्यायालय",
+              "बॉम्बे उच्च न्यायालय",
+              "दिल्ली उच्च न्यायालय",
+              "जम्मू और कश्मीर उच्च न्यायालय"
             ],
             "mr": [
-              "पंजाब आणि हरियाणा उच्च न्यायालय",
-              "जम्मू आणि काश्मीर उच्च न्यायालय",
-              "भारताचे सर्वोच्च न्यायालय",
-              "दिल्ली उच्च न्यायालय"
+              "कलकत्ता उच्च न्यायालय",
+              "बॉम्बे उच्च न्यायालय",
+              "दिल्ली उच्च न्यायालय",
+              "जम्मू आणि काश्मीर उच्च न्यायालय"
             ]
           },
-          "answer_index": 1,
+          "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "poli_0521c57626",
-          "hash": "0521c576268d80e6",
+          "qid": "poli_d6f49e37c2",
+          "hash": "d6f49e37c2a31379",
           "slot_id": "politics",
           "q": {
-            "en": "Which political party leader Farooq Abdullah moved the J&K HC against the L-G's five MLA nominations in 2026?",
-            "hi": "2026 में किस राजनीतिक दल के नेता फारूक अब्दुल्ला ने एल-जी के पांच विधायक नामांकन के खिलाफ जम्मू-कश्मीर उच्च न्यायालय का रुख किया?",
-            "mr": "2026 मध्ये कोणत्या राजकीय पक्षाचे नेते फारुक अब्दुल्ला यांनी एल-जीच्या पाच आमदारांच्या नामांकनाविरोधात जम्मू आणि काश्मीर उच्च न्यायालयात धाव घेतली?"
+            "en": "Satish Chandra Sharma, heading the Delimitation Commission, is a former judge of which court?",
+            "hi": "परिसीमन आयोग के प्रमुख सतीश चंद्र शर्मा किस अदालत के पूर्व न्यायाधीश हैं?",
+            "mr": "सीमांकन आयोगाचे प्रमुख असलेले सतीश चंद्र शर्मा हे कोणत्या न्यायालयाचे माजी न्यायाधीश आहेत?"
           },
           "options": {
             "en": [
-              "Congress",
-              "Peoples Democratic Party",
-              "National Conference (NC)",
-              "Apni Party"
+              "Bombay High Court",
+              "Delhi High Court",
+              "Allahabad High Court",
+              "Supreme Court"
             ],
             "hi": [
-              "कांग्रेस",
-              "पीपुल्स डेमोक्रेटिक पार्टी",
-              "नेशनल कॉन्फ्रेंस (NC)",
-              "अपनी पार्टी"
+              "बॉम्बे उच्च न्यायालय",
+              "दिल्ली उच्च न्यायालय",
+              "इलाहाबाद उच्च न्यायालय",
+              "सुप्रीम कोर्ट"
             ],
             "mr": [
-              "काँग्रेस",
-              "पीपल्स डेमोक्रॅटिक पार्टी",
-              "नॅशनल कॉन्फरन्स (NC)",
-              "अपनी पार्टी"
+              "बॉम्बे उच्च न्यायालय",
+              "दिल्ली उच्च न्यायालय",
+              "अलाहाबाद उच्च न्यायालय",
+              "सर्वोच्च न्यायालय"
             ]
           },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "poli_2c2143f026",
-          "hash": "2c2143f026f569af",
-          "slot_id": "politics",
-          "q": {
-            "en": "Who criticized Congress and Rahul Gandhi in late 2026, stating they have become 'opponents of the Constitution'?",
-            "hi": "दिसंबर 2026 में किसने कांग्रेस और राहुल गांधी की आलोचना करते हुए कहा कि वे 'संविधान के विरोधी' बन गए हैं?",
-            "mr": "डिसेंबर 2026 मध्ये काँग्रेस आणि राहुल गांधींवर टीका करताना ते 'संविधानाचे विरोधक' बनले आहेत असे कोणी म्हटले?"
-          },
-          "options": {
-            "en": [
-              "Amit Shah",
-              "Devendra Fadnavis",
-              "JP Nadda",
-              "Narendra Modi"
-            ],
-            "hi": [
-              "अमित शाह",
-              "देवेंद्र फडणवीस",
-              "जेपी नड्डा",
-              "नरेन्द्र मोदी"
-            ],
-            "mr": [
-              "अमित शहा",
-              "देवेंद्र फडणवीस",
-              "जेपी नड्डा",
-              "नेंद्र मोदी"
-            ]
-          },
-          "answer_index": 1,
+          "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -1284,323 +1348,323 @@
       "count": 10,
       "questions": [
         {
-          "qid": "awar_86615f2c7a",
-          "hash": "86615f2c7aee831a",
+          "qid": "awar_b00061d29a",
+          "hash": "b00061d29ad2feff",
           "slot_id": "awards_movies",
           "q": {
-            "en": "Who won the Lifetime Achievement Award at the Hockey India Awards 2026?",
-            "hi": "हॉकी इंडिया पुरस्कार 2026 में लाइफटाइम अचीवमेंट पुरस्कार किसने जीता?",
-            "mr": "हॉकी इंडिया पुरस्कार 2026 मध्ये लाइफटाइम अचिव्हमेंट पुरस्कार कोणी जिंकला?"
+            "en": "Which veteran filmmaker is set to receive the Padmapani Award at the 12th Ajanta-Ellora International Film Festival?",
+            "hi": "12वें अजंता-एलोरा अंतर्राष्ट्रीय फिल्म महोत्सव में किसे पद्मपाणि पुरस्कार मिलेगा?",
+            "mr": "१२ व्या अजिंठा-वेरूळ आंतरराष्ट्रीय चित्रपट महोत्सवात कोणाला पद्मपाणी पुरस्कार मिळणार आहे?"
           },
           "options": {
             "en": [
-              "Hardik Singh",
-              "Zafar Iqbal",
-              "Manpreet Singh",
-              "PR Sreejesh"
+              "Ramesh Sippy",
+              "Sanjay Leela Bhansali",
+              "Subhash Ghai",
+              "Mani Ratnam"
             ],
             "hi": [
-              "हार्दिक सिंह",
-              "ज़फ़र इक़बाल",
-              "मनप्रीत सिंह",
-              "पीआर श्रीजेश"
+              "रमेश सिप्पी",
+              "संजय लीला भंसाली",
+              "सुभाष घई",
+              "मणी रत्नम"
             ],
             "mr": [
-              "हार्दिक सिंग",
-              "झफर इक्बाल",
-              "मनप्रीत सिंग",
-              "पीआर श्रीजेश"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_90650f7c8f",
-          "hash": "90650f7c8f3dc564",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "Which Polish documentary won the top honour at MIFF 2026?",
-            "hi": "MIFF 2026 में किस पोलिश डॉक्यूमेंट्री ने शीर्ष सम्मान जीता?",
-            "mr": "MIFF 2026 मध्ये कोणत्या पोलिश माहितीपटाने सर्वोच्च सन्मान जिंकला?"
-          },
-          "options": {
-            "en": [
-              "Silver",
-              "Gold",
-              "Bronze",
-              "Iron"
-            ],
-            "hi": [
-              "सिल्वर",
-              "गोल्ड",
-              "ब्रॉन्ज",
-              "आयरन"
-            ],
-            "mr": [
-              "सिल्वर",
-              "गोल्ड",
-              "ब्रॉन्ज",
-              "आयरन"
+              "रमेश सिप्पी",
+              "संजय लीला भन्साळी",
+              "सुभाष घई",
+              "मणी रत्नम"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "awar_7dd0bb71e6",
-          "hash": "7dd0bb71e6f10c5a",
+          "qid": "awar_f02772599a",
+          "hash": "f02772599aa6dfa4",
           "slot_id": "awards_movies",
           "q": {
-            "en": "Who won the Best Director award at the IFFK 2026?",
-            "hi": "IFFK 2026 में सर्वश्रेष्ठ निर्देशक का पुरस्कार किसने जीता?",
-            "mr": "IFFK 2026 मध्ये सर्वोत्कृष्ट दिग्दर्शकाचा पुरस्कार कोणी जिंकला?"
+            "en": "Which actor launched the Being Heroes Global Awards to honor everyday heroes, with the first edition in Dubai?",
+            "hi": "किस अभिनेता ने दुबई में पहले संस्करण के साथ 'बीइंग हीरोज ग्लोबल अवार्ड्स' लॉन्च किया?",
+            "mr": "दुबईत पहिल्या आवृत्तीसह 'बिंग हिरोज ग्लोबल अवॉर्ड्स' कोणत्या अभिनेत्याने सुरू केले?"
           },
           "options": {
             "en": [
-              "Rishab Shetty",
-              "Anurag Kashyap",
-              "Sailesh Ratnakumar",
-              "Vetrimaaran"
+              "Ranveer Singh",
+              "Salman Khan",
+              "Shah Rukh Khan",
+              "Akshay Kumar"
             ],
             "hi": [
-              "ऋषभ शेट्टी",
-              "अनुराग कश्यप",
-              "शैलेश रत्नाकुमार",
-              "वेट्रीमारन"
+              "रणवीर सिंह",
+              "सलमान खान",
+              "शाहरुख खान",
+              "अक्षय कुमार"
             ],
             "mr": [
-              "ऋषभ शेट्टी",
-              "अनुराग कश्यप",
-              "शैलेंद्र रत्नाकुमार",
-              "वेट्रीमारन"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_6e319bd8d5",
-          "hash": "6e319bd8d56e6eba",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "Which film won the top honour at the IFFK 2026?",
-            "hi": "IFFK 2026 में किस फिल्म ने शीर्ष सम्मान जीता?",
-            "mr": "IFFK 2026 मध्ये कोणत्या चित्रपटाने सर्वोच्च सन्मान जिंकला?"
-          },
-          "options": {
-            "en": [
-              "Blue Sky",
-              "Silent Valley",
-              "Silver Rain",
-              "Gugu’s World"
-            ],
-            "hi": [
-              "ब्लू स्काई",
-              "साइलेंट वैली",
-              "सिल्वर रेन",
-              "गुगुस वर्ल्ड"
-            ],
-            "mr": [
-              "ब्लू स्काय",
-              "साइलेंट व्हॅली",
-              "सिल्वर रेन",
-              "गुगुस वर्ल्ड"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_fda217ab69",
-          "hash": "fda217ab693853dd",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "Who was named Men's Player of the Year at Hockey India Awards 2026?",
-            "hi": "हॉकी इंडिया पुरस्कार 2026 में मेन्स प्लेयर ऑफ द ईयर किसे चुना गया?",
-            "mr": "हॉकी इंडिया पुरस्कार 2026 मध्ये मेन्स प्लेअर ऑफ द इयर म्हणून कोणाची निवड झाली?"
-          },
-          "options": {
-            "en": [
-              "Manpreet Singh",
-              "Hardik Singh",
-              "Harmanpreet Singh",
-              "PR Sreejesh"
-            ],
-            "hi": [
-              "मनप्रीत सिंह",
-              "हार्दिक सिंह",
-              "हरमनप्रीत सिंह",
-              "पीआर श्रीजेश"
-            ],
-            "mr": [
-              "मनप्रीत सिंग",
-              "हार्दिक सिंग",
-              "हर्लमनप्रीत सिंग",
-              "पीआर श्रीजेश"
+              "रणवीर सिंग",
+              "सलमान खान",
+              "शाहरुख खान",
+              "अक्षय कुमार"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "awar_2269c107fd",
-          "hash": "2269c107fd5078dc",
+          "qid": "awar_5acf9dcef1",
+          "hash": "5acf9dcef17d3909",
           "slot_id": "awards_movies",
           "q": {
-            "en": "Who was named Women's Player of the Year at Hockey India Awards 2026?",
-            "hi": "हॉकी इंडिया पुरस्कार 2026 में वुमेंस प्लेयर ऑफ द ईयर किसे चुना गया?",
-            "mr": "हॉकी इंडिया पुरस्कार 2026 मध्ये विमेन्स प्लेअर ऑफ द इयर म्हणून कोणाची निवड झाली?"
+            "en": "Which Brazilian film received the top honor at IFFK (International Film Festival of Kerala)?",
+            "hi": "IFFK में किस ब्राजीलियाई फिल्म को सर्वोच्च सम्मान मिला?",
+            "mr": "IFFK मध्ये कोणत्या ब्राझिलियन चित्रपटाला सर्वोच्च सन्मान मिळाला?"
           },
           "options": {
             "en": [
-              "Savita Punia",
-              "Rani Rampal",
-              "Navneet Kaur",
-              "Lalremsiami"
-            ],
-            "hi": [
-              "सविता पूनिया",
-              "रानी रामपाल",
-              "नवनीत कौर",
-              "लालरेमसिमी"
-            ],
-            "mr": [
-              "सविता पुनिया",
-              "राणी रामपाल",
-              "नवनीत कौर",
-              "लालरेम्सियामी"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_99985bc559",
-          "hash": "99985bc5594fbf0a",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "Which film bagged four awards at the Jio Studios event in December 2026?",
-            "hi": "दिसंबर 2026 में जियो स्टूडियोज के कार्यक्रम में किस फिल्म ने चार पुरस्कार जीते?",
-            "mr": "डिसेंबर 2026 मध्ये जिओ स्टुडिओजच्या कार्यक्रमात कोणत्या चित्रपटाने चार पुरस्कार जिंकले?"
-          },
-          "options": {
-            "en": [
-              "Stree 2",
-              "Singham Again",
-              "Bhool Bhulaiyaa 3",
-              "Dhurandhar"
-            ],
-            "hi": [
-              "स्त्री 2",
-              "सिंघम अगेन",
-              "भूल भुलैया 3",
-              "धुरंधर"
-            ],
-            "mr": [
-              "स्त्री २",
-              "सिंघम अगेन",
-              "भूल भुलैया ३",
-              "धुरंधर"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_bdd4eac367",
-          "hash": "bdd4eac3678856ae",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "What is the name of India's highest-prize Qur'anic learning honour concluded in Dec 2026?",
-            "hi": "दिसंबर 2026 में संपन्न भारत के सर्वोच्च पुरस्कार वाले कुरान शिक्षण सम्मान का नाम क्या है?",
-            "mr": "डिसेंबर 2026 मध्ये संपन्न झालेल्या भारतातील सर्वोच्च पारितोषिक असलेल्या कुरआन शिक्षण सन्मानाचे नाव काय आहे?"
-          },
-          "options": {
-            "en": [
-              "Islamic Learning Award",
-              "AP Aslam Holy Qur'an Award",
-              "Al-Quran National Prize",
-              "Hind Qur'an Honour"
-            ],
-            "hi": [
-              "इस्लामिक लर्निंग अवार्ड",
-              "एपी असलम पवित्र कुरान पुरस्कार",
-              "अल-कुरान राष्ट्रीय पुरस्कार",
-              "हिंद कुरान सम्मान"
-            ],
-            "mr": [
-              "इस्लामिक लर्निंग अवॉर्ड",
-              "एपी अस्लम पवित्र कुरान पुरस्कार",
-              "अल-कुरान राष्ट्रीय पुरस्कार",
-              "हिंद कुरान सन्मान"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_743a715d29",
-          "hash": "743a715d290a370b",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "Where is the first edition of Being Heroes Global Awards scheduled for Jan 25, 2027?",
-            "hi": "25 जनवरी 2027 को होने वाले बीइंग हीरोज ग्लोबल अवार्ड्स का पहला संस्करण कहाँ आयोजित होगा?",
-            "mr": "25 जानेवारी 2027 रोजी होणाऱ्या बीइंग हिरोज ग्लोबल अवॉर्ड्सची पहिली आवृत्ती कुठे आयोजित केली जाईल?"
-          },
-          "options": {
-            "en": [
-              "Singapore",
-              "Dubai",
-              "London",
-              "Mumbai"
-            ],
-            "hi": [
-              "सिंगापुर",
-              "दुबई",
-              "लंदन",
-              "मुंबई"
-            ],
-            "mr": [
-              "सिंगापूर",
-              "दुबई",
-              "लंडन",
-              "मुंबई"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "awar_168a7d657f",
-          "hash": "168a7d657f90d3b1",
-          "slot_id": "awards_movies",
-          "q": {
-            "en": "Which Polish documentary won the top honour at the Mumbai International Film Festival 2026?",
-            "hi": "मुंबई अंतर्राष्ट्रीय फिल्म महोत्सव 2026 में किस पोलिश वृत्तचित्र ने शीर्ष सम्मान जीता?",
-            "mr": "मुंबई आंतरराष्ट्रीय चित्रपट महोत्सव 2026 मध्ये कोणत्या पोलिश माहितीपटाने सर्वोच्च मान पटकावला?"
-          },
-          "options": {
-            "en": [
+              "Amazonia",
+              "Samba Nights",
               "Gugu's World",
-              "Silver",
-              "Satluj",
-              "Dhurandhar"
+              "Rio Blues"
             ],
             "hi": [
-              "गुगु'स वर्ल्ड",
-              "सिल्वर",
-              "सतलुज",
-              "धुरंधर"
+              "अमेज़ोनिया",
+              "साम्बा नाइट्स",
+              "गुगुस वर्ल्ड",
+              "रियो ब्लूज़"
             ],
             "mr": [
-              "गुगुझ वर्ल्ड",
-              "सिल्व्हर",
-              "सतलज",
-              "धुरंधर"
+              "अमेझोनिया",
+              "साम्बा नाइट्स",
+              "गुगुस वर्ल्ड",
+              "रियो ब्लूज"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_8407377d2c",
+          "hash": "8407377d2c369d39",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which series along with 'Satluj' emerged as big winners at the Filmfare OTT Awards?",
+            "hi": "फिल्मफेयर ओटीटी अवार्ड्स में 'सतलुज' के साथ किस सीरीज ने बड़ी जीत हासिल की?",
+            "mr": "फिल्मफेयर ओटीटी अवॉर्ड्समध्ये 'सतलज' व्यतिरिक्त कोणत्या मालिकेने मोठे यश मिळवले?"
+          },
+          "options": {
+            "en": [
+              "Panchayat",
+              "Mirzapur",
+              "Family Man",
+              "Ba***ds of Bollywood"
+            ],
+            "hi": [
+              "पंचायत",
+              "मिर्ज़ापुर",
+              "फैमिली मैन",
+              "बा***ड्स ऑफ बॉलीवुड"
+            ],
+            "mr": [
+              "पंचायत",
+              "मिर्झापूर",
+              "फॅमिली मॅन",
+              "बा***ड्स ऑफ बॉलीवूड"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_0d902162b4",
+          "hash": "0d902162b49e58a5",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which news channel won the ITA Scroll of Honour at the ITA Awards?",
+            "hi": "ITA अवार्ड्स में किस न्यूज़ चैनल ने ITA स्क्रॉल ऑफ़ ऑनर जीता?",
+            "mr": "ITA अवॉर्ड्समध्ये कोणत्या वृत्तवाहिनीने ITA स्क्रॉल ऑफ ऑनर जिंकला?"
+          },
+          "options": {
+            "en": [
+              "NDTV",
+              "Republic TV",
+              "Aaj Tak",
+              "India Today"
+            ],
+            "hi": [
+              "एनडीटीवी",
+              "रिपब्लिक टीवी",
+              "आज तक",
+              "इंडिया टुडे"
+            ],
+            "mr": [
+              "एनडीटीवी",
+              "रिपब्लिक टीव्ही",
+              "आज तक",
+              "इंडिया टुडे"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_b80b1e087e",
+          "hash": "b80b1e087e3d408e",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which news channel was specifically named the Popular Hindi News Channel at the ITA Awards?",
+            "hi": "ITA अवार्ड्स में किस चैनल को लोकप्रिय हिंदी न्यूज़ चैनल नामित किया गया?",
+            "mr": "ITA अवॉर्ड्समध्ये कोणत्या चॅनेलला लोकप्रिय हिंदी वृत्तवाहिनी म्हणून घोषित करण्यात आले?"
+          },
+          "options": {
+            "en": [
+              "Aaj Tak",
+              "ABP News",
+              "Zee News",
+              "News18"
+            ],
+            "hi": [
+              "आज तक",
+              "एबीपी न्यूज़",
+              "ज़ी न्यूज़",
+              "न्यूज़18"
+            ],
+            "mr": [
+              "आज तक",
+              "एबीपी न्यूज",
+              "झी न्यूज",
+              "न्यूज१८"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_4f9f992277",
+          "hash": "4f9f992277081e1a",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which film studio won the Game-Changer Honour for the second straight year, with 'Dhurandhar' bagging four awards?",
+            "hi": "किस फिल्म स्टूडियो ने लगातार दूसरे वर्ष गेम-चेंजर सम्मान जीता और 'धुरंधर' ने चार पुरस्कार जीते?",
+            "mr": "कोणत्या फिल्म स्टुडिओने सलग दुसऱ्या वर्षी गेम-चेंजर सन्मान जिंकला आणि 'धुरंधर'ने चार पुरस्कार पटकावले?"
+          },
+          "options": {
+            "en": [
+              "Yash Raj Films",
+              "Jio Studios",
+              "Red Chillies",
+              "Dharma Productions"
+            ],
+            "hi": [
+              "यशराज फिल्म्स",
+              "जियो स्टूडियोज",
+              "रेड चिलीज",
+              "धर्मा प्रोडक्शंस"
+            ],
+            "mr": [
+              "यशराज फिल्म्स",
+              "जिओ स्टुडिओज",
+              "रेड चिलीज",
+              "धर्मा प्रोडक्शन्स"
             ]
           },
           "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_1d8a2e82ad",
+          "hash": "1d8a2e82ada13db3",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which movie faced a major certification controversy regarding CBFC in late December 2026?",
+            "hi": "दिसंबर 2026 के अंत में किस फिल्म को CBFC को लेकर प्रमाणन विवाद का सामना करना पड़ा?",
+            "mr": "डिसेंबर २०२६ च्या शेवटी कोणत्या चित्रपटाला CBFC प्रमाणन विवादाचा सामना करावा लागला?"
+          },
+          "options": {
+            "en": [
+              "Jana-nayagan",
+              "Gugu's World",
+              "Dune 2",
+              "Don 3"
+            ],
+            "hi": [
+              "जना-नायकन",
+              "गुगुस वर्ल्ड",
+              "ड्यून 2",
+              "डॉन 3"
+            ],
+            "mr": [
+              "जना-नायकन",
+              "गुगुस वर्ल्ड",
+              "ड्यून २",
+              "डॉन ३"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_41d448811b",
+          "hash": "41d448811b3bac68",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which film franchise faced a major casting and production controversy involving actor Ranveer Singh in late 2026?",
+            "hi": "दिसंबर 2026 में अभिनेता रणवीर सिंह से जुड़ी किस फिल्म फ्रैंचाइज़ी को विवाद का सामना करना पड़ा?",
+            "mr": "डिसेंबर २०२६ मध्ये अभिनेता रणवीर सिंगशी संबंधित कोणत्या चित्रपट फ्रँचायझीला वादाचा सामना करावा लागला?"
+          },
+          "options": {
+            "en": [
+              "War 2",
+              "Krrish 4",
+              "Don 3",
+              "Dhoom 4"
+            ],
+            "hi": [
+              "वॉर 2",
+              "कृष 4",
+              "डॉन 3",
+              "धूम 4"
+            ],
+            "mr": [
+              "वॉर २",
+              "कृष ४",
+              "डॉन ३",
+              "धूम ४"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "awar_60102803d0",
+          "hash": "60102803d010e4a3",
+          "slot_id": "awards_movies",
+          "q": {
+            "en": "Which Hollywood sci-fi epic opened in China despite a controversy involving the Dalai Lama?",
+            "hi": "दलाई लामा विवाद के बावजूद किस हॉलीवुड sci-fi महाकाव्य फिल्म को चीन में रिलीज़ किया गया?",
+            "mr": "दलाई लामा वादा সত্ত্বেও कोणत्या हॉलिवूड सायन्स-फिक्शन चित्रपटाने चीनमध्ये प्रदर्शित होण्यात यश मिळवले?"
+          },
+          "options": {
+            "en": [
+              "Avatar",
+              "Tenet",
+              "Dune",
+              "Interstellar"
+            ],
+            "hi": [
+              "अवतार",
+              "टेनेट",
+              "ड्यून",
+              "इंटरस्टेलर"
+            ],
+            "mr": [
+              "अवतार",
+              "टेनेट",
+              "ड्यून",
+              "इंटरस्टेलर"
+            ]
+          },
+          "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -1616,323 +1680,323 @@
       "count": 10,
       "questions": [
         {
-          "qid": "govt_16b79330bc",
-          "hash": "16b79330bc85274a",
+          "qid": "govt_9b24023928",
+          "hash": "9b24023928b6ea4d",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "Which state CM launched the Baini-Bhuli scheme to empower women?",
-            "hi": "किस राज्य के सीएम ने महिलाओं को सशक्त बनाने के लिए भैनी-भुली योजना शुरू की?",
-            "mr": "कोणत्या राज्याच्या मुख्यमंत्र्यांनी महिलांना सक्षम करण्यासाठी भैनी-भुली योजना सुरू केली?"
+            "en": "Which state recently launched the 'Baini-Bhuli' scheme to make women self-reliant?",
+            "hi": "किस राज्य ने महिलाओं को आत्मनिर्भर बनाने के लिए हाल ही में 'बैनी-भुली' योजना शुरू की है?",
+            "mr": "महिलांना स्वावलंबी बनवण्यासाठी अलीकडेच कोणत्या राज्याने 'बैनी-भुली' योजना सुरू केली आहे?"
           },
           "options": {
             "en": [
               "Uttarakhand",
+              "Tamil Nadu",
               "Haryana",
-              "Gujarat",
-              "Tamil Nadu"
+              "Manipur"
             ],
             "hi": [
               "उत्तराखंड",
+              "तमिलनाडु",
               "हरियाणा",
-              "गुजरात",
-              "तमिलनाडु"
+              "मणिपुर"
             ],
             "mr": [
               "उत्तराखंड",
+              "तमिळनाडू",
               "हरियाणा",
-              "गुजरात",
-              "तमिळनाडू"
+              "मणीपूर"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "govt_c55d810335",
-          "hash": "c55d810335cb4d71",
+          "qid": "govt_bf481c0fea",
+          "hash": "bf481c0fea6ba238",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "What is the new digital platform launched in 2026 for multiple pension services?",
-            "hi": "अनेक पेंशन सेवाओं के लिए 2026 में शुरू किए गए नए डिजिटल प्लेटफ़ॉर्म का नाम क्या है?",
-            "mr": "अनेक पेन्शन सेवांसाठी 2026 मध्ये सुरू केलेल्या नवीन डिजिटल प्लॅटफॉर्मचे नाव काय आहे?"
+            "en": "Which state announced a 4 percent additional DA and DR hike for employees in late Dec 2026?",
+            "hi": "किस राज्य ने दिसंबर 2026 के अंत में कर्मचारियों के लिए 4 प्रतिशत अतिरिक्त डीए और डीआर की घोषणा की?",
+            "mr": "डिसेंबर २०२६ च्या अखेरीस कोणत्या राज्याने कर्मचाऱ्यांसाठी ४ टक्के अतिरिक्त डीए आणि डीआर वाढीची घोषणा केली?"
           },
           "options": {
             "en": [
-              "One Pensioner, One Portal",
-              "Unified Pension Hub",
-              "Digital Pension India",
-              "e-Pension 2026"
+              "Haryana",
+              "Uttarakhand",
+              "Punjab",
+              "Manipur"
             ],
             "hi": [
-              "वन पेंशनर, वन पोर्टल",
-              "यूनिफाइड पेंशन हब",
-              "डिजिटल पेंशन इंडिया",
-              "ई-पेंशन 2026"
+              "हरियाणा",
+              "उत्तराखंड",
+              "पंजाब",
+              "मणिपुर"
             ],
             "mr": [
-              "वन पेन्शनर, वन पोर्टल",
-              "युनिफाइड पेन्शन हब",
-              "डिजिटल पेन्शन इंडिया",
-              "ई-पेन्शन 2026"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "govt_e37eaa8f90",
-          "hash": "e37eaa8f90da184d",
-          "slot_id": "govt_schemes",
-          "q": {
-            "en": "Which ministry released the Year-End Review 2026 highlighting the 300 GW non-fossil milestone?",
-            "hi": "किस मंत्रालय ने 300 GW गैर-जीवाश्म मील के पत्थर पर वर्ष-अंत समीक्षा 2026 जारी की?",
-            "mr": "कोणत्या मंत्रालयाने 300 GW बिगर-फॉसिल्समैलाचा दगड अधोरेखित करणारा वर्षअखेर पुनरावलोकन 2026 जारी केला?"
-          },
-          "options": {
-            "en": [
-              "Ministry of Power",
-              "Ministry of Finance",
-              "Ministry of New and Renewable Energy",
-              "Ministry of Petroleum"
-            ],
-            "hi": [
-              "विद्युत मंत्रालय",
-              "वित्त मंत्रालय",
-              "नवीन और नवीकरणीय ऊर्जा मंत्रालय",
-              "पेट्रोलियम मंत्रालय"
-            ],
-            "mr": [
-              "ऊर्जा मंत्रालय",
-              "वित्त मंत्रालय",
-              "नवीन आणि नूतनीकरणीय ऊर्जा मंत्रालय",
-              "पेट्रोलियम मंत्रालय"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "govt_998565db04",
-          "hash": "998565db04e05add",
-          "slot_id": "govt_schemes",
-          "q": {
-            "en": "What is India's total non-fossil/renewable energy capacity achieved in 2026?",
-            "hi": "2026 में भारत की कुल गैर-जीवाश्म/नवीकरणीय ऊर्जा क्षमता कितनी हो गई है?",
-            "mr": "2026 मध्ये भारताची एकूण नूतनीकरणीय ऊर्जा क्षमता किती पोहोचली आहे?"
-          },
-          "options": {
-            "en": [
-              "350.10 GW",
-              "280.50 GW",
-              "250.40 GW",
-              "309.70 GW"
-            ],
-            "hi": [
-              "350.10 GW",
-              "280.50 GW",
-              "250.40 GW",
-              "309.70 GW"
-            ],
-            "mr": [
-              "350.10 GW",
-              "280.50 GW",
-              "250.40 GW",
-              "309.70 GW"
+              "हरियाणा",
+              "उत्तराखंड",
+              "पंजाब",
+              "मणीपूर"
             ]
           },
           "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "govt_aab7599a45",
-          "hash": "aab7599a452d8781",
+          "qid": "govt_8bcf2c64a1",
+          "hash": "8bcf2c64a157d3c7",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "Which ministry published its Year-End Review 2026 focusing on homes, metro & funds?",
-            "hi": "किस मंत्रालय ने घरों, मेट्रो और फंड पर ध्यान केंद्रित करते हुए वर्ष-अंत समीक्षा 2026 प्रकाशित की?",
-            "mr": "कोणत्या मंत्रालयाने घरे, मेट्रो आणि निधीवर लक्ष केंद्रित करून वर्षअखेर पुनरावलोकन 2026 प्रकाशित केले?"
+            "en": "What is the name of the new scheme announced by Manipur for sports welfare in Dec 2026?",
+            "hi": "दिसंबर 2026 में मणिपुर द्वारा खेल कल्याण के लिए घोषित नई योजना का नाम क्या है?",
+            "mr": "डिसेंबर २०२६ मध्ये मणीपूरने क्रीडा कल्याणासाठी जाहीर केलेल्या नवीन योजनेचे नाव काय आहे?"
           },
           "options": {
             "en": [
-              "Ministry of Finance",
-              "Ministry of Railways",
-              "MoHUA",
-              "Ministry of Road Transport"
+              "Sports Integration scheme",
+              "Manipur Khel Abhiyan",
+              "New sports welfare scheme",
+              "Yuba Krira Yojana"
             ],
             "hi": [
-              "वित्त मंत्रालय",
-              "रेल मंत्रालय",
-              "आवास और शहरी मामलों का मंत्रालय",
-              "सड़क परिवहन मंत्रालय"
+              "स्पोर्ट्स इंटीग्रेशन स्कीम",
+              "मणिपुर खेल अभियान",
+              "न्यू स्पोर्ट्स वेलफेयर स्कीम",
+              "युवा क्रीड़ा योजना"
             ],
             "mr": [
-              "वित्त मंत्रालय",
-              "रेल्वे मंत्रालय",
-              "गृहनिर्माण आणि शहरी व्यवहार मंत्रालय",
-              "रस्ते वाहतूक मंत्रालय"
+              "स्पोर्ट्स इंटीग्रेशन स्कीम",
+              "मणीपूर खेळ अभियान",
+              "न्यु स्पोर्ट्स वेल्फेअर स्कीम",
+              "युवा क्रीडा योजना"
             ]
           },
           "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "govt_c565997e3e",
-          "hash": "c565997e3ebd732d",
+          "qid": "govt_8a5dfa8305",
+          "hash": "8a5dfa8305e33d31",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "How many houses were completed according to the MoHUA Year-End Review 2026?",
-            "hi": "MoHUA वर्ष-अंत समीक्षा 2026 के अनुसार कितने मकान पूरे किए गए?",
-            "mr": "MoHUA वर्षअखेर पुनरावलोकन 2026 नुसार किती घरे पूर्ण झाली?"
+            "en": "What is the name of the newly announced scheme to integrate pension services across departments?",
+            "hi": "विभागों में पेंशन सेवाओं को एकीकृत करने के लिए घोषित नई योजना का नाम क्या है?",
+            "mr": "विभागांमधील पेन्शन सेवा एकत्रित करण्यासाठी नुकत्याच जाहीर केलेल्या योजनेचे नाव काय आहे?"
           },
           "options": {
             "en": [
-              "Over 50 lakh",
-              "Over 1 crore",
-              "Over 2 crore",
-              "Over 75 lakh"
+              "All-India Pension Portal",
+              "Central Pension Hub",
+              "Unified Pension Net",
+              "One Pensioner, One Portal"
             ],
             "hi": [
+              "ऑल-इंडिया पेंशन पोर्टल",
+              "सेंट्रल पेंशन हब",
+              "यूनिफाइड पेंशन नेट",
+              "वन पेंशनर, वन पोर्टल"
+            ],
+            "mr": [
+              "ऑल-इंडिया पेन्शन पोर्टल",
+              "सेंट्रल पेन्शन हब",
+              "युनिफाइड पेन्शन नेट",
+              "वन पेन्शनर, वन पोर्टल"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_d943f04d7d",
+          "hash": "d943f04d7d8dbc2c",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "Under which ministries were PM-AJAY and PM-YASASVI funds allocated in Tamil Nadu recently?",
+            "hi": "हाल ही में तमिलनाडु में पीएम-अजय और पीएम-यशस्वी फंड किस मंत्रालय के तहत आवंटित किए गए?",
+            "mr": "अलीकडेच तमिळनाडूमध्ये पीएम-अजय आणि पीएम-यशस्वी निधी कोणत्या मंत्रालयांतर्गत वाटप करण्यात आला?"
+          },
+          "options": {
+            "en": [
+              "Ministry of Home Affairs",
+              "Ministry of Social Justice and Empowerment",
+              "Ministry of Finance",
+              "Ministry of Rural Development"
+            ],
+            "hi": [
+              "गृह मंत्रालय",
+              "सामाजिक न्याय और अधिकारिता मंत्रालय",
+              "वित्त मंत्रालय",
+              "ग्रामीण विकास मंत्रालय"
+            ],
+            "mr": [
+              "गृह मंत्रालय",
+              "सामाजिक न्याय आणि अधिकारिता मंत्रालय",
+              "वित्त मंत्रालय",
+              "ग्रामीण विकास मंत्रालय"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_8e2052c74a",
+          "hash": "8e2052c74ab89f64",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "How many houses were completed under MoHUA as per the year-end review 2026?",
+            "hi": "वर्ष-अंत समीक्षा 2026 के अनुसार MoHUA के तहत कितने घर पूरे किए गए?",
+            "mr": "वर्ष-अखेर पुनरावलोकन २०२६ नुसार MoHUA अंतर्गत किती घरे पूर्ण झाली?"
+          },
+          "options": {
+            "en": [
+              "Over 75 lakhs",
+              "Over 50 lakhs",
+              "Over 1 crore",
+              "Over 2 crore"
+            ],
+            "hi": [
+              "75 लाख से अधिक",
               "50 लाख से अधिक",
               "1 करोड़ से अधिक",
-              "2 करोड़ से अधिक",
-              "75 लाख से अधिक"
+              "2 करोड़ से अधिक"
             ],
             "mr": [
-              "50 लाखांपेक्षा जास्त",
-              "1 कोटीपेक्षा जास्त",
-              "2 कोटींपेक्षा जास्त",
-              "75 लाखांपेक्षा जास्त"
+              "७५ लाखांहून अधिक",
+              "५० लाखांहून अधिक",
+              "१ कोटीहून अधिक",
+              "२ कोटीहून अधिक"
             ]
           },
-          "answer_index": 1,
+          "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "govt_2b06bd4c11",
-          "hash": "2b06bd4c1176485a",
+          "qid": "govt_c156df380a",
+          "hash": "c156df380a1a54e2",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "What length of metro network was added according to the MoHUA 2026 review?",
-            "hi": "MoHUA 2026 समीक्षा के अनुसार कितना लंबा मेट्रो नेटवर्क जोड़ा गया?",
-            "mr": "MoHUA 2026 पुनरावलोकन नुसार मेट्रो नेटवर्कची किती लांबी जोडली गेली?"
+            "en": "What length of metro network was added as per the MoHUA year-end review 2026?",
+            "hi": "MoHUA वर्ष-अंत समीक्षा 2026 के अनुसार कितना किमी मेट्रो नेटवर्क जोड़ा गया?",
+            "mr": "MoHUA वर्ष-अखेर पुनरावलोकन २०२६ नुसार किती किमी मेट्रो जाळे जोडले गेले?"
           },
           "options": {
             "en": [
-              "200 Km",
               "125 Km",
-              "150 Km",
-              "75 Km"
+              "200 Km",
+              "100 Km",
+              "150 Km"
             ],
             "hi": [
-              "200 किमी",
               "125 किमी",
-              "150 किमी",
-              "75 किमी"
+              "200 किमी",
+              "100 किमी",
+              "150 किमी"
             ],
             "mr": [
-              "200 किमी",
-              "125 किमी",
-              "150 किमी",
-              "75 किमी"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "govt_36d9e1b5dc",
-          "hash": "36d9e1b5dc80715a",
-          "slot_id": "govt_schemes",
-          "q": {
-            "en": "How much worth of urban projects were approved as per MoHUA's 2026 review?",
-            "hi": "MoHUA की 2026 समीक्षा के अनुसार कितने मूल्य की शहरी परियोजनाओं को मंजूरी दी गई?",
-            "mr": "MoHUA च्या 2026 पुनरावलोकनानुसार किती मूल्याच्या शहरी प्रकल्पांना मंजुरी देण्यात आली?"
-          },
-          "options": {
-            "en": [
-              "Rs 57,000 crore",
-              "Rs 1,00,000 crore",
-              "Rs 40,000 crore",
-              "Rs 25,000 crore"
-            ],
-            "hi": [
-              "₹57,000 करोड़",
-              "₹1,00,000 करोड़",
-              "₹40,000 करोड़",
-              "₹25,000 करोड़"
-            ],
-            "mr": [
-              "₹57,000 कोटी",
-              "₹1,00,000 कोटी",
-              "₹40,000 कोटी",
-              "₹25,000 कोटी"
+              "१२५ किमी",
+              "२०० किमी",
+              "१०० किमी",
+              "१५० किमी"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "govt_254bb62877",
-          "hash": "254bb6287787e6f5",
+          "qid": "govt_62d8a77152",
+          "hash": "62d8a77152a36755",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "Name the bill introduced in December 2026 regarding MSME development.",
-            "hi": "सूक्ष्म, लघु और मध्यम उद्यम विकास से संबंधित दिसंबर 2026 में प्रस्तुत विधेयक का नाम क्या है?",
-            "mr": "सूक्ष्म, लघु आणि मध्यम उद्योग विकासाशी संबंधित डिसेंबर 2026 मध्ये सादर केलेल्या विधेयकाचे नाव काय आहे?"
+            "en": "What is the name of the modern rulebook introduced in Dec 2026 for India's skies?",
+            "hi": "भारत के आसमान के लिए दिसंबर 2026 में पेश किए गए आधुनिक नियम पुस्तिका का नाम क्या है?",
+            "mr": "भारताच्या आकाशासाठी डिसेंबर २०२६ मध्ये सादर केलेल्या आधुनिक नियम पुस्तिकेचे नाव काय आहे?"
           },
           "options": {
             "en": [
-              "MSME Reform Bill 2026",
-              "MSME Development (Amendment) Bill, 2026",
-              "MSME Enterprise Act 2026",
-              "MSME Growth Bill 2026"
+              "Bharatiya Vayuyan Niyam, 2026",
+              "Aviation Rules India 2026",
+              "Indian Airspace Code",
+              "Sky Governance Act"
             ],
             "hi": [
-              "एमएसएमई रिफॉर्म बिल 2026",
-              "एमएसएमई विकास (संशोधन) विधेयक, 2026",
-              "एमएसएमई एंटरप्राइज एक्ट 2026",
-              "एमएसएमई ग्रोथ बिल 2026"
+              "भारतीय वायुयान नियम, 2026",
+              "एविएशन रूल्स इंडिया 2026",
+              "इंडियन एयरस्पेस कोड",
+              "स्काई गवर्नेंस एक्ट"
             ],
             "mr": [
-              "एमएसएमई रिफॉर्म बिल 2026",
-              "एमएसएमई विकास (सुधारणा) विधेयक, 2026",
-              "एमएसएमई एंटरप्राइज ॲक्ट 2026",
-              "एमएसएमई ग्रोथ बिल 2026"
+              "भारतीय वायुयान नियम, २०२६",
+              "एव्हिएशन रूल्स इंडिया २०२६",
+              "इंडियन एअरस्पेस कोड",
+              "स्काय गव्हर्नन्स कायदा"
             ]
           },
-          "answer_index": 1,
+          "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "govt_f7535b1305",
-          "hash": "f7535b13058916e4",
+          "qid": "govt_fa9cd800f2",
+          "hash": "fa9cd800f221adea",
           "slot_id": "govt_schemes",
           "q": {
-            "en": "What is the name of the new venue where the Union Cabinet held its first meeting in late 2026?",
-            "hi": "उस नए स्थान का नाम क्या है जहाँ केंद्रीय मंत्रिमंडल ने 2026 के अंत में अपनी पहली बैठक की?",
-            "mr": "त्या नवीन ठिकाणाचे नाव काय आहे जिथे केंद्रीय मंत्रिमंडळाने 2026 च्या उत्तरार्धात पहिली बैठक घेतली?"
+            "en": "Where was the first Union Cabinet meeting held, where leaders pledged a spirit of service?",
+            "hi": "पहली केंद्रीय मंत्रिमंडल की बैठक कहाँ आयोजित की गई थी, जहाँ नेताओं ने सेवा का संकल्प लिया?",
+            "mr": "पहिली केंद्रीय मंत्रिमंडळाची बैठक कुठे झाली, जिथे नेत्यांनी सेवेची शपथ घेतली?"
           },
           "options": {
             "en": [
-              "Sankalp Bhawan",
               "Seva Teerth",
-              "Vikas Bhavan",
-              "Kartavya Sadan"
+              "Sanskriti Bhavan",
+              "Lok Kalyan Marg",
+              "Kartavya Path"
             ],
             "hi": [
-              "संकल्प भवन",
               "सेवा तीर्थ",
-              "विकास भवन",
-              "कर्तव्य सदन"
+              "संस्कृति भवन",
+              "लोक कल्याण मार्ग",
+              "कर्तव्य पथ"
             ],
             "mr": [
-              "संकल्प भवन",
               "सेवा तीर्थ",
-              "विकास भवन",
-              "कर्तव्य सदन"
+              "संस्कृती भवन",
+              "लोक कल्याण मार्ग",
+              "कर्तव्य पथ"
             ]
           },
-          "answer_index": 1,
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "govt_b774d93a0d",
+          "hash": "b774d93a0da772a8",
+          "slot_id": "govt_schemes",
+          "q": {
+            "en": "Who is the Chief Minister of Haryana as of December 2026?",
+            "hi": "दिसंबर 2026 तक हरियाणा के मुख्यमंत्री कौन हैं?",
+            "mr": "डिसेंबर २०२६ पर्यंत हरियाणाचे मुख्यमंत्री कौन आहेत?"
+          },
+          "options": {
+            "en": [
+              "Bhupinder Singh Hooda",
+              "Abhay Chautala",
+              "Manohar Lal",
+              "Nayab Singh Saini"
+            ],
+            "hi": [
+              "भूपेंद्र सिंह हुड्डा",
+              "अभय चौटाला",
+              "मनोहर लाल",
+              "नायब सिंह सैनी"
+            ],
+            "mr": [
+              "भूपेंद्र सिंग हुड्डा",
+              "अभय चौटाला",
+              "मनोहर लाल",
+              "नायब सिंग सैनी"
+            ]
+          },
+          "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -1948,62 +2012,62 @@
       "count": 10,
       "questions": [
         {
-          "qid": "famo_fcc634cf4c",
-          "hash": "fcc634cf4c3583d2",
+          "qid": "famo_fd69d9a0c0",
+          "hash": "fd69d9a0c008520a",
           "slot_id": "famous_places",
           "q": {
-            "en": "The scenic hill station of Munnar is situated in which state?",
-            "hi": "मुन्नार का सुंदर हिल स्टेशन किस राज्य में स्थित है?",
-            "mr": "मुन्नार हे सुंदर पर्वतीय ठिकाण कोणत्या राजə आहे?"
+            "en": "Kaziranga National Park, famous for one-horned rhinoceroses, is in:",
+            "hi": "एक सींग वाले गैंडों के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान कहाँ है?",
+            "mr": "एकशिंगी गेंड्यांसाठी प्रसिद्ध असलेले काझीरंगा राष्ट्रीय उद्यान कुठे आहे?"
           },
           "options": {
             "en": [
               "Assam",
-              "Tamil Nadu",
-              "Karnataka",
-              "Kerala"
+              "West Bengal",
+              "Kerala",
+              "Uttarakhand"
             ],
             "hi": [
               "असम",
-              "तमिलनाडु",
-              "कर्नाटक",
-              "केरल"
+              "पश्चिम बंगाल",
+              "केरल",
+              "उत्तराखंड"
             ],
             "mr": [
               "आसाम",
-              "तमिळनाडू",
-              "कर्नाटक",
-              "केरळ"
+              "पश्चिम बंगाल",
+              "केरळ",
+              "उत्तराखंड"
             ]
           },
-          "answer_index": 3,
+          "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "famo_99aeb2fb20",
-          "hash": "99aeb2fb20a73f78",
+          "qid": "famo_66bd4bad22",
+          "hash": "66bd4bad22d8ce29",
           "slot_id": "famous_places",
           "q": {
-            "en": "Gol Gumbaz, known for its whispering gallery, is in which city?",
-            "hi": "अपनी फुसफुसाने वाली गैलरी के लिए प्रसिद्ध गोल गुंबद किस शहर में है?",
-            "mr": "आपल्या कुजबुजणाऱ्या गॅलरीसाठी प्रसिद्ध असलेला गोल गुंबज कोणत्या शहरात आहे?"
+            "en": "The historical Gol Gumbaz with its massive whispering gallery is in:",
+            "hi": "अपनी विशाल व्हिसपरिंग गैलरी के साथ ऐतिहासिक गोल गुंबद कहाँ स्थित है?",
+            "mr": "आपल्या विस्तीर्ण व्हिसपरिंग गॅलरीसह ऐतिहासिक गोल गुंबद कुठे आहे?"
           },
           "options": {
             "en": [
+              "Mysuru",
               "Hyderabad",
-              "Mysore",
-              "Bijapur",
+              "Vijayapura",
               "Bidar"
             ],
             "hi": [
+              "मैसूरु",
               "हैदराबाद",
-              "मैसूर",
-              "बीजापुर",
+              "विजयपुर",
               "बीदर"
             ],
             "mr": [
+              "म्हैसूर",
               "हैदराबाद",
-              "मैसूर",
               "विजापूर",
               "बिदर"
             ]
@@ -2012,256 +2076,256 @@
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "famo_1314f05105",
-          "hash": "1314f05105b7788f",
+          "qid": "famo_7d3dae4d03",
+          "hash": "7d3dae4d032e5742",
           "slot_id": "famous_places",
           "q": {
-            "en": "The historic Ajanta and Ellora caves are located near which city?",
-            "hi": "ऐतिहासिक अजंता और एलोरा की गुफाएँ किस शहर के पास स्थित हैं?",
-            "mr": "ऐतिहासिक अजिंठा आणि वेरूळ लेण्या कोणत्या शहरा yax जवळ आहेत?"
+            "en": "Which Indian city is universally known as the 'Pink City'?",
+            "hi": "किस भारतीय शहर को सार्वभौमिक रूप से 'पिंक सिटी' कहा जाता है?",
+            "mr": "कोणत्या भारतीय शहराला सर्वसामान्यपणे 'गुणिमी शहर' (पिंक सिटी) म्हणून ओळखले जाते?"
           },
           "options": {
             "en": [
-              "Nashik",
-              "Nagpur",
-              "Pune",
-              "Chhatrapati Sambhajinagar"
+              "Bikaner",
+              "Jodhpur",
+              "Jaipur",
+              "Udaipur"
             ],
             "hi": [
-              "नासिक",
-              "नागपुर",
-              "पुणे",
-              "छत्रपति संभाजीनगर"
+              "बीकानेर",
+              "जोधपुर",
+              "जयपुर",
+              "उदयपुर"
             ],
             "mr": [
-              "नाशिक",
-              "नागपूर",
-              "पुणे",
-              "छत्रपती संभाजीनगर"
+              "बिकानेर",
+              "जोधपूर",
+              "जयपूर",
+              "उदयपूर"
             ]
           },
-          "answer_index": 3,
+          "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "famo_fec6191688",
-          "hash": "fec6191688e92ca0",
+          "qid": "famo_bf297de9b3",
+          "hash": "bf297de9b39625f2",
           "slot_id": "famous_places",
           "q": {
-            "en": "Kaziranga National Park, famous for one-horned rhinos, is in:",
-            "hi": "एक सींग वाले गैंडों के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान कहाँ है?",
-            "mr": "एकशिंगी गेंड्यांसाठी प्रसिद्ध काझीरंगा राष्ट्रीय उद्यान कुठे आहे?"
+            "en": "The majestic Victoria Memorial monument is located in which city?",
+            "hi": "भव्य विक्टोरिया मेमोरियल स्मारक किस शहर में स्थित है?",
+            "mr": "भव्य व्हिक्टोरिया मेमोरियल स्मारक कोणत्या शहरात स्थित आहे?"
           },
           "options": {
             "en": [
-              "Assam",
-              "Madhya Pradesh",
-              "West Bengal",
-              "Uttarakhand"
-            ],
-            "hi": [
-              "असम",
-              "मध्य प्रदेश",
-              "पश्चिम बंगाल",
-              "उत्तराखंड"
-            ],
-            "mr": [
-              "आसाम",
-              "मध्य प्रदेश",
-              "पश्चिम बंगाल",
-              "उत्तराखंड"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "famo_ca44314a21",
-          "hash": "ca44314a21872659",
-          "slot_id": "famous_places",
-          "q": {
-            "en": "The iconic Victoria Memorial monument is situated in which city?",
-            "hi": "प्रसिद्ध विक्टोरिया मेमोरियल स्मारक किस शहर में स्थित है?",
-            "mr": "प्रसिद्ध व्हिक्टोरिया मेमोरियल स्मारक कोणत्या शहरात आहे?"
-          },
-          "options": {
-            "en": [
-              "New Delhi",
-              "Mumbai",
               "Chennai",
-              "Kolkata"
+              "Mumbai",
+              "Kolkata",
+              "Bengaluru"
             ],
             "hi": [
-              "नई दिल्ली",
-              "मुंबई",
               "चेन्नई",
-              "कोलकाता"
+              "मुंबई",
+              "कोलकाता",
+              "बेंगलुरु"
             ],
             "mr": [
-              "नवी दिल्ली",
-              "मुंबई",
               "चेन्नई",
-              "कोलकाता"
+              "मुंबई",
+              "कोलकाता",
+              "बेंगळुरू"
+            ]
+          },
+          "answer_index": 2,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_4376982db4",
+          "hash": "4376982db41745e9",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "Ranthambore National Park, a famous tiger reserve, is in which state?",
+            "hi": "एक प्रसिद्ध बाघ अभ्यारण्य, रणथंभौर राष्ट्रीय उद्यान किस राज्य में है?",
+            "mr": "एक प्रसिद्ध व्याघ्र प्रकल्प, रणथंबोर राष्ट्रीय उद्यान कोणत्या राज्यात आहे?"
+          },
+          "options": {
+            "en": [
+              "Madhya Pradesh",
+              "Jharkhand",
+              "Maharashtra",
+              "Rajasthan"
+            ],
+            "hi": [
+              "मध्य प्रदेश",
+              "झारखंड",
+              "महाराष्ट्र",
+              "राजस्थान"
+            ],
+            "mr": [
+              "मध्य प्रदेश",
+              "झारखंड",
+              "महाराष्ट्र",
+              "राजस्थान"
             ]
           },
           "answer_index": 3,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "famo_fa6f08e592",
-          "hash": "fa6f08e5929eb4f0",
+          "qid": "famo_3af2a533c4",
+          "hash": "3af2a533c4dfe561",
           "slot_id": "famous_places",
           "q": {
-            "en": "The Shore Temple complex is a prominent landmark of which town?",
-            "hi": "शोर मंदिर परिसर किस शहर का एक प्रमुख मील का पत्थर है?",
-            "mr": "शोर मंदिर परिसर हे कोणत्या शहराचे प्रमुख ठिकाण आहे?"
+            "en": "The famous rock-cut Dilwara Jain Temples are situated at which hill station?",
+            "hi": "प्रसिद्ध पत्थरों को काटकर बनाए गए दिलवाड़ा जैन मंदिर किस हिल स्टेशन पर हैं?",
+            "mr": "प्रसिद्ध दगडात कोरलेली दिलवाडा जैन मंदिरे कोणत्या पर्वतीय स्थळावर आहेत?"
           },
           "options": {
             "en": [
-              "Mahabalipuram",
-              "Kanchipuram",
-              "Thanjavur",
-              "Madurai"
+              "Mount Abu",
+              "Munnar",
+              "Ooty",
+              "Kodaikanal"
             ],
             "hi": [
-              "महाबलीपुरम",
-              "कांचीपुरम",
-              "तंजावुर",
-              "मदुरै"
+              "माउंट आबू",
+              "मुन्नार",
+              "ऊटी",
+              "कोडाईकनाल"
             ],
             "mr": [
-              "महाबलीपुरम",
-              "कांचीपुरम",
-              "तंजावर",
-              "मदुराई"
+              "माउंट अबू",
+              "मुन्नार",
+              "ऊटी",
+              "कोडाईकनाल"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "famo_1f3f468f7a",
-          "hash": "1f3f468f7ab8cf95",
+          "qid": "famo_b9467b7c93",
+          "hash": "b9467b7c932ba2c5",
           "slot_id": "famous_places",
           "q": {
-            "en": "Padmanabhaswamy Temple, known for its immense wealth, is in:",
-            "hi": "अपनी अपार संपत्ति के लिए प्रसिद्ध पद्मनाभस्वामी मंदिर कहाँ है?",
-            "mr": "अफाट संपत्तीसाठी प्रसिद्ध असलेले पद्मनाभस्वामी मंदिर कुठे आहे?"
+            "en": "Charminar, built in 1591, is a historical monument located in:",
+            "hi": "1591 में निर्मित चारमीनार, एक ऐतिहासिक स्मारक है जो स्थित है:",
+            "mr": "1591 मध्ये बांधलेला चारमिनार, एक ऐतिहासिक वाडा येथे स्थित आहे:"
           },
           "options": {
             "en": [
-              "Madurai",
-              "Kochi",
-              "Kanyakumari",
-              "Thiruvananthapuram"
-            ],
-            "hi": [
-              "मदुरै",
-              "कोच्चि",
-              "कन्याकुमारी",
-              "तिरुवनंतपुरम"
-            ],
-            "mr": [
-              "मदुराई",
-              "कोची",
-              "कन्याकुमारी",
-              "तिरुवनंतपुरम"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "famo_e2056ab3d6",
-          "hash": "e2056ab3d6be3efb",
-          "slot_id": "famous_places",
-          "q": {
-            "en": "The ruins of the Vijayanagara Empire are found at which UNESCO site?",
-            "hi": "विजयनगर साम्राज्य के अवशेष किस यूनेस्को स्थल पर पाए जाते हैं?",
-            "mr": "विजयनगर साम्राज्याचे अवशेष कोणत्या युनेस्को स्थळावर आढळतात?"
-          },
-          "options": {
-            "en": [
-              "Hampi",
-              "Halebidu",
-              "Pattadakal",
-              "Badami"
-            ],
-            "hi": [
-              "हम्पी",
-              "हलेबिडू",
-              "पट्टदकल",
-              "बादाबी"
-            ],
-            "mr": [
-              "हम्पी",
-              "हळेबिडू",
-              "पट्टदकल",
-              "बादामा"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "famo_77fe690fb8",
-          "hash": "77fe690fb8408157",
-          "slot_id": "famous_places",
-          "q": {
-            "en": "The Cellular Jail, a colonial prison, is located in which island group?",
-            "hi": "सेलुलर जेल, एक औपनिवेशिक जेल, किस द्वीप समूह में स्थित है?",
-            "mr": "सेलुलर जेल, एक वसाहतवादी तुरुंग, कोणत्या द्वीपसमूहात आहे?"
-          },
-          "options": {
-            "en": [
-              "Andaman and Nicobar",
-              "Daman and Diu",
-              "Lakshadweep",
-              "Puducherry"
-            ],
-            "hi": [
-              "अंडमान और निकोबार",
-              "दमन और दीव",
-              "लक्षद्वीप",
-              "पुदुचेरी"
-            ],
-            "mr": [
-              "अंदमान आणि निकोबार",
-              "दमन आणि दीव",
-              "लक्षद्वीप",
-              "पुदुचेरी"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "famo_8f7792339f",
-          "hash": "8f7792339fa88168",
-          "slot_id": "famous_places",
-          "q": {
-            "en": "Charminar, a historic monument and mosque, is situated in:",
-            "hi": "चारमीनार, एक ऐतिहासिक स्मारक और मस्जिद, कहाँ स्थित है?",
-            "mr": "चारमीनार, एक ऐतिहासिक स्मारक आणि मशीद, कुठे स्थित आहे?"
-          },
-          "options": {
-            "en": [
-              "Lucknow",
+              "Ahmedabad",
               "Agra",
-              "Hyderabad",
-              "Bhopal"
+              "Lucknow",
+              "Hyderabad"
             ],
             "hi": [
-              "लखनऊ",
+              "अहमदाबाद",
               "आगरा",
-              "हैदराबाद",
-              "भोपाल"
+              "लखनऊ",
+              "हैदराबाद"
             ],
             "mr": [
-              "लखनऊ",
+              "अहमदाबाद",
               "आग्रा",
-              "हैदराबाद",
-              "भोपाळ"
+              "लखनौ",
+              "हैदराबाद"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_6b23d165b5",
+          "hash": "6b23d165b50620ec",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "The ancient Ajanta and Ellora caves are located near which city?",
+            "hi": "प्राचीन अजंता और एलोरा की गुफाएँ किस शहर के पास स्थित हैं?",
+            "mr": "प्राचीन अजिंठा आणि वेरूळ लेण्या कोणत्या शहरा yax जवळ आहेत?"
+          },
+          "options": {
+            "en": [
+              "Pune",
+              "Chhatrapati Sambhajinagar",
+              "Nashik",
+              "Nagpur"
+            ],
+            "hi": [
+              "पुणे",
+              "छत्रपति संभाजीनगर",
+              "नासिक",
+              "नागपुर"
+            ],
+            "mr": [
+              "पुणे",
+              "छत्रपती संभाजीनगर",
+              "नाशिक",
+              "नागपूर"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_a555182b6b",
+          "hash": "a555182b6b7bca22",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "The picturesque Dal Lake with its houseboats is in which city?",
+            "hi": "हाउसबोट वाली खूबसूरत डल झील किस शहर में स्थित है?",
+            "mr": "हाउसबोट्ससह सुंदर दल सरोवर कोणत्या शहरात आहे?"
+          },
+          "options": {
+            "en": [
+              "Nainital",
+              "Leh",
+              "Shimla",
+              "Srinagar"
+            ],
+            "hi": [
+              "नैनीताल",
+              "लेह",
+              "शिमला",
+              "श्रीनगर"
+            ],
+            "mr": [
+              "नैनिताल",
+              "लेह",
+              "शिमला",
+              "श्रीगनर"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "famo_5dcbc67567",
+          "hash": "5dcbc67567975317",
+          "slot_id": "famous_places",
+          "q": {
+            "en": "The Brihadisvara Temple, built by the Cholas, is in which state?",
+            "hi": "चोल राजवंश द्वारा निर्मित वृहदेश्वर मंदिर किस राज्य में है?",
+            "mr": "चोल राजांनी बांधलेले बृहदेश्वर मंदिर कोणत्या राज्यात आहे?"
+          },
+          "options": {
+            "en": [
+              "Karnataka",
+              "Andhra Pradesh",
+              "Tamil Nadu",
+              "Kerala"
+            ],
+            "hi": [
+              "कर्नाटक",
+              "आंध्र प्रदेश",
+              "तमिलनाडु",
+              "केरल"
+            ],
+            "mr": [
+              "कर्नाटक",
+              "आंध्र प्रदेश",
+              "तमिळनाडू",
+              "केरळ"
             ]
           },
           "answer_index": 2,
@@ -2280,323 +2344,323 @@
       "count": 10,
       "questions": [
         {
-          "qid": "curr_7e0888b7ec",
-          "hash": "7e0888b7ec7a1062",
+          "qid": "curr_2ef3669fbb",
+          "hash": "2ef3669fbbe4bf49",
           "slot_id": "current_affairs",
           "q": {
-            "en": "Who has been appointed as the new Chairman of CBDT in December 2026?",
-            "hi": "दिसंबर 2026 में CBDT के नए अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
-            "mr": "डिसेंबर 2026 मध्ये CBDT चे नवे अध्यक्ष म्हणून कोणाची नियुक्ती करण्यात आली आहे?"
+            "en": "Who assumed charge as the new Foreign Secretary of India in late December 2026?",
+            "hi": "दिसंबर 2026 के अंत में भारत के नए विदेश सचिव के रूप में किसने कार्यभार संभाला?",
+            "mr": "डिसेंबर 2026 च्या शेवटी भारताचे नवीन परराष्ट्र सचिव म्हणून कोणी पदभार स्वीकारला?"
           },
           "options": {
             "en": [
-              "Pavan Kapoor",
+              "Vinay Kwatra",
+              "Ajit Doval",
               "Vikram Misri",
-              "Sunil Kumar Singh",
-              "Rahul Vilas Gokhale"
+              "Pavan Kapoor"
             ],
             "hi": [
-              "पवन कपूर",
+              "विनय क्वात्रा",
+              "अजीत डोभाल",
               "विक्रम मिस्री",
-              "सुनील कुमार सिंह",
-              "राहुल विलास गोखले"
+              "पवन कपूर"
             ],
             "mr": [
-              "पवन कपूर",
+              "वि विनय क्वात्रा",
+              "अजित डोवाल",
               "विक्रम मिस्री",
-              "सुनील कुमार सिंग",
-              "राहुल विलास गोखले"
+              "पवन कपूर"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_1f74f24c8a",
+          "hash": "1f74f24c8a92c125",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Who did Pavan Kapoor succeed as the Foreign Secretary of India?",
+            "hi": "पवन कपूर ने भारत के विदेश सचिव के रूप में किसका स्थान लिया?",
+            "mr": "पवन कपूर यांनी भारताचे परराष्ट्र सचिव म्हणून कोणाचे स्थान घेतले?"
+          },
+          "options": {
+            "en": [
+              "Harsh Vardhan Shringla",
+              "Vikram Misri",
+              "Taranjit Singh Sandhu",
+              "S. Jaishankar"
+            ],
+            "hi": [
+              "हर्ष वर्धन शृंगला",
+              "विक्रम मिस्री",
+              "तरणजीत सिंह संधू",
+              "एस. जयशंकर"
+            ],
+            "mr": [
+              "हर्ष वर्धन शृंगला",
+              "विक्रम मिस्री",
+              "तरणजीत सिंग संधू",
+              "एस. जयशंकर"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_defae370de",
+          "hash": "defae370de663446",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "How many total launches are planned by ISRO in the year 2027?",
+            "hi": "वर्ष 2027 में ISRO द्वारा कुल कितने प्रक्षेपणों की योजना बनाई गई है?",
+            "mr": "वर्ष 2027 मध्ये ISRO द्वारे एकूण किती मोहिमांचे नियोजन करण्यात आले आहे?"
+          },
+          "options": {
+            "en": [
+              "14",
+              "16",
+              "10",
+              "12"
+            ],
+            "hi": [
+              "14",
+              "16",
+              "10",
+              "12"
+            ],
+            "mr": [
+              "14",
+              "16",
+              "10",
+              "12"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_92e25b5645",
+          "hash": "92e25b5645d085a9",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "How many space missions has NSIL added to its roster for 2027?",
+            "hi": "NSIL ने 2027 के लिए अपनी सूची में कितनी अंतरिक्ष मिशन जोड़े हैं?",
+            "mr": "NSIL ने 2027 साठी आपल्या यादीत किती अंतराळ मोहिमा जोडल्या आहेत?"
+          },
+          "options": {
+            "en": [
+              "2",
+              "4",
+              "3",
+              "1"
+            ],
+            "hi": [
+              "2",
+              "4",
+              "3",
+              "1"
+            ],
+            "mr": [
+              "2",
+              "4",
+              "3",
+              "1"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_16fd8b17a7",
+          "hash": "16fd8b17a75fb72f",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Who assumed charge as the new Controller Personnel Services in late December 2026?",
+            "hi": "दिसंबर 2026 के अंत में नए नियंत्रक कार्मिक सेवा के रूप में किसने कार्यभार संभाला?",
+            "mr": "डिसेंबर 2026 च्या शेवटी नवीन कंट्रोलर पर्सननेल सर्व्हिसेस म्हणून कोणी पदभार स्वीकारला?"
+          },
+          "options": {
+            "en": [
+              "Rahul Vilas Gokhale",
+              "R. Hari Kumar",
+              "V.S. Pathania",
+              "Anil Chauhan"
+            ],
+            "hi": [
+              "राहुल विलास गोखले",
+              "आर. हरि कुमार",
+              "वी.एस. पठानिया",
+              "अनिल चौहान"
+            ],
+            "mr": [
+              "राहुल विलास गोखले",
+              "आर. हरी कुमार",
+              "व्ही.एस. पठानिया",
+              "अनिल चौहान"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_ec69b57ab2",
+          "hash": "ec69b57ab21086ef",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Which bionic hands startup raised $1.2 mn bridge funding in December 2026?",
+            "hi": "किस बायोनिफिक हैंड स्टार्टअप ने दिसंबर 2026 में $1.2 मिलियन का ब्रिज फंड जुटाया?",
+            "mr": "कोणत्या बायोनिफिक हँड्स स्टार्टअप उने डिसेंबर 2026 मध्ये $1.2 दशलक्ष ब्रिज निधी उभारला?"
+          },
+          "options": {
+            "en": [
+              "Bionic India",
+              "Makers Hive",
+              "RoboHands",
+              "Neolife Tech"
+            ],
+            "hi": [
+              "बायोनिक इंडिया",
+              "मेकर्स हाइव",
+              "रोबोहैंड्स",
+              "नियोलाइफ टेक"
+            ],
+            "mr": [
+              "बायोनिक इंडिया",
+              "मेकर्स हाइव्ह",
+              "रोबोहँड्स",
+              "नियोलाइफ टेक"
+            ]
+          },
+          "answer_index": 1,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_9d5a82f70c",
+          "hash": "9d5a82f70c090b97",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Which two countries deepened defence and technology ties significantly through 2026?",
+            "hi": "किन दो देशों ने 2026 के दौरान रक्षा और प्रौद्योगिकी संबंधों को काफी गहरा किया?",
+            "mr": "कोणत्या दोन देशांनी 2026 दरम्यान संरक्षण आणि तंत्रज्ञान संबंध अधिक दृढ केले?"
+          },
+          "options": {
+            "en": [
+              "India and France",
+              "India and UK",
+              "India and Russia",
+              "India and US"
+            ],
+            "hi": [
+              "भारत और फ्रांस",
+              "भारत और ब्रिटेन",
+              "भारत और रूस",
+              "भारत और अमेरिका"
+            ],
+            "mr": [
+              "भारत आणि फ्रान्स",
+              "भारत आणि ब्रिटन",
+              "भारत आणि रशिया",
+              "भारत आणि अमेरिका"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "curr_c3d2e3f6ae",
+          "hash": "c3d2e3f6ae96de66",
+          "slot_id": "current_affairs",
+          "q": {
+            "en": "Who recently questioned ISRO over staff exits and fewer launches in 2026?",
+            "hi": "हाल ही में किसने 2026 में कर्मचारियों के बाहर निकलने और कम लॉन्च को लेकर ISRO से सवाल किया?",
+            "mr": "अलीकडेच कोणी 2026 मध्ये कर्मचाऱ्यांच्या निर्गमनाबद्दल आणि कमी मोहिमांविषयी ISRO ला प्रश्न विचारले?"
+          },
+          "options": {
+            "en": [
+              "Nirmala Sitharaman",
+              "Amit Shah",
+              "Shashi Tharoor",
+              "Rahul Gandhi"
+            ],
+            "hi": [
+              "निर्मला सीतारमण",
+              "अमित शाह",
+              "शशि थरूर",
+              "राहुल गांधी"
+            ],
+            "mr": [
+              "निर्मला सीतारामन",
+              "अमित शहा",
+              "शशी थरूर",
+              "राहुल गांधी"
             ]
           },
           "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "curr_2f571437a4",
-          "hash": "2f571437a4134695",
+          "qid": "curr_bf75a30027",
+          "hash": "bf75a30027512dfb",
           "slot_id": "current_affairs",
           "q": {
-            "en": "Who assumed charge as the new Foreign Secretary of India, succeeding Vikram Misri?",
-            "hi": "विक्रम मिस्री के स्थान पर भारत के नए विदेश सचिव के रूप में किसने कार्यभार संभाला?",
-            "mr": "विक्रम मिस्री यांच्या जागी भारताचे नवे परराष्ट्र सचिव म्हणून कोणी पदभार स्वीकारला?"
+            "en": "Which parliamentary panel called for a unified technology diplomacy strategy for India?",
+            "hi": "किस संसदीय पैनल ने भारत के लिए एक एकीकृत प्रौद्योगिकी कूटनीति रणनीति की मांग की?",
+            "mr": "कोणत्या संसदीय समितीने भारतासाठी एकात्मिक तंत्रज्ञान राजनैतिक धोरणाची मागणी केली?"
           },
           "options": {
             "en": [
-              "Rahul Vilas Gokhale",
-              "Pavan Kapoor",
-              "Manmohan Singh",
-              "Sunil Kumar Singh"
+              "Parliamentary panel on IT/Tech",
+              "External Affairs Panel",
+              "Science Committee",
+              "Defence Committee"
             ],
             "hi": [
-              "राहुल विलास गोखले",
-              "पवन कपूर",
-              "मनमोहन सिंह",
-              "सुनील कुमार सिंह"
+              "आईटी/तकनीक पर संसदीय पैनल",
+              "विदेश मामलों की पैनल",
+              "विज्ञान समिति",
+              "रक्षा समिति"
             ],
             "mr": [
-              "राहुल विलास गोखले",
-              "पवन कपूर",
-              "मनमोहन सिंग",
-              "सुनील कुमार सिंग"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_01dfdebb15",
-          "hash": "01dfdebb1570033f",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "Who assumed charge as the Controller Personnel Services in late December 2026?",
-            "hi": "दिसंबर 2026 के अंत में 'कंट्रोलर पर्सनल सर्विसेज' का कार्यभार किसने संभाला?",
-            "mr": "डिसेंबर 2026 च्या शेवटी 'कंट्रोलर पर्सनल सर्व्हिसेस' म्हणून कोणी पदभार स्वीकारला?"
-          },
-          "options": {
-            "en": [
-              "Sunil Kumar Singh",
-              "Rahul Vilas Gokhale",
-              "Pavan Kapoor",
-              "Vikram Misri"
-            ],
-            "hi": [
-              "सुनील कुमार सिंह",
-              "राहुल विलास गोखले",
-              "पवन कपूर",
-              "विक्रम मिस्री"
-            ],
-            "mr": [
-              "सुनील कुमार सिंग",
-              "राहुल विलास गोखले",
-              "पवन कपूर",
-              "विक्रम मिस्री"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_c4584d3c2b",
-          "hash": "c4584d3c2b676ae5",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "Which edition of PM Modi's 'Mann Ki Baat' broadcast was aired in late December 2026?",
-            "hi": "दिसंबर 2026 के अंत में पीएम मोदी के 'मन की बात' प्रसारण का कौन सा संस्करण प्रसारित हुआ?",
-            "mr": "डिसेंबर 2026 च्या शेवटी पंतप्रधान मोदींच्या 'मन की बात' कार्यक्रमाचा कोणता भाग प्रसारित झाला?"
-          },
-          "options": {
-            "en": [
-              "141st",
-              "140th",
-              "139th",
-              "142nd"
-            ],
-            "hi": [
-              "141वां",
-              "140वां",
-              "139वां",
-              "142वां"
-            ],
-            "mr": [
-              "141 वा",
-              "140 वा",
-              "139 वा",
-              "142 वा"
+              "आयटी/तंत्रज्ञान संसदीय समिती",
+              "परराष्ट्र व्यवहार समिती",
+              "विज्ञान समिती",
+              "संरक्षण समिती"
             ]
           },
           "answer_index": 0,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "curr_a689b23b26",
-          "hash": "a689b23b263fef94",
+          "qid": "curr_e12fed89f9",
+          "hash": "e12fed89f935b1bc",
           "slot_id": "current_affairs",
           "q": {
-            "en": "Sunil Kumar Singh is set to take charge as CBDT Chairman starting on which date?",
-            "hi": "सुनील कुमार सिंह किस तारीख से CBDT अध्यक्ष के रूप में कार्यभार संभालेंगे?",
-            "mr": "सुनील कुमार सिंग कोणत्या तारखेपासून CBDT चे अध्यक्ष म्हणून कार्यभार स्वीकारणार आहेत?"
+            "en": "What is the primary commercial arm of ISRO that added missions for 2027?",
+            "hi": "ISRO की प्राथमिक वाणिज्यिक शाखा कौन सी है जिसने 2027 के लिए मिशन जोड़े हैं?",
+            "mr": "ISRO ची मुख्य व्यावसायिक शाखा कोणती आहे जिने 2027 साठी मोहिमा जोडल्या आहेत?"
           },
           "options": {
             "en": [
-              "January 1, 2027",
-              "December 31, 2026",
-              "January 15, 2027",
-              "January 26, 2027"
+              "HAL",
+              "IN-SPACe",
+              "NSIL",
+              "DRDO"
             ],
             "hi": [
-              "1 जनवरी 2027",
-              "31 दिसंबर 2026",
-              "15 जनवरी 2027",
-              "26 जनवरी 2027"
+              "HAL",
+              "IN-SPACe",
+              "NSIL",
+              "DRDO"
             ],
             "mr": [
-              "1 जानेवारी 2027",
-              "31 डिसेंबर 2026",
-              "15 जानेवारी 2027",
-              "26 जानेवारी 2027"
+              "HAL",
+              "IN-SPACe",
+              "NSIL",
+              "DRDO"
             ]
           },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_b9feed76ca",
-          "hash": "b9feed76cab41504",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "Who did Pavan Kapoor succeed as the Foreign Secretary of India in December 2026?",
-            "hi": "दिसंबर 2026 में पवन कपूर ने भारत के विदेश सचिव के रूप में किसका स्थान लिया?",
-            "mr": "डिसेंबर 2026 मध्ये पवन कपूर यांनी भारताचे परराष्ट्र सचिव म्हणून कोणाचे स्थान घेतले?"
-          },
-          "options": {
-            "en": [
-              "Sunil Kumar Singh",
-              "Rahul Vilas Gokhale",
-              "Manmohan Singh",
-              "Vikram Misri"
-            ],
-            "hi": [
-              "सुनील कुमार सिंह",
-              "राहुल विलास गोखले",
-              "मनमोहन सिंह",
-              "विक्रम मिस्री"
-            ],
-            "mr": [
-              "सुनील कुमार सिंग",
-              "राहुल विलास गोखले",
-              "मनमोहन सिंग",
-              "विक्रम मिस्री"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_4d9a61bb9e",
-          "hash": "4d9a61bb9e8658d1",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "Vice Admiral Rahul Vilas Gokhale took charge of which department in December 2026?",
-            "hi": "वाइस एडमिरल राहुल विलास गोखले ने दिसंबर 2026 में किस विभाग का कार्यभार संभाला?",
-            "mr": "व्हाईस एडमिरल राहुल विलास गोखले यांनी डिसेंबर 2026 मध्ये कोणत्या विभागाचा पदभार स्वीकारला?"
-          },
-          "options": {
-            "en": [
-              "Controller Personnel Services",
-              "CBDT Chairman",
-              "Foreign Secretary",
-              "Chief Secretary"
-            ],
-            "hi": [
-              "कंट्रोलर पर्सनल सर्विसेज",
-              "CBDT अध्यक्ष",
-              "विदेश सचिव",
-              "मुख्य सचिव"
-            ],
-            "mr": [
-              "कंट्रोलर पर्सनल सर्व्हिसेस",
-              "CBDT अध्यक्ष",
-              "परराष्ट्र सचिव",
-              "मुख्य सचिव"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_b338084167",
-          "hash": "b338084167946c39",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "PM Modi chaired the 6th Chief Secretaries Conference in December 2026 in which city?",
-            "hi": "प्रधानमंत्री मोदी ने दिसंबर 2026 में 6वें मुख्य सचिव सम्मेलन की अध्यक्षता किस शहर में की?",
-            "mr": "पंतप्रधान मोदींनी डिसेंबर 2026 मध्ये सहाव्या मुख्य सचिव परिषदेचे अध्यक्षस्थान कोणत्या शहरात भूषवले?"
-          },
-          "options": {
-            "en": [
-              "New Delhi",
-              "Kolkata",
-              "Mumbai",
-              "Chennai"
-            ],
-            "hi": [
-              "नई दिल्ली",
-              "कोलकाता",
-              "मुंबई",
-              "चेन्नई"
-            ],
-            "mr": [
-              "नवी दिल्ली",
-              "कोलकाता",
-              "मुंबई",
-              "चेन्नई"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_3e492db058",
-          "hash": "3e492db0584d0325",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "Which organization's foundation day is commemorated on 28th December every year?",
-            "hi": "प्रत्येक वर्ष 28 दिसंबर को किस संगठन का स्थापना दिवस मनाया जाता है?",
-            "mr": "दरवर्षी 28 डिसेंबरला कोणत्या संघटनेचा स्थापना दिवस साजरा केला जातो?"
-          },
-          "options": {
-            "en": [
-              "Reserve Bank of India",
-              "Indian National Congress",
-              "NITI Aayog",
-              "Election Commission"
-            ],
-            "hi": [
-              "भारतीय रिजर्व बैंक",
-              "भारतीय राष्ट्रीय कांग्रेस",
-              "नीति आयोग",
-              "चुनाव आयोग"
-            ],
-            "mr": [
-              "भारतीय रिझर्व्ह बँक",
-              "भारतीय राष्ट्रीय काँग्रेस",
-              "नीती आयोग",
-              "निवडणूक आयोग"
-            ]
-          },
-          "answer_index": 1,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "curr_f6ead2e378",
-          "hash": "f6ead2e378b0c34c",
-          "slot_id": "current_affairs",
-          "q": {
-            "en": "In which month of 2026 did India review key treaties and international agreements?",
-            "hi": "2026 के किस महीने में भारत ने प्रमुख संधियों और अंतरराष्ट्रीय समझौतों की समीक्षा की?",
-            "mr": "2026 च्या कोणत्या महिन्यात भारताने प्रमुख करार आणि आंतरराष्ट्रीय करारांचा आढावा घेतला?"
-          },
-          "options": {
-            "en": [
-              "March 2026",
-              "June 2026",
-              "January 2026",
-              "December 2026"
-            ],
-            "hi": [
-              "मार्च 2026",
-              "जून 2026",
-              "जनवरी 2026",
-              "दिसंबर 2026"
-            ],
-            "mr": [
-              "मार्च 2026",
-              "जून 2026",
-              "जानेवारी 2026",
-              "डिसेंबर 2026"
-            ]
-          },
-          "answer_index": 3,
+          "answer_index": 2,
           "source": "VerifiedTrilingualAI"
         }
       ]
@@ -2612,324 +2676,324 @@
       "count": 10,
       "questions": [
         {
-          "qid": "simp_229cd22161",
-          "hash": "229cd2216134c7bd",
+          "qid": "simp_8e2bd1d219",
+          "hash": "8e2bd1d2194684a9",
           "slot_id": "simple_1",
           "q": {
-            "en": "Which is the national flower of India?",
-            "hi": "भारत का राष्ट्रीय फूल कौन सा है?",
-            "mr": "भारताचे राष्ट्रीय फुल कोणते आहे?"
+            "en": "Which vitamin is abundant in citrus fruits like lemons?",
+            "hi": "नींबू जैसे खट्टे फलों में कौन सा विटामिन प्रचुर मात्रा में होता है?",
+            "mr": "लिंबासारख्या लिंबूवर्गीय फळांमध्ये कोणते जीवनसत्व भरपूर प्रमाणात असते?"
           },
           "options": {
             "en": [
+              "Vitamin C",
+              "Vitamin D",
+              "Vitamin A",
+              "Vitamin B"
+            ],
+            "hi": [
+              "विटामिन सी",
+              "विटामिन डी",
+              "विटामिन ए",
+              "विटामिन बी"
+            ],
+            "mr": [
+              "क जीवनसत्व",
+              "ड जीवनसत्व",
+              "अ जीवनसत्व",
+              "ब जीवनसत्व"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_dfdd54b50d",
+          "hash": "dfdd54b50da1a6f8",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which Indian state has the coastline on the Arabian Sea?",
+            "hi": "अरब सागर पर किस भारतीय राज्य की तटरेखा है?",
+            "mr": "कोणत्या भारतीय राज्याला अरेबीियन समुद्राची किनारपट्टी लाभली आहे?"
+          },
+          "options": {
+            "en": [
+              "Gujarat",
+              "Jharkhand",
+              "Bihar",
+              "Madhya Pradesh"
+            ],
+            "hi": [
+              "गुजरात",
+              "झारखंड",
+              "बिहार",
+              "मध्य प्रदेश"
+            ],
+            "mr": [
+              "गुजरात",
+              "झारखंड",
+              "बिहार",
+              "मध्य प्रदेश"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_f525b8ea97",
+          "hash": "f525b8ea97f31736",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "What is the main source of energy for the Earth?",
+            "hi": "पृथ्वी के लिए ऊर्जा का मुख्य स्रोत क्या है?",
+            "mr": "पृथ्वीसाठी उर्जेचा मुख्य स्त्रोत कोणता आहे?"
+          },
+          "options": {
+            "en": [
+              "Sun",
+              "Water",
+              "Wind",
+              "Moon"
+            ],
+            "hi": [
+              "सूर्य",
+              "पानी",
+              "हवा",
+              "चंद्रमा"
+            ],
+            "mr": [
+              "सूर्य",
+              "पाणी",
+              "वारा",
+              "चंद्र"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_ab5dd67639",
+          "hash": "ab5dd676397cae5d",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which organ pumps blood through the human body?",
+            "hi": "मानव शरीर में कौन सा अंग रक्त पंप करता है?",
+            "mr": "मानवी शरीरात कोणता अवयव रक्ताचा पंप करतो?"
+          },
+          "options": {
+            "en": [
+              "Brain",
+              "Lungs",
+              "Kidney",
+              "Heart"
+            ],
+            "hi": [
+              "मस्तिष्क",
+              "फेफड़े",
+              "गुर्दा",
+              "दिल"
+            ],
+            "mr": [
+              "मदूद",
+              "फुफ्फुस",
+              "मूत्रपिंड",
+              "हृदय"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_7e096d45df",
+          "hash": "7e096d45df1ac9bc",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which of the following is the national flower of India?",
+            "hi": "निम्नलिखित में से कौन सा भारत का राष्ट्रीय फूल है?",
+            "mr": "खालीलपैकी कोणते भारताचे राष्ट्रीय फूल आहे?"
+          },
+          "options": {
+            "en": [
+              "Sunflower",
               "Lotus",
               "Marigold",
-              "Sunflower",
               "Rose"
             ],
             "hi": [
+              "सूरजमुखी",
               "कमल",
               "गेंदा",
-              "सूरजमुखी",
               "गुलाब"
             ],
             "mr": [
+              "सूर्यफूल",
               "कमळ",
               "झेंडू",
-              "सूर्यफूल",
               "गुलाब"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "simp_0b231e1216",
-          "hash": "0b231e1216ebd9f7",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "Which monument is known as a symbol of love in India?",
-            "hi": "भारत में किस स्मारक को प्रेम का प्रतीक माना जाता है?",
-            "mr": "भारतातील कोणत्या वास्तूस प्रेमाचे प्रतीक मानले जाते?"
-          },
-          "options": {
-            "en": [
-              "Taj Mahal",
-              "Hawa Mahal",
-              "Red Fort",
-              "Qutub Minar"
-            ],
-            "hi": [
-              "ताजमहल",
-              "हवा महल",
-              "लाल किला",
-              "कुतुब मीनार"
-            ],
-            "mr": [
-              "ताजमहाल",
-              "हवा महाल",
-              "लाल किल्ला",
-              "कुतुब मीनार"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "simp_7273781bb7",
-          "hash": "7273781bb7aecd8e",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Tripura?",
-            "hi": "त्रिपुरा की राजधानी क्या है?",
-            "mr": "त्रिपुरा ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Agartala",
-              "Panaji",
-              "Gandhinagar",
-              "Hyderabad"
-            ],
-            "hi": [
-              "अगरतला",
-              "पणजी",
-              "गाँधीनगर",
-              "हैदराबाद"
-            ],
-            "mr": [
-              "अगरतला",
-              "पणजी",
-              "गांधीनगर",
-              "हैदराबाद"
-            ]
-          },
-          "answer_index": 0,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_607671f134",
-          "hash": "607671f134f6a551",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Bihar?",
-            "hi": "बिहार की राजधानी क्या है?",
-            "mr": "बिहार ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Gangtok",
-              "Patna",
-              "Chennai",
-              "Bhubaneswar"
-            ],
-            "hi": [
-              "गंगटोक",
-              "पटना",
-              "चेन्नई",
-              "भुवनेश्वर"
-            ],
-            "mr": [
-              "गंगटोक",
-              "पटना",
-              "चेन्नई",
-              "भुवनेश्वर"
             ]
           },
           "answer_index": 1,
-          "source": "WikidataVerified"
+          "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "simp_1f386cf0ec",
-          "hash": "1f386cf0ec33f785",
+          "qid": "simp_315261d549",
+          "hash": "315261d549f627ce",
           "slot_id": "simple_1",
           "q": {
-            "en": "What is the capital of Meghalaya?",
-            "hi": "मेघालय की राजधानी क्या है?",
-            "mr": "मेघालय ची राजधानी कोणती आहे?"
+            "en": "Which vitamin is primarily obtained from sunlight?",
+            "hi": "मुख्य रूप से धूप से कौन सा विटामिन प्राप्त होता है?",
+            "mr": "मुख्यतः सूर्यप्रकाशातून कोणते जीवनसत्त्व मिळते?"
           },
           "options": {
             "en": [
-              "Mumbai",
-              "Patna",
-              "Shillong",
-              "Jammu"
+              "Vitamin B",
+              "Vitamin C",
+              "Vitamin A",
+              "Vitamin D"
             ],
             "hi": [
-              "मुम्बई",
-              "पटना",
-              "शिलांग",
-              "जम्मू"
+              "विटामिन B",
+              "विटामिन C",
+              "विटामिन A",
+              "विटामिन D"
             ],
             "mr": [
-              "मुंबई",
-              "पटना",
-              "शिलाँग",
-              "जम्मू"
+              "व्हिटॅमिन B",
+              "व्हिटॅमिन C",
+              "व्हिटॅमिन A",
+              "व्हिटॅमिन D"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_d6d53d0805",
+          "hash": "d6d53d080548f0dc",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "How many players are on the field in a standard cricket team?",
+            "hi": "एक मानक क्रिकेट टीम में मैदान पर कितने खिलाड़ी होते हैं?",
+            "mr": "एका प्रमाणित क्रिकेट संघात मैदानात किती खेळाडू असतात?"
+          },
+          "options": {
+            "en": [
+              "11",
+              "10",
+              "9",
+              "12"
+            ],
+            "hi": [
+              "11",
+              "10",
+              "9",
+              "12"
+            ],
+            "mr": [
+              "11",
+              "10",
+              "9",
+              "12"
+            ]
+          },
+          "answer_index": 0,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_75533eae77",
+          "hash": "75533eae77a1643e",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "Which gas do human beings exhale during respiration?",
+            "hi": "श्वसन के दौरान मनुष्य कौन सी गैस छोड़ते हैं?",
+            "mr": "श्वसनक्रियेदरम्यान मानव कोणती वायू बाहेर सोडतो?"
+          },
+          "options": {
+            "en": [
+              "Hydrogen",
+              "Nitrogen",
+              "Oxygen",
+              "Carbon Dioxide"
+            ],
+            "hi": [
+              "हाइड्रोजन",
+              "नाइट्रोजन",
+              "ऑक्सीजन",
+              "कार्बन डाइऑक्साइड"
+            ],
+            "mr": [
+              "हायड्रोजन",
+              "नायट्रोजन",
+              "ऑक्सिजन",
+              "कार्बन डायऑक्साइड"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_42686aa389",
+          "hash": "42686aa389deef0d",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "What is the boiling point of pure water at sea level in Celsius?",
+            "hi": "समुद्र तल पर शुद्ध पानी का क्वथनांक सेल्सियस में कितना है?",
+            "mr": "समुद्रसपाटीवर शुद्ध पाण्याचा उत्कलनांक सेल्सियसमध्ये किती असतो?"
+          },
+          "options": {
+            "en": [
+              "212 °C",
+              "0 °C",
+              "50 °C",
+              "100 °C"
+            ],
+            "hi": [
+              "212 °C",
+              "0 °C",
+              "50 °C",
+              "100 °C"
+            ],
+            "mr": [
+              "212 °C",
+              "0 °C",
+              "50 °C",
+              "100 °C"
+            ]
+          },
+          "answer_index": 3,
+          "source": "VerifiedTrilingualAI"
+        },
+        {
+          "qid": "simp_71a8caf738",
+          "hash": "71a8caf7380cf32d",
+          "slot_id": "simple_1",
+          "q": {
+            "en": "How many days are there in a normal non-leap year?",
+            "hi": "एक सामान्य गैर-लीप वर्ष में कितने दिन होते हैं?",
+            "mr": "सामान्य लीप नसलेल्या वर्षात किती दिवस असतात?"
+          },
+          "options": {
+            "en": [
+              "364",
+              "367",
+              "365",
+              "366"
+            ],
+            "hi": [
+              "364",
+              "367",
+              "365",
+              "366"
+            ],
+            "mr": [
+              "364",
+              "367",
+              "365",
+              "366"
             ]
           },
           "answer_index": 2,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_101367b5e9",
-          "hash": "101367b5e9060e58",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Madhya Pradesh?",
-            "hi": "मध्य प्रदेश की राजधानी क्या है?",
-            "mr": "मध्य प्रदेश ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Bhopal",
-              "Mumbai",
-              "Hyderabad",
-              "Panaji"
-            ],
-            "hi": [
-              "भोपाल",
-              "मुम्बई",
-              "हैदराबाद",
-              "पणजी"
-            ],
-            "mr": [
-              "भोपाळ",
-              "मुंबई",
-              "हैदराबाद",
-              "पणजी"
-            ]
-          },
-          "answer_index": 0,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_8ee040489a",
-          "hash": "8ee040489a7b3add",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Gujarat?",
-            "hi": "गुजरात की राजधानी क्या है?",
-            "mr": "गुजरात ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Itanagar",
-              "Gandhinagar",
-              "Ajmer",
-              "Panaji"
-            ],
-            "hi": [
-              "ईटानगर",
-              "गाँधीनगर",
-              "अजमेर",
-              "पणजी"
-            ],
-            "mr": [
-              "इटानगर",
-              "गांधीनगर",
-              "अजमेर",
-              "पणजी"
-            ]
-          },
-          "answer_index": 1,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_9fc7068f61",
-          "hash": "9fc7068f616dffa1",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Maharashtra?",
-            "hi": "महाराष्ट्र की राजधानी क्या है?",
-            "mr": "महाराष्ट्र ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Aizawl",
-              "Thiruvananthapuram",
-              "Shillong",
-              "Nagpur"
-            ],
-            "hi": [
-              "आइज़ोल",
-              "तिरुवनन्तपुरम",
-              "शिलांग",
-              "नागपुर"
-            ],
-            "mr": [
-              "ऐझॉल",
-              "तिरुवनंतपुरम",
-              "शिलाँग",
-              "नागपूर"
-            ]
-          },
-          "answer_index": 3,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_6920603ab3",
-          "hash": "6920603ab30489df",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Saurashtra State?",
-            "hi": "सौराष्ट्र की राजधानी क्या है?",
-            "mr": "सौराष्ट्र ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Imphal",
-              "Ajmer",
-              "Gandhinagar",
-              "Rajkot"
-            ],
-            "hi": [
-              "इम्फाल",
-              "अजमेर",
-              "गाँधीनगर",
-              "राजकोट"
-            ],
-            "mr": [
-              "इम्फाल",
-              "अजमेर",
-              "गांधीनगर",
-              "राजकोट"
-            ]
-          },
-          "answer_index": 3,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_2c76c1ba66",
-          "hash": "2c76c1ba661da031",
-          "slot_id": "simple_1",
-          "q": {
-            "en": "What is the capital of Tamil Nadu?",
-            "hi": "तमिल नाडु की राजधानी क्या है?",
-            "mr": "तमिळनाडू ची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Mumbai",
-              "Chennai",
-              "Shimla",
-              "Gandhinagar"
-            ],
-            "hi": [
-              "मुम्बई",
-              "चेन्नई",
-              "शिमला",
-              "गाँधीनगर"
-            ],
-            "mr": [
-              "मुंबई",
-              "चेन्नई",
-              "शिमला",
-              "गांधीनगर"
-            ]
-          },
-          "answer_index": 1,
-          "source": "WikidataVerified"
+          "source": "VerifiedTrilingualAI"
         }
       ]
     },
@@ -2944,323 +3008,323 @@
       "count": 10,
       "questions": [
         {
-          "qid": "simp_1d08004f48",
-          "hash": "1d08004f484149d7",
+          "qid": "simp_197bf9a460",
+          "hash": "197bf9a4601964d1",
           "slot_id": "simple_2",
           "q": {
-            "en": "Which river is known as the longest river in India?",
-            "hi": "भारत की सबसे लंबी नदी किसे माना जाता है?",
-            "mr": "भारतातील सर्वात लांब नदी कोणती?"
+            "en": "How many players are there in a standard cricket team on field?",
+            "hi": "मैदान पर मानक क्रिकेट टीम में कितने खिलाड़ी होते हैं?",
+            "mr": "मैदानावर एका मानक क्रिकेट संघात किती खेळाडू असतात?"
           },
           "options": {
             "en": [
-              "Yamuna",
-              "Ganga",
-              "Brahmaputra",
-              "Godavari"
+              "9",
+              "11",
+              "10",
+              "7"
             ],
             "hi": [
-              "यमुना",
-              "गंगा",
-              "ब्रह्मपुत्र",
-              "गोदावरी"
+              "9",
+              "11",
+              "10",
+              "7"
             ],
             "mr": [
-              "यमुना",
-              "गंगा",
-              "ब्रह्मपुत्रा",
-              "गोदावरी"
+              "९",
+              "११",
+              "१०",
+              "७"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "simp_f3f3d50d8a",
-          "hash": "f3f3d50d8a0627c9",
+          "qid": "simp_f6c999802d",
+          "hash": "f6c999802daafce1",
           "slot_id": "simple_2",
           "q": {
-            "en": "Which gas makes up the majority of Earth's atmosphere?",
-            "hi": "पृथ्वी के वायुमंडल में सबसे अधिक कौन सी गैस है?",
-            "mr": "पृथ्वीच्या वातावरणात सर्वाधिक कोणता वायू आहे?"
+            "en": "Which gas fills up the party balloons to make them float?",
+            "hi": "पार्टी के गुब्बारों को हवा में तैरने के लिए कौन सी गैस भरी जाती है?",
+            "mr": "पार्टीचे फुगे हवेत तरंगण्यासाठी त्यात कोणता वायू भरला जातो?"
           },
           "options": {
             "en": [
-              "Hydrogen",
               "Carbon Dioxide",
+              "Helium",
               "Nitrogen",
               "Oxygen"
             ],
             "hi": [
-              "हाइड्रोजन",
               "कार्बन डाइऑक्साइड",
+              "हीलियम",
               "नाइट्रोजन",
               "ऑक्सीजन"
             ],
             "mr": [
-              "हायड्रोजन",
               "कार्बन डायऑक्साइड",
+              "हेलीयम",
               "नायट्रोजन",
               "ऑक्सिजन"
-            ]
-          },
-          "answer_index": 2,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "simp_cc58244646",
-          "hash": "cc58244646d48dec",
-          "slot_id": "simple_2",
-          "q": {
-            "en": "What is the national animal of India?",
-            "hi": "भारत का राष्ट्रीय पशु कौन सा है?",
-            "mr": "भारताचा राष्ट्रीय प्राणी कोणता आहे?"
-          },
-          "options": {
-            "en": [
-              "Elephant",
-              "Tiger",
-              "Leopard",
-              "Lion"
-            ],
-            "hi": [
-              "हाथी",
-              "बाघ",
-              "तेंदुआ",
-              "शेर"
-            ],
-            "mr": [
-              "हत्ती",
-              "वाघ",
-              "बिबट्या",
-              "सिंह"
             ]
           },
           "answer_index": 1,
           "source": "VerifiedTrilingualAI"
         },
         {
-          "qid": "simp_84344b8a45",
-          "hash": "84344b8a45d03eda",
+          "qid": "simp_54dd7fd544",
+          "hash": "54dd7fd544d36437",
           "slot_id": "simple_2",
           "q": {
-            "en": "Which state in India has the highest literacy rate?",
-            "hi": "भारत के किस राज्य में साक्षरता दर सबसे अधिक है?",
-            "mr": "भारतातील कोणत्या राज्यात साक्षरता दर सर्वाधिक आहे?"
+            "en": "What is the capital city of Panama?",
+            "hi": "पनामा देश की राजधानी क्या है?",
+            "mr": "पनामा या देशाची राजधानी कोणती आहे?"
           },
           "options": {
             "en": [
-              "Kerala",
-              "Maharashtra",
-              "Goa",
-              "Tamil Nadu"
+              "San José",
+              "Panama City",
+              "Cairo",
+              "Sanaa"
             ],
             "hi": [
-              "केरल",
-              "महाराष्ट्र",
-              "गोवा",
-              "तमिलनाडु"
+              "सान होज़े",
+              "पनामा सिटी",
+              "क़ाहिरा",
+              "सना"
             ],
             "mr": [
-              "केरळ",
-              "महाराष्ट्र",
-              "गोवा",
-              "तमिळनाडू"
+              "सान होजे, कोस्टा रिका",
+              "पनामा सिटी",
+              "कैरो",
+              "साना"
             ]
           },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "simp_92655a052b",
-          "hash": "92655a052b850a26",
-          "slot_id": "simple_2",
-          "q": {
-            "en": "What is the largest state of India by area?",
-            "hi": "क्षेत्रफल के हिसाब से भारत का सबसे बड़ा राज्य कौन सा है?",
-            "mr": "क्षेत्रफळाच्या दृष्टीने भारताचे सर्वात मोठे राज्य कोणते?"
-          },
-          "options": {
-            "en": [
-              "Uttar Pradesh",
-              "Madhya Pradesh",
-              "Maharashtra",
-              "Rajasthan"
-            ],
-            "hi": [
-              "उत्तर प्रदेश",
-              "मध्य प्रदेश",
-              "महाराष्ट्र",
-              "राजस्थान"
-            ],
-            "mr": [
-              "उत्तर प्रदेश",
-              "मध्य प्रदेश",
-              "महाराष्ट्र",
-              "राजस्थान"
-            ]
-          },
-          "answer_index": 3,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "simp_9d9a50253a",
-          "hash": "9d9a50253a6ef6f1",
-          "slot_id": "simple_2",
-          "q": {
-            "en": "Which instrument is used to measure atmospheric pressure?",
-            "hi": "वायुमंडलीय दबाव मापने के लिए किस यंत्र का उपयोग किया जाता है?",
-            "mr": "वातावरणीय दाब मोजण्यासाठी कोणते उपकरण वापरले जाते?"
-          },
-          "options": {
-            "en": [
-              "Barometer",
-              "Thermometer",
-              "Hygrometer",
-              "Anemometer"
-            ],
-            "hi": [
-              "बैरोमीटर",
-              "थर्मामीटर",
-              "हाइग्रोमीटर",
-              "एनीमोमीटर"
-            ],
-            "mr": [
-              "बॅरोमीटर",
-              "थर्मामीटर",
-              "हायग्रोमीटर",
-              "अॅनिमोमीटर"
-            ]
-          },
-          "answer_index": 0,
-          "source": "VerifiedTrilingualAI"
-        },
-        {
-          "qid": "simp_840babfd0a",
-          "hash": "840babfd0a2e6884",
-          "slot_id": "simple_2",
-          "q": {
-            "en": "What is the capital city of Saint Kitts and Nevis?",
-            "hi": "सन्त किट्स और नेविस देश की राजधानी क्या है?",
-            "mr": "सेंट किट्स आणि नेव्हिस या देशाची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Baghdad",
-              "Kingstown",
-              "Basseterre",
-              "Kingston"
-            ],
-            "hi": [
-              "बग़दाद",
-              "किंग्सटाउन",
-              "बासेटेयर",
-              "किंग्सटन"
-            ],
-            "mr": [
-              "बगदाद",
-              "किंग्सटाउन",
-              "बासेतेर",
-              "किंग्स्टन"
-            ]
-          },
-          "answer_index": 2,
+          "answer_index": 1,
           "source": "WikidataVerified"
         },
         {
-          "qid": "simp_526554df86",
-          "hash": "526554df86a078f8",
+          "qid": "simp_b208bc6e7f",
+          "hash": "b208bc6e7fc7cac5",
           "slot_id": "simple_2",
           "q": {
-            "en": "What is the capital city of Nicaragua?",
-            "hi": "निकारागुआ देश की राजधानी क्या है?",
-            "mr": "निकाराग्वा या देशाची राजधानी कोणती आहे?"
+            "en": "What is the capital city of Guatemala?",
+            "hi": "ग्वाटेमाला देश की राजधानी क्या है?",
+            "mr": "ग्वातेमाला या देशाची राजधानी कोणती आहे?"
           },
           "options": {
             "en": [
-              "Bogotá",
-              "Ramallah",
-              "Managua",
-              "Bamako"
-            ],
-            "hi": [
-              "बोगोटा",
-              "रामल्ला",
-              "मनागुआ",
-              "बमाको"
-            ],
-            "mr": [
-              "बोगोता",
-              "रामाल्ला",
-              "Managua",
-              "बमाको"
-            ]
-          },
-          "answer_index": 2,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_8b96fd0bab",
-          "hash": "8b96fd0babceffe7",
-          "slot_id": "simple_2",
-          "q": {
-            "en": "What is the capital city of Kingdom of the Netherlands?",
-            "hi": "नीदरलैण्ड देश की राजधानी क्या है?",
-            "mr": "नीदरलैण्ड या देशाची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Muscat",
-              "Hargeisa",
-              "St. John's",
-              "Amsterdam"
-            ],
-            "hi": [
-              "मस्कट",
-              "हरगेसा",
-              "सेंटजॉन्स",
-              "ऐम्स्टर्डैम"
-            ],
-            "mr": [
-              "मस्कत",
-              "हार्जेस",
-              "सेंट जॉन्स",
-              "ॲम्स्टरडॅम"
-            ]
-          },
-          "answer_index": 3,
-          "source": "WikidataVerified"
-        },
-        {
-          "qid": "simp_af49150b9a",
-          "hash": "af49150b9a6ef28d",
-          "slot_id": "simple_2",
-          "q": {
-            "en": "What is the capital city of The Bahamas?",
-            "hi": "बहामास देश की राजधानी क्या है?",
-            "mr": "बहामास या देशाची राजधानी कोणती आहे?"
-          },
-          "options": {
-            "en": [
-              "Budapest",
-              "Stockholm",
+              "Amsterdam",
               "Nassau",
-              "Amman"
+              "Vientiane",
+              "Guatemala City"
             ],
             "hi": [
-              "बुडापेस्ट",
-              "स्टॉकहोम",
+              "ऐम्स्टर्डैम",
               "नासाउ",
-              "अम्मान"
+              "वियनतियान",
+              "ग्वाटेमाला नगर"
             ],
             "mr": [
-              "बुडापेस्ट",
-              "स्टॉकहोम",
+              "ॲम्स्टरडॅम",
               "नासाउ",
-              "अम्मान"
+              "व्हिआंतियान",
+              "ग्वातेमाला सिटी"
+            ]
+          },
+          "answer_index": 3,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_130339b14a",
+          "hash": "130339b14a29ba85",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Dominica?",
+            "hi": "डोमिनिका देश की राजधानी क्या है?",
+            "mr": "डॉमिनिका या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Waldeck",
+              "Roseau",
+              "Nassau",
+              "Panama City"
+            ],
+            "hi": [
+              "वाल्डेक",
+              "रोसीयू",
+              "नासाउ",
+              "पनामा सिटी"
+            ],
+            "mr": [
+              "वाल्डेक",
+              "रुसाउ",
+              "नासाउ",
+              "पनामा सिटी"
+            ]
+          },
+          "answer_index": 1,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_1cfa5cef5a",
+          "hash": "1cfa5cef5a766cbe",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Poland?",
+            "hi": "पोलैंड देश की राजधानी क्या है?",
+            "mr": "पोलंड या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Naypyidaw",
+              "Avarua",
+              "Warsaw",
+              "Managua"
+            ],
+            "hi": [
+              "नाएप्यीडॉ",
+              "अवारुआ",
+              "वारसॉ",
+              "मनागुआ"
+            ],
+            "mr": [
+              "नेपिडो",
+              "अव्हारुआ",
+              "वर्झावा",
+              "Managua"
             ]
           },
           "answer_index": 2,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_801ab5ebcc",
+          "hash": "801ab5ebccf3d25d",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Yemen?",
+            "hi": "यमन देश की राजधानी क्या है?",
+            "mr": "येमेनचे प्रजासत्ताक या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Kingstown",
+              "Sanaa",
+              "La Paz",
+              "Madrid"
+            ],
+            "hi": [
+              "किंग्सटाउन",
+              "सना",
+              "ला पास",
+              "मद्रिद"
+            ],
+            "mr": [
+              "किंग्सटाउन",
+              "साना",
+              "ला पाझ",
+              "माद्रिद"
+            ]
+          },
+          "answer_index": 1,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_d7ea2f002d",
+          "hash": "d7ea2f002ddd0530",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Lebanon?",
+            "hi": "लेबनॉन देश की राजधानी क्या है?",
+            "mr": "लेबेनॉन या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Malé",
+              "Tehran",
+              "Beirut",
+              "Minsk"
+            ],
+            "hi": [
+              "माले",
+              "तेहरान",
+              "बेरूत",
+              "मिन्स्क"
+            ],
+            "mr": [
+              "माले",
+              "तेहरान",
+              "बैरूत",
+              "मिन्स्क"
+            ]
+          },
+          "answer_index": 2,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_71cffbaae6",
+          "hash": "71cffbaae69b0c3d",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Kashmir Sultanate?",
+            "hi": "कश्मीर सल्तनत देश की राजधानी क्या है?",
+            "mr": "कश्मीर सल्तनत या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "Baramulla",
+              "Tegucigalpa",
+              "San José",
+              "Brasília"
+            ],
+            "hi": [
+              "बारामुला",
+              "तेगुसिगाल्पा",
+              "सान होज़े",
+              "ब्रासीलिया"
+            ],
+            "mr": [
+              "बारामुल्ला",
+              "तेगुसिगल्पा",
+              "सान होजे, कोस्टा रिका",
+              "ब्राझिलिया"
+            ]
+          },
+          "answer_index": 0,
+          "source": "WikidataVerified"
+        },
+        {
+          "qid": "simp_8b77e483e7",
+          "hash": "8b77e483e7c27ffb",
+          "slot_id": "simple_2",
+          "q": {
+            "en": "What is the capital city of Belgium?",
+            "hi": "बेल्जियम देश की राजधानी क्या है?",
+            "mr": "बेल्जियम या देशाची राजधानी कोणती आहे?"
+          },
+          "options": {
+            "en": [
+              "St. John's",
+              "Beirut",
+              "Helsinki",
+              "Brussels"
+            ],
+            "hi": [
+              "सेंटजॉन्स",
+              "बेरूत",
+              "हेलसिंकी",
+              "ब्रसेल्स"
+            ],
+            "mr": [
+              "सेंट जॉन्स",
+              "बैरूत",
+              "हेलसिंकी",
+              "ब्रसेल्स"
+            ]
+          },
+          "answer_index": 3,
           "source": "WikidataVerified"
         }
       ]
@@ -3269,6 +3333,6 @@
   "diagnostics": {
     "active_model": "gemini-flash-lite-latest",
     "gemini_calls": 20,
-    "elapsed_sec": 165.9
+    "elapsed_sec": 141.5
   }
 }
