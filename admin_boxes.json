@@ -645,17 +645,15 @@
     "gita": 50,
     "vedas": 50
   },
-  "unified_live_count": 169,
-  "unified_review_count": 0,
+  "unified_live_count": 175,
+  "unified_review_count": 73,
   "content_shards_count": 4,
   "legacy_content_kb": 649.7,
-  "auto_prune_triggered_last_run": true,
+  "auto_prune_triggered_last_run": false,
   "auto_prune_reset_to_false": true,
-  "auto_prune_deleted_count": 248,
-  "auto_prune_trigger_files": [
-    "jobs_content_review.json (816.2KB)"
-  ],
-  "last_shard_guard_ist": "31 Dec 2026, 03:20:27 PM IST",
+  "auto_prune_deleted_count": 0,
+  "auto_prune_trigger_files": [],
+  "last_shard_guard_ist": "31 Dec 2026, 03:35:36 PM IST",
   "v8_cutoff_last_sync_ist": "31 Dec 2026, 03:38:43 AM IST",
   "v8_cutoff_last_sync_iso": "2026-12-19T17:57:04+05:30",
   "v8_cutoff_total_exams": 155,
