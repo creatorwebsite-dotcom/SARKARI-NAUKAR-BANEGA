@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "31 Dec 2026, 08:05:13 PM IST",
+  "generated_at_ist": "31 Dec 2026, 08:07:36 PM IST",
   "total_transferred": 18,
-  "stage1_fully_repaired": 12,
+  "stage1_fully_repaired": 13,
   "quarantined_this_run": 0,
-  "remaining_review_backlog": 120,
+  "remaining_review_backlog": 118,
   "items": [
     {
       "id": "7490d25f06c9",
@@ -54,7 +54,7 @@
         "vacancy_number": 6473,
         "qual": "",
         "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
-        "updatedAt": "2026-12-31T19:40:43+05:30",
+        "updatedAt": "2026-12-31T20:05:17+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -96,7 +96,7 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:40:43 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:17 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Railway)",
             "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -205,7 +205,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:03:46 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:46 PM IST"
       }
     },
     {
@@ -255,7 +255,7 @@
         "vacancy_number": 0,
         "qual": "Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
         "link": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
-        "updatedAt": "2026-12-31T19:41:15+05:30",
+        "updatedAt": "2026-12-31T20:05:21+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -311,10 +311,10 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:41:15 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:21 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Banking)",
-            "Stage2 OptionA failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com')",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -490,7 +490,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:03:50 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:49 PM IST"
       }
     },
     {
@@ -540,7 +540,7 @@
         "vacancy_number": 0,
         "qual": "935 Post",
         "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-        "updatedAt": "2026-12-31T19:41:17+05:30",
+        "updatedAt": "2026-12-31T20:05:23+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -582,7 +582,7 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:41:17 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:23 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (State_PSC_Civil)",
             "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -748,7 +748,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:03:52 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:51 PM IST"
       }
     },
     {
@@ -798,7 +798,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://ctet.nic.in/",
-        "updatedAt": "2026-12-31T19:41:22+05:30",
+        "updatedAt": "2026-12-31T20:05:26+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -837,7 +837,7 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:41:22 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:26 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=answer_key -> answer_keys (Teaching)",
             "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -934,176 +934,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:03:56 PM IST"
-      }
-    },
-    {
-      "id": "10e9ecf87c46",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "10e9ecf87c46",
-        "intent_signature": "rrb_alp_cb__results",
-        "title": "RRB ALP CBT 1 Cut Off 2026, Check Zone-Wise & Category-Wise Marks",
-        "dept": "Railway Recruitment Board (RRB)",
-        "category": "results",
-        "category_label": "Result",
-        "primary_intent": "INTENT_RESULT",
-        "exam_field": "Railway",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "Official Portal Verified",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 70,
-        "reviewReasons": [
-          "Missing Verified Official Working Link / PDF"
-        ],
-        "needsOfficialLinkReview": true,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "30 Dec 2026",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2026-12-31",
-        "post_timestamp": 1798627836,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 100,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "",
-        "link": "https://www.rrbcdg.gov.in",
-        "updatedAt": "2026-12-31T19:41:31+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Railway Recruitment Board releases the RRB ALP CBT 1 cut off marks zone-wise and category-wise for candidates who appeared in the Assistant Loco Pilot Computer Based Test 1.",
-        "summary": "Railway Recruitment Board releases the RRB ALP CBT 1 cut off marks zone-wise and category-wise for candidates who appeared in the Assistant Loco Pilot Computer Based Test 1.",
-        "intent": "cutoff",
-        "important_dates": {
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": "",
-          "mains_result_date": ""
-        },
-        "feeGen": "",
-        "feeSc": "",
-        "application_fee": [],
-        "ageLimitText": "",
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_classifications": [],
-        "selection_process": [],
-        "document_verification_requirements": [],
-        "verified_official_links": [],
-        "verified_official_pdfs": [],
-        "audit_meta": {
-          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
-          "stage2_engine": "Stage2_OptionA_gemini-flash-latest",
-          "verification_score": 70,
-          "auto_published_live": false,
-          "remaining_blockers": [
-            "Missing Verified Official Working Link / PDF"
-          ],
-          "audited_at_ist": "31 Dec 2026, 07:41:31 PM IST",
-          "trace": [
-            "Stage2 Skydive verified intent=cutoff -> results (Railway)",
-            "Stage2 OptionA succeeded (gemini-flash-latest)"
-          ]
-        },
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "cutoff",
-        "db_category": "results",
-        "category_label": "Result",
-        "primary_intent": "INTENT_RESULT",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Railway",
-        "blueprint": {
-          "db_category": "results",
-          "allowed_dates": [
-            "prelims_exam_date",
-            "prelims_result_date",
-            "mains_exam_date",
-            "mains_result_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": false
-        }
-      },
-      "repaired": {
-        "title": "RRB ALP CBT 1 Cut Off 2026, Check Zone-Wise & Category-Wise Marks",
-        "organization": "RRB ALP CBT 1",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": "",
-          "mains_result_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Missing Verified Official Working Link / PDF"
-        ],
-        "resolved_reasons": [
-          "Missing Verified Official Working Link / PDF"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: RRB ALP CBT 1 Cut Off 2026, Check Zone-Wise & Category-Wise Marks\n\nEXISTING OVERVIEW: Railway Recruitment Board releases the RRB ALP CBT 1 cut off marks zone-wise and category-wise for candidates who appeared in the Assistant Loco Pilot Computer Based Test 1.\n\nEXISTING SUMMARY: Railway Recruitment Board releases the RRB ALP CBT 1 cut off marks zone-wise and category-wise for candidates who appeared in the Assistant Loco Pilot Computer Based Test 1.",
-        "trace": [
-          "Skydive routed -> intent=cutoff, cat=results, field=Railway",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:08 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:54 PM IST"
       }
     },
     {
@@ -1153,7 +984,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://ctet.nic.in/",
-        "updatedAt": "2026-12-31T19:41:33+05:30",
+        "updatedAt": "2026-12-31T20:05:28+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1192,7 +1023,7 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:41:33 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:28 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=answer_key -> answer_keys (Teaching)",
             "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -1289,7 +1120,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:09 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:55 PM IST"
       }
     },
     {
@@ -1339,7 +1170,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://ctet.nic.in/",
-        "updatedAt": "2026-12-31T19:41:35+05:30",
+        "updatedAt": "2026-12-31T20:05:34+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1378,10 +1209,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:41:35 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:34 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=answer_key -> answer_keys (Teaching)",
-            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 503)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -1475,7 +1306,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:11 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:57 PM IST"
       }
     },
     {
@@ -1525,7 +1356,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://bpsc.bihar.gov.in/",
-        "updatedAt": "2026-12-31T19:41:39+05:30",
+        "updatedAt": "2026-12-31T20:05:36+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1564,7 +1395,7 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 07:41:39 PM IST",
+          "audited_at_ist": "31 Dec 2026, 08:05:36 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=admit_card -> admit_cards (State_PSC_Civil)",
             "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -1723,278 +1554,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:13 PM IST"
-      }
-    },
-    {
-      "id": "6f29747572a1",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "6f29747572a1",
-        "intent_signature": "01d00c0851__latest_jobs",
-        "title": "PSPCL Clerk Online Form 2026 (450 Vacancy)",
-        "dept": "PSPCL Clerk",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "punjab",
-        "state_name": "Punjab",
-        "scope": "state",
-        "source": "FreeJobAlertMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "29 Dec 2026",
-        "notificationDate": "23 Dec 2026",
-        "applyStartDate": "29 Dec 2026",
-        "lastDate": "18 Jan 2027",
-        "feeLastDate": "23 Jan 2027",
-        "last_date_iso": "2027-01-18",
-        "datePostedIso": "2026-12-29",
-        "post_timestamp": 1798482600,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 82,
-        "isTrendingTop6": false,
-        "total_vacancy": "450 Posts",
-        "vacancy_number": 450,
-        "qual": "11",
-        "link": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
-        "updatedAt": "2026-12-31T15:31:31.650045+05:30"
-      },
-      "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [],
-        "category_vacancy_rows": [],
-        "plain_short_description": "",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Awareness & Static GK",
-            "qs": "25",
-            "marks": "50",
-            "duration": "60 Minutes"
-          },
-          {
-            "subject": "3. Quantitative Aptitude",
-            "qs": "25",
-            "marks": "50",
-            "duration": "(1 Hour)"
-          },
-          {
-            "subject": "4. English Comprehension",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Total Time"
-          },
-          {
-            "subject": "Total (Tier-1 CBT Examination)",
-            "qs": "100",
-            "marks": "200",
-            "duration": "60 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
-          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE",
-            "topics": [
-              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
-              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
-              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
-              "Trigonometry, Heights-Distances & Data Interpretation"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Number & Alphabetical Series, Analogy & Classification",
-              "Coding-Decoding, Syllogism, Blood Relation & Direction",
-              "Seating Arrangement, Dice, Cube & Mathematical Operations",
-              "Mirror/Water Image, Paper Folding & Embedded Figures"
-            ]
-          },
-          {
-            "title": "3. ENGLISH COMPREHENSION",
-            "topics": [
-              "Error Spotting, Sentence Improvement & Fill in the Blanks",
-              "Active-Passive Voice & Direct-Indirect Narration",
-              "Cloze Test, Para-Jumbles & Reading Comprehension",
-              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & STATIC GK",
-            "topics": [
-              "Current Affairs (Last 12 Months), Sports & National Awards",
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology)",
-              "Economy, Five-Year Plans, Culture & Static GK"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
-            "items": [
-              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
-              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
-              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
-            ]
-          },
-          {
-            "title": "2. REASONING ABILITY & ACCURACY",
-            "items": [
-              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
-              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
-              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
-            ]
-          },
-          {
-            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
-            "items": [
-              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
-              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
-              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & FULL MOCK",
-            "items": [
-              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
-              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
-              "Revise your wrong-questions notebook before sleeping"
-            ]
-          }
-        ],
-        "exam_archetype": "SSC_General_Govt",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "PSPCL Clerk Online Form 2026 (450 Vacancy)",
-        "organization": "PSPCL Clerk Online Form",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "450",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "23 Dec 2026",
-          "apply_start_date": "29 Dec 2026",
-          "last_date": "18 Jan 2027",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "23 Jan 2027",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
-        "verified_links": [],
-        "verified_pdfs": [
-          {
-            "url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "resolved_reasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: PSPCL Clerk Online Form 2026 (450 Vacancy)\n\nVERIFIED OFFICIAL PDF (https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf):\nPage 1 of 30 \n \n \n \nRegd. Office:  PSEB HEAD OFFICE, THE MALL, PATIALA-147001 (PUNJAB) \nCIN No: U40109PB2010SGC033813, GSTIN No.: 03AAFCP5120Q1ZC, PAN No. AAFCP5120Q \n \n \nCRA 319/2026 \n \nPunjab State Power Corporation Limited (PSPCL), a Power Generating and Distribution \ncompany owned by Government of Punjab, which has played a key role in \nimplementation of Punjab Government plans for 24*7 uninterrupted quality power supply \nin the State of Punjab, is looking for young & dynamic candidates with brilliant academic \nrecord for the Clerk.  \n \nRECRUITMENT OF 450 VACANCIES OF CLERK IN PSPCL \nIMPORTANT DATES \nStart date of online registration/ \nSubmission of online application and fees deposit 29.12.2026 \nLast date of online registration/ \nSubmission of online application 18.01.2027 \nLast date for deposit of fees 23.01.2027 \n \nNote 1: \n \nI. Submission of application shall be considered complete only if the requisite \napplication fee has been deposited. Application without deposit of requisite \nfee shall be rejected. \n \nII. Applicants are advised not to wait till the last date & time and should submit \ntheir application well within the stipulated time. Further, the applicants shall \ndeposit the requisite fee at the same time as & when the application form is \nsubmitted and not to wait for the last date of fee deposit. PSPCL shall not be \nheld responsible, if any applicant is not able to submit application and fee \ndue to last time rush or any internet issue or any other reason whatsoever. \n \n1. Pay- Scale: \n \n Sr. \nNo. \nName of the \npost \nPay Scale as per 7th CPC/Pay Matrix \n(Minimum Pay Admissible) \n1 Clerk 19,900/- \n \n*During the probation period mentioned in the offer of appointment or extended \nprobation period whichever is more, newly appointed candidates shall be paid ‘minimum \nadmissible pay’ only as per Department of Finance (Finance Personnel 1 Branch) \nChandigarh, letter No. 7/42/2020-5FP1/741-746, Chandigarh dated 17.07.2020  and it \nwill not include any Grade pay, Dearness allowance, annual increment or any other \n\nPage 2 of 30 \n \n \nallowance except the travelling allowance and medical reimbursement if any, as per the \nentitlement of the post held by such candidate. However, in case of appointment of \ncandidates already in service of PSPCL, their pay shall be protected, if the ‘minimum \nadmissible pay’ in the offer of appointment is lower than the pay actually drawn by them \non the post they actually hold lien. But they will not be given any increment or allowance \nexcept TA and medical reimbursement during the probation period. \n \n**The probation period for these posts will be 3 years or as per instructions issued by \nGovt. of Punjab from time to time.\" \n \n2. Total number of vacancies to be filled for the post of Clerk are 450. \n \n           TABLE 'A' \nCategory-wise detail of 450 vacancies of Clerks for direct recruitment in PSPCL against CRA 319/26 \nSr. \nNo. Category Backlog from previous CRA Total no. of new vacancies Grand Total Vacancies reserved for women (out of grand total) \n1 Gen - General 0 171 171 48 \n2 EWS – Economically Weaker Section 0 44 44 14 \n3 \nSC (MZB) - Scheduled \nCaste (Mazhabi \nBalmiki) \n0 39 39 17 \n4 \nSC (MZB-XSM-\nSelf/Dep.) - Scheduled \nCaste (Mazhabi \nBalmiki-Ex-servicemen \nSelf/Dependent) \n0 14 14 0 \n5 \nSC (MZB-SP) - \nScheduled Caste \n(Mazhabi Balmiki-\nSports person) \n0 2 2 0 \n6 SC (OT) - Scheduled Caste (Others) 0 42 42 18 \n7 \nSC (OT-XSM-Self/Dep.) \n- Scheduled Caste \n(Others-Ex-servicemen-\nSelf/Dependent) \n0 9 9 0 \n8 \nSC (OT-SP) - \nScheduled Caste \n(Others-Sports person) \n0 3 3 0 \n9 BC Only - Backward Class only 1 44 45 27 \n10 \nBC (XSM-Self/Dep.) - \nBackward Class (Ex-\nservicemen-\nSelf/Dependent) \n3 9 12 0 \nPage 3 of 30 \n \n \n           TABLE 'A' \nCategory-wise detail of 450 vacancies of Clerks for direct recruitment in PSPCL against CRA 319/26 \nSr. \nNo. Category Backlog from previous CRA Total no. of new vacancies Grand Total Vacancies reserved for women (out of grand total) \n11 \nXSM (Self/Dep.) - Ex-\nservicemen \n(Self/Dependent) \n0 31 31 17 \n12 \nPwD (VH)- \nBlindness and low \nvision \n0 5 5 2 \n13 PwD (HH)- Deaf & Hard of Hearing 3 4 7 4 \n14 \nPwD (OH)- \nOrthopedically \nhandicapped \n0 4 4 2 \n15 \nPwD (MI/MD) \nIntellectual disability \nand mental illness or \nmultiple disabilities \n4 5 9 4 \n16 SP (G) - Sports Person (General) 0 9 9 4 \n17 FF – Freedom Fighter 0 4 4 2 \nTotal 11 439 450 159 \n \nNote 2: \n \ni) The vacancies shown reserved for Women applicants in the above Table \nshall be filled as per the Punjab Civil Services (Reservation for Women) Rules \n2020 and clarification issued by Govt. of Punjab, Department of Social \nSecurity and Women & Child Development vide memo no. 11/05/2017-1-\nSS(3SS) E-283416/370 dt. 07.02.2022. As per these rules, if no eligible \nwomen candidate is available against vacancy reserved for women in any of \nthe above mentioned category, then that vacancy shall be filled from amongst \nthe eligible candidates other than Women in the respective category. \n \nii) The vacancies which are not reserved for Women applicants shall be filled \nfrom amongst the eligible candidates as per merit irrespective of Gender (i.e. \nshall be filled from amongst men/women/others). \n \niii) The applicants are advised to read the category-wise break-up carefully and \nselect only their respective category/sub-category before filling up online \napplication as category/sub-category once filled up by the applicant cannot \nbe changed to any other category. Category/sub-category once filled will be \nconsidered as final and no benefit of other category/sub-category will be \nadmissible later-on. It is further informed that candidature of such applicants \nwho applies under wrong category will be ‘Rejected’ without giving any \nfurther notice. \n \niv) PSPCL reserves the right to increase or decrease the number of vacancies \nas indicated above and/or change/amend category wise breakup of \nvacancies or add any new category or cancel the entire/partial recruitment \nPage 4 of 30 \n \n \nagainst the said CRA 319/2026 or make any changes in conditions of this \nCRA at any stage without giving any reason/notice. Further, actual position \nof vacancies under a particular category/sub-category may vary. \n \n3. Essential Qualification/Eligibility criteria for Clerk: \n \n3.1. Basic & Professional Qualification: \nTABLE 'B' \nSr. \nNo. \nName of \nPost \nPost \nCode \nNo. of \nPosts Basic & Professional Qualification \n1 Clerk \n(CLK) 11 450 \na) Bachelor's Degree from recognized \nUniversity or Institution \nAND \nb) Possesses at least one hundred and twenty \nhours course with hands on experience in \nthe use of Personal Computer or \nInformation Technology in Office \nproductivity application or Desktop \nPublishing application from a Govt. \nrecognized institution or a reputed \ninstitution which is ISO 9001 certified \nOR \nPossesses a Computer Information \nTechnology Course equivalent to 'O' level \ncertificate of Department of Electronics \nAccreditation of Computer Courses \n(DOEACC) of Govt. of India \nNote: Candidates already possessing \ngraduation or post-graduation degrees in \nComputers/IT or have studied computer \nrelated subject in one of their semesters \nduring course of their studies are not \nrequired to produce certificates as \nmentioned in para ‘b’ above \nAND \nc) Punjabi Pass upto matric standard \nd) Candidate will be required to pass English \nand Punjabi typing test as per PSPCL \nrequirement within probation period. \n \nNote 3: -  \n \ni) The above qualification is essential qualification and the applicants must \npossess the above requisite qualification upto last date of the month of \nregistration/submission of online application. \nPage 5 of 30 \n \n \n \nii) It shall be compulsory to pass the typing test in English and Punjabi for \nthe post of Clerk at a minimum speed of 30 w.",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
-          "Parsed official PDF (16000 chars)",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:21 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:58 PM IST"
       }
     },
     {
@@ -2002,9 +1562,9 @@
       "origin": "jobs_database",
       "original_post": {
         "id": "f044ad7f56c7",
-        "intent_signature": "6d07052eca__syllabus",
+        "intent_signature": "mpsc_group__syllabus",
         "title": "MPSC Group C Syllabus 2026-27: Prelims and Mains Topics",
-        "dept": "MPSC Group C",
+        "dept": "MPSC Group C Syllabus",
         "category": "syllabus",
         "category_label": "Syllabus",
         "primary_intent": "INTENT_SYLLABUS",
@@ -2014,12 +1574,12 @@
         "state": "maharashtra",
         "state_name": "Maharashtra",
         "scope": "state",
-        "source": "Official Cloud Sync",
+        "source": "Official Portal Verified",
         "status": "review",
         "isVerified": false,
         "qualityScore": 80,
         "reviewReasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
+          "Insufficient Verified Official Details"
         ],
         "needsOfficialLinkReview": false,
         "isAutoPublished": true,
@@ -2030,7 +1590,7 @@
         "lastDate": "",
         "feeLastDate": "",
         "last_date_iso": "",
-        "datePostedIso": "2026-12-28",
+        "datePostedIso": "2026-12-31",
         "post_timestamp": 1798444800,
         "isExpired": false,
         "isExtended": false,
@@ -2040,32 +1600,60 @@
         "rightEndBadgeHtml": "",
         "rushScore": 94,
         "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
+        "total_vacancy": "",
         "vacancy_number": 0,
-        "qual": "Refer Official Notification PDF",
-        "link": "https://mpsc.gov.in",
-        "updatedAt": "2026-12-31T15:32:03.669467+05:30"
+        "qual": "",
+        "link": "https://mpsc.gov.in/",
+        "updatedAt": "2026-12-31T20:05:46+05:30",
+        "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
-        "pay_scale": "",
+        "overview": "MPSC Group C Syllabus 2026-27: Prelims and Mains Topics — Verified official update.",
+        "summary": "MPSC Group C Syllabus 2026-27: Prelims and Mains Topics — Verified official update.",
+        "intent": "syllabus",
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
         "feeGen": "",
         "feeSc": "",
-        "ageLimitText": "",
         "application_fee": [],
+        "ageLimitText": "",
         "age_criteria": [],
         "eligibility_list": [],
-        "post_qual_rows": [
-          [
-            "MPSC Group C Syllabus 2026-27: Prelims and Mains Topics",
-            "Refer Official Notification PDF",
-            ""
-          ]
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [
+          {
+            "url": "https://mpsc.gov.in/",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
         ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 80,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 08:05:46 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=syllabus -> syllabus (State_PSC_Civil)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
+          ]
+        },
+        "dossier_post_specific_v2": true,
+        "exam_pattern_summary": [],
+        "marking_scheme": "",
+        "syllabus_topics": [],
         "exam_pattern_table": [
           {
             "subject": "1. General Studies Paper-I (Prelims Screening)",
@@ -2085,10 +1673,6 @@
             "marks": "Merit Stage",
             "duration": "Multi-Day"
           }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: 3-Tier Civil Services Selection (Prelims Objective → Mains Written → Personality Test / Interview).",
-          "Negative Marking: 1/3rd mark deduction in Prelims; State-specific History, Geography & Schemes carry 25%–35% weightage."
         ],
         "syllabus_cards": [
           {
@@ -2128,42 +1712,8 @@
             ]
           }
         ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. STANDARD GS & NCERT FOUNDATION",
-            "items": [
-              "Revise Polity, Modern History, Geography & Economy standard sources daily",
-              "Solve 50 previous-year UPSC / State PSC Prelims MCQs with option elimination",
-              "Maintain crisp micro-notes on Constitutional Articles & Committees"
-            ]
-          },
-          {
-            "title": "2. STATE SPECIAL GK & BUDGET SCHEMES",
-            "items": [
-              "Study State-specific History, Geography, Tribes, Art & Administrative structure",
-              "Revise latest Economic Survey, Union & State Budgets & flagship schemes",
-              "Cover last 12 months National, International & State Current Affairs"
-            ]
-          },
-          {
-            "title": "3. CSAT & MAINS ANSWER WRITING",
-            "items": [
-              "Practice 2 Comprehension passages + 15 CSAT reasoning/math questions daily",
-              "Write 2 structured Mains answers (Intro–Body–Data–Way Forward) daily",
-              "Incorporate Supreme Court judgments, committee names & maps in answers"
-            ]
-          },
-          {
-            "title": "4. FULL PRELIMS / MAINS MOCK & REVIEW",
-            "items": [
-              "Attempt 1 full 2-hour GS mock every weekend & analyze accuracy vs attempts",
-              "Revise wrong-question notebook every Sunday to lock high-yield facts",
-              "For Interview: prepare DAF profile, state issues & balanced policy opinions"
-            ]
-          }
-        ],
-        "exam_archetype": "Civil_State_PSC",
-        "dossier_post_specific_v2": true
+        "plan_90_days": [],
+        "plan_30_days": []
       },
       "skydive": {
         "intent": "syllabus",
@@ -2193,7 +1743,7 @@
         "state": "All India",
         "short_summary": "",
         "qualification_summary": "",
-        "total_posts": "Various Posts",
+        "total_posts": "",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
@@ -2232,14 +1782,14 @@
       "stage1_meta": {
         "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
         "original_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
+          "Insufficient Verified Official Details"
         ],
         "resolved_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
+          "Insufficient Verified Official Details"
         ],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: MPSC Group C Syllabus 2026-27: Prelims and Mains Topics",
+        "evidence_excerpt": "ORIGINAL TITLE: MPSC Group C Syllabus 2026-27: Prelims and Mains Topics\n\nEXISTING OVERVIEW: MPSC Group C Syllabus 2026-27: Prelims and Mains Topics — Verified official update.\n\nEXISTING SUMMARY: MPSC Group C Syllabus 2026-27: Prelims and Mains Topics — Verified official update.",
         "trace": [
           "Skydive routed -> intent=syllabus, cat=syllabus, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -2250,20 +1800,956 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:23 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:06:59 PM IST"
       }
     },
     {
-      "id": "96f3620da88a",
+      "id": "6eab35d50074",
       "origin": "jobs_database",
       "original_post": {
-        "id": "96f3620da88a",
-        "intent_signature": "7dca478830__results",
-        "title": "RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026",
-        "dept": "RRB Technician",
-        "category": "results",
-        "category_label": "Result",
-        "primary_intent": "INTENT_RESULT",
+        "id": "6eab35d50074",
+        "intent_signature": "upsc_physi__syllabus",
+        "title": "UPSC Physics Optional: Syllabus, Notes, PYQs",
+        "dept": "UPSC Physics Optional: Syllabus,",
+        "category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "exam_field": "State_PSC_Civil",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "Official Portal Verified",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "28 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-31",
+        "post_timestamp": 1798413327,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 94,
+        "isTrendingTop6": false,
+        "total_vacancy": "",
+        "vacancy_number": 0,
+        "qual": "",
+        "link": "https://www.upsc.gov.in/",
+        "updatedAt": "2026-12-31T20:05:49+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "UPSC Physics Optional: Syllabus, Notes, PYQs — Verified official update.",
+        "summary": "UPSC Physics Optional: Syllabus, Notes, PYQs — Verified official update.",
+        "intent": "syllabus",
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "feeGen": "",
+        "feeSc": "",
+        "application_fee": [],
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [
+          {
+            "url": "https://www.upsc.gov.in/",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 80,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 08:05:49 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=syllabus -> syllabus (State_PSC_Civil)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
+          ]
+        },
+        "dossier_post_specific_v2": true,
+        "exam_pattern_summary": [],
+        "marking_scheme": "",
+        "syllabus_topics": [],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Studies Paper-I (Prelims Screening)",
+            "qs": "100–150",
+            "marks": "150–200",
+            "duration": "2 Hours"
+          },
+          {
+            "subject": "2. CSAT / Aptitude Paper-II (Qualifying)",
+            "qs": "80–100",
+            "marks": "200",
+            "duration": "2 Hours"
+          },
+          {
+            "subject": "3. Mains Written Papers + Personality Interview",
+            "qs": "Descriptive",
+            "marks": "Merit Stage",
+            "duration": "Multi-Day"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. INDIAN POLITY, HISTORY & CULTURE",
+            "topics": [
+              "Indian Constitution, Parliament, Federalism & Panchayati Raj",
+              "Ancient, Medieval & Modern Indian History & Freedom Movement",
+              "Art, Culture, Architecture & Social Reform Movements",
+              "Governance, Public Policy & Constitutional Bodies"
+            ]
+          },
+          {
+            "title": "2. GEOGRAPHY, ENVIRONMENT & ECOLOGY",
+            "topics": [
+              "Physical, Indian & World Geography, Climate & Rivers",
+              "Biodiversity, Climate Change, National Parks & Ramsar Sites",
+              "Environmental Acts, Disaster Management & Sustainable Dev",
+              "State-Specific Physical Features, Agriculture & Minerals"
+            ]
+          },
+          {
+            "title": "3. INDIAN ECONOMY, SCIENCE & STATE SPECIAL",
+            "topics": [
+              "National Income, Inflation, RBI, Union & State Budgets",
+              "Government Welfare Schemes, NITI Aayog & Social Sectors",
+              "Science & Tech (ISRO, Biotech, AI, Defence & Everyday Science)",
+              "State History, Administration, Economy & Current Affairs"
+            ]
+          },
+          {
+            "title": "4. CSAT, COMPREHENSION & ETHICS / ESSAY",
+            "topics": [
+              "Reading Comprehension, Logical Reasoning & Decision Making",
+              "Basic Numeracy & Data Interpretation (Class 10 Level)",
+              "Mains Essay Writing, Ethics & Case Studies",
+              "Current National & International Events (Last 12–18 Months)"
+            ]
+          }
+        ],
+        "plan_90_days": [],
+        "plan_30_days": []
+      },
+      "skydive": {
+        "intent": "syllabus",
+        "db_category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "State_PSC_Civil",
+        "blueprint": {
+          "db_category": "syllabus",
+          "allowed_dates": [
+            "notification_release_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": true,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "UPSC Physics Optional: Syllabus, Notes, PYQs",
+        "organization": "UPSC Physics Optional: Syllabus,",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://www.upsc.gov.in/",
+        "verified_links": [
+          {
+            "url": "https://www.upsc.gov.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "resolved_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: UPSC Physics Optional: Syllabus, Notes, PYQs\n\nEXISTING OVERVIEW: UPSC Physics Optional: Syllabus, Notes, PYQs — Verified official update.\n\nEXISTING SUMMARY: UPSC Physics Optional: Syllabus, Notes, PYQs — Verified official update.",
+        "trace": [
+          "Skydive routed -> intent=syllabus, cat=syllabus, field=State_PSC_Civil",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 08:07:01 PM IST"
+      }
+    },
+    {
+      "id": "09cdf46c0df0",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "09cdf46c0df0",
+        "intent_signature": "nabard_gra__syllabus",
+        "title": "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern",
+        "dept": "NABARD Grade A vs",
+        "category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "exam_field": "Banking",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "Official Portal Verified",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "27 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-31",
+        "post_timestamp": 1798353022,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 72,
+        "isTrendingTop6": false,
+        "total_vacancy": "",
+        "vacancy_number": 0,
+        "qual": "",
+        "link": "https://opportunities.rbi.org.in/",
+        "updatedAt": "2026-12-31T20:05:55+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern — Verified official update.",
+        "summary": "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern — Verified official update.",
+        "intent": "syllabus",
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "feeGen": "",
+        "feeSc": "",
+        "application_fee": [],
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [
+          {
+            "url": "https://opportunities.rbi.org.in/",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 80,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 08:05:55 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=syllabus -> syllabus (Banking)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
+          ]
+        },
+        "dossier_post_specific_v2": true,
+        "exam_pattern_summary": [],
+        "marking_scheme": "",
+        "syllabus_topics": [],
+        "exam_pattern_table": [
+          {
+            "subject": "1. English Language",
+            "qs": "30",
+            "marks": "30",
+            "duration": "20 Mins (Sectional)"
+          },
+          {
+            "subject": "2. Quantitative Aptitude / Data Interpretation",
+            "qs": "35",
+            "marks": "35",
+            "duration": "20 Mins (Sectional)"
+          },
+          {
+            "subject": "3. Reasoning Ability & Puzzles",
+            "qs": "35",
+            "marks": "35",
+            "duration": "20 Mins (Sectional)"
+          },
+          {
+            "subject": "Mains: GA / Banking + DI + Reasoning + English",
+            "qs": "155–190",
+            "marks": "200",
+            "duration": "160–180 Mins"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE & DI",
+            "topics": [
+              "Simplification, Approximation, Number Series & Quadratic Equations",
+              "Data Interpretation (Bar, Line, Pie, Caselet & Missing DI)",
+              "Percentage, Ratio, Profit-Loss, SI/CI & Mixture-Alligation",
+              "Time & Work, Pipe-Cistern, Boat-Stream, Mensuration & Probability"
+            ]
+          },
+          {
+            "title": "2. REASONING ABILITY & PUZZLES",
+            "topics": [
+              "Seating Arrangement (Linear, Circular, Square, Uncertain)",
+              "Floor, Flat, Box, Day/Month & Designation Puzzles",
+              "Syllogism, Inequality, Blood Relation & Direction Sense",
+              "Input-Output, Coding-Decoding & Critical Reasoning (Mains)"
+            ]
+          },
+          {
+            "title": "3. ENGLISH LANGUAGE & DESCRIPTIVE",
+            "topics": [
+              "Reading Comprehension (Inference, Tone & Vocabulary)",
+              "Cloze Test, Para-Jumbles, Connectors & Sentence Rearrangement",
+              "Error Spotting, Phrase Replacement & Fillers",
+              "Descriptive Letter & Essay Writing (for PO / Officer Mains)"
+            ]
+          },
+          {
+            "title": "4. BANKING, FINANCIAL & CURRENT AWARENESS",
+            "topics": [
+              "RBI Monetary Policy, Repo/CRR/SLR, Basel Norms & NPAs",
+              "Digital Banking (UPI, NPCI, CBDC), SEBI & Insurance Terms",
+              "Last 6 Months Banking, Economy & Union Budget Current Affairs",
+              "Static Banking (Bank HQs, Taglines, Committees & Summits)"
+            ]
+          }
+        ],
+        "plan_90_days": [],
+        "plan_30_days": []
+      },
+      "skydive": {
+        "intent": "syllabus",
+        "db_category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Banking",
+        "blueprint": {
+          "db_category": "syllabus",
+          "allowed_dates": [
+            "notification_release_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": true,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern",
+        "organization": "NABARD Grade A vs",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://opportunities.rbi.org.in/",
+        "verified_links": [
+          {
+            "url": "https://opportunities.rbi.org.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "resolved_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern\n\nEXISTING OVERVIEW: NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern — Verified official update.\n\nEXISTING SUMMARY: NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern — Verified official update.",
+        "trace": [
+          "Skydive routed -> intent=syllabus, cat=syllabus, field=Banking",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 08:07:03 PM IST"
+      }
+    },
+    {
+      "id": "c420bfdb094a",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "c420bfdb094a",
+        "intent_signature": "upsi_up_po__syllabus",
+        "title": "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details",
+        "dept": "UPSI/ UP Police ASI",
+        "category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "exam_field": "Police_Defence",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "up",
+        "state_name": "Uttar Pradesh",
+        "scope": "state",
+        "source": "Official Portal Verified",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "26 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-31",
+        "post_timestamp": 1798279580,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 90,
+        "isTrendingTop6": false,
+        "total_vacancy": "",
+        "vacancy_number": 0,
+        "qual": "",
+        "link": "https://uppbpb.gov.in/",
+        "updatedAt": "2026-12-31T20:05:58+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details — Verified official update.",
+        "summary": "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details — Verified official update.",
+        "intent": "syllabus",
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "feeGen": "",
+        "feeSc": "",
+        "application_fee": [],
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [
+          {
+            "url": "https://uppbpb.gov.in/",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 80,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 08:05:58 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=syllabus -> syllabus (Police_Defence)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
+          ]
+        },
+        "dossier_post_specific_v2": true,
+        "exam_pattern_summary": [],
+        "marking_scheme": "",
+        "syllabus_topics": [],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "plan_90_days": [],
+        "plan_30_days": []
+      },
+      "skydive": {
+        "intent": "syllabus",
+        "db_category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "syllabus",
+          "allowed_dates": [
+            "notification_release_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": true,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details",
+        "organization": "UPSI/ UP Police ASI",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://uppbpb.gov.in/",
+        "verified_links": [
+          {
+            "url": "https://uppbpb.gov.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "resolved_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details\n\nEXISTING OVERVIEW: UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details — Verified official update.\n\nEXISTING SUMMARY: UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details — Verified official update.",
+        "trace": [
+          "Skydive routed -> intent=syllabus, cat=syllabus, field=Police_Defence",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 08:07:06 PM IST"
+      }
+    },
+    {
+      "id": "20fcf0603968",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "20fcf0603968",
+        "intent_signature": "cbse_ctet___answer_keys",
+        "title": "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download",
+        "dept": "CBSE CTET December answer",
+        "category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "exam_field": "Teaching",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "Official Portal Verified",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "24 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-31",
+        "post_timestamp": 1798108045,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 88,
+        "isTrendingTop6": false,
+        "total_vacancy": "",
+        "vacancy_number": 0,
+        "qual": "",
+        "link": "https://ctet.nic.in/",
+        "updatedAt": "2026-12-31T20:06:00+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download — Verified official update.",
+        "summary": "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download — Verified official update.",
+        "intent": "answer_key",
+        "important_dates": {
+          "prelims_exam_date": "",
+          "mains_exam_date": "",
+          "answer_key_date": "",
+          "last_date": ""
+        },
+        "feeGen": "",
+        "feeSc": "",
+        "application_fee": [],
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [
+          {
+            "url": "https://ctet.nic.in/",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 80,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 08:06:00 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=answer_key -> answer_keys (Teaching)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
+          ]
+        },
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "answer_key",
+        "db_category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Teaching",
+        "blueprint": {
+          "db_category": "answer_keys",
+          "allowed_dates": [
+            "prelims_exam_date",
+            "mains_exam_date",
+            "answer_key_date",
+            "last_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": false,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download",
+        "organization": "CBSE CTET December answer",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "prelims_exam_date": "",
+          "mains_exam_date": "",
+          "answer_key_date": "",
+          "last_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://ctet.nic.in/",
+        "verified_links": [
+          {
+            "url": "https://ctet.nic.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "resolved_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download\n\nEXISTING OVERVIEW: CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download — Verified official update.\n\nEXISTING SUMMARY: CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download — Verified official update.",
+        "trace": [
+          "Skydive routed -> intent=answer_key, cat=answer_keys, field=Teaching",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 08:07:07 PM IST"
+      }
+    },
+    {
+      "id": "387aff4372f1",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "387aff4372f1",
+        "intent_signature": "3af65f7c20__syllabus",
+        "title": "RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks",
+        "dept": "RRB ALP",
+        "category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
         "exam_field": "Railway",
         "job_type": "Govt",
         "sector": "govt_only",
@@ -2280,32 +2766,32 @@
         "needsOfficialLinkReview": false,
         "isAutoPublished": true,
         "adminSeen": false,
-        "releaseDate": "28 Dec 2026",
+        "releaseDate": "23 Dec 2026",
         "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
         "feeLastDate": "",
         "last_date_iso": "",
-        "datePostedIso": "2026-12-28",
-        "post_timestamp": 1798437594,
+        "datePostedIso": "2026-12-23",
+        "post_timestamp": 1798006486,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
         "isClosingNear7Days": false,
         "rightEndTag": "",
         "rightEndBadgeHtml": "",
-        "rushScore": 94,
+        "rushScore": 84,
         "isTrendingTop6": false,
         "total_vacancy": "Various Posts",
         "vacancy_number": 0,
         "qual": "Refer Official Notification PDF",
         "link": "https://www.rrbcdg.gov.in",
-        "updatedAt": "2026-12-31T17:32:33.150535+05:30"
+        "updatedAt": "2026-12-31T17:32:34.784839+05:30"
       },
       "original_content": {
-        "overview": "Official update for RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026. Verify dates, eligibility and direct links before applying.",
-        "summary": "Official update for RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026. Verify dates, eligibility and direct links before applying.",
-        "unique_quote": "🎉 [RRB Technician Result | RRB Technician Grade 1 Merit List Out]: Chayanit abhyarthi apne original documents aur caste/EWS certificates DV ke liye taiyar rakhein!",
+        "overview": "Official update for RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks. Verify dates, eligibility and direct links before applying.",
+        "summary": "Official update for RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks. Verify dates, eligibility and direct links before applying.",
+        "unique_quote": "📘 [RRB ALP Exam Pattern : Revised CBT 1, CBT 2, C Official Blueprint]: Toppers syllabus ke har ek topic ko ungliyon par yaad rakhte hain—multi-shift normalization mein 85+ raw score lane ke liye aaj se roz timed cbt practice karein!",
         "pay_scale": "",
         "feeGen": "",
         "feeSc": "",
@@ -2319,13 +2805,13 @@
         ],
         "post_qual_rows": [
           [
-            "RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026",
+            "RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks",
             "Refer Official Notification PDF",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026\nOverview: Official update for RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026. Verify dates, eligibility and direct links before applying.\nOrganization / Board: RRB Technician (All India / Central)\nCategory: Result | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
+        "plain_short_description": "Post Title: RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks\nOverview: Official update for RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks. Verify dates, eligibility and direct links before applying.\nOrganization / Board: RRB ALP (All India / Central)\nCategory: Syllabus | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
         "exam_pattern_table": [
           {
             "subject": "1. General Awareness & General Science",
@@ -2432,31 +2918,30 @@
         "dossier_post_specific_v2": true
       },
       "skydive": {
-        "intent": "prelims_result",
-        "db_category": "results",
-        "category_label": "Result",
-        "primary_intent": "INTENT_RESULT",
-        "live_cf": "jobs_content_results_admit.json",
+        "intent": "syllabus",
+        "db_category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "live_cf": "jobs_content_keys_syl_adm.json",
         "exam_field": "Railway",
         "blueprint": {
-          "db_category": "results",
+          "db_category": "syllabus",
           "allowed_dates": [
             "notification_release_date",
             "prelims_exam_date",
-            "prelims_result_date",
             "mains_exam_date"
           ],
           "need_apply_or_last_date": false,
           "include_fees": false,
           "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
+          "include_vacancies": false,
+          "include_eligibility": true,
           "include_dv_docs": false
         }
       },
       "repaired": {
-        "title": "RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026",
-        "organization": "RRB Technician Result",
+        "title": "RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks",
+        "organization": "RRB ALP Exam Pattern",
         "state": "All India",
         "short_summary": "",
         "qualification_summary": "",
@@ -2466,7 +2951,6 @@
         "important_dates": {
           "notification_release_date": "",
           "prelims_exam_date": "",
-          "prelims_result_date": "",
           "mains_exam_date": ""
         },
         "fee_last_date": "",
@@ -2499,9 +2983,9 @@
           "Cloud News Backup — Needs Official Date & Link Audit"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: RRB Technician Result | RRB Technician Grade 1 Result 2026 | RRB Technician Grade 1 Cut Off 2026\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
+        "evidence_excerpt": "ORIGINAL TITLE: RRB ALP Exam Pattern 2027: Revised CBT 1, CBT 2, CBAT, Marking Scheme & Qualifying Marks\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
         "trace": [
-          "Skydive routed -> intent=prelims_result, cat=results, field=Railway",
+          "Skydive routed -> intent=syllabus, cat=syllabus, field=Railway",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
           "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
           "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
@@ -2510,17 +2994,415 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:34 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:07:19 PM IST"
       }
     },
     {
-      "id": "6eab35d50074",
+      "id": "69660f9cffd1",
       "origin": "jobs_database",
       "original_post": {
-        "id": "6eab35d50074",
-        "intent_signature": "dbde12258a__syllabus",
-        "title": "UPSC Physics Optional: Syllabus, Notes, PYQs",
-        "dept": "UPSC Physics Optional",
+        "id": "69660f9cffd1",
+        "intent_signature": "1cae029cbc__syllabus",
+        "title": "RRB ALP Syllabus 2027 – Complete Revised Syllabus",
+        "dept": "RRB ALP",
+        "category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "exam_field": "Railway",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "Official Cloud Sync",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "23 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-23",
+        "post_timestamp": 1798006486,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 84,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Refer Official Notification PDF",
+        "link": "https://www.rrbcdg.gov.in",
+        "updatedAt": "2026-12-31T17:32:34.788585+05:30"
+      },
+      "original_content": {
+        "overview": "Official update for RRB ALP Syllabus 2027 – Complete Revised Syllabus. Verify dates, eligibility and direct links before applying.",
+        "summary": "Official update for RRB ALP Syllabus 2027 – Complete Revised Syllabus. Verify dates, eligibility and direct links before applying.",
+        "unique_quote": "📘 [RRB ALP Syllabus – Complete Revised Syllabus Official Blueprint]: Toppers syllabus ke har ek topic ko ungliyon par yaad rakhte hain—indian railways ke is bade mauke ko apni lagatar mehnat aur zero-negative marking strategy se jeetein!",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "As per Official Recruitment Rules",
+        "application_fee": [],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Refer Official Notification PDF"
+        ],
+        "post_qual_rows": [
+          [
+            "RRB ALP Syllabus 2027 – Complete Revised Syllabus",
+            "Refer Official Notification PDF",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: RRB ALP Syllabus 2027 – Complete Revised Syllabus\nOverview: Official update for RRB ALP Syllabus 2027 – Complete Revised Syllabus. Verify dates, eligibility and direct links before applying.\nOrganization / Board: RRB ALP (All India / Central)\nCategory: Syllabus | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Awareness & General Science",
+            "qs": "40",
+            "marks": "40",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. Mathematics (Arithmetic & Elementary)",
+            "qs": "30",
+            "marks": "30",
+            "duration": "90 Minutes"
+          },
+          {
+            "subject": "3. General Intelligence & Reasoning",
+            "qs": "30",
+            "marks": "30",
+            "duration": "(1.5 Hours)"
+          },
+          {
+            "subject": "Total (CBT-1 / Screening Stage)",
+            "qs": "100",
+            "marks": "100",
+            "duration": "90 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
+          "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. MATHEMATICS (RRB CBT LEVEL)",
+            "topics": [
+              "Number System, Decimals, Fractions, LCM & HCF",
+              "Ratio & Proportion, Percentage, Mensuration & Time-Work",
+              "Time-Distance, Train Problems, SI & CI, Profit & Loss",
+              "Elementary Algebra, Geometry, Trigonometry & Statistics"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogies, Number & Alphabetical Series, Coding-Decoding",
+              "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency",
+              "Statement-Conclusion, Decision Making & Analytical Reasoning",
+              "Blood Relations, Direction Sense & Mirror/Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)",
+            "topics": [
+              "Physics: Motion, Laws, Optics, Electricity, Units & Magnetism",
+              "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions",
+              "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell",
+              "Space Tech (ISRO), Environment & Everyday Scientific Applications"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & RAILWAY GK",
+            "topics": [
+              "Last 12 Months National & International Current Affairs",
+              "Indian History, Freedom Struggle, Polity & Geography",
+              "Indian Railways Zones, Heritage, Transport & Govt Schemes",
+              "Sports, Awards, Books, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. NCERT SCIENCE & GENERAL AWARENESS",
+            "items": [
+              "Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)",
+              "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)",
+              "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"
+            ]
+          },
+          {
+            "title": "2. ARITHMETIC & RAILWAY MATHS",
+            "items": [
+              "Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily",
+              "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts",
+              "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"
+            ]
+          },
+          {
+            "title": "3. HIGH-ACCURACY REASONING DRILL",
+            "items": [
+              "Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily",
+              "Target 95%+ accuracy in Reasoning within 20 minutes",
+              "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"
+            ]
+          },
+          {
+            "title": "4. CBT MOCK & SKILL / PET PREP",
+            "items": [
+              "Take 1 full 90-minute CBT mock test every alternate day & track percentile",
+              "Maintain an error notebook for wrong Science & Math concepts",
+              "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"
+            ]
+          }
+        ],
+        "exam_archetype": "Railway_RRB",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "syllabus",
+        "db_category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Railway",
+        "blueprint": {
+          "db_category": "syllabus",
+          "allowed_dates": [
+            "notification_release_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": true,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "RRB ALP Syllabus 2027 – Complete Revised Syllabus",
+        "organization": "RRB ALP Syllabus 2027",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "Various Posts",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: RRB ALP Syllabus 2027 – Complete Revised Syllabus\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
+        "trace": [
+          "Skydive routed -> intent=syllabus, cat=syllabus, field=Railway",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 08:07:30 PM IST"
+      }
+    },
+    {
+      "id": "aeb733e44f0c",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "aeb733e44f0c",
+        "intent_signature": "670493e712__answer_keys",
+        "title": "CTET Dec 2026 Answer Key | CTET DEC 2026 Result Kub Aayega | CTET DEC 2026 Result Update | CTET News",
+        "dept": "CTET Dec",
+        "category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "exam_field": "Teaching",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "Official Cloud Sync",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "23 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-23",
+        "post_timestamp": 1798001069,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 84,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Refer Official Notification PDF",
+        "link": "https://ctet.nic.in",
+        "updatedAt": "2026-12-31T19:32:19.327358+05:30"
+      },
+      "original_content": {},
+      "skydive": {
+        "intent": "answer_key",
+        "db_category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Teaching",
+        "blueprint": {
+          "db_category": "answer_keys",
+          "allowed_dates": [
+            "prelims_exam_date",
+            "mains_exam_date",
+            "answer_key_date",
+            "last_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": false,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "CTET Dec 2026 Answer Key | CTET DEC 2026 Result Kub Aayega | CTET DEC 2026 Result Update | CTET News",
+        "organization": "CTET Dec 2026 Answer",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "Various Posts",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "prelims_exam_date": "",
+          "mains_exam_date": "",
+          "answer_key_date": "",
+          "last_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://ctet.nic.in/",
+        "verified_links": [
+          {
+            "url": "https://ctet.nic.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "resolved_reasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: CTET Dec 2026 Answer Key | CTET DEC 2026 Result Kub Aayega | CTET DEC 2026 Result Update | CTET News",
+        "trace": [
+          "Skydive routed -> intent=answer_key, cat=answer_keys, field=Teaching",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
+          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 08:07:31 PM IST"
+      }
+    },
+    {
+      "id": "9b506aa9e87e",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "9b506aa9e87e",
+        "intent_signature": "8ae1087f0d__syllabus",
+        "title": "UPSC Ethics का पूरा Syllabus समझो",
+        "dept": "UPSC Ethics का पूरा",
         "category": "syllabus",
         "category_label": "Syllabus",
         "primary_intent": "INTENT_SYLLABUS",
@@ -2540,48 +3422,52 @@
         "needsOfficialLinkReview": false,
         "isAutoPublished": true,
         "adminSeen": false,
-        "releaseDate": "28 Dec 2026",
+        "releaseDate": "23 Dec 2026",
         "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
         "feeLastDate": "",
         "last_date_iso": "",
-        "datePostedIso": "2026-12-28",
-        "post_timestamp": 1798413327,
+        "datePostedIso": "2026-12-23",
+        "post_timestamp": 1797985313,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
         "isClosingNear7Days": false,
         "rightEndTag": "",
         "rightEndBadgeHtml": "",
-        "rushScore": 94,
+        "rushScore": 84,
         "isTrendingTop6": false,
         "total_vacancy": "Various Posts",
         "vacancy_number": 0,
         "qual": "Refer Official Notification PDF",
         "link": "https://upsc.gov.in",
-        "updatedAt": "2026-12-31T15:32:03.668739+05:30"
+        "updatedAt": "2026-12-31T17:32:34.783144+05:30"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Official update for UPSC Ethics का पूरा Syllabus समझो. Verify dates, eligibility and direct links before applying.",
+        "summary": "Official update for UPSC Ethics का पूरा Syllabus समझो. Verify dates, eligibility and direct links before applying.",
+        "unique_quote": "📘 [UPSC Ethics का पूरा Syllabus समझो Official Blueprint]: Toppers syllabus ke har ek topic ko ungliyon par yaad rakhte hain—samvidhan, prashasan aur state-specific gk ki gehri samajh se merit mein apna naam darj karein!",
         "pay_scale": "",
         "feeGen": "",
         "feeSc": "",
-        "ageLimitText": "",
+        "ageLimitText": "As per Official Recruitment Rules",
         "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Refer Official Notification PDF"
+        ],
         "post_qual_rows": [
           [
-            "UPSC Physics Optional: Syllabus, Notes, PYQs",
+            "UPSC Ethics का पूरा Syllabus समझो",
             "Refer Official Notification PDF",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: UPSC Ethics का पूरा Syllabus समझो\nOverview: Official update for UPSC Ethics का पूरा Syllabus समझो. Verify dates, eligibility and direct links before applying.\nOrganization / Board: UPSC Ethics का पूरा (All India / Central)\nCategory: Syllabus | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
         "exam_pattern_table": [
           {
             "subject": "1. General Studies Paper-I (Prelims Screening)",
@@ -2704,8 +3590,8 @@
         }
       },
       "repaired": {
-        "title": "UPSC Physics Optional: Syllabus, Notes, PYQs",
-        "organization": "UPSC Physics Optional: Syllabus,",
+        "title": "UPSC Ethics का पूरा Syllabus समझो",
+        "organization": "UPSC Ethics का पूरा",
         "state": "All India",
         "short_summary": "",
         "qualification_summary": "",
@@ -2755,7 +3641,7 @@
         ],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: UPSC Physics Optional: Syllabus, Notes, PYQs",
+        "evidence_excerpt": "ORIGINAL TITLE: UPSC Ethics का पूरा Syllabus समझो\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
         "trace": [
           "Skydive routed -> intent=syllabus, cat=syllabus, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -2766,816 +3652,17 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:38 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:07:33 PM IST"
       }
     },
     {
-      "id": "ce3fb0a919ea",
+      "id": "7be5ee3ab355",
       "origin": "jobs_database",
       "original_post": {
-        "id": "ce3fb0a919ea",
-        "intent_signature": "4fec12fa25__latest_jobs",
-        "title": "Mumbai Police Constable Provisional Selection List 2026",
-        "dept": "Mumbai Police Constable Provisional Selection List",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Banking",
-        "job_type": "Non-Govt + Semi-Govt",
-        "sector": "non_semi_govt",
-        "state": "maharashtra",
-        "state_name": "Maharashtra",
-        "scope": "state",
-        "source": "FreeJobAlertMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "28 Dec 2026",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2026-12-28",
-        "post_timestamp": 1798396200,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 94,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Download Mumbai Police Constable Selection List PDF",
-        "link": "https://mumbaipolice.gov.in/files/Recruitment/561.pdf",
-        "updatedAt": "2026-12-31T15:31:50.146473+05:30"
-      },
-      "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [
-          [
-            "Mumbai Police Constable Provisional Selection List 2026",
-            "Download Mumbai Police Constable Selection List PDF",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Knowledge & Current Affairs",
-            "qs": "25",
-            "marks": "25",
-            "duration": "90–120 Mins"
-          },
-          {
-            "subject": "3. Elementary Mathematics",
-            "qs": "25",
-            "marks": "25",
-            "duration": "(Written CBT/OMR)"
-          },
-          {
-            "subject": "4. English / Hindi Language (+ PET / PST)",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Qualifying Ground"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
-          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. ELEMENTARY MATHEMATICS",
-            "topics": [
-              "Number System, Average, Percentage, Ratio & Proportion",
-              "Profit & Loss, Discount, Simple & Compound Interest",
-              "Time & Work, Time-Speed-Distance & Mensuration",
-              "LCM-HCF, Simplification & Basic Data Tables"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Analogy, Classification, Number & Letter Series",
-              "Coding-Decoding, Blood Relations & Direction Sense",
-              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
-              "Non-Verbal Pattern Completion & Syllogism"
-            ]
-          },
-          {
-            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
-            "topics": [
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology Basics)",
-              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
-              "Last 12 Months Current Affairs, Sports & Awards"
-            ]
-          },
-          {
-            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
-            "topics": [
-              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
-              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
-              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
-              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. WRITTEN EXAM MATHS & REASONING",
-            "items": [
-              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
-              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
-              "Keep wrong questions logged for weekend revision"
-            ]
-          },
-          {
-            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
-            "items": [
-              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
-              "Practice 20 Hindi/English grammar & vocabulary questions every day",
-              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
-            ]
-          },
-          {
-            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
-            "items": [
-              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
-              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
-              "Stay hydrated and prevent shin splints/injuries before ground test"
-            ]
-          },
-          {
-            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
-            "items": [
-              "Attempt 1 full written mock test every 2 days under exam time pressure",
-              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
-              "Verify vision & medical fitness standards mentioned in official notification"
-            ]
-          }
-        ],
-        "exam_archetype": "Police_Defence",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "final_result",
-        "db_category": "results",
-        "category_label": "Result",
-        "primary_intent": "INTENT_RESULT",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "results",
-          "allowed_dates": [
-            "prelims_exam_date",
-            "prelims_result_date",
-            "mains_exam_date",
-            "mains_result_date",
-            "interview_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "Mumbai Police Constable Provisional Selection List 2026",
-        "organization": "Mumbai Police Constable Provisional",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "Download Mumbai Police Constable Selection List PDF",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": "",
-          "mains_result_date": "",
-          "interview_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://mumbaipolice.gov.in/files/Recruitment/561.pdf",
-        "verified_links": [],
-        "verified_pdfs": [
-          {
-            "url": "https://mumbaipolice.gov.in/files/Recruitment/561.pdf",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [
-          "Missing Verified Apply/Last Date (Not Applicable for final_result)"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: Mumbai Police Constable Provisional Selection List 2026\n\nVERIFIED OFFICIAL PDF (https://mumbaipolice.gov.in/files/Recruitment/561.pdf):\n\n\nSR NO RollNo\nEXAM \nSEAT \nNO\nName Gender DOB Application Caste Application Category TOTAL MARKS SELECTION CASTE SELECTION CATEGORY\n1 110101000065687 119575 SACHIN PANDURANG KADAM M 07/06/1994 SEBC HomeGuard 123 SEBC HomeGuard\n2 110101000112934 131397 MAHESH MOHAN DANGE M 10/02/1995 NT(C) HomeGuard 123 NT(C) HomeGuard\n3 110101000104298 112768 SACHIN DATTATRAY PATIL M 29/06/1995 SEBC HomeGuard 123 SEBC HomeGuard\n4 110101000150293 124529 VIJAY HINDURAO NIKAM M 04/02/1996 OBC HomeGuard 123 OBC HomeGuard\n5 110101000093370 117540 VINAYAK SHANTARAM KALINGANE M 04/06/1996 SEBC HomeGuard 123 SEBC HomeGuard\n6 110101000124287 122794 RUSHIKESH ANIL HAKE M 17/09/1996 NT(C) HomeGuard 123 NT(C) HomeGuard\n7 110101000114145 131402 KRUSHNKANT GAHININATH NAKADE M 13/10/1997 NT(D) Project Affected 123 NT(D) Project Affected\n8 110101000098348 133076 VISHAL UTTAM WAGH M 01/01/1998 OBC HomeGuard 123 OBC HomeGuard\n9 110101000181920 123910 RUTURAJ BAJIRAO KHOT M 13/05/1998 SEBC HomeGuard 123 SEBC HomeGuard\n10 110101000175555 122798 ROHAN ANNA HANDE M 02/06/1998 NT(C) Earthquake Affected 123 NT(C) Earthquake Affected\n11 110101000112921 132121 SAMEER RIYASATHUSEN SHAIKH M 26/08/1998 EWS None 123 EWS GENERAL\n12 110101000117484 120072 AMOL ANIL YAMGAR M 09/11/1998 NT(C) HomeGuard 123 NT(C) HomeGuard\n13 110101000207010 121329 NIKHIL SANJAY UJJAINKAR M 02/02/1999 NT(B) HomeGuard 123 NT(B) HomeGuard\n14 110101000092195 125387 OMKAR ARUN SANAS M 18/09/1999 SEBC Project Affected 123 SEBC Project Affected\n15 110101000123631 128392 SAKHARAM BIRU LAMBOR M 09/02/2000 NT(C) Earthquake Affected 123 NT(C) Earthquake Affected\n16 110101000116406 119058 ROHAN SURESH BHOSALE M 23/05/2000 SEBC Police Child 123 OPEN Police Child\n17 110101000099479 113306 SURAJ CHANDRAKANT SAWANT M 09/09/2001 SEBC Earthquake Affected 123 SEBC Earthquake Affected\n18 110101000031519 123263 GANESH ANKUSH SONAVALE M 16/03/2003 SC Earthquake Affected 123 SC Earthquake Affected\n19 110101000114117 124657 AKASH NITIN CHAVAN M 07/09/2003 SEBC Earthquake Affected 123 SEBC Earthquake Affected\n20 110101000041005 113663 SACHIN BHIMARAY PUJARI M 15/12/2003 NT(C) Sportsman 123 NT(C) SPORTSMAN\n21 110101000144571 129593 SHUBHAM VINAYAK DESAI M 26/01/2004 SEBC Earthquake Affected 123 SEBC Earthquake Affected\n22 110101000075830 119480 YUVRAJ SHAMRAO PAWAR M 07/01/2005 SEBC Earthquake Affected 123 SEBC Earthquake Affected\n23 110101000043899 130183 NEETIN ARJUNRAO DESHMUKH M 01/01/1984 OBC Ex-Serviceman 122 OPEN Ex-Serviceman\n24 110101000075895 127329 VINAYAK KAILAS PATIL M 27/06/1991 OBC HomeGuard 122 OBC HomeGuard\n25 110101000142982 126800 GANESH DNYANOBA GORWE M 05/07/1992 SEBC HomeGuard 122 SEBC HomeGuard\n26 110101000183524 117087 SHIVRAJ SHAMRAO PAWAR M 03/07/1993 SEBC HomeGuard 122 SEBC HomeGuard\n27 110101000015224 127197 ROHIT SURESH TULSANKAR M 23/05/1994 OBC Project Affected 122 OBC Project Affected\n28 110101000116203 124341 AMOL MANOHAR RATHOD M 02/12/1994 VJ(A)/DT(A) Project Affected 122 VJ(A)/DT(A) Project Affected\n29 110101000117575 132779 AKASH SURESH UKIRADE M 02/10/1995 SEBC HomeGuard 122 SEBC HomeGuard\n30 110101000176849 127878 RAJENDRA POPAT SATPUTE M 02/12/1995 OBC HomeGuard 122 OBC HomeGuard\n31 110101000167904 115444 VISHAL KISAN MORE M 14/03/1996 VJ(A)/DT(A) HomeGuard 122 VJ(A)/DT(A) HomeGuard\nSR NO RollNo\nEXAM \nSEAT \nNO\nName Gender DOB Application Caste Application Category TOTAL MARKS SELECTION CASTE SELECTION CATEGORY\n32 110101000075424 124066 SHRIDHAR SANJAY KALAKE M 27/05/1996 SEBC HomeGuard 122 SEBC HomeGuard\n33 110101000179148 124533 TUSHAR SANJAY MOHITE M 13/12/1996 OBC Earthquake Affected 122 OBC Earthquake Affected\n34 110101000101488 115611 AKSHAY MAHADEV CHAVAN M 10/01/1997 SEBC HomeGuard 122 SEBC HomeGuard\n35 110101000155556 112788 SAGAR JAGAN HATKAR M 25/06/1999 NT(B) HomeGuard 122 NT(B) HomeGuard\n36 110101000091853 121184 VIJAY ASHOK JAGTAP M 11/11/2000 OBC Project Affected 122 OBC Project Affected\n37 110101000073576 118814 AKASH JAGANNATH SHIRKE M 21/06/2002 OBC Earthquake Affected 122 OBC Earthquake Affected\n38 110101000159319 124503 TEJAS SAHEBRAO CHAVAN M 08/07/2002 SC Project Affected 122 SC Project Affected\n39 110101000154592 120351 AKSHAY ARUN SALUNKHE M 13/04/2004 OBC Earthquake Affected 122 OBC Earthquake Affected\n40 110101000140843 128963 ANIL RAMDAS CHAVHAN M 07/04/1991 NT(B) HomeGuard 121 NT(B) HomeGuard\n41 110101000202624 129762 PRAKASH HARISHCHANDRA MHARSE M 15/06/1991 OBC HomeGuard 121 OBC HomeGuard\n42 110101000089854 124250 RAJENDRA TANAJI SUTAR M 21/11/1991 OBC Earthquake Affected 121 OBC Earthquake Affected\n43 110101000114670 120428 ANIKET ANANDRAO MORE M 21/10/1993 OBC HomeGuard 121 OBC HomeGuard\n44 110101000087861 124562 KUNAL PRAKASH GURAV M 07/04/1995 SEBC HomeGuard 121 SEBC HomeGuard\n45 110101000041001 130278 SUMIT GANESH AUTI M 12/04/1995 SEBC HomeGuard 121 SEBC HomeGuard\n46 110101000198137 126654 SAMEER RAMCHANDRA DHAMKE M 16/11/1995 OBC HomeGuard 121 OBC HomeGuard\n47 110101000158429 131683 VINOD DILIP MORE M 19/09/1996 OBC Project Affected 121 OBC Project Affected\n48 110101000152855 111800 ABHIJIT GOVIND PARIT M 14/01/1997 OBC HomeGuard 121 OBC HomeGuard\n49 110101000157803 114883 SWAPNIL SURESH BAIKAR M 24/02/1997 OBC HomeGuard 121 OBC HomeGuard\n50 110101000110763 113669 PANKAJ RAMESH GHUGE M 08/08/1997 NT(D) HomeGuard 121 NT(D) HomeGuard\n51 110101000152922 112187 GANPAT GAJANAN WAGH M 10/05/1998 SEBC HomeGuard 121 SEBC HomeGuard\n52 110101000191368 117355 RAJESH PARBATI MARDHEKAR M 04/07/1998 SEBC HomeGuard 121 SEBC HomeGuard\n53 110101000079831 132536 BHARAT RAMLAL SHAHU M 12/08/1999 OBC HomeGuard 121 OBC HomeGuard\n54 110101000130225 133222 TUSHAR CHANDRAKANT ADHALE M 18/08/1999 SC HomeGuard 121 SC HomeGuard\n55 110101000042571 116497 RIYAJ JAMAL SHAIKH M 22/03/2000 EWS None 121 EWS GENERAL\n56 110101000144802 128425 ANIKET RAMESH SALUKHE M 02/01/2003 SEBC Earthquake Affected 121 SEBC Earthquake Affected\n57 110101000141327 114737 SWAPNIL BHARAT CHORGHE M 30/01/2003 OBC Project Affected 121 OBC Project Affected\n58 110101000030226 121759 PRAJVAL GANESH MANE M 22/08/2003 OBC Sportsman 121 OBC SPORTSMAN\n59 110101000098099 123847 VIVEK VILAS KAMBLE M 21/10/2003 SC Police Child 121 OPEN Police Child\n60 110101000137557 113148 VIJAY VASANT SANGAMNERE M 15/02/1992 OBC HomeGuard 120 OBC HomeGuard\n61 110101000090343 120332 NOGESHWAR PURUSHOTTAM HATWAR M 08/05/1993 OBC HomeGuard 120 OBC HomeGuard\n62 110101000043676 115344 ROHIT SUDHAKAR SALE M 24/08/1994 SC HomeGuard 120 SC HomeGuard\n63 110101000163801 123003 PRADEEP UTTAM JAWAK M 23/11/1994 OBC HomeGuard 120 OBC HomeGuard\n64 110101000066970 112080 CHETAN PANDURANG LIHE M 08/09/1996 OBC HomeGuard 120 OBC HomeGuard\n65 110101000019497 129144 SUMEET VISHNU RATHOD M 05/10/1996 VJ(A)/DT(A) HomeGuard 120 VJ(A)/DT(A) HomeGuard\n66 110101000097200 115105 KIRAN VENKAT TARE M 10/12/1996 SEBC Earthquake Affected 120 SEBC Earthquake Affected\nSR NO RollNo\nEXAM \nSEAT \nNO\nName Gender DOB Application Caste Application Category TOTAL MARKS SELECTION CASTE SELECTION CATEGORY\n67 110101000101829 132716 PAVAN ANANDA WAGH M 09/03/1997 OBC HomeGuard 120 OBC HomeGuard\n68 110101000169902 127997 GORAKH VITTHAL BHANGE M 17/03/1997 OBC HomeGuard 120 OBC HomeGuard\n69 110101000176816 116768 SOPAN BHAGAVAN SHINDE M 29/03/1997 OBC HomeGuard 120 OBC HomeGuard\n70 110101000092728 125845 VIJAY SANJAY SHINDE M 30/12/1998 OBC HomeGuard 120 OBC HomeGuard\n71 110101000145349 111965 ANIL SHANKAR PATIL M 15/06/1999 OBC HomeGuard 120 OBC HomeGuard\n72 110101000134593 117925 LAKHAN DATTATRAY KUCHEKAR M 20/08/2002 SC ANATH(I) 120 SC ANATH(I)\n73 110101000193001 129653 SAHIL MAHENDRA JAMSANDEKAR M 15/12/2002 SC Police Child 120 OPEN Police Child\n74 110101000116261 112121 DIGNESH NAVJIVAN PATIL M 03/01/2003 OBC ANATH(NI) 120 OBC ANATH(NI)\n75 110101000158062 127479 SHRIRAM PANDURANG CHHADIDAR M 06/06/2006 OBC Project Affected 120 OBC Proj",
-        "trace": [
-          "Skydive routed -> intent=final_result, cat=results, field=Police_Defence",
-          "Parsed official PDF (10196 chars)",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:42 PM IST"
-      }
-    },
-    {
-      "id": "09cdf46c0df0",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "09cdf46c0df0",
-        "intent_signature": "c9f9899578__syllabus",
-        "title": "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern",
-        "dept": "NABARD Grade A vs RBI Grade A",
-        "category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
-        "exam_field": "Banking",
-        "job_type": "Non-Govt + Semi-Govt",
-        "sector": "non_semi_govt",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "Official Cloud Sync",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 80,
-        "reviewReasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "27 Dec 2026",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2026-12-27",
-        "post_timestamp": 1798353022,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 72,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Refer Official Notification PDF",
-        "link": "https://opportunities.rbi.org.in",
-        "updatedAt": "2026-12-31T17:32:34.781832+05:30"
-      },
-      "original_content": {
-        "overview": "Official update for NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern. Verify dates, eligibility and direct links before applying.",
-        "summary": "Official update for NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern. Verify dates, eligibility and direct links before applying.",
-        "unique_quote": "🧭 [NABARD Grade A vs RBI Grade A -27: Eligibility Exam Pattern Decoder]: Official syllabus print karke aaj se speed math, di aur seating puzzles par aaj se apni pakad lohe jaisi banayein!",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "As per Official Recruitment Rules",
-        "application_fee": [],
-        "age_criteria": [
-          "As per Official Recruitment Rules"
-        ],
-        "eligibility_list": [
-          "Refer Official Notification PDF"
-        ],
-        "post_qual_rows": [
-          [
-            "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern",
-            "Refer Official Notification PDF",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern\nOverview: Official update for NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern. Verify dates, eligibility and direct links before applying.\nOrganization / Board: NABARD Grade A vs RBI Grade A (All India / Central)\nCategory: Syllabus | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
-        "exam_pattern_table": [
-          {
-            "subject": "1. English Language",
-            "qs": "30",
-            "marks": "30",
-            "duration": "20 Mins (Sectional)"
-          },
-          {
-            "subject": "2. Quantitative Aptitude / Data Interpretation",
-            "qs": "35",
-            "marks": "35",
-            "duration": "20 Mins (Sectional)"
-          },
-          {
-            "subject": "3. Reasoning Ability & Puzzles",
-            "qs": "35",
-            "marks": "35",
-            "duration": "20 Mins (Sectional)"
-          },
-          {
-            "subject": "Mains: GA / Banking + DI + Reasoning + English",
-            "qs": "155–190",
-            "marks": "200",
-            "duration": "160–180 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online CBT (Prelims + Mains) with strict sectional timing; PO/Officer posts include Interview.",
-          "Negative Marking: 0.25 (1/4th) mark deducted per wrong answer; sectional & overall cut-offs apply."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE & DI",
-            "topics": [
-              "Simplification, Approximation, Number Series & Quadratic Equations",
-              "Data Interpretation (Bar, Line, Pie, Caselet & Missing DI)",
-              "Percentage, Ratio, Profit-Loss, SI/CI & Mixture-Alligation",
-              "Time & Work, Pipe-Cistern, Boat-Stream, Mensuration & Probability"
-            ]
-          },
-          {
-            "title": "2. REASONING ABILITY & PUZZLES",
-            "topics": [
-              "Seating Arrangement (Linear, Circular, Square, Uncertain)",
-              "Floor, Flat, Box, Day/Month & Designation Puzzles",
-              "Syllogism, Inequality, Blood Relation & Direction Sense",
-              "Input-Output, Coding-Decoding & Critical Reasoning (Mains)"
-            ]
-          },
-          {
-            "title": "3. ENGLISH LANGUAGE & DESCRIPTIVE",
-            "topics": [
-              "Reading Comprehension (Inference, Tone & Vocabulary)",
-              "Cloze Test, Para-Jumbles, Connectors & Sentence Rearrangement",
-              "Error Spotting, Phrase Replacement & Fillers",
-              "Descriptive Letter & Essay Writing (for PO / Officer Mains)"
-            ]
-          },
-          {
-            "title": "4. BANKING, FINANCIAL & CURRENT AWARENESS",
-            "topics": [
-              "RBI Monetary Policy, Repo/CRR/SLR, Basel Norms & NPAs",
-              "Digital Banking (UPI, NPCI, CBDC), SEBI & Insurance Terms",
-              "Last 6 Months Banking, Economy & Union Budget Current Affairs",
-              "Static Banking (Bank HQs, Taglines, Committees & Summits)"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. SPEED MATH & DATA INTERPRETATION",
-            "items": [
-              "Revise Squares 1–50, Cubes 1–30, Percentage-Fraction chart & Vedic calculations daily",
-              "Solve 20 Simplification/Approximation + 10 Number Series + 10 Quadratic equations daily",
-              "Practice 3 Prelims DI sets + 1 Mains Caselet DI set with timer"
-            ]
-          },
-          {
-            "title": "2. PUZZLES & SEATING ARRANGEMENT",
-            "items": [
-              "Solve 5 timed Puzzles (Floor, Box, Circular, Linear, Variable-based) every morning",
-              "Practice 15 miscellaneous questions (Syllogism, Inequality, Coding, Direction)",
-              "Focus on zero-re-reading diagram method for Mains-level puzzles"
-            ]
-          },
-          {
-            "title": "3. BANKING & FINANCIAL AWARENESS",
-            "items": [
-              "Revise daily Banking/RBI/SEBI news & last 6 months capsule systematically",
-              "Read 1 editorial/economic passage daily for RC speed & descriptive essay ideas",
-              "Solve 25 Banking & Economy MCQs daily and note RBI circular figures"
-            ]
-          },
-          {
-            "title": "4. SECTIONAL TIMED MOCK & ANALYSIS",
-            "items": [
-              "Attempt 1 full Prelims/Mains mock test daily under strict 20-min sectional timers",
-              "Analyze question selection strategy (skip traps vs high-accuracy score boosters)",
-              "For Interview stage: prepare banking terms, HR profile & current economic issues"
-            ]
-          }
-        ],
-        "exam_archetype": "Banking_Insurance",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "syllabus",
-        "db_category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
-        "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Banking",
-        "blueprint": {
-          "db_category": "syllabus",
-          "allowed_dates": [
-            "notification_release_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": false,
-          "include_eligibility": true,
-          "include_dv_docs": false
-        }
-      },
-      "repaired": {
-        "title": "NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern",
-        "organization": "NABARD Grade A vs",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://opportunities.rbi.org.in/",
-        "verified_links": [
-          {
-            "url": "https://opportunities.rbi.org.in/",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "resolved_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: NABARD Grade A vs RBI Grade A 2026-27: Eligibility, Syllabus, Salary, Job Profile & Pattern\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
-        "trace": [
-          "Skydive routed -> intent=syllabus, cat=syllabus, field=Banking",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:45 PM IST"
-      }
-    },
-    {
-      "id": "c420bfdb094a",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "c420bfdb094a",
-        "intent_signature": "ef1723b445__syllabus",
-        "title": "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details",
-        "dept": "UPSI/ UP Police ASI",
-        "category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
-        "exam_field": "Banking",
-        "job_type": "Non-Govt + Semi-Govt",
-        "sector": "non_semi_govt",
-        "state": "up",
-        "state_name": "Uttar Pradesh",
-        "scope": "state",
-        "source": "Official Cloud Sync",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 80,
-        "reviewReasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "26 Dec 2026",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2026-12-26",
-        "post_timestamp": 1798279580,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 90,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Refer Official Notification PDF",
-        "link": "https://uppbpb.gov.in",
-        "updatedAt": "2026-12-31T17:32:34.778346+05:30"
-      },
-      "original_content": {
-        "overview": "Official update for UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details. Verify dates, eligibility and direct links before applying.",
-        "summary": "Official update for UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details. Verify dates, eligibility and direct links before applying.",
-        "unique_quote": "🧭 [UPSI/ UP Police ASI | UPP Maths Complete Sylla Exam Pattern Decoder]: Official syllabus print karke aaj se sectional timing, quadratic equations aur banking awareness ki har bariki ko apni taqat banayein!",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "As per Official Recruitment Rules",
-        "application_fee": [],
-        "age_criteria": [
-          "As per Official Recruitment Rules"
-        ],
-        "eligibility_list": [
-          "Refer Official Notification PDF"
-        ],
-        "post_qual_rows": [
-          [
-            "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details",
-            "Refer Official Notification PDF",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details\nOverview: Official update for UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details. Verify dates, eligibility and direct links before applying.\nOrganization / Board: UPSI/ UP Police ASI (Uttar Pradesh)\nCategory: Syllabus | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Knowledge & Current Affairs",
-            "qs": "25",
-            "marks": "25",
-            "duration": "90–120 Mins"
-          },
-          {
-            "subject": "3. Elementary Mathematics",
-            "qs": "25",
-            "marks": "25",
-            "duration": "(Written CBT/OMR)"
-          },
-          {
-            "subject": "4. English / Hindi Language (+ PET / PST)",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Qualifying Ground"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
-          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. ELEMENTARY MATHEMATICS",
-            "topics": [
-              "Number System, Average, Percentage, Ratio & Proportion",
-              "Profit & Loss, Discount, Simple & Compound Interest",
-              "Time & Work, Time-Speed-Distance & Mensuration",
-              "LCM-HCF, Simplification & Basic Data Tables"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Analogy, Classification, Number & Letter Series",
-              "Coding-Decoding, Blood Relations & Direction Sense",
-              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
-              "Non-Verbal Pattern Completion & Syllogism"
-            ]
-          },
-          {
-            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
-            "topics": [
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology Basics)",
-              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
-              "Last 12 Months Current Affairs, Sports & Awards"
-            ]
-          },
-          {
-            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
-            "topics": [
-              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
-              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
-              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
-              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. WRITTEN EXAM MATHS & REASONING",
-            "items": [
-              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
-              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
-              "Keep wrong questions logged for weekend revision"
-            ]
-          },
-          {
-            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
-            "items": [
-              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
-              "Practice 20 Hindi/English grammar & vocabulary questions every day",
-              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
-            ]
-          },
-          {
-            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
-            "items": [
-              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
-              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
-              "Stay hydrated and prevent shin splints/injuries before ground test"
-            ]
-          },
-          {
-            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
-            "items": [
-              "Attempt 1 full written mock test every 2 days under exam time pressure",
-              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
-              "Verify vision & medical fitness standards mentioned in official notification"
-            ]
-          }
-        ],
-        "exam_archetype": "Police_Defence",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "syllabus",
-        "db_category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
-        "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "syllabus",
-          "allowed_dates": [
-            "notification_release_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": false,
-          "include_eligibility": true,
-          "include_dv_docs": false
-        }
-      },
-      "repaired": {
-        "title": "UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details",
-        "organization": "UPSI/ UP Police ASI",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://uppbpb.gov.in/",
-        "verified_links": [
-          {
-            "url": "https://uppbpb.gov.in/",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "resolved_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: UPSI/ UP Police ASI 2026 | UPP Maths Complete Syllabus | क्या पढ़े? कितना पढ़े? | Complete Details\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
-        "trace": [
-          "Skydive routed -> intent=syllabus, cat=syllabus, field=Police_Defence",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:47 PM IST"
-      }
-    },
-    {
-      "id": "20fcf0603968",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "20fcf0603968",
-        "intent_signature": "f2877e6dc7__answer_keys",
-        "title": "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download",
-        "dept": "CBSE CTET December",
+        "id": "7be5ee3ab355",
+        "intent_signature": "6ed8178276__answer_keys",
+        "title": "CTET December 2026 Answer Key, OMR Sheet Release Update",
+        "dept": "CTET December",
         "category": "answer_keys",
         "category_label": "Answer Key",
         "primary_intent": "INTENT_ANSWER_KEY",
@@ -3595,48 +3682,52 @@
         "needsOfficialLinkReview": false,
         "isAutoPublished": true,
         "adminSeen": false,
-        "releaseDate": "24 Dec 2026",
+        "releaseDate": "23 Dec 2026",
         "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
         "feeLastDate": "",
         "last_date_iso": "",
-        "datePostedIso": "2026-12-24",
-        "post_timestamp": 1798108045,
+        "datePostedIso": "2026-12-23",
+        "post_timestamp": 1797964200,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
         "isClosingNear7Days": false,
         "rightEndTag": "",
         "rightEndBadgeHtml": "",
-        "rushScore": 88,
+        "rushScore": 84,
         "isTrendingTop6": false,
         "total_vacancy": "Various Posts",
         "vacancy_number": 0,
         "qual": "Refer Official Notification PDF",
         "link": "https://ctet.nic.in",
-        "updatedAt": "2026-12-31T15:32:03.060324+05:30"
+        "updatedAt": "2026-12-31T17:32:34.220626+05:30"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Official update for CTET December 2026 Answer Key, OMR Sheet Release Update. Verify dates, eligibility and direct links before applying.",
+        "summary": "Official update for CTET December 2026 Answer Key, OMR Sheet Release Update. Verify dates, eligibility and direct links before applying.",
+        "unique_quote": "🔍 [CTET December Answer Key, OMR Sheet Release Up Response Sheet Audit]: Har ek sawal ka post-mortem karein, apna raw score janchein aur agle charan ke liye child development pedagogy aur core subject ke har concept ko classroom example ki tarah samjhein!",
         "pay_scale": "",
         "feeGen": "",
         "feeSc": "",
-        "ageLimitText": "",
+        "ageLimitText": "As per Official Recruitment Rules",
         "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Refer Official Notification PDF"
+        ],
         "post_qual_rows": [
           [
-            "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download",
+            "CTET December 2026 Answer Key, OMR Sheet Release Update",
             "Refer Official Notification PDF",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: CTET December 2026 Answer Key, OMR Sheet Release Update\nOverview: Official update for CTET December 2026 Answer Key, OMR Sheet Release Update. Verify dates, eligibility and direct links before applying.\nOrganization / Board: CTET December (All India / Central)\nCategory: Answer Key | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
         "exam_pattern_table": [
           {
             "subject": "1. Core Teaching Subject / Domain Specialization",
@@ -3760,8 +3851,8 @@
         }
       },
       "repaired": {
-        "title": "CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download",
-        "organization": "CBSE CTET December answer",
+        "title": "CTET December 2026 Answer Key, OMR Sheet Release Update",
+        "organization": "CTET December 2026 Answer",
         "state": "All India",
         "short_summary": "",
         "qualification_summary": "",
@@ -3812,7 +3903,7 @@
         ],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: CBSE CTET December answer key 2026 at ctet.nic.in soon; know how to download",
+        "evidence_excerpt": "ORIGINAL TITLE: CTET December 2026 Answer Key, OMR Sheet Release Update\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
         "trace": [
           "Skydive routed -> intent=answer_key, cat=answer_keys, field=Teaching",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
@@ -3823,26 +3914,26 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:04:50 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:07:34 PM IST"
       }
     },
     {
-      "id": "1a1e1024d7c0",
+      "id": "3a8230fd7d2d",
       "origin": "jobs_database",
       "original_post": {
-        "id": "1a1e1024d7c0",
-        "intent_signature": "575377b426__syllabus",
-        "title": "RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking",
-        "dept": "RRB Technician",
-        "category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
-        "exam_field": "Railway",
+        "id": "3a8230fd7d2d",
+        "intent_signature": "ef6756ed65__answer_keys",
+        "title": "BPSC Assistant Director Answer Key 2026: Steps to Download & Calculate Marks",
+        "dept": "BPSC Assistant Director",
+        "category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "exam_field": "State_PSC_Civil",
         "job_type": "Govt",
         "sector": "govt_only",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
+        "state": "bihar",
+        "state_name": "Bihar",
+        "scope": "state",
         "source": "Official Cloud Sync",
         "status": "review",
         "isVerified": false,
@@ -3853,32 +3944,32 @@
         "needsOfficialLinkReview": false,
         "isAutoPublished": true,
         "adminSeen": false,
-        "releaseDate": "24 Dec 2026",
+        "releaseDate": "22 Dec 2026",
         "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
         "feeLastDate": "",
         "last_date_iso": "",
-        "datePostedIso": "2026-12-24",
-        "post_timestamp": 1798103168,
+        "datePostedIso": "2026-12-22",
+        "post_timestamp": 1797934190,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
         "isClosingNear7Days": false,
         "rightEndTag": "",
         "rightEndBadgeHtml": "",
-        "rushScore": 86,
+        "rushScore": 82,
         "isTrendingTop6": false,
         "total_vacancy": "Various Posts",
         "vacancy_number": 0,
         "qual": "Refer Official Notification PDF",
-        "link": "https://www.rrbcdg.gov.in",
-        "updatedAt": "2026-12-31T17:32:34.786753+05:30"
+        "link": "https://bpsc.bihar.gov.in",
+        "updatedAt": "2026-12-31T17:32:34.222823+05:30"
       },
       "original_content": {
-        "overview": "Official update for RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking. Verify dates, eligibility and direct links before applying.",
-        "summary": "Official update for RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking. Verify dates, eligibility and direct links before applying.",
-        "unique_quote": "📘 [RRB Technician Exam Pattern : Grade 1 & Grade  Official Blueprint]: Toppers syllabus ke har ek topic ko ungliyon par yaad rakhte hain—ncert science, maths aur reasoning ke har ek topic ko apna sabse bada hathiyar banayein!",
+        "overview": "Official update for BPSC Assistant Director Answer Key 2026: Steps to Download & Calculate Marks. Verify dates, eligibility and direct links before applying.",
+        "summary": "Official update for BPSC Assistant Director Answer Key 2026: Steps to Download & Calculate Marks. Verify dates, eligibility and direct links before applying.",
+        "unique_quote": "📊 [BPSC Assistant Director Answer Key : Steps to  Answer Key Out]: Apni OMR/Response Sheet abhi milayein aur Mains/DV ke liye samvidhan, prashasan aur state-specific gk ki gehri samajh se merit mein apna naam darj karein!",
         "pay_scale": "",
         "feeGen": "",
         "feeSc": "",
@@ -3892,143 +3983,138 @@
         ],
         "post_qual_rows": [
           [
-            "RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking",
+            "BPSC Assistant Director Answer Key 2026: Steps to Download & Calculate Marks",
             "Refer Official Notification PDF",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking\nOverview: Official update for RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking. Verify dates, eligibility and direct links before applying.\nOrganization / Board: RRB Technician (All India / Central)\nCategory: Syllabus | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
+        "plain_short_description": "Post Title: BPSC Assistant Director Answer Key 2026: Steps to Download & Calculate Marks\nOverview: Official update for BPSC Assistant Director Answer Key 2026: Steps to Download & Calculate Marks. Verify dates, eligibility and direct links before applying.\nOrganization / Board: BPSC Assistant Director (Bihar)\nCategory: Answer Key | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
         "exam_pattern_table": [
           {
-            "subject": "1. General Awareness & General Science",
-            "qs": "40",
-            "marks": "40",
-            "duration": "Combined"
+            "subject": "1. General Studies Paper-I (Prelims Screening)",
+            "qs": "100–150",
+            "marks": "150–200",
+            "duration": "2 Hours"
           },
           {
-            "subject": "2. Mathematics (Arithmetic & Elementary)",
-            "qs": "30",
-            "marks": "30",
-            "duration": "90 Minutes"
+            "subject": "2. CSAT / Aptitude Paper-II (Qualifying)",
+            "qs": "80–100",
+            "marks": "200",
+            "duration": "2 Hours"
           },
           {
-            "subject": "3. General Intelligence & Reasoning",
-            "qs": "30",
-            "marks": "30",
-            "duration": "(1.5 Hours)"
-          },
-          {
-            "subject": "Total (CBT-1 / Screening Stage)",
-            "qs": "100",
-            "marks": "100",
-            "duration": "90 Mins"
+            "subject": "3. Mains Written Papers + Personality Interview",
+            "qs": "Descriptive",
+            "marks": "Merit Stage",
+            "duration": "Multi-Day"
           }
         ],
         "exam_pattern_highlights": [
-          "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
-          "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial."
+          "Exam Mode: 3-Tier Civil Services Selection (Prelims Objective → Mains Written → Personality Test / Interview).",
+          "Negative Marking: 1/3rd mark deduction in Prelims; State-specific History, Geography & Schemes carry 25%–35% weightage."
         ],
         "syllabus_cards": [
           {
-            "title": "1. MATHEMATICS (RRB CBT LEVEL)",
+            "title": "1. INDIAN POLITY, HISTORY & CULTURE",
             "topics": [
-              "Number System, Decimals, Fractions, LCM & HCF",
-              "Ratio & Proportion, Percentage, Mensuration & Time-Work",
-              "Time-Distance, Train Problems, SI & CI, Profit & Loss",
-              "Elementary Algebra, Geometry, Trigonometry & Statistics"
+              "Indian Constitution, Parliament, Federalism & Panchayati Raj",
+              "Ancient, Medieval & Modern Indian History & Freedom Movement",
+              "Art, Culture, Architecture & Social Reform Movements",
+              "Governance, Public Policy & Constitutional Bodies"
             ]
           },
           {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "title": "2. GEOGRAPHY, ENVIRONMENT & ECOLOGY",
             "topics": [
-              "Analogies, Number & Alphabetical Series, Coding-Decoding",
-              "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency",
-              "Statement-Conclusion, Decision Making & Analytical Reasoning",
-              "Blood Relations, Direction Sense & Mirror/Embedded Figures"
+              "Physical, Indian & World Geography, Climate & Rivers",
+              "Biodiversity, Climate Change, National Parks & Ramsar Sites",
+              "Environmental Acts, Disaster Management & Sustainable Dev",
+              "State-Specific Physical Features, Agriculture & Minerals"
             ]
           },
           {
-            "title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)",
+            "title": "3. INDIAN ECONOMY, SCIENCE & STATE SPECIAL",
             "topics": [
-              "Physics: Motion, Laws, Optics, Electricity, Units & Magnetism",
-              "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions",
-              "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell",
-              "Space Tech (ISRO), Environment & Everyday Scientific Applications"
+              "National Income, Inflation, RBI, Union & State Budgets",
+              "Government Welfare Schemes, NITI Aayog & Social Sectors",
+              "Science & Tech (ISRO, Biotech, AI, Defence & Everyday Science)",
+              "State History, Administration, Economy & Current Affairs"
             ]
           },
           {
-            "title": "4. GENERAL AWARENESS & RAILWAY GK",
+            "title": "4. CSAT, COMPREHENSION & ETHICS / ESSAY",
             "topics": [
-              "Last 12 Months National & International Current Affairs",
-              "Indian History, Freedom Struggle, Polity & Geography",
-              "Indian Railways Zones, Heritage, Transport & Govt Schemes",
-              "Sports, Awards, Books, Culture & Static GK"
+              "Reading Comprehension, Logical Reasoning & Decision Making",
+              "Basic Numeracy & Data Interpretation (Class 10 Level)",
+              "Mains Essay Writing, Ethics & Case Studies",
+              "Current National & International Events (Last 12–18 Months)"
             ]
           }
         ],
         "prep_checklist_cards": [
           {
-            "title": "1. NCERT SCIENCE & GENERAL AWARENESS",
+            "title": "1. STANDARD GS & NCERT FOUNDATION",
             "items": [
-              "Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)",
-              "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)",
-              "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"
+              "Revise Polity, Modern History, Geography & Economy standard sources daily",
+              "Solve 50 previous-year UPSC / State PSC Prelims MCQs with option elimination",
+              "Maintain crisp micro-notes on Constitutional Articles & Committees"
             ]
           },
           {
-            "title": "2. ARITHMETIC & RAILWAY MATHS",
+            "title": "2. STATE SPECIAL GK & BUDGET SCHEMES",
             "items": [
-              "Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily",
-              "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts",
-              "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"
+              "Study State-specific History, Geography, Tribes, Art & Administrative structure",
+              "Revise latest Economic Survey, Union & State Budgets & flagship schemes",
+              "Cover last 12 months National, International & State Current Affairs"
             ]
           },
           {
-            "title": "3. HIGH-ACCURACY REASONING DRILL",
+            "title": "3. CSAT & MAINS ANSWER WRITING",
             "items": [
-              "Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily",
-              "Target 95%+ accuracy in Reasoning within 20 minutes",
-              "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"
+              "Practice 2 Comprehension passages + 15 CSAT reasoning/math questions daily",
+              "Write 2 structured Mains answers (Intro–Body–Data–Way Forward) daily",
+              "Incorporate Supreme Court judgments, committee names & maps in answers"
             ]
           },
           {
-            "title": "4. CBT MOCK & SKILL / PET PREP",
+            "title": "4. FULL PRELIMS / MAINS MOCK & REVIEW",
             "items": [
-              "Take 1 full 90-minute CBT mock test every alternate day & track percentile",
-              "Maintain an error notebook for wrong Science & Math concepts",
-              "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"
+              "Attempt 1 full 2-hour GS mock every weekend & analyze accuracy vs attempts",
+              "Revise wrong-question notebook every Sunday to lock high-yield facts",
+              "For Interview: prepare DAF profile, state issues & balanced policy opinions"
             ]
           }
         ],
-        "exam_archetype": "Railway_RRB",
+        "exam_archetype": "Civil_State_PSC",
         "dossier_post_specific_v2": true
       },
       "skydive": {
-        "intent": "syllabus",
-        "db_category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
+        "intent": "answer_key",
+        "db_category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
         "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Railway",
+        "exam_field": "State_PSC_Civil",
         "blueprint": {
-          "db_category": "syllabus",
+          "db_category": "answer_keys",
           "allowed_dates": [
-            "notification_release_date",
             "prelims_exam_date",
-            "mains_exam_date"
+            "mains_exam_date",
+            "answer_key_date",
+            "last_date"
           ],
           "need_apply_or_last_date": false,
           "include_fees": false,
           "include_age": false,
           "include_vacancies": false,
-          "include_eligibility": true,
+          "include_eligibility": false,
           "include_dv_docs": false
         }
       },
       "repaired": {
-        "title": "RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking",
-        "organization": "RRB Technician Exam Pattern",
+        "title": "BPSC Assistant Director Answer Key 2026",
+        "organization": "BPSC Assistant Director Answer",
         "state": "All India",
         "short_summary": "",
         "qualification_summary": "",
@@ -4036,9 +4122,10 @@
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
-          "notification_release_date": "",
           "prelims_exam_date": "",
-          "mains_exam_date": ""
+          "mains_exam_date": "",
+          "answer_key_date": "",
+          "last_date": ""
         },
         "fee_last_date": "",
         "category_wise_fees": {
@@ -4056,8 +4143,16 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
+        "best_official_url": "https://bpsc.bihar.gov.in/",
+        "verified_links": [
+          {
+            "url": "https://bpsc.bihar.gov.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
         "verified_pdfs": []
       },
       "stage1_meta": {
@@ -4065,14 +4160,14 @@
         "original_reasons": [
           "Cloud News Backup — Needs Official Date & Link Audit"
         ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
+        "resolved_reasons": [
           "Cloud News Backup — Needs Official Date & Link Audit"
         ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: RRB Technician Exam Pattern 2027: Grade 1 & Grade 3 CBT, Subject-Wise Marks and Negative Marking\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: BPSC Assistant Director Answer Key 2026\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
         "trace": [
-          "Skydive routed -> intent=syllabus, cat=syllabus, field=Railway",
+          "Skydive routed -> intent=answer_key, cat=answer_keys, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
           "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
           "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
@@ -4081,263 +4176,7 @@
           "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 08:05:02 PM IST"
-      }
-    },
-    {
-      "id": "67f8b26b78f3",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "67f8b26b78f3",
-        "intent_signature": "be6be36942__syllabus",
-        "title": "RRB Station Master Exam Date 2026🔥| Station Master Syllabus, Exam Pattern & Complete Strategy 2026",
-        "dept": "RRB Station Master",
-        "category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "exam_field": "Railway",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "Official Cloud Sync",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 80,
-        "reviewReasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "24 Dec 2026",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2026-12-24",
-        "post_timestamp": 1798094694,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 86,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Refer Official Notification PDF",
-        "link": "https://www.rrbcdg.gov.in",
-        "updatedAt": "2026-12-31T15:32:03.657358+05:30"
-      },
-      "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [
-          [
-            "RRB Station Master Exam Date 2026🔥| Station Master Syllabus, Exam Pattern & Complete Strategy 2026",
-            "Refer Official Notification PDF",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Awareness & General Science",
-            "qs": "40",
-            "marks": "40",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. Mathematics (Arithmetic & Elementary)",
-            "qs": "30",
-            "marks": "30",
-            "duration": "90 Minutes"
-          },
-          {
-            "subject": "3. General Intelligence & Reasoning",
-            "qs": "30",
-            "marks": "30",
-            "duration": "(1.5 Hours)"
-          },
-          {
-            "subject": "Total (CBT-1 / Screening Stage)",
-            "qs": "100",
-            "marks": "100",
-            "duration": "90 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
-          "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. MATHEMATICS (RRB CBT LEVEL)",
-            "topics": [
-              "Number System, Decimals, Fractions, LCM & HCF",
-              "Ratio & Proportion, Percentage, Mensuration & Time-Work",
-              "Time-Distance, Train Problems, SI & CI, Profit & Loss",
-              "Elementary Algebra, Geometry, Trigonometry & Statistics"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Analogies, Number & Alphabetical Series, Coding-Decoding",
-              "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency",
-              "Statement-Conclusion, Decision Making & Analytical Reasoning",
-              "Blood Relations, Direction Sense & Mirror/Embedded Figures"
-            ]
-          },
-          {
-            "title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)",
-            "topics": [
-              "Physics: Motion, Laws, Optics, Electricity, Units & Magnetism",
-              "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions",
-              "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell",
-              "Space Tech (ISRO), Environment & Everyday Scientific Applications"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & RAILWAY GK",
-            "topics": [
-              "Last 12 Months National & International Current Affairs",
-              "Indian History, Freedom Struggle, Polity & Geography",
-              "Indian Railways Zones, Heritage, Transport & Govt Schemes",
-              "Sports, Awards, Books, Culture & Static GK"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. NCERT SCIENCE & GENERAL AWARENESS",
-            "items": [
-              "Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)",
-              "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)",
-              "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"
-            ]
-          },
-          {
-            "title": "2. ARITHMETIC & RAILWAY MATHS",
-            "items": [
-              "Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily",
-              "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts",
-              "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"
-            ]
-          },
-          {
-            "title": "3. HIGH-ACCURACY REASONING DRILL",
-            "items": [
-              "Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily",
-              "Target 95%+ accuracy in Reasoning within 20 minutes",
-              "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"
-            ]
-          },
-          {
-            "title": "4. CBT MOCK & SKILL / PET PREP",
-            "items": [
-              "Take 1 full 90-minute CBT mock test every alternate day & track percentile",
-              "Maintain an error notebook for wrong Science & Math concepts",
-              "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"
-            ]
-          }
-        ],
-        "exam_archetype": "Railway_RRB",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "admit_card",
-        "db_category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Railway",
-        "blueprint": {
-          "db_category": "admit_cards",
-          "allowed_dates": [
-            "notification_release_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "RRB Station Master Exam Date 2026🔥| Station Master Syllabus, Exam Pattern & Complete Strategy 2026",
-        "organization": "RRB Station Master Exam",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: RRB Station Master Exam Date 2026🔥| Station Master Syllabus, Exam Pattern & Complete Strategy 2026",
-        "trace": [
-          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Railway",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 08:05:13 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 08:07:36 PM IST"
       }
     }
   ]
