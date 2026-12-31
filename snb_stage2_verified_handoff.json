@@ -1,12 +1,903 @@
 {
   "schema_version": "1.0",
   "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "01 Jan 2027, 02:16:35 AM IST",
+  "generated_at_ist": "01 Jan 2027, 04:16:17 AM IST",
   "total_transferred": 8,
   "stage1_fully_repaired": 4,
-  "quarantined_this_run": 43,
-  "remaining_review_backlog": 140,
+  "quarantined_this_run": 45,
+  "remaining_review_backlog": 166,
   "items": [
+    {
+      "id": "80d3e6c6d2ba",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "80d3e6c6d2ba",
+        "intent_signature": "78e3d6dca8__latest_jobs",
+        "title": "CRPF Paramedical Staff Online Form 2027",
+        "dept": "CRPF Paramedical Staff",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Railway",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798754492,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "02",
+        "link": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+        "updatedAt": "2027-01-01T03:31:52.764143+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "⚡ [CRPF Paramedical Staff Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—multi-shift normalization mein 85+ raw score lane ke liye aaj se roz timed cbt practice karein!",
+        "pay_scale": "",
+        "feeGen": "For UR/ EWS/ OBC : ₹ 200/- Group-B",
+        "feeSc": "For UR/ EWS/ OBC : ₹ 100/- Group-C",
+        "ageLimitText": "Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)",
+        "application_fee": [
+          "For UR/ EWS/ OBC : ₹ 200/- Group-B",
+          "For UR/ EWS/ OBC : ₹ 100/- Group-C",
+          "For SC / ST / Female : ₹ 00/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 18 – 20 Years (Post Wise)",
+          "Maximum Age : 23 – 30 Years (Post Wise)",
+          "For Age Relaxation Read the Official Notification.",
+          "CRPF provides age relaxation for the Paramedical Staff position as per their regulations."
+        ],
+        "eligibility_list": [
+          "CRPF provides age relaxation for the Paramedical Staff position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "B.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.",
+          "Sub-Inspector (Staff Nurse) 12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+          "12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+          "ASI (Physiotherapist) 10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+          "10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+          "ASI (Operation Theatre Technician) Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training."
+        ],
+        "post_qual_rows": [
+          [
+            "Inspector (Dietician)",
+            "B.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.",
+            ""
+          ],
+          [
+            "Sub-Inspector (Staff Nurse)",
+            "12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+            ""
+          ],
+          [
+            "ASI (Physiotherapist)",
+            "10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+            ""
+          ],
+          [
+            "ASI (Operation Theatre Technician)",
+            "Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training.",
+            ""
+          ],
+          [
+            "ASI (Laboratory Technician)",
+            "Matriculation with Science as a subject or equivalent & Diploma or certificate in Medical Laboratory Technology granted by an institution of the Central Govt. or State Govt.",
+            ""
+          ],
+          [
+            "Head Constable (Radiographer) (Vet)",
+            "10+2 with science (Physics, Chemistry, Biology) or equivalent & Degrees or Diploma certificates programmes in Veterinary radiography from a recognized Institution. 1 Year experience in the field of Radiographer.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: CRPF Paramedical Staff Online Form 2027\nOverview: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CRPF Paramedical Staff (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For UR/ EWS/ OBC : ₹ 200/- Group-B\nApplication Fee (SC/ST/PH): For UR/ EWS/ OBC : ₹ 100/- Group-C\nAge Limit: Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)\nQualification Summary: 02",
+        "selection_process": [
+          "CRPF Paramedical Staff Recruitment 2027 : Physical Standard Test PST Details",
+          "Written Exam / CBT Physical Standard Test (PST) Physical Efficiency Test (PET) Document Verification Merit List",
+          "Written Exam / CBT",
+          "Physical Standard Test (PST)",
+          "Physical Efficiency Test (PET)",
+          "Document Verification"
+        ],
+        "exam_pattern_highlights": [
+          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. WRITTEN EXAM MATHS & REASONING",
+            "items": [
+              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
+              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
+              "Keep wrong questions logged for weekend revision"
+            ]
+          },
+          {
+            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
+            "items": [
+              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
+              "Practice 20 Hindi/English grammar & vocabulary questions every day",
+              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
+            ]
+          },
+          {
+            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
+            "items": [
+              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
+              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
+              "Stay hydrated and prevent shin splints/injuries before ground test"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
+            "items": [
+              "Attempt 1 full written mock test every 2 days under exam time pressure",
+              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
+              "Verify vision & medical fitness standards mentioned in official notification"
+            ]
+          }
+        ],
+        "exam_archetype": "Police_Defence",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "CRPF Paramedical Staff Online Form 2027",
+        "organization": "CRPF Paramedical Staff",
+        "state": "All India",
+        "short_summary": "CRPF Paramedical Staff Recruitment 2027 online application form. Check eligibility, age limit, application fee, and other details.",
+        "qualification_summary": "Matriculation / 12th / Diploma / Bachelor Degree / Master Degree",
+        "total_posts": "Various Posts",
+        "post_classifications": [
+          "Sub-Inspector (Staff Nurse)",
+          "ASI (Physiotherapist)",
+          "ASI (Operation Theatre Technician)"
+        ],
+        "eligibility": [
+          "B.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.",
+          "12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+          "10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+          "Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training."
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 200/-",
+          "obc_ews": "₹ 200/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Internet Banking / IMPS / Cash Card / Mobile Wallet)"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "18 – 20 Years",
+          "maximum_age": "23 – 30 Years",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: CRPF Paramedical Staff Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: CRPF Paramedical Staff Online Form 2027\nOverview: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CRPF Paramedical Staff (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For UR/ EWS/ OBC : ₹ 200/- Group-B\nApplication Fee (SC/ST/PH): For UR/ EWS/ OBC : ₹ 100/- Group-C\nAge Limit: Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)\nQualification Summary: 02\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)\n\nEXISTING FEEGEN: For UR/ EWS/ OBC : ₹ 200/- Group-B\n\nEXISTING FEESC: For UR/ EWS/ OBC : ₹ 100/- Group-C\n\nEXISTING APPLICATION_FEE:\nFor UR/ EWS/ OBC : ₹ 200/- Group-B\nFor UR/ EWS/ OBC : ₹ 100/- Group-C\nFor SC / ST / Female : ₹ 00/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 20 Years (Post Wise)\nMaximum Age : 23 – 30 Years (Post Wise)\nFor Age Relaxation Read the Official Notification.\nCRPF provides age relaxation for the Paramedical Staff position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nCRPF provides age relaxation for the Paramedical Staff position as per their regulations.\nPost Name Eligibility Criteria\nB.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.\nSub-Inspector (Staff Nurse) 12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.\n12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.\nASI (Physiotherapist) 10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India\n10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India\nASI (Operation Theatre Technician) Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training.\n\nEXISTING SELECTION_PROCESS:\nCRPF Paramedical Staff Recruitment 2027 : Physical Standard Test PST Details\nWritten Exam / CBT Physical Standard Test (PST) Physical Efficiency Test (PET) Document Verification Merit List\nWritten Exam / CBT\nPhysical Standard Test (PST)\nPhysical Efficiency Test (PET)\nDocument Verification",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 04:15:55 AM IST"
+      }
+    },
+    {
+      "id": "69eca78d9c0c",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "69eca78d9c0c",
+        "intent_signature": "82d3cbf693__latest_jobs",
+        "title": "NTA CMAT 2027 Online Form",
+        "dept": "NTA CMAT",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Technical_PSU",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798754492,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test. All candidates must read the official information completely before applying.",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf",
+        "updatedAt": "2027-01-01T03:31:52.764415+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "National Testing Agency (NTA) , has released a Notification for the NTA CMAT Common Management Admission Test Examination 2027 on the official website . The Exam was conducted in 11 February 2027 , The NTA CMAT application form has started on 23 November 2026, and candidates can apply until 23 December 2026 Extended. Candidates must check the complete details for NTA CMAT Admission Form 2027, which are given below.",
+        "summary": "National Testing Agency (NTA) , has released a Notification for the NTA CMAT Common Management Admission Test Examination 2027 on the official website . The Exam was conducted in 11 February 2027 , The NTA CMAT application form has started on 23 November 2026, and candidates can apply until 23 December 2026 Extended. Candidates must check the complete details for NTA CMAT Admission Form 2027, which are given below.",
+        "unique_quote": "⚡ [NTA CMAT Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
+        "pay_scale": "",
+        "feeGen": "For General : ₹ 2500/",
+        "feeSc": "OBC, EWS NCL : ₹ 1250/",
+        "ageLimitText": "As per Official Recruitment Rules",
+        "application_fee": [
+          "For General : ₹ 2500/",
+          "OBC, EWS NCL : ₹ 1250/",
+          "For SC / ST, PH : ₹ 1250/",
+          "All Category Female : ₹ 1250/"
+        ],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test. All candidates must read the official information completely before applying.",
+          "Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test."
+        ],
+        "post_qual_rows": [
+          [
+            "NTA CMAT 2027",
+            "Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test. All candidates must read the official information completely before applying.",
+            "As per Notice"
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: NTA CMAT 2027 Online Form\nOverview: National Testing Agency (NTA) , has released a Notification for the NTA CMAT Common Management Admission Test Examination 2027 on the official website . The Exam was conducted in 11 February 2027 , The NTA CMAT application form has started on 23 November 2026, and candidates can apply until 23 December 2026 Extended. Candidates must check the complete details for NTA CMAT Admission Form 2027, which are given below.\nOrganization / Board: NTA CMAT (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 11 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General : ₹ 2500/\nApplication Fee (SC/ST/PH): OBC, EWS NCL : ₹ 1250/\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test. All candidates must read the official information completely before applying.",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Awareness & Static GK",
+            "qs": "25",
+            "marks": "50",
+            "duration": "60 Minutes"
+          },
+          {
+            "subject": "3. Quantitative Aptitude",
+            "qs": "25",
+            "marks": "50",
+            "duration": "(1 Hour)"
+          },
+          {
+            "subject": "4. English Comprehension",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Total Time"
+          },
+          {
+            "subject": "Total (Tier-1 CBT Examination)",
+            "qs": "100",
+            "marks": "200",
+            "duration": "60 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
+          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE",
+            "topics": [
+              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
+              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
+              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
+              "Trigonometry, Heights-Distances & Data Interpretation"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Number & Alphabetical Series, Analogy & Classification",
+              "Coding-Decoding, Syllogism, Blood Relation & Direction",
+              "Seating Arrangement, Dice, Cube & Mathematical Operations",
+              "Mirror/Water Image, Paper Folding & Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. ENGLISH COMPREHENSION",
+            "topics": [
+              "Error Spotting, Sentence Improvement & Fill in the Blanks",
+              "Active-Passive Voice & Direct-Indirect Narration",
+              "Cloze Test, Para-Jumbles & Reading Comprehension",
+              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & STATIC GK",
+            "topics": [
+              "Current Affairs (Last 12 Months), Sports & National Awards",
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology)",
+              "Economy, Five-Year Plans, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
+            "items": [
+              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
+              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
+              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
+            ]
+          },
+          {
+            "title": "2. REASONING ABILITY & ACCURACY",
+            "items": [
+              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
+              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
+              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
+            ]
+          },
+          {
+            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
+            "items": [
+              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
+              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
+              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & FULL MOCK",
+            "items": [
+              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
+              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
+              "Revise your wrong-questions notebook before sleeping"
+            ]
+          }
+        ],
+        "exam_archetype": "SSC_General_Govt",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "NTA CMAT 2027 Online Form",
+        "organization": "National Testing Agency (NTA)",
+        "state": "All India",
+        "short_summary": "National Testing Agency (NTA) has released the notification for the Common Management Admission Test (CMAT) 2027. Online applications are open from 23 November 2026 to 23 December 2026.",
+        "qualification_summary": "Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test.",
+        "total_posts": "Various Posts",
+        "post_classifications": [
+          "latest_jobs"
+        ],
+        "eligibility": [
+          "Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test."
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "23 November 2026",
+          "last_date": "23 December 2026",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "11 Feb 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 2500",
+          "obc_ews": "₹ 2500",
+          "sc_st_pwbd_female": "₹ 1250",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf",
+        "verified_links": [],
+        "verified_pdfs": [
+          {
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: NTA CMAT 2027 Online Form\n\nEXISTING OVERVIEW: National Testing Agency (NTA) , has released a Notification for the NTA CMAT Common Management Admission Test Examination 2027 on the official website . The Exam was conducted in 11 February 2027 , The NTA CMAT application form has started on 23 November 2026, and candidates can apply until 23 December 2026 Extended. Candidates must check the complete details for NTA CMAT Admission Form 2027, which are given below.\n\nEXISTING SUMMARY: National Testing Agency (NTA) , has released a Notification for the NTA CMAT Common Management Admission Test Examination 2027 on the official website . The Exam was conducted in 11 February 2027 , The NTA CMAT application form has started on 23 November 2026, and candidates can apply until 23 December 2026 Extended. Candidates must check the complete details for NTA CMAT Admission Form 2027, which are given below.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: NTA CMAT 2027 Online Form\nOverview: National Testing Agency (NTA) , has released a Notification for the NTA CMAT Common Management Admission Test Examination 2027 on the official website . The Exam was conducted in 11 February 2027 , The NTA CMAT application form has started on 23 November 2026, and candidates can apply until 23 December 2026 Extended. Candidates must check the complete details for NTA CMAT Admission Form 2027, which are given below.\nOrganization / Board: NTA CMAT (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 11 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General : ₹ 2500/\nApplication Fee (SC/ST/PH): OBC, EWS NCL : ₹ 1250/\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Candidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test. All candidates must read the official information completely before applying.\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules\n\nEXISTING FEEGEN: For General : ₹ 2500/\n\nEXISTING FEESC: OBC, EWS NCL : ₹ 1250/\n\nEXISTING APPLICATION_FEE:\nFor General : ₹ 2500/\nOBC, EWS NCL : ₹ 1250/\nFor SC / ST, PH : ₹ 1250/\nAll Category Female : ₹ 1250/\n\nEXISTING ELIGIBILITY_LIST:\nCandidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test. All candidates must read the official information completely before applying.\nCandidates having Passed / Appearing Final Year in Bachelor Degree in Any Stream will be eligible for this Aptitude Test.",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 04:15:58 AM IST"
+      }
+    },
+    {
+      "id": "10774a12337d",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "10774a12337d",
+        "intent_signature": "e8aa1ac198__latest_jobs",
+        "title": "NTA AISSEE 2027 Online Form",
+        "dept": "NTA AISSEE",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Technical_PSU",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798754492,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Level 1: For Primary Teachers (Class 1 to 5) Level 2: For Upper Primary Teachers (Class 6 to 8)",
+        "link": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261202480596620.pdf",
+        "updatedAt": "2027-01-01T03:31:54.305944+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "⚡ [NTA AISSEE Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—apne core technical trade aur aptitude ki mehnat se is psu mein apni seat pakki karein!",
+        "pay_scale": "",
+        "feeGen": "General / OBC / EWS : ₹ 850/",
+        "feeSc": "SC / ST : ₹ 700/",
+        "ageLimitText": "Minimum Age : 10 Years. | Maximum Age : 12 Years.",
+        "application_fee": [
+          "General / OBC / EWS : ₹ 850/",
+          "SC / ST : ₹ 700/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 10 Years.",
+          "Maximum Age : 12 Years.",
+          "Minimum Age : 13 Years.",
+          "Maximum Age : 15 Years",
+          "NTA provides age relaxation for the All India Sainik School Admission (AISSEE) Admission as per their regulations."
+        ],
+        "eligibility_list": [
+          "Level 1: For Primary Teachers (Class 1 to 5) Level 2: For Upper Primary Teachers (Class 6 to 8)"
+        ],
+        "post_qual_rows": [
+          [
+            "Paper",
+            "Level 1: For Primary Teachers (Class 1 to 5) Level 2: For Upper Primary Teachers (Class 6 to 8)",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: NTA AISSEE 2027 Online Form\nOverview: Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: NTA AISSEE (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): General / OBC / EWS : ₹ 850/\nApplication Fee (SC/ST/PH): SC / ST : ₹ 700/\nAge Limit: Minimum Age : 10 Years. | Maximum Age : 12 Years.\nQualification Summary: Level 1: For Primary Teachers (Class 1 to 5) Level 2: For Upper Primary Teachers (Class 6 to 8)",
+        "selection_process": [
+          "Entrance Examination Final Merit List",
+          "Selection Based on Written Exam"
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
+          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Awareness & Static GK",
+            "qs": "25",
+            "marks": "50",
+            "duration": "60 Minutes"
+          },
+          {
+            "subject": "3. Quantitative Aptitude",
+            "qs": "25",
+            "marks": "50",
+            "duration": "(1 Hour)"
+          },
+          {
+            "subject": "4. English Comprehension",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Total Time"
+          },
+          {
+            "subject": "Total (Tier-1 CBT Examination)",
+            "qs": "100",
+            "marks": "200",
+            "duration": "60 Mins"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE",
+            "topics": [
+              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
+              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
+              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
+              "Trigonometry, Heights-Distances & Data Interpretation"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Number & Alphabetical Series, Analogy & Classification",
+              "Coding-Decoding, Syllogism, Blood Relation & Direction",
+              "Seating Arrangement, Dice, Cube & Mathematical Operations",
+              "Mirror/Water Image, Paper Folding & Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. ENGLISH COMPREHENSION",
+            "topics": [
+              "Error Spotting, Sentence Improvement & Fill in the Blanks",
+              "Active-Passive Voice & Direct-Indirect Narration",
+              "Cloze Test, Para-Jumbles & Reading Comprehension",
+              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & STATIC GK",
+            "topics": [
+              "Current Affairs (Last 12 Months), Sports & National Awards",
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology)",
+              "Economy, Five-Year Plans, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
+            "items": [
+              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
+              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
+              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
+            ]
+          },
+          {
+            "title": "2. REASONING ABILITY & ACCURACY",
+            "items": [
+              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
+              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
+              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
+            ]
+          },
+          {
+            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
+            "items": [
+              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
+              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
+              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & FULL MOCK",
+            "items": [
+              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
+              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
+              "Revise your wrong-questions notebook before sleeping"
+            ]
+          }
+        ],
+        "exam_archetype": "SSC_General_Govt",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "NTA AISSEE 2027 Online Form",
+        "organization": "National Testing Agency (NTA)",
+        "state": "All India",
+        "short_summary": "National Testing Agency (NTA) has released the notification for All India Sainik Schools Entrance Examination (AISSEE) 2027. Eligible candidates can apply online.",
+        "qualification_summary": "Admission to Class VI and Class IX in Sainik Schools.",
+        "total_posts": "Various",
+        "post_classifications": [],
+        "eligibility": [
+          "For Class VI: Age should be between 10 to 12 years as on March 31, 2027.",
+          "For Class IX: Age should be between 13 to 15 years as on March 31, 2027 and should be studying in Class VIII."
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 850/-",
+          "obc_ews": "₹ 850/-",
+          "sc_st_pwbd_female": "₹ 700/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "10 Years",
+          "maximum_age": "15 Years",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261202480596620.pdf",
+        "verified_links": [],
+        "verified_pdfs": [
+          {
+            "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261202480596620.pdf",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: NTA AISSEE 2027 Online Form\n\nEXISTING OVERVIEW: Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: NTA AISSEE 2027 Online Form\nOverview: Application Fee General / OBC / EWS : ₹ 850/- SC / ST : ₹ 700/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: NTA AISSEE (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): General / OBC / EWS : ₹ 850/\nApplication Fee (SC/ST/PH): SC / ST : ₹ 700/\nAge Limit: Minimum Age : 10 Years. | Maximum Age : 12 Years.\nQualification Summary: Level 1: For Primary Teachers (Class 1 to 5) Level 2: For Upper Primary Teachers (Class 6 to 8)\n\nEXISTING AGELIMITTEXT: Minimum Age : 10 Years. | Maximum Age : 12 Years.\n\nEXISTING FEEGEN: General / OBC / EWS : ₹ 850/\n\nEXISTING FEESC: SC / ST : ₹ 700/\n\nEXISTING APPLICATION_FEE:\nGeneral / OBC / EWS : ₹ 850/\nSC / ST : ₹ 700/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 10 Years.\nMaximum Age : 12 Years.\nMinimum Age : 13 Years.\nMaximum Age : 15 Years\nNTA provides age relaxation for the All India Sainik School Admission (AISSEE) Admission as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nLevel 1: For Primary Teachers (Class 1 to 5) Level 2: For Upper Primary Teachers (Class 6 to 8)\n\nEXISTING SELECTION_PROCESS:\nEntrance Examination Final Merit List\nSelection Based on Written Exam",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 04:16:01 AM IST"
+      }
+    },
     {
       "id": "e99398be16b4",
       "origin": "jobs_database",
@@ -41,7 +932,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747349,
+        "post_timestamp": 1798754492,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -54,13 +945,13 @@
         "vacancy_number": 0,
         "qual": "Candidates must have 10+2 Intermediate / Senior Secondary (or equivalent) with at least 50% marks and must have passed or be appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) , or 10+2 with at least 45% marks with a 2-year Diploma in Elementary Education (as per NCTE 2002 norms) . Alternatively, candidates may have 10+2 with at least 50% marks and be appearing in the final year of a 4-year Bachelor of Elementary Education (B.El.Ed.) , or 10+2 with at least 50% marks and a 2-year Diploma in Education (Special Education) . Candidates with a Bachelor’s Degree (or equivalent) and passed or appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) are also eligible.",
         "link": "https://jacexamportal.in/",
-        "updatedAt": "2027-01-01T01:32:29.857988+05:30",
+        "updatedAt": "2027-01-01T03:31:32.081244+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
         "overview": "Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.",
         "summary": "Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.",
-        "unique_quote": "📊 [Jharkhand Teacher Eligibility Test JHTET Answe Answer Key Out]: Apni OMR/Response Sheet abhi milayein aur Mains/DV ke liye shiksha ke is pavitra kshetra mein apni vidwatta aur lagatar abhyas se chayan sunishchit karein!",
+        "unique_quote": "🔍 [Jharkhand Teacher Eligibility Test JHTET Answe Response Sheet Audit]: Har ek sawal ka post-mortem karein, apna raw score janchein aur agle charan ke liye child development pedagogy aur core subject ke har concept ko classroom example ki tarah samjhein!",
         "pay_scale": "",
         "feeGen": "For General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)",
         "feeSc": "For SC/ ST/ : ₹ 700/",
@@ -224,11 +1115,11 @@
         }
       },
       "repaired": {
-        "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026",
+        "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
         "organization": "Jharkhand Academic Council",
         "state": "Jharkhand",
-        "short_summary": "Jharkhand Academic Council has released the Answer Key for the Jharkhand Teacher Eligibility Test (JHTET) 2026. Candidates can check their answer keys using their credentials on the official portal.",
-        "qualification_summary": "Candidates must have 10+2 Intermediate or Graduation with a Diploma in Elementary Education (D.El.Ed), B.Ed, or equivalent teaching qualification as per NCTE norms.",
+        "short_summary": "Jharkhand Academic Council, Ranchi has released the Answer Key for the Jharkhand Teacher Eligibility Test (JHTET) 2026. The exam was conducted on 01 November 2026.",
+        "qualification_summary": "Candidates must have 10+2 Intermediate or Graduation with a 2-year Diploma in Elementary Education, B.Ed, or equivalent as per JHTET norms.",
         "total_posts": "Various Posts",
         "post_classifications": [],
         "eligibility": [],
@@ -281,7 +1172,298 @@
           "Skydive routed -> intent=answer_key, cat=answer_keys, field=Teaching",
           "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:15:52 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:05 AM IST"
+      }
+    },
+    {
+      "id": "a82488255773",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "a82488255773",
+        "intent_signature": "6c1e43901e__admissions",
+        "title": "NTA CUET PG Online Form 2027",
+        "dept": "NTA CUET PG",
+        "category": "admissions",
+        "category_label": "Admission",
+        "primary_intent": "INTENT_ADMISSION",
+        "exam_field": "Technical_PSU",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798754492,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 100,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Candidates must have completed or be in the final year of a bachelor’s degree in the relevant subject from a recognized university in India. For more details on subject-specific eligibility, please check the notification.",
+        "link": "https://nta.gov.in/cms/uploads/Public_Notice_CUET_PG_2027_b46bf3ff7a.pdf",
+        "updatedAt": "2027-01-01T03:31:52.792022+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "National Testing Agency (NTA) , has released a Notification on its official website for the admission of Post-Graduate Common University Entrance Test CUET PG Examination 2027 . The NTA CUET application form has started on 21 December 2026, and candidates can apply until 11 January 2027. Candidates must check the complete details for NTA CUET PG Admission Form 2027, which are given below.",
+        "summary": "National Testing Agency (NTA) , has released a Notification on its official website for the admission of Post-Graduate Common University Entrance Test CUET PG Examination 2027 . The NTA CUET application form has started on 21 December 2026, and candidates can apply until 11 January 2027. Candidates must check the complete details for NTA CUET PG Admission Form 2027, which are given below.",
+        "unique_quote": "🎓 [NTA CUET PG Admission Alert]: Apne documents, rank card aur counselling choices ko samay se pehle lock karein!",
+        "pay_scale": "",
+        "feeGen": "General : ₹ 1400/",
+        "feeSc": "EWS, OBC : ₹ 1200/",
+        "ageLimitText": "No Age Limit For Any Candidates",
+        "application_fee": [
+          "General : ₹ 1400/",
+          "EWS, OBC : ₹ 1200/",
+          "SC, ST : ₹ 1100/",
+          "PH Candidates : ₹ 1000/",
+          "General : ₹ 700/",
+          "Other Category : ₹ 600/"
+        ],
+        "age_criteria": [
+          "No Age Limit For Any Candidates"
+        ],
+        "eligibility_list": [
+          "Additional Test Paper Charge",
+          "Check More Details For CUET PG 2027 Visit Official Website.",
+          "Candidates must have completed or be in the final year of a bachelor’s degree in the relevant subject from a recognized university in India.",
+          "For more details on subject-specific eligibility, please check the notification.",
+          "How To Fill NTA CUET PG Online Form 2027",
+          "NTA CUET PG Online Form 2027 : Mode Of Selection",
+          "NTA CUET PG Online Form 2027 : Important Question"
+        ],
+        "post_qual_rows": [
+          [
+            "CUET PG 2027 Examination",
+            "Candidates must have completed or be in the final year of a bachelor’s degree in the relevant subject from a recognized university in India. For more details on subject-specific eligibility, please check the notification.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: NTA CUET PG Online Form 2027\nOverview: National Testing Agency (NTA) , has released a Notification on its official website for the admission of Post-Graduate Common University Entrance Test CUET PG Examination 2027 . The NTA CUET application form has started on 21 December 2026, and candidates can apply until 11 January 2027. Candidates must check the complete details for NTA CUET PG Admission Form 2027, which are given below.\nOrganization / Board: NTA CUET PG (All India / Central)\nCategory: Admission | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 02 Mar 2027\nApplication Fee (Gen/OBC/EWS): General : ₹ 1400/\nApplication Fee (SC/ST/PH): EWS, OBC : ₹ 1200/\nAge Limit: No Age Limit For Any Candidates\nQualification Summary: Candidates must have completed or be in the final year of a bachelor’s degree in the relevant subject from a recognized university in India. For more details on subject-specific eligibility, please check the notification.",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Awareness & Static GK",
+            "qs": "25",
+            "marks": "50",
+            "duration": "60 Minutes"
+          },
+          {
+            "subject": "3. Quantitative Aptitude",
+            "qs": "25",
+            "marks": "50",
+            "duration": "(1 Hour)"
+          },
+          {
+            "subject": "4. English Comprehension",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Total Time"
+          },
+          {
+            "subject": "Total (Tier-1 CBT Examination)",
+            "qs": "100",
+            "marks": "200",
+            "duration": "60 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
+          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE",
+            "topics": [
+              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
+              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
+              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
+              "Trigonometry, Heights-Distances & Data Interpretation"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Number & Alphabetical Series, Analogy & Classification",
+              "Coding-Decoding, Syllogism, Blood Relation & Direction",
+              "Seating Arrangement, Dice, Cube & Mathematical Operations",
+              "Mirror/Water Image, Paper Folding & Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. ENGLISH COMPREHENSION",
+            "topics": [
+              "Error Spotting, Sentence Improvement & Fill in the Blanks",
+              "Active-Passive Voice & Direct-Indirect Narration",
+              "Cloze Test, Para-Jumbles & Reading Comprehension",
+              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & STATIC GK",
+            "topics": [
+              "Current Affairs (Last 12 Months), Sports & National Awards",
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology)",
+              "Economy, Five-Year Plans, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
+            "items": [
+              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
+              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
+              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
+            ]
+          },
+          {
+            "title": "2. REASONING ABILITY & ACCURACY",
+            "items": [
+              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
+              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
+              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
+            ]
+          },
+          {
+            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
+            "items": [
+              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
+              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
+              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & FULL MOCK",
+            "items": [
+              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
+              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
+              "Revise your wrong-questions notebook before sleeping"
+            ]
+          }
+        ],
+        "exam_archetype": "SSC_General_Govt",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "NTA CUET PG Online Form 2027",
+        "organization": "National Testing Agency (NTA)",
+        "state": "All India",
+        "short_summary": "National Testing Agency (NTA) has released a Notification for the Common University Entrance Test CUET (PG) - 2027 for admission to Postgraduate Programmes into Central Universities and other participating Universities/Institutions/Organizations/Autonomous Colleges. Online registration starts from 21 December 2026 to 11 January 2027.",
+        "qualification_summary": "Candidates must carefully refer to the eligibility requirements of the programmes offered by various Central Universities and participating universities/organizations in the Information Bulletin of CUET (PG) - 2027.",
+        "total_posts": "Various Posts",
+        "post_classifications": [],
+        "eligibility": [
+          "Candidates must carefully refer to the eligibility requirements of the programmes offered by various Central Universities and participating universities / organizations."
+        ],
+        "important_dates": {
+          "notification_release_date": "21 December 2026",
+          "apply_start_date": "21 December 2026",
+          "last_date": "11 January 2027",
+          "extended_date": "",
+          "admit_card_date": "23 February 2027",
+          "prelims_exam_date": "2 March 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": "Credit / Debit Card / Net Banking / UPI"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://nta.gov.in/cms/uploads/Public_Notice_CUET_PG_2027_b46bf3ff7a.pdf",
+        "verified_links": [],
+        "verified_pdfs": [
+          {
+            "url": "https://nta.gov.in/cms/uploads/Public_Notice_CUET_PG_2027_b46bf3ff7a.pdf",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: NTA CUET PG Online Form 2027\n\nEXISTING OVERVIEW: National Testing Agency (NTA) , has released a Notification on its official website for the admission of Post-Graduate Common University Entrance Test CUET PG Examination 2027 . The NTA CUET application form has started on 21 December 2026, and candidates can apply until 11 January 2027. Candidates must check the complete details for NTA CUET PG Admission Form 2027, which are given below.\n\nEXISTING SUMMARY: National Testing Agency (NTA) , has released a Notification on its official website for the admission of Post-Graduate Common University Entrance Test CUET PG Examination 2027 . The NTA CUET application form has started on 21 December 2026, and candidates can apply until 11 January 2027. Candidates must check the complete details for NTA CUET PG Admission Form 2027, which are given below.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: NTA CUET PG Online Form 2027\nOverview: National Testing Agency (NTA) , has released a Notification on its official website for the admission of Post-Graduate Common University Entrance Test CUET PG Examination 2027 . The NTA CUET application form has started on 21 December 2026, and candidates can apply until 11 January 2027. Candidates must check the complete details for NTA CUET PG Admission Form 2027, which are given below.\nOrganization / Board: NTA CUET PG (All India / Central)\nCategory: Admission | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 02 Mar 2027\nApplication Fee (Gen/OBC/EWS): General : ₹ 1400/\nApplication Fee (SC/ST/PH): EWS, OBC : ₹ 1200/\nAge Limit: No Age Limit For Any Candidates\nQualification Summary: Candidates must have completed or be in the final year of a bachelor’s degree in the relevant subject from a recognized university in India. For more details on subject-specific eligibility, please check the notification.\n\nEXISTING AGELIMITTEXT: No Age Limit For Any Candidates\n\nEXISTING FEEGEN: General : ₹ 1400/\n\nEXISTING FEESC: EWS, OBC : ₹ 1200/\n\nEXISTING APPLICATION_FEE:\nGeneral : ₹ 1400/\nEWS, OBC : ₹ 1200/\nSC, ST : ₹ 1100/\nPH Candidates : ₹ 1000/\nGeneral : ₹ 700/\nOther Category : ₹ 600/\n\nEXISTING AGE_CRITERIA:\nNo Age Limit For Any Candidates\n\nEXISTING ELIGIBILITY_LIST:\nAdditional Test Paper Charge\nCheck More Details For CUET PG 2027 Visit Official Website.\nCandidates must have completed or be in the final year of a bachelor’s degree in the relevant subject from a recognized university in India.\nFor more details on subject-specific eligibility, please check the notification.\nHow To Fill NTA CUET PG Online Form 2027\nNTA CUET PG Online Form 2027 : Mode Of Selection\nNTA CUET PG Online Form 2027 : Important Question\n\nVERIFIED OFFICIAL PDF (https://nta.gov.in/cms/uploads/Public_Notice_CUET_PG_2027_b46bf3ff7a.pdf):\n \n \nNational Testing Agency (NTA), 5th Floor, Government of India Press Building, \nMinto Road, New Delhi - 110002 \n \n                Helpline Number: +011-69227700/ 011-40759000,  e-mail: cuet-pg@nta.ac.in, Website: https://nta.gov.in/exams/cuet-pg  \nPUBLIC NOTICE \n21 December 2026 \nSubject: Inviting Online Application Forms for the Common University Entrance \nTest [CUET (PG] - 2027 for Admission to Postgraduate Programmes into Central \nUniversities and Other Participating Universities / Institutions / Organizations / \nAutonomous Colleges – reg. \nThe National Testing Agency has been mandated by the Ministry of Education \nand UGC to conduct a Common University Entrance Test (CUET) for admission into \nall Postgraduate Programmes in all Central Universities, other participating \nUniversities / Institutions / Organizations / Autonomous Colleges since 2022. The \nCUET (PG) provides a single window opportunity to students seeking admission in \nany of the Central Universities (CUs) or other participating organizations (including \nState Universities, Deemed and Private Universities) across the Country. \n2. CUET (PG) - 2027 will be conducted in the Computer Based Test (CBT) as per \nthe details given below: \nEvents Tentative Date(s) \nOnline registration and submission of Application \nForm \n21 December 2026 to 11 January \n2027(up to 11:50 PM) \nLast Date for successful transaction of application \nfee (through Credit /Debit Card/Net Banking/UPI) \n11 January 2027(up to 11:50 PM) \nLate submission of online application form with late fee of Rs. 500/-# \nSubmission of online application Form with Late \nFee \n12-15 January 2027(up to 11:50 PM) \nCorrection in the Particulars in the online \nApplication Form  \n16-18 January 2027(up to 11:50 PM) \nIntimation of the cities of exam centres 10 February 2027 \nDownloading of the e-Admit Card from the NTA \nwebsite \n23 February 2027 \nDate of Examination 2nd March 2027 onwards \nDuration of Examination 90 minutes Each Paper* \nExam Centre, Date and Shift Will be indicated on the e-Admit \nCard \nDisplay of Recorded Responses and Provisional \nAnswer- Keys on the Website for inviting \nchallenge(s) from Interested candidates. \nTo be notified later \nDeclaration of Result on the NTA website To be notified later \nWebsite(s) https://nta.gov.in/  &  \nhttps://nta.gov.in/exams/cuet-pg/  \nEmail ID cuet-pg@nta.ac.in  \nHelpline Number 011-40759000 / 011-69227700 \n \n \n \nNational Testing Agency (NTA), 5th Floor, Government of India Press Building, \nMinto Road, New Delhi - 110002 \n \n                Helpline Number: +011-69227700/ 011-40759000,  e-mail: cuet-pg@nta.ac.in, Website: https://nta.gov.in/exams/cuet-pg  \n3. The details of the programmes offered by Central Universities (CUs), State \nUniversities, and other participating Universities / Organizations are available on \ntheir respective websites as well as on https://nta.gov.in/exams/cuet-pg  \n \n4. Candidates must carefully refer to the eligibility requirements of the \nprogrammes offered by various Central Universities and participating universities \n/ organizations in this regard. The list of participating universities is dynamic. \nCandidates are advised to regularly visit NTA website(s) www.nta.gov.in , \nhttps://nta.gov.in/exams/cuet-pg   for the latest updates regarding the examination \nand participating universities. A total of 109 subjects is being offered in the CUET \n(PG) – 2027. \n5. For information on Programme/ Courses/ Discipline, Scheme, Timing, \neligibility, and other information, candidates are requested to please check the \nInformation Bulletin of CUET (PG) - 2027 available on the website: \nhttps://nta.gov.in/exams/cuet-pg   \n6. Important Instructions:  \n \na) Candidates can apply for CUET (PG)-2027 through the “Online” mode only from \nthe website https://nta.gov.in/exams/cuet-pg . \nb) The candidate should provide the required details to create My NTA Profile. After \nthe My NTA Profile is created, the candidate may select the CUET (PG) tab and fill \nin the Registration Form through MeriPehchaan/APAAR. After verification, the \ncandidate can proceed to complete the Registration Form, and an application \nnumber will be generated, which will be required for all future \nreference/correspondence. For subsequent logins, the candidate will be able to log \nin directly with the registered mobile number and the created password/OTP. \nc) Only one application is to be submitted by a candidate. Under no circumstances, \ncandidates will be allowed to fill more than one Application Form. Strict action \nwill be taken, even at a later stage, against such candidates who have filled more \nthan one Application Form. \nd) Candidates must strictly follow the instructions given in the Information Bulletin \non the NTA website. Candidates not complying with the instructions shall be \nsummarily disqualified.  \ne) Candidates must ensure that the e-mail address and Mobile Number provided in \nthe Online Application Form are their own or Parents/Guardians' only as all \ninformation/ communication will be sent by NTA through e-mail on the \nregistered e-mail address or SMS on the registered Mobile Number only.  \n \n \n \n \n",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
+          "Parsed official PDF (5146 chars)",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 04:16:09 AM IST"
       }
     },
     {
@@ -318,7 +1500,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747348,
+        "post_timestamp": 1798754491,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -331,13 +1513,13 @@
         "vacancy_number": 6473,
         "qual": "2631",
         "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
-        "updatedAt": "2027-01-01T01:32:49.641923+05:30",
+        "updatedAt": "2027-01-01T03:31:52.279204+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
         "overview": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
         "summary": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "unique_quote": "🚀 [Railway RRC WR Apprentice (6473 Posts) Selection Blueprint]: Aaj hi apna form samay se pehle submit karein aur 90-Day Roadmap ke sath indian railways ke is bade mauke ko apni lagatar mehnat aur zero-negative marking strategy se jeetein!",
+        "unique_quote": "⚡ [Railway RRC WR Apprentice (6473 Posts) (6473 Posts) Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—multi-shift normalization mein 85+ raw score lane ke liye aaj se roz timed cbt practice karein!",
         "pay_scale": "",
         "feeGen": "For General/ OBC/ EWS : ₹ 100/",
         "feeSc": "For SC/ ST/ PwBD/ Women : ₹ 00/",
@@ -501,8 +1683,8 @@
         "title": "Railway RRC WR Apprentice Online Form 2027",
         "organization": "Western Railway (Railway Recruitment Cell)",
         "state": "All India",
-        "short_summary": "Western Railway Railway Recruitment Cell (RRC) has released the notification for the recruitment of Act Apprentices for 6,473 posts under the Apprentices Act, 1961 for the year 2026-27. Eligible candidates can apply online from 24/12/2026 to 23/01/2027.",
-        "qualification_summary": "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade from a recognized Board/Institution.",
+        "short_summary": "Railway Recruitment Cell (RRC), Western Railway has invited online applications for engagement of Act Apprentices under the Apprentice Act 1961 for the year 2026-27 across various divisions and workshops totaling 6473 vacancies.",
+        "qualification_summary": "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade from a recognized board/institute.",
         "total_posts": "6473",
         "post_classifications": [
           "Fitter",
@@ -513,14 +1695,14 @@
           "Painter (General)",
           "Diesel Mechanic",
           "Mechanic (Motor Vehicle)",
-          "Computer Operator and Programming Assistant (COPA)",
+          "COPA (Computer Operator and Programming Assistant)",
           "Electrician",
           "Electronics Mechanic",
           "Wireman"
         ],
         "eligibility": [
-          "Candidate must have passed Matriculation (Class 10th) examination or its equivalent under 10+2 examination system with minimum 50% marks in aggregate.",
-          "Candidate must possess ITI certificate in the relevant trade affiliated to NCVT/SCVT."
+          "Candidate must have passed Matriculation (Class 10th) examination or its equivalent under 10+2 system with minimum 50% marks from a recognized board.",
+          "Candidate must possess ITI certificate in relevant trade affiliated to NCVT/SCVT."
         ],
         "important_dates": {
           "notification_release_date": "23/12/2026",
@@ -542,16 +1724,16 @@
           "minimum_age": "15 Years",
           "maximum_age": "24 Years",
           "age_as_on": "23/01/2027",
-          "obc_relaxation": "03 Years",
-          "sc_st_relaxation": "05 Years",
+          "obc_relaxation": "3 Years",
+          "sc_st_relaxation": "5 Years",
           "pwbd_relaxation": "10 Years"
         },
         "document_verification_requirements": [
-          "Class 10th marksheet and certificate",
-          "ITI certificate and marksheet",
-          "Caste Certificate (SC/ST/OBC in prescribed format, OBC with Non-Creamy Layer certificate for 2026-2027 and Self-Declaration)",
+          "Class 10th Mark Sheet and Certificate",
+          "ITI Certificate and Mark Sheets issued by NCVT/SCVT",
+          "Caste Certificate (SC/ST/OBC-NCL with current financial year validity and self-declaration)",
           "Income and Asset Certificate for EWS candidates",
-          "Discharge certificate or service certificate for Ex-Servicemen and wards of armed forces personnel"
+          "Discharge Certificate / Service Certificate for Ex-Servicemen and wards of Armed Forces personnel"
         ],
         "best_official_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
         "verified_links": [],
@@ -581,7 +1763,7 @@
           "Parsed official PDF (16000 chars)",
           "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:00 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:14 AM IST"
       }
     },
     {
@@ -618,7 +1800,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747348,
+        "post_timestamp": 1798754491,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -631,7 +1813,7 @@
         "vacancy_number": 0,
         "qual": "935 Post",
         "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-        "updatedAt": "2027-01-01T01:32:43.668455+05:30",
+        "updatedAt": "2027-01-01T03:31:46.465774+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -799,17 +1981,13 @@
       },
       "repaired": {
         "title": "BPSC AEDO Online Form 2026 – Last Date Today",
-        "organization": "BPSC",
-        "state": "Bihar",
-        "short_summary": "BPSC has released the notification for AEDO recruitment 2026 with 935 total vacancies. Candidates can check complete details regarding eligibility, exam date, and application process.",
-        "qualification_summary": "Candidates must have a graduate degree from a recognized university or an equivalent qualification.",
+        "organization": "BPSC AEDO Online Form",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "935 Post",
         "total_posts": "935",
-        "post_classifications": [
-          "{'post_name': 'AEDO', 'vacancies': '935'}"
-        ],
-        "eligibility": [
-          "Candidates must have a graduate degree from a recognized university or an equivalent qualification."
-        ],
+        "post_classifications": [],
+        "eligibility": [],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
@@ -834,12 +2012,7 @@
           "sc_st_relaxation": "",
           "pwbd_relaxation": ""
         },
-        "document_verification_requirements": [
-          "Educational Certificates",
-          "Identity Proof",
-          "Age Proof",
-          "Category Certificate (if applicable)"
-        ],
+        "document_verification_requirements": [],
         "best_official_url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
         "verified_links": [],
         "verified_pdfs": [
@@ -853,7 +2026,7 @@
         ]
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
         "original_reasons": [
           "Missing Verified Apply/Last Date"
         ],
@@ -865,9 +2038,10 @@
         "evidence_excerpt": "ORIGINAL TITLE: BPSC AEDO Online Form 2026 – Last Date Today\n\nEXISTING OVERVIEW: Application Fee For All Candidates : ₹ 100/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For All Candidates : ₹ 100/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: BPSC AEDO Online Form 2026 – Last Date Today\nOverview: Application Fee For All Candidates : ₹ 100/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: BPSC AEDO (Bihar)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 01 Jun 2027\nApplication Fee (Gen/OBC/EWS): For All Candidates : ₹ 100/\nApplication Fee (SC/ST/PH): Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nAge Limit: Minimum Age : 21 Years | Maximum Age : 37 Years (Male)\nQualification Summary: 935 Post\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 37 Years (Male)\n\nEXISTING FEEGEN: For All Candidates : ₹ 100/\n\nEXISTING APPLICATION_FEE:\nFor All Candidates : ₹ 100/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 37 Years (Male)\nMaximum Age : 40 Years (Female UR, BC/ EBC-Male & Female)\nMaximum Age : 42 Years (SC/ ST-Male & Female)\nBihar BPSC provides age relaxation for the AEDO position as per their regulations.\nThe Minimum age is 21 Years & The Maximum Age Is 37 – 42 Years as on 01 August 2026.\n\nEXISTING ELIGIBILITY_LIST:\nBihar BPSC provides age relaxation for the AEDO position as per their regulations.\nPost Name Eligibility Criteria\nCandidates must have a graduate degree from a recognized university or an equivalent qualification. For complete details, please check the official notification.\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:03 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:15 AM IST"
       }
     },
     {
@@ -904,7 +2078,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747348,
+        "post_timestamp": 1798754491,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -917,7 +2091,7 @@
         "vacancy_number": 0,
         "qual": "61",
         "link": "https://pscuk.net.in/public/advertisements/1798629029_6b34e6a5bcad7AE%20-%20ADVERTISEMENT%20-Final.pdf",
-        "updatedAt": "2027-01-01T01:32:44.428745+05:30",
+        "updatedAt": "2027-01-01T03:31:47.989023+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1084,17 +2258,13 @@
       },
       "repaired": {
         "title": "UKPSC Assistant Engineer Online Form 2027",
-        "organization": "UKPSC",
-        "state": "Uttarakhand",
-        "short_summary": "UKPSC has released the notification for Assistant Engineer Online Form 2027. Candidates can apply online.",
-        "qualification_summary": "Candidates must have a B.E / B.Tech in Related Engineering Stream.",
+        "organization": "UKPSC Assistant Engineer Online",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "UKPSC Junior Engineer Candidates must haves a B.E / B.Tech in Related Engineering Stream . Check Full Vacancy Details on official notification.",
         "total_posts": "Various Posts",
-        "post_classifications": [
-          "Assistant Engineer"
-        ],
-        "eligibility": [
-          "B.E / B.Tech in Related Engineering Stream"
-        ],
+        "post_classifications": [],
+        "eligibility": [],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
@@ -1125,7 +2295,7 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
         "original_reasons": [
           "Missing Verified Apply/Last Date"
         ],
@@ -1137,1106 +2307,10 @@
         "evidence_excerpt": "ORIGINAL TITLE: UKPSC Assistant Engineer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: UKPSC Assistant Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Assistant Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 61\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\n\nEXISTING FEEGEN: For General / OBC (Uttarakhand) : ₹ 316.36/\n\nEXISTING FEESC: For SC / ST : ₹ 166.36 /\n\nEXISTING APPLICATION_FEE:\nFor General / OBC (Uttarakhand) : ₹ 316.36/\nFor SC / ST : ₹ 166.36 /\nFor PH Candidates : ₹ 166.36/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 21 Years\nMaximum Age : 42 Years\nUKPSC provides age relaxation for the Junior Engineer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nUKPSC Junior Engineer Candidates must haves a B.E / B.Tech in Related Engineering Stream . Check Full Vacancy Details on official notification.\nCandidates must haves a B.E / B.Tech in Related Engineering Stream .\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:08 AM IST"
-      }
-    },
-    {
-      "id": "cb0f6e89fef3",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "cb0f6e89fef3",
-        "intent_signature": "3836b5bfc9__latest_jobs",
-        "title": "UKPSC Junior Engineer Online Form 2027",
-        "dept": "UKPSC Junior Engineer",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "scope": "state",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747348,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "08",
-        "link": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
-        "updatedAt": "2027-01-01T01:32:47.537647+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "summary": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "unique_quote": "🚀 [UKPSC Junior Engineer Selection Blueprint]: Aaj hi apna form samay se pehle submit karein aur 90-Day Roadmap ke sath domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
-        "pay_scale": "",
-        "feeGen": "For General / OBC (Uttarakhand) : ₹ 316.36/",
-        "feeSc": "For SC / ST : ₹ 166.36 /",
-        "ageLimitText": "Minimum Age : 18 – 21 Years | Maximum Age : 42 Years",
-        "application_fee": [
-          "For General / OBC (Uttarakhand) : ₹ 316.36/",
-          "For SC / ST : ₹ 166.36 /",
-          "For PH Candidates : ₹ 166.36/"
-        ],
-        "age_criteria": [
-          "Minimum Age : 18 – 21 Years",
-          "Maximum Age : 42 Years",
-          "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
-        ],
-        "eligibility_list": [
-          "Post Name Eligibility Criteria",
-          "UKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
-          "Candidates must haves a Diploma in Related Engineering Stream ."
-        ],
-        "post_qual_rows": [
-          [
-            "UKPSC Junior Engineer",
-            "Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08",
-        "selection_process": [
-          "Written Exam",
-          "Document Verification",
-          "Medical Examination"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. Core Technical / Trade / Engineering Discipline",
-            "qs": "70–100",
-            "marks": "70–100",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Aptitude, Reasoning & General Awareness",
-            "qs": "30–50",
-            "marks": "30–50",
-            "duration": "90–120 Mins"
-          },
-          {
-            "subject": "Skill / Trade Test or Merit Screening",
-            "qs": "Practical",
-            "marks": "Qualifying / Merit",
-            "duration": "As Notified"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Mode: Online Technical CBT (or ITI/Diploma Merit + Trade Test for Apprentice posts) followed by DV & Medical.",
-          "Core Weightage: 65%–75% questions come directly from Engineering / Diploma / ITI Trade fundamentals."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. CORE TECHNICAL / ENGINEERING / TRADE",
-            "topics": [
-              "Core Trade / Branch Fundamentals (Electrical, Mech, Civil, ECE, CS)",
-              "Standard Formulas, Circuit/Machine/Structural Principles",
-              "Workshop Practice, Safety Standards, Instruments & Measurements",
-              "Industrial Codes, Maintenance & Troubleshooting Concepts"
-            ]
-          },
-          {
-            "title": "2. QUANTITATIVE APTITUDE & NUMERICALS",
-            "topics": [
-              "Ratio, Percentage, Average, Profit-Loss & Mensuration",
-              "Time-Work, Speed-Distance & Algebraic Simplification",
-              "Unit Conversions, Engineering Mathematics & Data Graphs",
-              "Fast Numerical Estimation without Calculator"
-            ]
-          },
-          {
-            "title": "3. LOGICAL & ANALYTICAL REASONING",
-            "topics": [
-              "Number & Letter Series, Coding-Decoding & Analogy",
-              "Syllogism, Blood Relations, Direction & Spatial Figures",
-              "Data Sufficiency, Seating & Non-Verbal Reasoning",
-              "Analytical Problem Solving under Time Pressure"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & PSU KNOWLEDGE",
-            "topics": [
-              "Current Affairs (Energy, Infrastructure, Tech & PSUs)",
-              "Indian Polity, Geography, Economy & General Science",
-              "Company/PSU Profile, Industrial Safety & Environment",
-              "Basic English Comprehension & Technical Vocabulary"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. CORE TRADE / BRANCH CONCEPT DRILL",
-            "items": [
-              "Revise 2 core technical chapters & formula sheets from your discipline daily",
-              "Solve 50 previous-year PSU / SSC JE / ITI Trade objective questions daily",
-              "Maintain a dedicated formula & standard-values pocket notebook"
-            ]
-          },
-          {
-            "title": "2. TECHNICAL NUMERICALS & DIAGRAMS",
-            "items": [
-              "Practice unit conversions, circuit/machine diagrams & quick numericals",
-              "Revise workshop tools, safety norms & measuring instruments",
-              "Focus on high-repeat concepts from past PSU / RRB JE papers"
-            ]
-          },
-          {
-            "title": "3. NON-TECH APTITUDE, REASONING & GK",
-            "items": [
-              "Solve 20 Aptitude + 20 Reasoning questions daily for quick non-tech marks",
-              "Revise last 6 months Science, Tech & Infrastructure Current Affairs",
-              "Practice basic English grammar & comprehension"
-            ]
-          },
-          {
-            "title": "4. TIMED CBT MOCK & TRADE TEST PREP",
-            "items": [
-              "Take 1 full Technical + Non-Tech mock test every 2 days",
-              "Review wrong technical concepts immediately from standard reference books",
-              "Keep ITI/Diploma/B.Tech & NAPS/NATS Apprentice portal registration updated"
-            ]
-          }
-        ],
-        "exam_archetype": "Technical_PSU_Apprentice",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "State_PSC_Civil",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "UKPSC Junior Engineer Online Form 2027",
-        "organization": "UKPSC",
-        "state": "Uttarakhand",
-        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has released the notification for Junior Engineer Recruitment 2027. Eligible candidates can apply online.",
-        "qualification_summary": "Diploma in Related Engineering Stream",
-        "total_posts": "Various Posts",
-        "post_classifications": [
-          "Junior Engineer"
-        ],
-        "eligibility": [
-          "Candidates must have a Diploma in Related Engineering Stream."
-        ],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹ 316.36/-",
-          "obc_ews": "₹ 316.36/-",
-          "sc_st_pwbd_female": "₹ 166.36 /-",
-          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "18 – 21 Years",
-          "maximum_age": "42 Years",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Junior Engineer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\n\nEXISTING FEEGEN: For General / OBC (Uttarakhand) : ₹ 316.36/\n\nEXISTING FEESC: For SC / ST : ₹ 166.36 /\n\nEXISTING APPLICATION_FEE:\nFor General / OBC (Uttarakhand) : ₹ 316.36/\nFor SC / ST : ₹ 166.36 /\nFor PH Candidates : ₹ 166.36/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 21 Years\nMaximum Age : 42 Years\nUKPSC provides age relaxation for the Junior Engineer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nUKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.\nCandidates must haves a Diploma in Related Engineering Stream .\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:13 AM IST"
-      }
-    },
-    {
-      "id": "83cf5a98f45c",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "83cf5a98f45c",
-        "intent_signature": "1ae337df5a__latest_jobs",
-        "title": "CGPSC State Service Exam SSE Online Form 2027",
-        "dept": "CGPSC State Service Exam SSE",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "chhattisgarh",
-        "state_name": "Chhattisgarh",
-        "scope": "state",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747348,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-        "link": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
-        "updatedAt": "2027-01-01T01:32:47.770274+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "summary": "Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "unique_quote": "🎯 [CGPSC State Service Exam SSE [Chhattisgarh] Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se core trade theory aur workshop calculation ki pakad hi aapko dusre candidates se aage rakhegi!",
-        "pay_scale": "",
-        "feeGen": "For General / Other State : ₹ 400/",
-        "feeSc": "For Domicile (Chhattisgarh) : ₹ 300/",
-        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)",
-        "application_fee": [
-          "For General / Other State : ₹ 400/",
-          "For Domicile (Chhattisgarh) : ₹ 300/",
-          "For Correction Charge : ₹ 500/"
-        ],
-        "age_criteria": [
-          "Minimum Age : 21 Years",
-          "Maximum Age : 28 – 40 Years (Post Wise)",
-          "CGPSC provides age relaxation for the State Service Exam SSE as per their regulations."
-        ],
-        "eligibility_list": [
-          "Post Name Eligibility Criteria",
-          "State Service Exam SSE Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-          "Candidate must have a Graduate Degree in any stream from a recognized university.",
-          "Check Official Notification For Post Wise Eligibility Details."
-        ],
-        "post_qual_rows": [
-          [
-            "State Service Exam SSE",
-            "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: CGPSC State Service Exam SSE Online Form 2027\nOverview: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CGPSC State Service Exam SSE (Chhattisgarh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 25 Apr 2027\nApplication Fee (Gen/OBC/EWS): For General / Other State : ₹ 400/\nApplication Fee (SC/ST/PH): For Domicile (Chhattisgarh) : ₹ 300/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\nQualification Summary: Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-        "selection_process": [
-          "Mains Exam Date : 03 – 06 August 2027",
-          "Pre Exam Mains Exam Interview PET / PST Medical Examination",
-          "Medical Examination"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Awareness & Static GK",
-            "qs": "25",
-            "marks": "50",
-            "duration": "60 Minutes"
-          },
-          {
-            "subject": "3. Quantitative Aptitude",
-            "qs": "25",
-            "marks": "50",
-            "duration": "(1 Hour)"
-          },
-          {
-            "subject": "4. English Comprehension",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Total Time"
-          },
-          {
-            "subject": "Total (Tier-1 CBT Examination)",
-            "qs": "100",
-            "marks": "200",
-            "duration": "60 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
-          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE",
-            "topics": [
-              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
-              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
-              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
-              "Trigonometry, Heights-Distances & Data Interpretation"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Number & Alphabetical Series, Analogy & Classification",
-              "Coding-Decoding, Syllogism, Blood Relation & Direction",
-              "Seating Arrangement, Dice, Cube & Mathematical Operations",
-              "Mirror/Water Image, Paper Folding & Embedded Figures"
-            ]
-          },
-          {
-            "title": "3. ENGLISH COMPREHENSION",
-            "topics": [
-              "Error Spotting, Sentence Improvement & Fill in the Blanks",
-              "Active-Passive Voice & Direct-Indirect Narration",
-              "Cloze Test, Para-Jumbles & Reading Comprehension",
-              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & STATIC GK",
-            "topics": [
-              "Current Affairs (Last 12 Months), Sports & National Awards",
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology)",
-              "Economy, Five-Year Plans, Culture & Static GK"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
-            "items": [
-              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
-              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
-              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
-            ]
-          },
-          {
-            "title": "2. REASONING ABILITY & ACCURACY",
-            "items": [
-              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
-              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
-              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
-            ]
-          },
-          {
-            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
-            "items": [
-              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
-              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
-              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & FULL MOCK",
-            "items": [
-              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
-              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
-              "Revise your wrong-questions notebook before sleeping"
-            ]
-          }
-        ],
-        "exam_archetype": "SSC_General_Govt",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "State_PSC_Civil",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "CGPSC State Service Exam SSE Online Form 2027",
-        "organization": "Chhattisgarh Public Service Commission",
-        "state": "Chhattisgarh",
-        "short_summary": "CGPSC has released the State Service Exam SSE Online Form 2027. Candidates meeting the eligibility criteria can apply online.",
-        "qualification_summary": "Candidate must have a Graduate Degree in any stream from a recognized university.",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [
-          "Candidate must have a Graduate Degree in any stream from a recognized university."
-        ],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "25 Apr 2027",
-          "mains_exam_date": "06 August 2027"
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹ 400/-",
-          "obc_ews": "₹ 400",
-          "sc_st_pwbd_female": "₹ 300",
-          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21 Years",
-          "maximum_age": "28 – 40 Years",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: CGPSC State Service Exam SSE Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: CGPSC State Service Exam SSE Online Form 2027\nOverview: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CGPSC State Service Exam SSE (Chhattisgarh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 25 Apr 2027\nApplication Fee (Gen/OBC/EWS): For General / Other State : ₹ 400/\nApplication Fee (SC/ST/PH): For Domicile (Chhattisgarh) : ₹ 300/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\nQualification Summary: Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\n\nEXISTING FEEGEN: For General / Other State : ₹ 400/\n\nEXISTING FEESC: For Domicile (Chhattisgarh) : ₹ 300/\n\nEXISTING APPLICATION_FEE:\nFor General / Other State : ₹ 400/\nFor Domicile (Chhattisgarh) : ₹ 300/\nFor Correction Charge : ₹ 500/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 28 – 40 Years (Post Wise)\nCGPSC provides age relaxation for the State Service Exam SSE as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nState Service Exam SSE Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\nCandidate must have a Graduate Degree in any stream from a recognized university.\nCheck Official Notification For Post Wise Eligibility Details.\n\nEXISTING SELECTION_PROCESS:\nMains Exam Date : 03 – 06 August 2027\nPre Exam Mains Exam Interview PET / PST Medical Examination\nMedical Examination",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:31 AM IST"
-      }
-    },
-    {
-      "id": "6c6999031e71",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "6c6999031e71",
-        "intent_signature": "0ff3692613__admit_cards",
-        "title": "APSC Assistant Manager Admit Card 2027 Out",
-        "dept": "APSC Assistant Manager",
-        "category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "assam",
-        "state_name": "Assam",
-        "scope": "state",
-        "source": "FreeJobAlertMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747343,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Assam Public Service Commission (APSC)",
-        "link": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno",
-        "updatedAt": "2027-01-01T01:32:23.593173+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.",
-        "summary": "Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.",
-        "unique_quote": "⚔️ [APSC Assistant Manager Admit Card Admit Card Out]: Ranbhoomi ka bulawa aa chuka hai! Ab naye topics chhodkar core trade theory aur workshop calculation ki pakad hi aapko dusre candidates se aage rakhegi!",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "As per Official Recruitment Rules",
-        "application_fee": [],
-        "age_criteria": [
-          "As per Official Recruitment Rules"
-        ],
-        "eligibility_list": [
-          "Recruiting body Assam Public Service Commission (APSC)",
-          "Organisation Assam Power Generation Corporation Limited (APGCL)",
-          "Yes. APSC has released the e-Admission Certificate for the APGCL Assistant Manager screening test.",
-          "The screening test covers Assistant Manager posts in Civil, Mechanical, Electrical, Instrumentation, Information Technology and Human Resource in APGCL.",
-          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 8 hours ago K Sangeetha"
-        ],
-        "post_qual_rows": [
-          [
-            "Recruiting body",
-            "Assam Public Service Commission (APSC)",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: APSC Assistant Manager Admit Card 2027 Out\nOverview: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\nOrganization / Board: APSC Assistant Manager (Assam)\nCategory: Admit Card | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 03 Jan 2027\nApplication Fee (Gen/OBC/EWS): 3 January 2027 Paper II General Studies and General English 1:30 PM to 3:30 PM\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Assam Public Service Commission (APSC)",
-        "selection_process": [
-          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 8 hours ago K Sangeetha",
-          "AIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 12 hours ago Karthik Rajan"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Awareness & Static GK",
-            "qs": "25",
-            "marks": "50",
-            "duration": "60 Minutes"
-          },
-          {
-            "subject": "3. Quantitative Aptitude",
-            "qs": "25",
-            "marks": "50",
-            "duration": "(1 Hour)"
-          },
-          {
-            "subject": "4. English Comprehension",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Total Time"
-          },
-          {
-            "subject": "Total (Tier-1 CBT Examination)",
-            "qs": "100",
-            "marks": "200",
-            "duration": "60 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
-          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE",
-            "topics": [
-              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
-              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
-              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
-              "Trigonometry, Heights-Distances & Data Interpretation"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Number & Alphabetical Series, Analogy & Classification",
-              "Coding-Decoding, Syllogism, Blood Relation & Direction",
-              "Seating Arrangement, Dice, Cube & Mathematical Operations",
-              "Mirror/Water Image, Paper Folding & Embedded Figures"
-            ]
-          },
-          {
-            "title": "3. ENGLISH COMPREHENSION",
-            "topics": [
-              "Error Spotting, Sentence Improvement & Fill in the Blanks",
-              "Active-Passive Voice & Direct-Indirect Narration",
-              "Cloze Test, Para-Jumbles & Reading Comprehension",
-              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & STATIC GK",
-            "topics": [
-              "Current Affairs (Last 12 Months), Sports & National Awards",
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology)",
-              "Economy, Five-Year Plans, Culture & Static GK"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
-            "items": [
-              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
-              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
-              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
-            ]
-          },
-          {
-            "title": "2. REASONING ABILITY & ACCURACY",
-            "items": [
-              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
-              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
-              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
-            ]
-          },
-          {
-            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
-            "items": [
-              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
-              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
-              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & FULL MOCK",
-            "items": [
-              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
-              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
-              "Revise your wrong-questions notebook before sleeping"
-            ]
-          }
-        ],
-        "exam_archetype": "SSC_General_Govt",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "admit_card",
-        "db_category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "State_PSC_Civil",
-        "blueprint": {
-          "db_category": "admit_cards",
-          "allowed_dates": [
-            "notification_release_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "APSC Assistant Manager Admit Card 2027 Out",
-        "organization": "APSC Assistant Manager Admit",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "Assam Public Service Commission (APSC)",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "03 Jan 2027",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno",
-        "verified_links": [
-          {
-            "url": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "resolved_reasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: APSC Assistant Manager Admit Card 2027 Out\n\nEXISTING OVERVIEW: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\n\nEXISTING SUMMARY: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: APSC Assistant Manager Admit Card 2027 Out\nOverview: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\nOrganization / Board: APSC Assistant Manager (Assam)\nCategory: Admit Card | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 03 Jan 2027\nApplication Fee (Gen/OBC/EWS): 3 January 2027 Paper II General Studies and General English 1:30 PM to 3:30 PM\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Assam Public Service Commission (APSC)\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules\n\nEXISTING ELIGIBILITY_LIST:\nRecruiting body Assam Public Service Commission (APSC)\nOrganisation Assam Power Generation Corporation Limited (APGCL)\nYes. APSC has released the e-Admission Certificate for the APGCL Assistant Manager screening test.\nThe screening test covers Assistant Manager posts in Civil, Mechanical, Electrical, Instrumentation, Information Technology and Human Resource in APGCL.\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 8 hours ago K Sangeetha\n\nEXISTING SELECTION_PROCESS:\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 8 hours ago K Sangeetha\nAIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 12 hours ago Karthik Rajan",
-        "trace": [
-          "Skydive routed -> intent=admit_card, cat=admit_cards, field=State_PSC_Civil",
           "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:33 AM IST"
-      }
-    },
-    {
-      "id": "de606684a079",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "de606684a079",
-        "intent_signature": "4bb5f2509c__admit_cards",
-        "title": "TG TET Hall Ticket 2027 Out",
-        "dept": "TG TET Hall Ticket",
-        "category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "exam_field": "Teaching",
-        "job_type": "Non-Govt + Semi-Govt",
-        "sector": "non_semi_govt",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "FreeJobAlertMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798747343,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Telangana Teacher Eligibility Test (TG TET), January 2027",
-        "link": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
-        "updatedAt": "2027-01-01T01:32:23.880065+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.",
-        "summary": "Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.",
-        "unique_quote": "⏱️ [TG TET Hall Ticket Final Sprint]: Hall Ticket haath mein hai—Exam Hall ka pressure wahi jeetega jo aakhiri dino mein child development pedagogy aur core subject ke har concept ko classroom example ki tarah samjhein!",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "As per Official Recruitment Rules",
-        "application_fee": [],
-        "age_criteria": [
-          "As per Official Recruitment Rules"
-        ],
-        "eligibility_list": [
-          "Exam Telangana Teacher Eligibility Test (TG TET), January 2027",
-          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 9 hours ago K Sangeetha"
-        ],
-        "post_qual_rows": [
-          [
-            "Exam",
-            "Telangana Teacher Eligibility Test (TG TET), January 2027",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: TG TET Hall Ticket 2027 Out\nOverview: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\nOrganization / Board: TG TET Hall Ticket (All India / Central)\nCategory: Admit Card | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Jan 2027\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Telangana Teacher Eligibility Test (TG TET), January 2027",
-        "selection_process": [
-          "Exam mode Computer-Based Test (CBT)",
-          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 9 hours ago K Sangeetha",
-          "AIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 13 hours ago Karthik Rajan"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. Core Teaching Subject / Domain Specialization",
-            "qs": "80–100",
-            "marks": "80–100",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. Child Development, Pedagogy & NEP 2020",
-            "qs": "20–40",
-            "marks": "20–40",
-            "duration": "150–180 Mins"
-          },
-          {
-            "subject": "3. General Hindi / English, Reasoning & GK",
-            "qs": "40–60",
-            "marks": "40–60",
-            "duration": "(CBT / OMR)"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Objective Written Exam (CBT/OMR) followed by Demo Teaching / Interview (for KVS/NVS/Lecturer posts).",
-          "Focus Weightage: Subject Mastery + Pedagogy & NEP 2020 carry maximum selection weightage."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. CHILD DEVELOPMENT & PEDAGOGY",
-            "topics": [
-              "Growth & Development Theories (Piaget, Vygotsky, Kohlberg)",
-              "Inclusive Education, CWSN & Classroom Assessment (CCE)",
-              "NEP 2020, NCF 2023, RTE Act 2009 & Teaching Methodologies",
-              "Learning Disabilities, Motivation & School Leadership"
-            ]
-          },
-          {
-            "title": "2. CONCERNED SUBJECT SPECIALIZATION",
-            "topics": [
-              "NCERT Class 6–12 Core Subject Mastery (PRT/TGT/PGT Level)",
-              "Graduation / Post-Graduation Core Concepts (for PGT/Lecturer)",
-              "Subject Pedagogy, Lesson Planning & Practical Applications",
-              "Previous-Year KVS / NVS / DSSSB / State TET Subject Papers"
-            ]
-          },
-          {
-            "title": "3. LANGUAGE PROFICIENCY (ENGLISH & HINDI)",
-            "topics": [
-              "Reading Comprehension, Grammar & Sentence Correction",
-              "Synonyms, Antonyms, Idioms, Sandhi, Samas & Muhavare",
-              "Language Pedagogy & Classroom Communication Skills",
-              "Error Detection & Vocabulary Building"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS, REASONING & ICT",
-            "topics": [
-              "Education Sector Current Affairs, Awards & Schemes",
-              "Indian Polity, History, Geography & Environment",
-              "Basic Reasoning, Data Interpretation & Numerical Ability",
-              "ICT in Education, Smart Classrooms & Digital Tools"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. NCERT & SUBJECT MASTERY",
-            "items": [
-              "Revise 2 NCERT chapters daily of your concerned teaching subject",
-              "Solve 40 previous-year TGT/PGT/PRT subject-specific MCQs daily",
-              "Prepare concise concept sheets for numerical & theoretical topics"
-            ]
-          },
-          {
-            "title": "2. PEDAGOGY, NEP 2020 & RTE ACT",
-            "items": [
-              "Practice 25 Child Development & Pedagogy scenario questions daily",
-              "Memorize key provisions of NEP 2020, NCF & RTE Act 2009",
-              "Revise educational theorists and inclusive classroom strategies"
-            ]
-          },
-          {
-            "title": "3. LANGUAGES, REASONING & ICT",
-            "items": [
-              "Practice 15 Hindi + 15 English grammar/comprehension questions daily",
-              "Cover ICT digital education portals (DIKSHA, SWAYAM, PM e-VIDYA)",
-              "Revise Reasoning & Education Current Affairs"
-            ]
-          },
-          {
-            "title": "4. FULL MOCK & DEMO TEACHING PREP",
-            "items": [
-              "Attempt 1 full timed mock test every 2 days & analyze weak chapters",
-              "Practice 2 short 10-minute whiteboard demo lessons if Interview applies",
-              "Keep B.Ed./D.El.Ed., CTET/STET & Degree certificates ready"
-            ]
-          }
-        ],
-        "exam_archetype": "Teaching_Academic",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "admit_card",
-        "db_category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Teaching",
-        "blueprint": {
-          "db_category": "admit_cards",
-          "allowed_dates": [
-            "notification_release_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "TG TET Hall Ticket 2027 Out",
-        "organization": "TG TET Hall Ticket",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "Telangana Teacher Eligibility Test (TG TET), January 2027",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "07 Jan 2027",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
-        "verified_links": [
-          {
-            "url": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "resolved_reasons": [
-          "Unverified Non-Official Domain"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: TG TET Hall Ticket 2027 Out\n\nEXISTING OVERVIEW: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\n\nEXISTING SUMMARY: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: TG TET Hall Ticket 2027 Out\nOverview: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\nOrganization / Board: TG TET Hall Ticket (All India / Central)\nCategory: Admit Card | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Jan 2027\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Telangana Teacher Eligibility Test (TG TET), January 2027\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules\n\nEXISTING ELIGIBILITY_LIST:\nExam Telangana Teacher Eligibility Test (TG TET), January 2027\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 9 hours ago K Sangeetha\n\nEXISTING SELECTION_PROCESS:\nExam mode Computer-Based Test (CBT)\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 9 hours ago K Sangeetha\nAIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 13 hours ago Karthik Rajan",
-        "trace": [
-          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Teaching",
-          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:34 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:17 AM IST"
       }
     }
   ]
