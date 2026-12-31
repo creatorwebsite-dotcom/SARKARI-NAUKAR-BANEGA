@@ -1,20 +1,886 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "31 Dec 2026, 11:47:27 PM IST",
-  "last_synced_epoch_ms": 1798741047241,
-  "trigger_source": "manual",
-  "total_pending_review": 36,
-  "added_this_run": 4,
-  "remaining_unpublished_backlog": 0,
+  "last_synced_ist": "01 Jan 2027, 12:06:18 AM IST",
+  "last_synced_epoch_ms": 1798742178452,
+  "trigger_source": "cron-job.org",
+  "total_pending_review": 51,
+  "added_this_run": 15,
+  "remaining_unpublished_backlog": 10,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 0,
-    "skipped_in_review": 0,
-    "skipped_blog": 0,
-    "skipped_processed": 0
+    "skipped_live": 25,
+    "skipped_in_review": 18,
+    "skipped_blog": 10,
+    "skipped_processed": 33
   },
   "items": [
+    {
+      "id": "rev_8b9bb628c542675c",
+      "trend_hash": "8b9bb628c542675c",
+      "slug": "mh-set-result-2026-out-at-setexam-unipune-ac-in-download-result-pdf-and-final-answer-key-link-he",
+      "title": "MH SET Result 2026 OUT at setexam.unipune.ac.in: Download Result PDF and Final Answer Key Link Here",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "MH SET Result",
+      "state": "All India",
+      "short_summary": "MH SET Result 2026 has been released at setexam.unipune.ac.in along with the final answer key and result PDF.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "mains_exam_date": "",
+        "answer_key_date": "",
+        "last_date": ""
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://setexam.unipune.ac.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://setexam.unipune.ac.in/",
+            "label": "Official Portal (setexam.unipune.ac.in)",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 40,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:05:50 AM IST",
+        "verified_epoch_ms": 1798742150262,
+        "trace": [
+          "Verified 1 working official links + 0 official PDFs",
+          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
+          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_866f65cf17a24a23",
+      "trend_hash": "866f65cf17a24a23",
+      "slug": "rbi-grade-b-final-result-2026-declared-check-selection-list",
+      "title": "RBI Grade B Final Result 2026 Declared: Check Selection List",
+      "category": "Result",
+      "intent": "final_result",
+      "primary_cta": "Download Final Result / Selection List",
+      "organization": "Reserve Bank of India",
+      "state": "All India",
+      "short_summary": "RBI Grade B Final Result 2026 Declared: Check Selection List",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": "",
+        "interview_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:05:53 AM IST",
+        "verified_epoch_ms": 1798742153847,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_78c016498373104b",
+      "trend_hash": "78c016498373104b",
+      "slug": "87-subjects-ugc-net-answer-key-out-challenge-by-dec-29",
+      "title": "87 Subjects: UGC NET Answer Key Out, Challenge by Dec 29",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "87 Subjects: UGC",
+      "state": "All India",
+      "short_summary": "UGC NET Answer Key Out for 87 Subjects, Challenge by Dec 29",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "mains_exam_date": "",
+        "answer_key_date": "",
+        "last_date": "Dec 29"
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 32,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:05:59 AM IST",
+        "verified_epoch_ms": 1798742159685,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_46331758fa6c5d10",
+      "trend_hash": "46331758fa6c5d10",
+      "slug": "kea-fda-sda-hall-ticket-2026-out-download-kannada-language-test-admit-card",
+      "title": "KEA FDA SDA Hall Ticket 2026 Out, Download Kannada Language Test Admit Card",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "KEA FDA SDA",
+      "state": "All India",
+      "short_summary": "KEA FDA SDA Hall Ticket 2026 Out, Download Kannada Language Test Admit Card",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:01 AM IST",
+        "verified_epoch_ms": 1798742161215,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0e62872c7d43cd11",
+      "trend_hash": "0e62872c7d43cd11",
+      "slug": "du-cuet-cut-off-2026-for-b-sc-courses-out-check-category-wise-cut-off-marks-for-du-colleges",
+      "title": "DU CUET Cut Off 2026 for B.Sc Courses (OUT): Check Category-Wise Cut Off Marks for DU Colleges",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "DU",
+      "state": "All India",
+      "short_summary": "DU CUET Cut Off 2026 for B.Sc Courses is out, featuring category-wise cut off marks for DU colleges.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:07 AM IST",
+        "verified_epoch_ms": 1798742167347,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_4a0da0acd03e4762",
+      "trend_hash": "4a0da0acd03e4762",
+      "slug": "jee-main-admit-card-2027",
+      "title": "JEE Main Admit Card 2027",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "National Testing Agency (NTA)",
+      "state": "All India",
+      "short_summary": "JEE Main Admit Card 2027 hall ticket release date is January 13, with a direct link available at jeemain.nta.nic.in.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "admit_card_date": "Jan 13",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://jeemain.nta.nic.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jeemain.nta.nic.in/",
+            "label": "Official Portal (jeemain.nta.nic.in)",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 52,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "total_posts"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:11 AM IST",
+        "verified_epoch_ms": 1798742171964,
+        "trace": [
+          "Verified 1 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_3f4cb352ec72d011",
+      "trend_hash": "3f4cb352ec72d011",
+      "slug": "cuet-du-second-cut-off-2026-out-check-college-wise-scores-for-ug-courses",
+      "title": "CUET DU Second Cut Off 2026 (OUT): Check College-Wise Scores for UG Courses",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "CUET DU Second",
+      "state": "All India",
+      "short_summary": "CUET DU Second Cut Off 2026 (OUT): Check College-Wise Scores for UG Courses — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:12 AM IST",
+        "verified_epoch_ms": 1798742172618,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_622926aeb63f8ca6",
+      "trend_hash": "622926aeb63f8ca6",
+      "slug": "up-sainik-school-admission-process-2027-28-how-to-apply-at-upsainikschool-org",
+      "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "UP Sainik School",
+      "state": "All India",
+      "short_summary": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:13 AM IST",
+        "verified_epoch_ms": 1798742173273,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_82dd8693da0ace4a",
+      "trend_hash": "82dd8693da0ace4a",
+      "slug": "bihar-deled-answer-key-2026-out-bsebdeled-com-steps-to-download-official-pdf",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "Bihar DElEd Answer",
+      "state": "All India",
+      "short_summary": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "mains_exam_date": "",
+        "answer_key_date": "",
+        "last_date": ""
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:13 AM IST",
+        "verified_epoch_ms": 1798742173924,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0c52409bc93d91b2",
+      "trend_hash": "0c52409bc93d91b2",
+      "slug": "total-registration-in-jee-main-2027-till-now-check-how-many-people-registered-for-jee",
+      "title": "Total Registration in JEE Main 2027 Till Now - Check How Many People Registered for JEE",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Total Registration in",
+      "state": "All India",
+      "short_summary": "Total Registration in JEE Main 2027 Till Now - Check How Many People Registered for JEE — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:14 AM IST",
+        "verified_epoch_ms": 1798742174573,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_ba4765a586b9205c",
+      "trend_hash": "ba4765a586b9205c",
+      "slug": "nits-cutoff-2027-for-b-tech-cse-computer-science-and-engineering",
+      "title": "NITs Cutoff 2027 for B. Tech CSE (Computer Science and Engineering)",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "NITs Cutoff 2027",
+      "state": "All India",
+      "short_summary": "NITs Cutoff 2027 for B. Tech CSE (Computer Science and Engineering) — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 50,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:15 AM IST",
+        "verified_epoch_ms": 1798742175227,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_47b8738a27aada42",
+      "trend_hash": "47b8738a27aada42",
+      "slug": "icar-technical-assistant-recruitment-2026-1393-posts-last-date-extended",
+      "title": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "ICAR Technical Assistant",
+      "state": "All India",
+      "short_summary": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1393",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:15 AM IST",
+        "verified_epoch_ms": 1798742175875,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_151c687cdb1761e5",
+      "trend_hash": "151c687cdb1761e5",
+      "slug": "nits-cutoff-2026-for-b-tech-cse-computer-science-and-engineering",
+      "title": "NITs Cutoff 2026 for B.Tech CSE (Computer Science and Engineering)",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "NITs Cutoff 2026",
+      "state": "All India",
+      "short_summary": "NITs Cutoff 2026 for B.Tech CSE (Computer Science and Engineering) — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:16 AM IST",
+        "verified_epoch_ms": 1798742176526,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_fcf83ff55d40063d",
+      "trend_hash": "fcf83ff55d40063d",
+      "slug": "jee-main-exam-pattern-2027-out-for-paper-1-2-total-marks-no-of-questions",
+      "title": "JEE Main Exam Pattern 2027 Out for Paper 1 & 2 - Total Marks, No. of Questions",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "JEE Main Exam",
+      "state": "All India",
+      "short_summary": "JEE Main Exam Pattern 2027 Out for Paper 1 & 2 - Total Marks, No. of Questions — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:17 AM IST",
+        "verified_epoch_ms": 1798742177179,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_8d12db8d070bf1af",
+      "trend_hash": "8d12db8d070bf1af",
+      "slug": "iim-visakhapatnam-admission-policy-2027-29-out-check-cat-2026-cutoff-and-selection-criteria",
+      "title": "IIM Visakhapatnam Admission Policy 2027-29 OUT: Check CAT 2026 Cutoff and Selection Criteria",
+      "category": "Cut-Off",
+      "intent": "cutoff",
+      "primary_cta": "Check Official Cut-Off",
+      "organization": "IIM Visakhapatnam Admission",
+      "state": "All India",
+      "short_summary": "IIM Visakhapatnam Admission Policy 2027-29 OUT: Check CAT 2026 Cutoff and Selection Criteria — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "mains_result_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "01 Jan 2027, 12:06:17 AM IST",
+        "verified_epoch_ms": 1798742177827,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
     {
       "id": "rev_ee69292c8fc9cd80",
       "trend_hash": "ee69292c8fc9cd80",
@@ -2680,6 +3546,21 @@
     "0f47324cb35bccfc": 1798740474,
     "081d3cceb43af49a": 1798740482,
     "24b8ea84d8aaf79c": 1798740493,
-    "c4266df84cfacdae": 1798740495
+    "c4266df84cfacdae": 1798740495,
+    "8b9bb628c542675c": 1798742150,
+    "866f65cf17a24a23": 1798742153,
+    "78c016498373104b": 1798742159,
+    "46331758fa6c5d10": 1798742161,
+    "0e62872c7d43cd11": 1798742167,
+    "4a0da0acd03e4762": 1798742171,
+    "3f4cb352ec72d011": 1798742172,
+    "622926aeb63f8ca6": 1798742173,
+    "82dd8693da0ace4a": 1798742173,
+    "0c52409bc93d91b2": 1798742174,
+    "ba4765a586b9205c": 1798742175,
+    "47b8738a27aada42": 1798742175,
+    "151c687cdb1761e5": 1798742176,
+    "fcf83ff55d40063d": 1798742177,
+    "8d12db8d070bf1af": 1798742177
   }
 }
