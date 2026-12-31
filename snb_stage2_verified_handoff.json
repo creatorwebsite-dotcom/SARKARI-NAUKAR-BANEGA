@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "31 Dec 2026, 10:17:20 PM IST",
+  "generated_at_ist": "31 Dec 2026, 10:53:44 PM IST",
   "total_transferred": 18,
-  "stage1_fully_repaired": 12,
+  "stage1_fully_repaired": 13,
   "quarantined_this_run": 0,
-  "remaining_review_backlog": 117,
+  "remaining_review_backlog": 56,
   "items": [
     {
       "id": "7490d25f06c9",
@@ -54,7 +54,7 @@
         "vacancy_number": 6473,
         "qual": "",
         "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
-        "updatedAt": "2026-12-31T22:08:07+05:30",
+        "updatedAt": "2026-12-31T22:17:24+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -96,10 +96,10 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:07 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:24 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Railway)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -198,14 +198,16 @@
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
           "Parsed official PDF (16000 chars)",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:06 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:30 PM IST"
       }
     },
     {
@@ -255,7 +257,7 @@
         "vacancy_number": 0,
         "qual": "Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
         "link": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
-        "updatedAt": "2026-12-31T22:08:11+05:30",
+        "updatedAt": "2026-12-31T22:17:28+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -311,10 +313,10 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:11 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:28 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Banking)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -483,14 +485,16 @@
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Banking",
           "Parsed official PDF (16000 chars)",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:11 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:34 PM IST"
       }
     },
     {
@@ -540,7 +544,7 @@
         "vacancy_number": 0,
         "qual": "935 Post",
         "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-        "updatedAt": "2026-12-31T22:08:13+05:30",
+        "updatedAt": "2026-12-31T22:17:31+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -582,10 +586,10 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:13 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:31 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (State_PSC_Civil)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -741,14 +745,16 @@
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:13 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:37 PM IST"
       }
     },
     {
@@ -798,7 +804,7 @@
         "vacancy_number": 3565,
         "qual": "All candidates who have passed Class 10th with 50% marks from any recognized board in India are eligible to apply for this recruitment. Candidates must also possess an ITI Certificate in the relevant trade/branch .",
         "link": "https://iroams.com/RRCSER27/pdfs/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf",
-        "updatedAt": "2026-12-31T22:08:31+05:30",
+        "updatedAt": "2026-12-31T22:17:32+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -840,10 +846,10 @@
           "remaining_blockers": [
             "Missing Verified Official Working Link / PDF"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:31 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:32 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Railway)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -997,14 +1003,16 @@
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:15 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:39 PM IST"
       }
     },
     {
@@ -1054,7 +1062,7 @@
         "vacancy_number": 105,
         "qual": "Candidates with a Bachelor’s Degree in Law and at least 7 years of experience as an advocate are eligible to apply for this recruitment.",
         "link": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
-        "updatedAt": "2026-12-31T22:08:34+05:30",
+        "updatedAt": "2026-12-31T22:17:36+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1108,10 +1116,10 @@
           "remaining_blockers": [
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:34 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:36 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Court_Law)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -1274,14 +1282,16 @@
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Court_Law",
           "Parsed official PDF (5449 chars)",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:19 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:43 PM IST"
       }
     },
     {
@@ -1331,7 +1341,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://exams.nta.ac.in/",
-        "updatedAt": "2026-12-31T22:08:36+05:30",
+        "updatedAt": "2026-12-31T22:17:38+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1370,10 +1380,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:36 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:38 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=prelims_result -> results (Medical_Healthcare)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -1464,14 +1474,276 @@
         "trace": [
           "Skydive routed -> intent=prelims_result, cat=results, field=Medical_Healthcare",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:21 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:45 PM IST"
+      }
+    },
+    {
+      "id": "51eb11d83738",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "51eb11d83738",
+        "intent_signature": "cuet_pg_20__syllabus",
+        "title": "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility",
+        "dept": "CUET PG 2027, Check",
+        "category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "exam_field": "Technical_PSU",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "Official Portal Verified",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "31 Dec 2026",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2026-12-31",
+        "post_timestamp": 1798711641,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 100,
+        "isTrendingTop6": false,
+        "total_vacancy": "",
+        "vacancy_number": 0,
+        "qual": "",
+        "link": "https://exams.nta.ac.in/",
+        "updatedAt": "2026-12-31T22:18:27+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility — Verified official update.",
+        "summary": "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility — Verified official update.",
+        "intent": "syllabus",
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "feeGen": "",
+        "feeSc": "",
+        "application_fee": [],
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [
+          {
+            "url": "https://exams.nta.ac.in/",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 80,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 10:18:27 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=syllabus -> syllabus (Technical_PSU)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
+          ]
+        },
+        "dossier_post_specific_v2": true,
+        "exam_pattern_summary": [],
+        "marking_scheme": "",
+        "syllabus_topics": [],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Awareness & Static GK",
+            "qs": "25",
+            "marks": "50",
+            "duration": "60 Minutes"
+          },
+          {
+            "subject": "3. Quantitative Aptitude",
+            "qs": "25",
+            "marks": "50",
+            "duration": "(1 Hour)"
+          },
+          {
+            "subject": "4. English Comprehension",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Total Time"
+          },
+          {
+            "subject": "Total (Tier-1 CBT Examination)",
+            "qs": "100",
+            "marks": "200",
+            "duration": "60 Mins"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE",
+            "topics": [
+              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
+              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
+              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
+              "Trigonometry, Heights-Distances & Data Interpretation"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Number & Alphabetical Series, Analogy & Classification",
+              "Coding-Decoding, Syllogism, Blood Relation & Direction",
+              "Seating Arrangement, Dice, Cube & Mathematical Operations",
+              "Mirror/Water Image, Paper Folding & Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. ENGLISH COMPREHENSION",
+            "topics": [
+              "Error Spotting, Sentence Improvement & Fill in the Blanks",
+              "Active-Passive Voice & Direct-Indirect Narration",
+              "Cloze Test, Para-Jumbles & Reading Comprehension",
+              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & STATIC GK",
+            "topics": [
+              "Current Affairs (Last 12 Months), Sports & National Awards",
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology)",
+              "Economy, Five-Year Plans, Culture & Static GK"
+            ]
+          }
+        ],
+        "plan_90_days": [],
+        "plan_30_days": []
+      },
+      "skydive": {
+        "intent": "syllabus",
+        "db_category": "syllabus",
+        "category_label": "Syllabus",
+        "primary_intent": "INTENT_SYLLABUS",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "syllabus",
+          "allowed_dates": [
+            "notification_release_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": true,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility",
+        "organization": "CUET PG 2027, Check",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://exams.nta.ac.in/",
+        "verified_links": [
+          {
+            "url": "https://exams.nta.ac.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "resolved_reasons": [
+          "Insufficient Verified Official Details"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility\n\nEXISTING OVERVIEW: CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility — Verified official update.\n\nEXISTING SUMMARY: CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility — Verified official update.",
+        "trace": [
+          "Skydive routed -> intent=syllabus, cat=syllabus, field=Technical_PSU",
+          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "31 Dec 2026, 10:52:47 PM IST"
       }
     },
     {
@@ -1521,7 +1793,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://ctet.nic.in/",
-        "updatedAt": "2026-12-31T22:08:15+05:30",
+        "updatedAt": "2026-12-31T22:17:41+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1560,10 +1832,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:15 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:41 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=answer_key -> answer_keys (Teaching)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -1650,14 +1922,16 @@
         "trace": [
           "Skydive routed -> intent=answer_key, cat=answer_keys, field=Teaching",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:25 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:50 PM IST"
       }
     },
     {
@@ -1707,7 +1981,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://bpsc.bihar.gov.in/",
-        "updatedAt": "2026-12-31T22:08:16+05:30",
+        "updatedAt": "2026-12-31T22:17:43+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1746,10 +2020,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:16 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:43 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=answer_key -> answer_keys (State_PSC_Civil)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -1836,14 +2110,16 @@
         "trace": [
           "Skydive routed -> intent=answer_key, cat=answer_keys, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:27 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:52 PM IST"
       }
     },
     {
@@ -1893,7 +2169,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://mpsc.gov.in/",
-        "updatedAt": "2026-12-31T22:08:18+05:30",
+        "updatedAt": "2026-12-31T22:17:45+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -1931,10 +2207,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:18 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:45 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=syllabus -> syllabus (State_PSC_Civil)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -2082,14 +2358,16 @@
         "trace": [
           "Skydive routed -> intent=syllabus, cat=syllabus, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:29 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:54 PM IST"
       }
     },
     {
@@ -2139,7 +2417,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://www.upsc.gov.in/",
-        "updatedAt": "2026-12-31T22:08:20+05:30",
+        "updatedAt": "2026-12-31T22:17:47+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -2177,10 +2455,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:20 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:47 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=syllabus -> syllabus (State_PSC_Civil)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -2328,14 +2606,16 @@
         "trace": [
           "Skydive routed -> intent=syllabus, cat=syllabus, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:31 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:57 PM IST"
       }
     },
     {
@@ -2385,7 +2665,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://opportunities.rbi.org.in/",
-        "updatedAt": "2026-12-31T22:08:22+05:30",
+        "updatedAt": "2026-12-31T22:17:49+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -2423,10 +2703,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:22 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:49 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=syllabus -> syllabus (Banking)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -2580,14 +2860,16 @@
         "trace": [
           "Skydive routed -> intent=syllabus, cat=syllabus, field=Banking",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:33 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:52:59 PM IST"
       }
     },
     {
@@ -2637,7 +2919,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://uppbpb.gov.in/",
-        "updatedAt": "2026-12-31T22:08:24+05:30",
+        "updatedAt": "2026-12-31T22:17:51+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -2675,10 +2957,10 @@
           "remaining_blockers": [
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:24 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:17:51 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=syllabus -> syllabus (Police_Defence)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -2832,14 +3114,16 @@
         "trace": [
           "Skydive routed -> intent=syllabus, cat=syllabus, field=Police_Defence",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:36 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:53:02 PM IST"
       }
     },
     {
@@ -2889,7 +3173,7 @@
         "vacancy_number": 46,
         "qual": "",
         "link": "https://img2.freejobalert.com/news/2026/12/091763-6b31e2b5c03c256103900.pdf",
-        "updatedAt": "2026-12-31T22:08:26+05:30",
+        "updatedAt": "2026-12-31T22:18:21+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -2924,10 +3208,10 @@
           "remaining_blockers": [
             "Missing Verified Official Working Link / PDF"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:26 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:18:21 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Railway)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com')",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -3081,14 +3365,16 @@
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:37 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:53:03 PM IST"
       }
     },
     {
@@ -3138,7 +3424,7 @@
         "vacancy_number": 3565,
         "qual": "3,565 Training Slots",
         "link": "https://img2.freejobalert.com/news/2026/12/523694-6b348fbfcc84727151600.pdf",
-        "updatedAt": "2026-12-31T22:08:28+05:30",
+        "updatedAt": "2026-12-31T22:18:22+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -3173,10 +3459,10 @@
           "remaining_blockers": [
             "Missing Verified Official Working Link / PDF"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:28 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:18:22 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (Railway)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -3324,14 +3610,16 @@
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:39 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:53:05 PM IST"
       }
     },
     {
@@ -3382,7 +3670,7 @@
         "vacancy_number": 0,
         "qual": "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
         "link": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
-        "updatedAt": "2026-12-31T22:08:29+05:30",
+        "updatedAt": "2026-12-31T22:18:23+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -3430,10 +3718,10 @@
             "Missing Verified Official Working Link / PDF",
             "Missing Verified Apply/Last Date"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:29 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:18:23 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=latest_job -> latest_jobs (State_PSC_Civil)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -3596,14 +3884,16 @@
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:16:54 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:53:20 PM IST"
       }
     },
     {
@@ -3654,7 +3944,7 @@
         "vacancy_number": 0,
         "qual": "",
         "link": "https://www.rrbcdg.gov.in",
-        "updatedAt": "2026-12-31T22:08:30+05:30",
+        "updatedAt": "2026-12-31T22:18:25+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
@@ -3687,10 +3977,10 @@
             "Missing Verified Official Working Link / PDF",
             "Insufficient Verified Official Details"
           ],
-          "audited_at_ist": "31 Dec 2026, 10:08:30 PM IST",
+          "audited_at_ist": "31 Dec 2026, 10:18:25 PM IST",
           "trace": [
             "Stage2 Skydive verified intent=admit_card -> admit_cards (Railway)",
-            "Stage2 OptionA failed (gemini-3.8-flash HTTP 429)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
             "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
             "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
@@ -3839,14 +4129,16 @@
         "trace": [
           "Skydive routed -> intent=admit_card, cat=admit_cards, field=Railway",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:17:06 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:53:32 PM IST"
       }
     },
     {
@@ -3854,27 +4146,27 @@
       "origin": "jobs_database",
       "original_post": {
         "id": "5d2b79bd83ed",
-        "intent_signature": "83061921fd__latest_jobs",
+        "intent_signature": "mp_police___admit_cards",
         "title": "MP Police Constable Admit Card",
-        "dept": "MP Police Constable",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
+        "dept": "MP Police Constable Admit",
+        "category": "admit_cards",
+        "category_label": "Admit Card",
         "primary_intent": "INTENT_ADMIT_CARD",
-        "exam_field": "Banking",
+        "exam_field": "Police_Defence",
         "job_type": "Non-Govt + Semi-Govt",
         "sector": "non_semi_govt",
         "state": "mp",
         "state_name": "Madhya Pradesh",
         "scope": "state",
-        "source": "Official Cloud Sync",
+        "source": "Official Portal Verified",
         "status": "review",
         "isVerified": false,
-        "qualityScore": 55,
+        "qualityScore": 50,
         "reviewReasons": [
-          "Missing Verified Apply/Last Date",
-          "Cloud News Backup — Needs Official Date & Link Audit"
+          "Missing Verified Official Working Link / PDF",
+          "Insufficient Verified Official Details"
         ],
-        "needsOfficialLinkReview": false,
+        "needsOfficialLinkReview": true,
         "isAutoPublished": true,
         "adminSeen": false,
         "releaseDate": "31 Dec 2026",
@@ -3895,34 +4187,53 @@
         "isTrendingTop6": false,
         "total_vacancy": "Various Posts",
         "vacancy_number": 0,
-        "qual": "Refer Official Notification PDF",
+        "qual": "",
         "link": "https://esb.mp.gov.in",
-        "updatedAt": "2026-12-31T17:32:32.524072+05:30"
+        "updatedAt": "2026-12-31T22:18:26+05:30",
+        "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "Official update for MP Police Constable Admit Card. Verify dates, eligibility and direct links before applying.",
-        "summary": "Official update for MP Police Constable Admit Card. Verify dates, eligibility and direct links before applying.",
-        "unique_quote": "⏱️ [MP Police Constable Admit Card Final Sprint]: Hall Ticket haath mein hai—Exam Hall ka pressure wahi jeetega jo aakhiri dino mein speed math, di aur seating puzzles par aaj se apni pakad lohe jaisi banayein!",
-        "pay_scale": "",
+        "overview": "MP Police Constable Admit Card — Verified official update.",
+        "summary": "MP Police Constable Admit Card — Verified official update.",
+        "intent": "admit_card",
+        "important_dates": {
+          "notification_release_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
         "feeGen": "",
         "feeSc": "",
-        "ageLimitText": "As per Official Recruitment Rules",
         "application_fee": [],
-        "age_criteria": [
-          "As per Official Recruitment Rules"
-        ],
-        "eligibility_list": [
-          "Refer Official Notification PDF"
-        ],
-        "post_qual_rows": [
-          [
-            "MP Police Constable Admit Card",
-            "Refer Official Notification PDF",
-            ""
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_classifications": [],
+        "selection_process": [],
+        "document_verification_requirements": [],
+        "verified_official_links": [],
+        "verified_official_pdfs": [],
+        "audit_meta": {
+          "stage1_engine": "Stage1_OptionB_ZeroLLM_Deterministic",
+          "stage2_engine": "Stage2_OptionB_ZeroLLM_Deterministic",
+          "verification_score": 50,
+          "auto_published_live": false,
+          "remaining_blockers": [
+            "Missing Verified Official Working Link / PDF",
+            "Insufficient Verified Official Details"
+          ],
+          "audited_at_ist": "31 Dec 2026, 10:18:26 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=admit_card -> admit_cards (Police_Defence)",
+            "Stage2 OptionA failed (gemini-flash-latest HTTP 429)",
+            "Stage2 OptionA failed (gemini-2.5-flash HTTP 404)",
+            "Stage2 OptionB Zero-LLM Deterministic Auditor active"
           ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: MP Police Constable Admit Card\nOverview: Official update for MP Police Constable Admit Card. Verify dates, eligibility and direct links before applying.\nOrganization / Board: MP Police Constable (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
+        },
+        "dossier_post_specific_v2": true,
+        "exam_pattern_summary": [],
+        "marking_scheme": "",
+        "syllabus_topics": [],
         "exam_pattern_table": [
           {
             "subject": "1. General Intelligence & Reasoning",
@@ -3948,10 +4259,6 @@
             "marks": "25",
             "duration": "Qualifying Ground"
           }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
-          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
         ],
         "syllabus_cards": [
           {
@@ -3991,42 +4298,7 @@
             ]
           }
         ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. WRITTEN EXAM MATHS & REASONING",
-            "items": [
-              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
-              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
-              "Keep wrong questions logged for weekend revision"
-            ]
-          },
-          {
-            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
-            "items": [
-              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
-              "Practice 20 Hindi/English grammar & vocabulary questions every day",
-              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
-            ]
-          },
-          {
-            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
-            "items": [
-              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
-              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
-              "Stay hydrated and prevent shin splints/injuries before ground test"
-            ]
-          },
-          {
-            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
-            "items": [
-              "Attempt 1 full written mock test every 2 days under exam time pressure",
-              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
-              "Verify vision & medical fitness standards mentioned in official notification"
-            ]
-          }
-        ],
-        "exam_archetype": "Police_Defence",
-        "dossier_post_specific_v2": true
+        "plan_30_days": []
       },
       "skydive": {
         "intent": "admit_card",
@@ -4089,303 +4361,29 @@
       "stage1_meta": {
         "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
         "original_reasons": [
-          "Missing Verified Apply/Last Date",
-          "Cloud News Backup — Needs Official Date & Link Audit"
+          "Missing Verified Official Working Link / PDF",
+          "Insufficient Verified Official Details"
         ],
         "resolved_reasons": [
-          "Missing Verified Apply/Last Date (Not Applicable for admit_card)"
-        ],
-        "remaining_reasons": [
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: MP Police Constable Admit Card\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
-        "trace": [
-          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Police_Defence",
-          "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "31 Dec 2026, 10:17:18 PM IST"
-      }
-    },
-    {
-      "id": "51eb11d83738",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "51eb11d83738",
-        "intent_signature": "0f4a708cc2__admissions",
-        "title": "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility",
-        "dept": "CUET PG",
-        "category": "admissions",
-        "category_label": "Admission",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "exam_field": "State_PSC_Civil",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "Official Cloud Sync",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 55,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date",
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "31 Dec 2026",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2026-12-31",
-        "post_timestamp": 1798711641,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 100,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Refer Official Notification PDF",
-        "link": "https://exams.nta.ac.in",
-        "updatedAt": "2026-12-31T17:32:35.404717+05:30"
-      },
-      "original_content": {
-        "overview": "Official update for CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility. Verify dates, eligibility and direct links before applying.",
-        "summary": "Official update for CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility. Verify dates, eligibility and direct links before applying.",
-        "unique_quote": "⏱️ [CUET PG , Check Exam Date, Syllabus, Pattern a Final Sprint]: Hall Ticket haath mein hai—Exam Hall ka pressure wahi jeetega jo aakhiri dino mein samvidhan, prashasan aur state-specific gk ki gehri samajh se merit mein apna naam darj karein!",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "As per Official Recruitment Rules",
-        "application_fee": [],
-        "age_criteria": [
-          "As per Official Recruitment Rules"
-        ],
-        "eligibility_list": [
-          "Refer Official Notification PDF"
-        ],
-        "post_qual_rows": [
-          [
-            "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility",
-            "Refer Official Notification PDF",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility\nOverview: Official update for CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility. Verify dates, eligibility and direct links before applying.\nOrganization / Board: CUET PG (All India / Central)\nCategory: Admission | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Awareness & Static GK",
-            "qs": "25",
-            "marks": "50",
-            "duration": "60 Minutes"
-          },
-          {
-            "subject": "3. Quantitative Aptitude",
-            "qs": "25",
-            "marks": "50",
-            "duration": "(1 Hour)"
-          },
-          {
-            "subject": "4. English Comprehension",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Total Time"
-          },
-          {
-            "subject": "Total (Tier-1 CBT Examination)",
-            "qs": "100",
-            "marks": "200",
-            "duration": "60 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
-          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE",
-            "topics": [
-              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
-              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
-              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
-              "Trigonometry, Heights-Distances & Data Interpretation"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Number & Alphabetical Series, Analogy & Classification",
-              "Coding-Decoding, Syllogism, Blood Relation & Direction",
-              "Seating Arrangement, Dice, Cube & Mathematical Operations",
-              "Mirror/Water Image, Paper Folding & Embedded Figures"
-            ]
-          },
-          {
-            "title": "3. ENGLISH COMPREHENSION",
-            "topics": [
-              "Error Spotting, Sentence Improvement & Fill in the Blanks",
-              "Active-Passive Voice & Direct-Indirect Narration",
-              "Cloze Test, Para-Jumbles & Reading Comprehension",
-              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & STATIC GK",
-            "topics": [
-              "Current Affairs (Last 12 Months), Sports & National Awards",
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology)",
-              "Economy, Five-Year Plans, Culture & Static GK"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
-            "items": [
-              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
-              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
-              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
-            ]
-          },
-          {
-            "title": "2. REASONING ABILITY & ACCURACY",
-            "items": [
-              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
-              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
-              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
-            ]
-          },
-          {
-            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
-            "items": [
-              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
-              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
-              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & FULL MOCK",
-            "items": [
-              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
-              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
-              "Revise your wrong-questions notebook before sleeping"
-            ]
-          }
-        ],
-        "exam_archetype": "SSC_General_Govt",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "syllabus",
-        "db_category": "syllabus",
-        "category_label": "Syllabus",
-        "primary_intent": "INTENT_SYLLABUS",
-        "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "syllabus",
-          "allowed_dates": [
-            "notification_release_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": false,
-          "include_eligibility": true,
-          "include_dv_docs": false
-        }
-      },
-      "repaired": {
-        "title": "CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility",
-        "organization": "CUET PG 2027, Check",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://exams.nta.ac.in/",
-        "verified_links": [
-          {
-            "url": "https://exams.nta.ac.in/",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date",
-          "Cloud News Backup — Needs Official Date & Link Audit"
-        ],
-        "resolved_reasons": [
-          "Missing Verified Apply/Last Date (Not Applicable for syllabus)",
-          "Cloud News Backup — Needs Official Date & Link Audit"
+          "Missing Verified Official Working Link / PDF",
+          "Insufficient Verified Official Details"
         ],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: CUET PG 2027, Check Exam Date, Syllabus, Pattern and Eligibility\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
+        "evidence_excerpt": "ORIGINAL TITLE: MP Police Constable Admit Card\n\nEXISTING OVERVIEW: MP Police Constable Admit Card — Verified official update.\n\nEXISTING SUMMARY: MP Police Constable Admit Card — Verified official update.",
         "trace": [
-          "Skydive routed -> intent=syllabus, cat=syllabus, field=Technical_PSU",
+          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Police_Defence",
           "Stage1 OptionA failed (gemini-flash-latest HTTP 429)",
-          "Stage1 OptionA failed (gemini-2.5-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB failed (gemini-2.0-flash HTTP 404)",
+          "Stage1 OptionA failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-flash-latest HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-flash-preview HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.2-flash HTTP 429)",
+          "Stage1 OptionB failed (gemini-omni-1.1-flash HTTP 429)",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "31 Dec 2026, 10:17:20 PM IST"
+        "repaired_at_ist": "31 Dec 2026, 10:53:44 PM IST"
       }
     }
   ]
