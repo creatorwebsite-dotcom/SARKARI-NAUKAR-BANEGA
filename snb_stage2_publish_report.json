@@ -1,23 +1,22 @@
 {
   "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 12:16:52 AM IST",
+  "audited_at_ist": "01 Jan 2027, 02:17:07 AM IST",
   "dry_run": false,
   "items_audited": 8,
   "summary": {
-    "auto_published_live_count": 5,
+    "auto_published_live_count": 4,
     "auto_published_ids": [
       "e99398be16b4",
       "7490d25f06c9",
-      "2731304aa3cb",
       "6c6999031e71",
       "de606684a079"
     ],
-    "held_in_review_count": 3,
-    "total_live_portal_posts": 178,
+    "held_in_review_count": 4,
+    "total_live_portal_posts": 173,
     "part_counts": {
-      "part1_latest": 55,
-      "part2_results_admit": 102,
-      "part3_keys_syl_adm": 21
+      "part1_latest": 47,
+      "part2_results_admit": 103,
+      "part3_keys_syl_adm": 23
     }
   },
   "published_posts": [
@@ -29,19 +28,13 @@
     },
     {
       "id": "7490d25f06c9",
-      "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+      "title": "Railway RRC WR Apprentice Online Form 2027",
       "category": "latest_jobs",
       "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
     },
     {
-      "id": "2731304aa3cb",
-      "title": "OICL Administrative Officer Online Form 2027",
-      "category": "latest_jobs",
-      "link": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf"
-    },
-    {
       "id": "6c6999031e71",
-      "title": "APSC Assistant Manager Admit Card",
+      "title": "APSC Assistant Manager Admit Card 2027 Out",
       "category": "admit_cards",
       "link": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno"
     },
@@ -55,28 +48,37 @@
   "held_posts": [
     {
       "id": "75e312847208",
-      "title": "BPSC AEDO Recruitment 2026",
+      "title": "BPSC AEDO Online Form 2026 – Last Date Today",
       "score": 70,
       "blockers": [
         "Missing Verified Apply/Last Date"
       ]
     },
     {
-      "id": "57ece78b9c2f",
-      "title": "BPSC AEDO Recruitment 2026",
-      "score": 50,
+      "id": "4582e1fe8d37",
+      "title": "UKPSC Assistant Engineer Online Form 2027",
+      "score": 40,
       "blockers": [
-        "Missing Verified Apply/Last Date",
-        "Insufficient Verified Official Details"
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
       ]
     },
     {
-      "id": "10e9ecf87c46",
-      "title": "RRB ALP CBT 1 Cut Off 2026, Check Zone-Wise & Category-Wise Marks",
-      "score": 50,
+      "id": "cb0f6e89fef3",
+      "title": "UKPSC Junior Engineer Online Form 2027",
+      "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
-        "Insufficient Verified Official Details"
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "83cf5a98f45c",
+      "title": "CGPSC State Service Exam SSE Online Form 2027",
+      "score": 40,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
       ]
     }
   ]
