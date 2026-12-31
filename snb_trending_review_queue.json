@@ -1,20 +1,341 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "31 Dec 2026, 11:38:16 PM IST",
-  "last_synced_epoch_ms": 1798740496038,
-  "trigger_source": "workflow_run",
-  "total_pending_review": 35,
-  "added_this_run": 15,
-  "remaining_unpublished_backlog": 26,
+  "last_synced_ist": "31 Dec 2026, 11:47:27 PM IST",
+  "last_synced_epoch_ms": 1798741047241,
+  "trigger_source": "manual",
+  "total_pending_review": 36,
+  "added_this_run": 4,
+  "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 25,
-    "skipped_in_review": 17,
-    "skipped_blog": 10,
-    "skipped_processed": 18
+    "skipped_live": 0,
+    "skipped_in_review": 0,
+    "skipped_blog": 0,
+    "skipped_processed": 0
   },
   "items": [
+    {
+      "id": "rev_ee69292c8fc9cd80",
+      "trend_hash": "ee69292c8fc9cd80",
+      "slug": "dsssb-nursing-officer-recruitment-2027-notification-out-for-1355-posts-apply-online",
+      "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "DSSSB",
+      "state": "All India",
+      "short_summary": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1355",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "30 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 11:47:08 PM IST",
+        "verified_epoch_ms": 1798741028896,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
+          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_8ed75bc3efe03f65",
+      "trend_hash": "8ed75bc3efe03f65",
+      "slug": "dsssb-recruitment-2027-notification-released-for-1-994-group-b-and-c-vacancies",
+      "title": "DSSSB Recruitment 2027: Notification released for 1,994 Group B and C vacancies",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Delhi Subordinate Services Selection Board",
+      "state": "All India",
+      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced 1,994 vacancies for various Group B and Group C posts under its 2027 recruitment drive vide Advertisement No. 07/2026.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 30, 2026",
+        "apply_start_date": "January 7, 2027",
+        "last_date": "February 5, 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1,994",
+      "post_classifications": [
+        "Group B",
+        "Group C"
+      ],
+      "eligibility": [
+        "Assistant Teacher (Nursery): Class 12 with at least 45% marks, along with a two-year Nursery Teacher Education Diploma/Certificate or B.Ed. (Nursery). Hindi at secondary level is also required.",
+        "PGT Computer Science: Relevant engineering, postgraduate or computer science qualification, with teaching experience wherever prescribed.",
+        "Music Teacher: Bachelor's degree with Music as a subject or an equivalent recognised music qualification.",
+        "Librarian: Relevant degree and qualification in Library Science, with additional requirements as specified in the notification.",
+        "Drawing Teacher: Prescribed diploma or degree in Drawing, Painting, Sculpture, Graphic Art or Fine Arts.",
+        "Nursing Officer: B.Sc Nursing, Post Basic B.Sc Nursing or GNM, subject to the prescribed registration and experience conditions.",
+        "Statistical Assistant: Relevant degree and subject-specific qualifications as mentioned in the recruitment rules."
+      ],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 50,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 11:47:19 PM IST",
+        "verified_epoch_ms": 1798741039479,
+        "trace": [
+          "Hop0 crawled source (11089 chars, 0 official links)",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B failed (BACKUP:gemini-flash-lite-latest HTTP 503)",
+          "Option B failed (BACKUP:gemini-2.5-flash-lite HTTP 404)",
+          "Option B Backup LLM succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_29ece579b6ba0d25",
+      "trend_hash": "29ece579b6ba0d25",
+      "slug": "dsssb-recruitment-2027-registration-to-begin-for-1-994-posts-from-jan-7-eligibility-salary-and-n",
+      "title": "DSSSB Recruitment 2027: Registration To Begin For 1,994 Posts From Jan 7; Eligibility, Salary And Notification PDF Here",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "state": "All India",
+      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced 1,994 vacancies for teaching and non-teaching posts under Advertisement Number 07/2026. Online applications will open on January 7, 2027, and close on February 5, 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "30th December 2026",
+        "apply_start_date": "7th January 2027",
+        "last_date": "5th February 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1,994",
+      "post_classifications": [
+        "Group B And Group C"
+      ],
+      "eligibility": [
+        "Assistant Teacher (Nursery): Class 12 with at least 45 per cent marks, plus a two-year diploma or relevant certificate in Nursery Teacher Education.",
+        "PGT Computer Science: A relevant degree in Computer Science or IT, along with other prescribed conditions.",
+        "Music Teacher: A BA with Music or another recognised qualification mentioned in the notification.",
+        "Librarian: A degree or diploma in Library Science, along with the prescribed experience or a computer application certificate.",
+        "Drawing Teacher: A prescribed degree or diploma in Drawing, Painting or Fine Arts."
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs 100",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "Exempted",
+        "payment_mode": "Online"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18",
+        "maximum_age": "32",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [
+        "Document verification"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://cdn.testbook.com/1798633370218-final_advt_07-2026_1.pdf/1798633370.pdf?_gl=1*sd2129*_gcl_au*MTg3NTkxNTc0My4xNzkyNjcwODMz*_ga*NDQ0NTE2NzMyLjE3OTE5NTc0Mzk.*_ga_SW03JD4RXW*czE3OTg3MDA1NjAkbzcxJGcwJHQxNzk4NzAwNTYwJGo2MCRsMCRoMA..",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": [
+          {
+            "url": "https://cdn.testbook.com/1798633370218-final_advt_07-2026_1.pdf/1798633370.pdf?_gl=1*sd2129*_gcl_au*MTg3NTkxNTc0My4xNzkyNjcwODMz*_ga*NDQ0NTE2NzMyLjE3OTE5NTc0Mzk.*_ga_SW03JD4RXW*czE3OTg3MDA1NjAkbzcxJGcwJHQxNzk4NzAwNTYwJGo2MCRsMCRoMA..",
+            "label": "DSSSB Notification 2027 PDF: Click to Download",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": false,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 70,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 1,
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 11:47:24 PM IST",
+        "verified_epoch_ms": 1798741044737,
+        "trace": [
+          "Hop0 crawled source (6913 chars, 1 official links)",
+          "Verified & parsed PDF (14000 chars)",
+          "Verified 0 working official links + 1 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_39a7bca9a8625b75",
+      "trend_hash": "39a7bca9a8625b75",
+      "slug": "dsssb-recruitment-apply-for-1-994-government-positions-from-january-7",
+      "title": "DSSSB Recruitment: Apply for 1,994 government positions from January 7",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "DSSSB",
+      "state": "All India",
+      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced recruitment for 1,994 government positions with the application process starting on January 7.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "January 7",
+        "last_date": "February 5",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 44,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "31 Dec 2026",
+        "verified_at_ist": "31 Dec 2026, 11:47:26 PM IST",
+        "verified_epoch_ms": 1798741046626,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
     {
       "id": "rev_a45c56f215ec0e52",
       "trend_hash": "a45c56f215ec0e52",
@@ -2079,87 +2400,6 @@
       }
     },
     {
-      "id": "rev_ee69292c8fc9cd80",
-      "trend_hash": "ee69292c8fc9cd80",
-      "slug": "dsssb-nursing-officer-recruitment-2027-notification-out-for-1355-posts-apply-online",
-      "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "DSSSB Nursing Officer",
-      "state": "All India",
-      "short_summary": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1355",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 10:51:23 PM IST",
-        "verified_epoch_ms": 1798737683352,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
       "id": "rev_8ed75bc3efe03f65",
       "trend_hash": "8ed75bc3efe03f65",
       "slug": "dsssb-recruitment-2027-notification-released-for-1-994-group-b-and-c-vacancies-including-1-355-n",
@@ -2228,96 +2468,6 @@
         "trace": [
           "Hop0 crawled source (11089 chars, 0 official links)",
           "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_29ece579b6ba0d25",
-      "trend_hash": "29ece579b6ba0d25",
-      "slug": "dsssb-recruitment-2027-registration-to-begin-for-1-994-posts-from-jan-7-eligibility-salary-and-n",
-      "title": "DSSSB Recruitment 2027: Registration To Begin For 1,994 Posts From Jan 7; Eligibility, Salary And Notification PDF Here",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "DSSSB Recruitment 2027:",
-      "state": "All India",
-      "short_summary": "DSSSB Recruitment 2027: Registration To Begin For 1,994 Posts From Jan 7; Eligibility, Salary And Notification PDF Here — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1,994",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "Rs 35",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://cdn.testbook.com/1798633370218-final_advt_07-2026_1.pdf/1798633370.pdf?_gl=1*sd2129*_gcl_au*MTg3NTkxNTc0My4xNzkyNjcwODMz*_ga*NDQ0NTE2NzMyLjE3OTE5NTc0Mzk.*_ga_SW03JD4RXW*czE3OTg3MDA1NjAkbzcxJGcwJHQxNzk4NzAwNTYwJGo2MCRsMCRoMA..",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": [
-          {
-            "url": "https://cdn.testbook.com/1798633370218-final_advt_07-2026_1.pdf/1798633370.pdf?_gl=1*sd2129*_gcl_au*MTg3NTkxNTc0My4xNzkyNjcwODMz*_ga*NDQ0NTE2NzMyLjE3OTE5NTc0Mzk.*_ga_SW03JD4RXW*czE3OTg3MDA1NjAkbzcxJGcwJHQxNzk4NzAwNTYwJGo2MCRsMCRoMA..",
-            "label": "DSSSB Notification 2027 PDF: Click to Download",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": false,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 40,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 10:51:27 PM IST",
-        "verified_epoch_ms": 1798737687966,
-        "trace": [
-          "Hop0 crawled source (6913 chars, 1 official links)",
-          "Verified & parsed PDF (14000 chars)",
-          "Verified 0 working official links + 1 official PDFs",
           "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
           "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
           "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
@@ -2414,88 +2564,6 @@
       }
     },
     {
-      "id": "rev_39a7bca9a8625b75",
-      "trend_hash": "39a7bca9a8625b75",
-      "slug": "dsssb-recruitment-apply-for-1-994-government-positions-from-january-7",
-      "title": "DSSSB Recruitment: Apply for 1,994 government positions from January 7",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "DSSSB Recruitment: Apply",
-      "state": "All India",
-      "short_summary": "DSSSB Recruitment: Apply for 1,994 government positions from January 7 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 10:51:30 PM IST",
-        "verified_epoch_ms": 1798737690655,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
       "id": "rev_08734413981b2250",
       "trend_hash": "08734413981b2250",
       "slug": "delhi-govt-jobs-dsssb-announces-1-994-vacancies-check-posts-salary-age-limit",
@@ -2577,11 +2645,11 @@
     }
   ],
   "processed_hashes": {
-    "ee69292c8fc9cd80": 1798737683,
-    "8ed75bc3efe03f65": 1798737685,
-    "29ece579b6ba0d25": 1798737687,
+    "ee69292c8fc9cd80": 1798741028,
+    "8ed75bc3efe03f65": 1798741039,
+    "29ece579b6ba0d25": 1798741044,
     "db3af63089a0ebba": 1798737689,
-    "39a7bca9a8625b75": 1798737690,
+    "39a7bca9a8625b75": 1798741046,
     "08734413981b2250": 1798737692,
     "6f162582a857c5d0": 1798740011,
     "a210c02467d67944": 1798740023,
