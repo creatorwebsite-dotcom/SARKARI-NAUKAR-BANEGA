@@ -1,40 +1,56 @@
 {
   "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 06:17:59 AM IST",
+  "audited_at_ist": "01 Jan 2027, 08:17:05 AM IST",
   "dry_run": false,
   "items_audited": 8,
   "summary": {
     "auto_published_live_count": 2,
     "auto_published_ids": [
-      "86dcc26cbcf2",
-      "7490d25f06c9"
+      "7490d25f06c9",
+      "a82488255773"
     ],
     "held_in_review_count": 6,
-    "total_live_portal_posts": 168,
+    "total_live_portal_posts": 179,
     "part_counts": {
-      "part1_latest": 42,
-      "part2_results_admit": 104,
-      "part3_keys_syl_adm": 22
+      "part1_latest": 41,
+      "part2_results_admit": 107,
+      "part3_keys_syl_adm": 31
     }
   },
   "published_posts": [
     {
-      "id": "86dcc26cbcf2",
-      "title": "RRC ECOR Apprentice Online Form 2026",
-      "category": "latest_jobs",
-      "link": "https://www.rrcbbs.org.in/Act-apprenticeship.pdf"
-    },
-    {
       "id": "7490d25f06c9",
-      "title": "Railway RRC WR Apprentice Online Form 2027",
+      "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
       "category": "latest_jobs",
       "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
+    },
+    {
+      "id": "a82488255773",
+      "title": "NTA CUET PG Online Form 2027",
+      "category": "latest_jobs",
+      "link": "https://nta.gov.in/cms/uploads/Public_Notice_CUET_PG_2027_b46bf3ff7a.pdf"
     }
   ],
   "held_posts": [
     {
-      "id": "0bcabd28e6ac",
-      "title": "RCF Kapurthala Apprentice Online Form 2026",
+      "id": "75e312847208",
+      "title": "BPSC AEDO Online Form 2026",
+      "score": 70,
+      "blockers": [
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "e99398be16b4",
+      "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026",
+      "score": 70,
+      "blockers": [
+        "Missing Verified Stage/Release Date"
+      ]
+    },
+    {
+      "id": "4582e1fe8d37",
+      "title": "UKPSC Assistant Engineer Online Form 2027",
       "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
@@ -42,16 +58,8 @@
       ]
     },
     {
-      "id": "75e312847208",
-      "title": "BPSC AEDO Online Form 2026 – Last Date Today",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "c2ce45bedf37",
-      "title": "MPESB MP Police Constable Driver Online Form 2026",
+      "id": "cb0f6e89fef3",
+      "title": "UKPSC Junior Engineer Online Form 2027",
       "score": 20,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
@@ -60,29 +68,22 @@
       ]
     },
     {
-      "id": "80d3e6c6d2ba",
-      "title": "CRPF Paramedical Staff Online Form 2027",
+      "id": "83cf5a98f45c",
+      "title": "CGPSC State Service Exam SSE Online Form 2027",
+      "score": 40,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "1df89d642d7a",
+      "title": "MPPSC Pre 2027 Online Form",
       "score": 20,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
         "Missing Verified Apply/Last Date",
         "Insufficient Verified Official Details"
-      ]
-    },
-    {
-      "id": "69eca78d9c0c",
-      "title": "NTA CMAT 2027 Online Form",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "10774a12337d",
-      "title": "NTA AISSEE 2027 Online Form",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Apply/Last Date"
       ]
     }
   ]
