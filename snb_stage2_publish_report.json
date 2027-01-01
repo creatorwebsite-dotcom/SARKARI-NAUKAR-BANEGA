@@ -1,42 +1,28 @@
 {
   "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 04:16:38 AM IST",
+  "audited_at_ist": "01 Jan 2027, 06:17:59 AM IST",
   "dry_run": false,
   "items_audited": 8,
   "summary": {
-    "auto_published_live_count": 4,
+    "auto_published_live_count": 2,
     "auto_published_ids": [
-      "69eca78d9c0c",
-      "e99398be16b4",
-      "a82488255773",
+      "86dcc26cbcf2",
       "7490d25f06c9"
     ],
-    "held_in_review_count": 4,
-    "total_live_portal_posts": 169,
+    "held_in_review_count": 6,
+    "total_live_portal_posts": 168,
     "part_counts": {
-      "part1_latest": 45,
-      "part2_results_admit": 101,
-      "part3_keys_syl_adm": 23
+      "part1_latest": 42,
+      "part2_results_admit": 104,
+      "part3_keys_syl_adm": 22
     }
   },
   "published_posts": [
     {
-      "id": "69eca78d9c0c",
-      "title": "NTA CMAT 2027 Online Form",
+      "id": "86dcc26cbcf2",
+      "title": "RRC ECOR Apprentice Online Form 2026",
       "category": "latest_jobs",
-      "link": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf"
-    },
-    {
-      "id": "e99398be16b4",
-      "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
-      "category": "answer_keys",
-      "link": "https://jacexamportal.in/"
-    },
-    {
-      "id": "a82488255773",
-      "title": "NTA CUET PG Online Form 2027",
-      "category": "latest_jobs",
-      "link": "https://nta.gov.in/cms/uploads/Public_Notice_CUET_PG_2027_b46bf3ff7a.pdf"
+      "link": "https://www.rrcbbs.org.in/Act-apprenticeship.pdf"
     },
     {
       "id": "7490d25f06c9",
@@ -47,19 +33,11 @@
   ],
   "held_posts": [
     {
-      "id": "80d3e6c6d2ba",
-      "title": "CRPF Paramedical Staff Online Form 2027",
+      "id": "0bcabd28e6ac",
+      "title": "RCF Kapurthala Apprentice Online Form 2026",
       "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "10774a12337d",
-      "title": "NTA AISSEE 2027 Online Form",
-      "score": 70,
-      "blockers": [
         "Missing Verified Apply/Last Date"
       ]
     },
@@ -72,11 +50,38 @@
       ]
     },
     {
-      "id": "4582e1fe8d37",
-      "title": "UKPSC Assistant Engineer Online Form 2027",
-      "score": 40,
+      "id": "c2ce45bedf37",
+      "title": "MPESB MP Police Constable Driver Online Form 2026",
+      "score": 20,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Insufficient Verified Official Details"
+      ]
+    },
+    {
+      "id": "80d3e6c6d2ba",
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "score": 20,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Insufficient Verified Official Details"
+      ]
+    },
+    {
+      "id": "69eca78d9c0c",
+      "title": "NTA CMAT 2027 Online Form",
+      "score": 70,
+      "blockers": [
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "10774a12337d",
+      "title": "NTA AISSEE 2027 Online Form",
+      "score": 70,
+      "blockers": [
         "Missing Verified Apply/Last Date"
       ]
     }
