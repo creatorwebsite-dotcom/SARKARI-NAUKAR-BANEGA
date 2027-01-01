@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 05:40:18 PM IST",
+  "last_synced_ist": "01 Jan 2027, 05:46:00 PM IST",
   "last_synced_epoch_ms": 1798805387018,
   "trigger_source": "manual",
   "total_pending_review": 88,
@@ -88,7 +88,7 @@
         "stage2_blockers": [
           "Missing Verified Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:40:18 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
       }
     },
     {
@@ -198,11 +198,12 @@
           "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
         "stage2_audited": true,
-        "stage2_score": 70,
+        "stage2_score": 40,
         "stage2_blockers": [
+          "Missing Verified Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:40:18 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
       }
     },
     {
@@ -262,16 +263,22 @@
             "is_pdf_verified": false
           },
           {
-            "url": "https://www.nta.gov.in/",
-            "label": "NTA Official Website",
+            "url": "https://nta.ac.in/",
+            "label": "National Testing Agency",
             "http_status": 200,
             "is_pdf_verified": false
           }
         ],
         "official_pdfs": [
           {
-            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
-            "label": "Official Link",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+            "label": "Syllabus",
+            "http_status": 200,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+            "label": "Information Bulletin",
             "http_status": 200,
             "is_pdf_verified": true
           }
@@ -314,7 +321,7 @@
         "stage2_blockers": [
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:40:18 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
       }
     },
     {
@@ -389,7 +396,13 @@
           "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
           "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
       }
     },
     {
@@ -442,7 +455,14 @@
         "trace": [
           "Verified 0 working official links + 0 official PDFs",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 40,
+        "stage2_blockers": [
+          "Missing Verified Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
       }
     },
     {
