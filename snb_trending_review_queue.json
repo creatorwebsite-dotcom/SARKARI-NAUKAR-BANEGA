@@ -1,20 +1,322 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 05:12:23 PM IST",
-  "last_synced_epoch_ms": 1798799777924,
-  "trigger_source": "cron-job.org",
-  "total_pending_review": 90,
+  "last_synced_ist": "01 Jan 2027, 05:40:18 PM IST",
+  "last_synced_epoch_ms": 1798805387018,
+  "trigger_source": "manual",
+  "total_pending_review": 88,
   "added_this_run": 5,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
     "skipped_live": 19,
-    "skipped_in_review": 15,
-    "skipped_blog": 2,
-    "skipped_processed": 58
+    "skipped_in_review": 14,
+    "skipped_blog": 4,
+    "skipped_processed": 56
   },
   "items": [
+    {
+      "id": "rev_4aa6df2ed6097df8",
+      "trend_hash": "4aa6df2ed6097df8",
+      "slug": "ceed-uceed-admit-card-2027-released-check-download-link-and-exam-schedule",
+      "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "Garden Reach Shipbuilders & Engineers Limited (GRSE)",
+      "state": "All India",
+      "short_summary": "Garden Reach Shipbuilders & Engineers Limited (GRSE) has released the admit card for Journeyman and Driver (Vehicle) recruitment examination 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "4 January 2027",
+        "admit_card_date": "4 January 2027",
+        "prelims_exam_date": "10 January 2027",
+        "mains_exam_date": ""
+      },
+      "total_posts": "58",
+      "post_classifications": [
+        "Journeyman",
+        "Driver (Vehicle) - Skilled Grade-III"
+      ],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:admit_card_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 05:38:46 PM IST",
+        "verified_epoch_ms": 1798805326642,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (14189 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/6 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 05:40:18 PM IST"
+      }
+    },
+    {
+      "id": "rev_2080dae2450dfc8e",
+      "trend_hash": "2080dae2450dfc8e",
+      "slug": "kerala-house-photographer-recruitment-2027",
+      "title": "Kerala House Photographer Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Kerala House Photographer",
+      "state": "All India",
+      "short_summary": "Kerala House Photographer Recruitment 2027 official update.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://www.kerala.gov.in/assets/public_uploads/Diary2027.pdf",
+          "official_website": "https://www.kerala.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://www.kerala.gov.in/",
+            "label": "Kerala",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://www.kerala.gov.in/assets/public_uploads/Diary2027.pdf",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://www.kerala.gov.in/assets/public_uploads/public_holiday_2026.pdf",
+            "label": "അവധി ദിനങ്ങൾ 2026",
+            "http_status": 200,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://www.kerala.gov.in/assets/uploads/VisitAnalysisReport.pdf",
+            "label": "സന്ദർശകരുടെ എണ്ണം",
+            "http_status": 200,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 70,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 3,
+        "portals_crawled": [
+          "OFFICIAL:kerala.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 05:39:30 PM IST",
+        "verified_epoch_ms": 1798805370019,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=kerala)",
+          "Official portal verified & parsed (kerala.gov.in)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 1 working official links + 3 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 05:40:18 PM IST"
+      }
+    },
+    {
+      "id": "rev_5e5f0b471680823c",
+      "trend_hash": "5e5f0b471680823c",
+      "slug": "jee-main-live-photo-verification-2027-how-to-capture-photo-rules-guidelines",
+      "title": "JEE Main Live Photo Verification 2027: How to Capture, Photo Rules & Guidelines",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "National Testing Agency (NTA)",
+      "state": "All India",
+      "short_summary": "Details regarding JEE Main Live Photo Verification 2027, exam dates, photo rules, guidelines, and city intimation for Joint Entrance Examination (JEE) Main 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 30, 2026",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "28 January 2027"
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": "Online (UPI / Debit Card / Credit Card / Net Banking)"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+          "official_website": "https://jeemain.nta.nic.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jeemain.nta.nic.in/",
+            "label": "jeemain.nta.nic.in",
+            "http_status": 200,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+            "label": "JEE Main Information Bulletin 2027",
+            "http_status": 200,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.nta.gov.in/",
+            "label": "NTA Official Website",
+            "http_status": 200,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 94,
+        "working_official_links_count": 3,
+        "verified_pdfs_count": 1,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 05:39:35 PM IST",
+        "verified_epoch_ms": 1798805375278,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (18840 chars, 4 official links extracted)",
+          "Double-Verification consensus: 0/3 fields cross/official-verified",
+          "Verified 3 working official links + 1 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 05:40:18 PM IST"
+      }
+    },
     {
       "id": "rev_733e3e7830f8a453",
       "trend_hash": "733e3e7830f8a453",
@@ -5936,391 +6238,6 @@
           "Option B Backup LLM succeeded (gemini-flash-latest)"
         ]
       }
-    },
-    {
-      "id": "rev_6c4a38f6c7ca9aa6",
-      "trend_hash": "6c4a38f6c7ca9aa6",
-      "slug": "cuet-exam-date-2027-notification-registration-important-dates",
-      "title": "CUET Exam Date 2027: Notification, Registration & Important Dates",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "CUET Exam Date",
-      "state": "All India",
-      "short_summary": "CUET Exam Date 2027: Notification, Registration & Important Dates — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 60,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:20 PM IST",
-        "verified_epoch_ms": 1798740440310,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_95fa16f757c36914",
-      "trend_hash": "95fa16f757c36914",
-      "slug": "cuet-ug-2027-registration",
-      "title": "CUET UG 2027 Registration",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "National Testing Agency (NTA)",
-      "state": "All India",
-      "short_summary": "National Testing Agency (NTA) will soon activate the application link for CUET UG 2027 undergraduate admissions.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 60,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:25 PM IST",
-        "verified_epoch_ms": 1798740445490,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B Backup LLM succeeded (gemini-flash-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0f11fb03dd4ab275",
-      "trend_hash": "0f11fb03dd4ab275",
-      "slug": "wbp-school-si-notification-2027-out-296-sub-inspector-posts-eligibility-online-form",
-      "title": "WBP School SI Notification 2027 Out 296 Sub Inspector Posts, Eligibility, Online Form",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "WBP",
-      "state": "West Bengal",
-      "short_summary": "WBP has announced notification for the recruitment of 296 Sub Inspector posts.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "296",
-      "post_classifications": [
-        "{'post_name': 'Sub Inspector', 'vacancies': '296'}"
-      ],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:45 PM IST",
-        "verified_epoch_ms": 1798740465937,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B Backup LLM succeeded (gemini-flash-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_5de1c117ef2dc645",
-      "trend_hash": "5de1c117ef2dc645",
-      "slug": "cmo-auraiya-recruitment-2026-apply-offline-for-8-mbbs-doctor-posts",
-      "title": "CMO Auraiya Recruitment 2026 – Apply Offline for 8 MBBS Doctor Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "CMO Auraiya Recruitment",
-      "state": "All India",
-      "short_summary": "CMO Auraiya Recruitment 2026 – Apply Offline for 8 MBBS Doctor Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:47 PM IST",
-        "verified_epoch_ms": 1798740467447,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0f47324cb35bccfc",
-      "trend_hash": "0f47324cb35bccfc",
-      "slug": "bckv-young-professional-i-agronomy-recruitment-2026",
-      "title": "BCKV Young Professional I (Agronomy) Recruitment 2026",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "BCKV",
-      "state": "All India",
-      "short_summary": "Bidhan Chandra Krishi Viswavidyalaya (BCKV) invites applications for the recruitment of Young Professional I (Agronomy) 2026.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:54 PM IST",
-        "verified_epoch_ms": 1798740474684,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B Backup LLM succeeded (gemini-flash-latest)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6434,6 +6351,11 @@
     "e6373ae989cca11c": 1798799766,
     "04b2ef3f6e6c515f": 1798799769,
     "6fc2842264cc194e": 1798799773,
-    "c311a565468bd11d": 1798799777
+    "c311a565468bd11d": 1798799777,
+    "4aa6df2ed6097df8": 1798805326,
+    "2080dae2450dfc8e": 1798805370,
+    "5e5f0b471680823c": 1798805375,
+    "8ec997a76819931f": 1798805380,
+    "63f2047172265375": 1798805386
   }
 }
