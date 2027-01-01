@@ -1,1012 +1,99 @@
 {
   "schema_version": "1.0",
-  "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "01 Jan 2027, 08:17:13 PM IST",
-  "total_transferred": 6,
-  "stage1_fully_repaired": 5,
-  "quarantined_this_run": 1,
-  "remaining_review_backlog": 203,
+  "stage": "TRENDING_6AI_TO_STAGE2_INSTANT_HANDOFF",
+  "generated_at_ist": "01 Jan 2027, 10:07:11 PM IST",
+  "total_transferred": 8,
   "items": [
     {
-      "id": "cb0f6e89fef3",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "cb0f6e89fef3",
-        "intent_signature": "3836b5bfc9__latest_jobs",
-        "title": "UKPSC Junior Engineer Online Form 2027",
-        "dept": "UKPSC Junior Engineer",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "scope": "state",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798812109,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "08",
-        "link": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
-        "updatedAt": "2027-01-01T19:32:05.343043+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "summary": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "unique_quote": "⚡ [UKPSC Junior Engineer Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—apne core technical trade aur aptitude ki mehnat se is psu mein apni seat pakki karein!",
-        "pay_scale": "",
-        "feeGen": "For General / OBC (Uttarakhand) : ₹ 316.36/",
-        "feeSc": "For SC / ST : ₹ 166.36 /",
-        "ageLimitText": "Minimum Age : 18 – 21 Years | Maximum Age : 42 Years",
-        "application_fee": [
-          "For General / OBC (Uttarakhand) : ₹ 316.36/",
-          "For SC / ST : ₹ 166.36 /",
-          "For PH Candidates : ₹ 166.36/"
-        ],
-        "age_criteria": [
-          "Minimum Age : 18 – 21 Years",
-          "Maximum Age : 42 Years",
-          "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
-        ],
-        "eligibility_list": [
-          "Post Name Eligibility Criteria",
-          "UKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
-          "Candidates must haves a Diploma in Related Engineering Stream ."
-        ],
-        "post_qual_rows": [
-          [
-            "UKPSC Junior Engineer",
-            "Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08",
-        "selection_process": [
-          "Written Exam",
-          "Document Verification",
-          "Medical Examination"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. Core Technical / Trade / Engineering Discipline",
-            "qs": "70–100",
-            "marks": "70–100",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Aptitude, Reasoning & General Awareness",
-            "qs": "30–50",
-            "marks": "30–50",
-            "duration": "90–120 Mins"
-          },
-          {
-            "subject": "Skill / Trade Test or Merit Screening",
-            "qs": "Practical",
-            "marks": "Qualifying / Merit",
-            "duration": "As Notified"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Mode: Online Technical CBT (or ITI/Diploma Merit + Trade Test for Apprentice posts) followed by DV & Medical.",
-          "Core Weightage: 65%–75% questions come directly from Engineering / Diploma / ITI Trade fundamentals."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. CORE TECHNICAL / ENGINEERING / TRADE",
-            "topics": [
-              "Core Trade / Branch Fundamentals (Electrical, Mech, Civil, ECE, CS)",
-              "Standard Formulas, Circuit/Machine/Structural Principles",
-              "Workshop Practice, Safety Standards, Instruments & Measurements",
-              "Industrial Codes, Maintenance & Troubleshooting Concepts"
-            ]
-          },
-          {
-            "title": "2. QUANTITATIVE APTITUDE & NUMERICALS",
-            "topics": [
-              "Ratio, Percentage, Average, Profit-Loss & Mensuration",
-              "Time-Work, Speed-Distance & Algebraic Simplification",
-              "Unit Conversions, Engineering Mathematics & Data Graphs",
-              "Fast Numerical Estimation without Calculator"
-            ]
-          },
-          {
-            "title": "3. LOGICAL & ANALYTICAL REASONING",
-            "topics": [
-              "Number & Letter Series, Coding-Decoding & Analogy",
-              "Syllogism, Blood Relations, Direction & Spatial Figures",
-              "Data Sufficiency, Seating & Non-Verbal Reasoning",
-              "Analytical Problem Solving under Time Pressure"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & PSU KNOWLEDGE",
-            "topics": [
-              "Current Affairs (Energy, Infrastructure, Tech & PSUs)",
-              "Indian Polity, Geography, Economy & General Science",
-              "Company/PSU Profile, Industrial Safety & Environment",
-              "Basic English Comprehension & Technical Vocabulary"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. CORE TRADE / BRANCH CONCEPT DRILL",
-            "items": [
-              "Revise 2 core technical chapters & formula sheets from your discipline daily",
-              "Solve 50 previous-year PSU / SSC JE / ITI Trade objective questions daily",
-              "Maintain a dedicated formula & standard-values pocket notebook"
-            ]
-          },
-          {
-            "title": "2. TECHNICAL NUMERICALS & DIAGRAMS",
-            "items": [
-              "Practice unit conversions, circuit/machine diagrams & quick numericals",
-              "Revise workshop tools, safety norms & measuring instruments",
-              "Focus on high-repeat concepts from past PSU / RRB JE papers"
-            ]
-          },
-          {
-            "title": "3. NON-TECH APTITUDE, REASONING & GK",
-            "items": [
-              "Solve 20 Aptitude + 20 Reasoning questions daily for quick non-tech marks",
-              "Revise last 6 months Science, Tech & Infrastructure Current Affairs",
-              "Practice basic English grammar & comprehension"
-            ]
-          },
-          {
-            "title": "4. TIMED CBT MOCK & TRADE TEST PREP",
-            "items": [
-              "Take 1 full Technical + Non-Tech mock test every 2 days",
-              "Review wrong technical concepts immediately from standard reference books",
-              "Keep ITI/Diploma/B.Tech & NAPS/NATS Apprentice portal registration updated"
-            ]
-          }
-        ],
-        "exam_archetype": "Technical_PSU_Apprentice",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "State_PSC_Civil",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "UKPSC Junior Engineer Online Form 2027",
-        "organization": "Uttarakhand Public Service Commission (UKPSC)",
-        "state": "Uttarakhand",
-        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has released a notification for Junior Engineer Posts. Total 289 vacancies are available. Candidates can apply online from 30 December 2026 to 19 January 2027.",
-        "qualification_summary": "Diploma in Related Engineering Stream",
-        "total_posts": "289",
-        "post_classifications": [
-          "Junior Engineer (Pravidhik)",
-          "Junior Engineer (Civil)",
-          "Junior Engineer (Pravidhik)",
-          "Junior Engineer (Civil) Irrigation Department",
-          "Junior Engineer (Civil) Minor Irrigation Department",
-          "Junior Engineer (Mechanical)",
-          "Avar Abhiyanta (Civil) Urban Development Department",
-          "Avar Abhiyanta (Civil) Housing Department",
-          "Junior Engineer (Subordinate Agriculture Service Class-1, Engineering)",
-          "Vidyut Avar Abhiyanta",
-          "Junior Engineer (Civil)",
-          "Junior Engineer (Electrical / Mechanical)"
-        ],
-        "eligibility": [
-          "Candidates must have a Diploma in Related Engineering Stream"
-        ],
-        "important_dates": {
-          "notification_release_date": "17 December 2026",
-          "apply_start_date": "30 December 2026",
-          "last_date": "19 January 2027",
-          "extended_date": "",
-          "admit_card_date": "Before Exam",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹ 316.36/-",
-          "obc_ews": "₹ 316.36/-",
-          "sc_st_pwbd_female": "₹ 166.36 /-",
-          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "18 – 21 Years",
-          "maximum_age": "42 Years",
-          "age_as_on": "01 July 2026",
-          "obc_relaxation": "3 Years",
-          "sc_st_relaxation": "5 Years",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Junior Engineer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\n\nEXISTING FEEGEN: For General / OBC (Uttarakhand) : ₹ 316.36/\n\nEXISTING FEESC: For SC / ST : ₹ 166.36 /\n\nEXISTING APPLICATION_FEE:\nFor General / OBC (Uttarakhand) : ₹ 316.36/\nFor SC / ST : ₹ 166.36 /\nFor PH Candidates : ₹ 166.36/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 21 Years\nMaximum Age : 42 Years\nUKPSC provides age relaxation for the Junior Engineer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nUKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.\nCandidates must haves a Diploma in Related Engineering Stream .\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination\n\nPORTAL SOURCE [1]:\nPost Name | No. Of Posts\nJunior Engineer (Pravidhik) | 08\nJunior Engineer (Civil) | 10\nJunior Engineer (Pravidhik) | 02\nJunior Engineer (Civil) Irrigation Department | 75\nJunior Engineer (Civil) Minor Irrigation Department | 13\nJunior Engineer (Mechanical) | 05\nAvar Abhiyanta (Civil) Urban Development Department | 12\nAvar Abhiyanta (Civil) Housing Department | 02\nJunior Engineer (Subordinate Agriculture Service Class-1, Engineering) | 08\nVidyut Avar Abhiyanta | 03\nJunior Engineer (Civil) | 18\nJunior Engineer (Electrical / Mechanical) | 08\nAvar Abhiyanta (Trainee) (Electrical Branch) | 10\nAvar Abhiyanta (Trainee) (Mechanical Branch) | 06\nAvar Abhiyanta (Electrical & Mechanical) (Trainee) | 50\nAvar Abhiyanta (Janpad) (Trainee) | 04\nAvar Abhiyanta (Electrical & Mechanical) (Trainee) | 43\nAvar Abhiyanta (Janpad) (Trainee) | 07\nAvar Abhiyanta (Information Technology) (Trainee) | 05\nPost Name | Eligibility Criteria\nUKPSC Junior Engineer | Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.\nYou May Also Check : SBI Junior Associates Clerk Recruitment 2026\nHow To Fill UKPSC Junior Engineer Online Form 2027\nInterested candidates who wish to apply for the UKPSC post can submit their application online before 19 January 2027. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of UKPSC to complete the application process online. Make sure to complete the application before the deadline 19 January 2027. Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nUKPSC Junior Engineer Recruitment 2027 : Mode Of Selection\nWritten Exam Document Verification Medical Examination\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Click Here\nCheck Official Notification | Click Here\nCheck | Click Here\nUKPSC Official Website | Click Here\nUKPSC Junior Engineer Recruitment 2027 : Important Question\nQuestion: When will the online application for UKPSC Junior Engineer Recruitment 2027 start? Answer: The online application for this recruitment has started on 30 December 2026 .\nQuestion: What is the last date to apply for UKPSC Junior Engineer Recruitment 2027 ? Answer: The last date to submit the online application is 19 January 2027 .\nQuestion: What is the age limit for UKPSC Junior Engineer Recruitment 2027 ? Answer: The Minimum age required is 18 – 21 Years & The Maximum Age Is 42 Years as on 01 July 2026.\nQuestion: What is the eligibility for UKPSC Junior Engineer Recruitment 2027 ? Answer: Candidates must have a Diploma in the relevant field.\nQuestion: What is the official website for UKPSC ? Answer: The official website for UKPSC is https://psc.uk.gov.in/\nLatest Posts CM Kamal Yojana UP 2027 SSC GD Constable Online Form 2027 DSSSB Group B, C Various Post Online Form 2027 (1994 Posts) UPSSSC PET Result 2026 RRB ALP CEN 01/2026 Result / Score Card 2026 | Related Posts CM Kamal Yojana UP 2027 DSSSB Group B, C Various Post Online Form 2027 (1994 Posts) Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UKPSC Junior Engineer Recruitment 2027 | Apply Online\nSkip to content\n™ UKPSC Junior Engineer Recruitment 2027\nPost Date:\nDecember 31, 2026\n5:26 pm\nUttarakhand Public Service Commission (UKPSC)\n,\nhas released a\nnotification\non its\nofficial website\nfor the recruitment of\nJunior Engineer Posts.\nThis recruitment is for\n289 positions\n.\nUKPSC\nApplication Form has started on\n30 December 2026\n& the candidates can apply until\n19 January 2027\n. The\nMinimum age required is 18 – 21 Years & The Maximum Age Is 42 Years as on 01 July 2026.\nCandidates must check the complete details for\nUKPSC Junior Engineer Recruitment 2027\nwhich has given below.\n(Advt No. : A-1/JE/E-4/2025-26\n)\nDownload App Now\nWhatsApp\nTelegram\nUKPSC Junior Engineer Online Form 2027\nUKPSC Junior Engineer Examination 2027 : Short Details Important Dates\nOnline Apply Start Date :\n30 December 2026\nOnline Apply Last Date :\n19 January 2027\nLast Date For Fee Payment :\n19 January 2027\nCorrection Date :\n24 January – 02 February 2027\nExam Date\n: Notified Soon\nAdmit Card :\nBefore Exam\nResult Date :\nWill Be Updated Here Soon\nCandidates are advised to confirm from the\nUKPSC\nofficial website.\nApplication Fee\nFor\nGeneral / OBC (Uttarakhand) : ₹ 316.36/-\nFor\nSC / ST : ₹ 166.36\n/-\nFor\nPH Candidates\n:\n₹ 166.36/-\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nUKPSC Junior Engineer Notification 2027 : Age Limits As On 01 July 2026\nMinimum Age :\n18 – 21 Years\nMaximum Age :\n42 Years\nUKPSC\nprovides age relaxation for the\nJunior Engineer\nas per their regulations.\nTotal Post\n289 Posts\nDownload App Now\nUKPSC Junior Engineer Recruitment 2027: Vacancy Details\nPost Name\nNo. Of Posts\nJunior Engineer (Pravidhik)\n08\nJunior Engineer (Civil)\n10\nJunior Engineer (Pravidhik)\n02\nJunior Engineer\n\nPORTAL SOURCE [2]:\nOrganization Name | NMDC Limited\nPost Name | Junior Engineer and Junior Associate Grade-I\nTotal Vacancies | 208\nAdvertisement Number | 07/2026\nNotification Date | 17 December 2026\nJob Type | Fixed Term Employment (FTE)\nQualification | Diploma in Engineering, B.Sc (Geology) and prescribed competency certificates wherever applicable\nAge Limit | 18 to 30 Years\nSalary | Rs. 31,000 - 1,00,000\nEmployment Period | Initially 5 Years\nApplication Mode | Online\nApplication Fee | Rs. 700 (Category-wise exemptions applicable)\nApply Online Start Date | 5 January 2027\nLast Date to Apply | 25 January 2027\nSelection Process | CBT/",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=all)",
-          "Harvested sarkariresult.com.cm (9595 chars, 3 official links extracted)",
-          "Harvested freejobalert.com (23476 chars, 0 official links extracted)",
-          "All required fields filled & cross-checked across 2+ portals -> stopping private crawl early",
-          "Double-Verification consensus: 1/12 fields cross/official-verified",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 08:16:07 PM IST"
-      }
-    },
-    {
-      "id": "83cf5a98f45c",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "83cf5a98f45c",
-        "intent_signature": "1ae337df5a__latest_jobs",
-        "title": "CGPSC State Service Exam SSE Online Form 2027",
-        "dept": "CGPSC State Service Exam SSE",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "chhattisgarh",
-        "state_name": "Chhattisgarh",
-        "scope": "state",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798812109,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-        "link": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
-        "updatedAt": "2027-01-01T19:32:04.028422+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "summary": "Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "unique_quote": "🎯 [CGPSC State Service Exam SSE [Chhattisgarh] Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
-        "pay_scale": "",
-        "feeGen": "For General / Other State : ₹ 400/",
-        "feeSc": "For Domicile (Chhattisgarh) : ₹ 300/",
-        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)",
-        "application_fee": [
-          "For General / Other State : ₹ 400/",
-          "For Domicile (Chhattisgarh) : ₹ 300/",
-          "For Correction Charge : ₹ 500/"
-        ],
-        "age_criteria": [
-          "Minimum Age : 21 Years",
-          "Maximum Age : 28 – 40 Years (Post Wise)",
-          "CGPSC provides age relaxation for the State Service Exam SSE as per their regulations."
-        ],
-        "eligibility_list": [
-          "Post Name Eligibility Criteria",
-          "State Service Exam SSE Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-          "Candidate must have a Graduate Degree in any stream from a recognized university.",
-          "Check Official Notification For Post Wise Eligibility Details."
-        ],
-        "post_qual_rows": [
-          [
-            "State Service Exam SSE",
-            "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: CGPSC State Service Exam SSE Online Form 2027\nOverview: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CGPSC State Service Exam SSE (Chhattisgarh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 25 Apr 2027\nApplication Fee (Gen/OBC/EWS): For General / Other State : ₹ 400/\nApplication Fee (SC/ST/PH): For Domicile (Chhattisgarh) : ₹ 300/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\nQualification Summary: Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-        "selection_process": [
-          "Mains Exam Date : 03 – 06 August 2027",
-          "Pre Exam Mains Exam Interview PET / PST Medical Examination",
-          "Medical Examination"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Awareness & Static GK",
-            "qs": "25",
-            "marks": "50",
-            "duration": "60 Minutes"
-          },
-          {
-            "subject": "3. Quantitative Aptitude",
-            "qs": "25",
-            "marks": "50",
-            "duration": "(1 Hour)"
-          },
-          {
-            "subject": "4. English Comprehension",
-            "qs": "25",
-            "marks": "50",
-            "duration": "Total Time"
-          },
-          {
-            "subject": "Total (Tier-1 CBT Examination)",
-            "qs": "100",
-            "marks": "200",
-            "duration": "60 Mins"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
-          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE",
-            "topics": [
-              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
-              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
-              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
-              "Trigonometry, Heights-Distances & Data Interpretation"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Number & Alphabetical Series, Analogy & Classification",
-              "Coding-Decoding, Syllogism, Blood Relation & Direction",
-              "Seating Arrangement, Dice, Cube & Mathematical Operations",
-              "Mirror/Water Image, Paper Folding & Embedded Figures"
-            ]
-          },
-          {
-            "title": "3. ENGLISH COMPREHENSION",
-            "topics": [
-              "Error Spotting, Sentence Improvement & Fill in the Blanks",
-              "Active-Passive Voice & Direct-Indirect Narration",
-              "Cloze Test, Para-Jumbles & Reading Comprehension",
-              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & STATIC GK",
-            "topics": [
-              "Current Affairs (Last 12 Months), Sports & National Awards",
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology)",
-              "Economy, Five-Year Plans, Culture & Static GK"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
-            "items": [
-              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
-              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
-              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
-            ]
-          },
-          {
-            "title": "2. REASONING ABILITY & ACCURACY",
-            "items": [
-              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
-              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
-              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
-            ]
-          },
-          {
-            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
-            "items": [
-              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
-              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
-              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
-            ]
-          },
-          {
-            "title": "4. GENERAL AWARENESS & FULL MOCK",
-            "items": [
-              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
-              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
-              "Revise your wrong-questions notebook before sleeping"
-            ]
-          }
-        ],
-        "exam_archetype": "SSC_General_Govt",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "State_PSC_Civil",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "CGPSC State Service Exam SSE Online Form 2027",
-        "organization": "Chhattisgarh Public Service Commission (CGPSC)",
-        "state": "Chhattisgarh",
-        "short_summary": "Chhattisgarh Public Service Commission (CGPSC) has released the notification for State Service Exam SSE Recruitment 2027. Online applications start on 04 January 2027 and the last date to apply is 02 February 2027. Total vacancies are 143 posts.",
-        "qualification_summary": "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
-        "total_posts": "143",
-        "post_classifications": [
-          "State Service Exam SSE: Candidate must have a Graduate Degree in any stream from a recognized university."
-        ],
-        "eligibility": [
-          "Candidate must have a Graduate Degree in any stream from a recognized university."
-        ],
-        "important_dates": {
-          "notification_release_date": "30 December 2026",
-          "apply_start_date": "04 January 2027",
-          "last_date": "02 February 2027",
-          "extended_date": "",
-          "admit_card_date": "Before Exam",
-          "prelims_exam_date": "25 April 2027",
-          "mains_exam_date": "03 – 06 August 2027"
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹ 400/-",
-          "obc_ews": "₹ 400/-",
-          "sc_st_pwbd_female": "₹ 300/- (For Domicile Chhattisgarh)",
-          "payment_mode": "Debit Card / Credit Card / Internet Banking / IMPS / Cash Card / Mobile Wallet"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21 Years",
-          "maximum_age": "28 – 40 Years",
-          "age_as_on": "01 January 2026",
-          "obc_relaxation": "As per rules",
-          "sc_st_relaxation": "As per rules",
-          "pwbd_relaxation": "As per rules"
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: CGPSC State Service Exam SSE Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: CGPSC State Service Exam SSE Online Form 2027\nOverview: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CGPSC State Service Exam SSE (Chhattisgarh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 25 Apr 2027\nApplication Fee (Gen/OBC/EWS): For General / Other State : ₹ 400/\nApplication Fee (SC/ST/PH): For Domicile (Chhattisgarh) : ₹ 300/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\nQualification Summary: Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\n\nEXISTING FEEGEN: For General / Other State : ₹ 400/\n\nEXISTING FEESC: For Domicile (Chhattisgarh) : ₹ 300/\n\nEXISTING APPLICATION_FEE:\nFor General / Other State : ₹ 400/\nFor Domicile (Chhattisgarh) : ₹ 300/\nFor Correction Charge : ₹ 500/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 28 – 40 Years (Post Wise)\nCGPSC provides age relaxation for the State Service Exam SSE as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nState Service Exam SSE Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\nCandidate must have a Graduate Degree in any stream from a recognized university.\nCheck Official Notification For Post Wise Eligibility Details.\n\nEXISTING SELECTION_PROCESS:\nMains Exam Date : 03 – 06 August 2027\nPre Exam Mains Exam Interview PET / PST Medical Examination\nMedical Examination\n\nPORTAL SOURCE [1]:\nPost Name | Eligibility Criteria\nState Service Exam SSE | Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\nYou May Also Check : LIC HFL Junior Assistant Recruitment 2027\nHow To Fill CGPSC State Service Exam SSE Online Form 2027\nInterested candidates who wish to apply for the CGPSC post can submit their application online before 02 February 2027. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of CGPSC to complete the application process online. Make sure to complete the application before the deadline 02 February 2027 . Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nCGPSC State Service Exam SSE Recruitment 2027 : Mode Of Selection\nPre Exam Mains Exam Interview PET / PST Medical Examination\nJoin Our WhatsApp Channel | Follow Now\nFollow Our Instagram Channel | Follow Now\nApply Online | Click Here Link Activate On 04 January 2027\nCheck Official Notification | Click Here\nCheck | Click Here\nCGPSC Official Website | Click Here\nCGPSC State Service Exam SSE Recruitment 2027 : Important Question\nQuestion: When will the online application for CGPSC State Service Exam SSE Recruitment 2027 Start? Answer: The online application for this recruitment will start on 04 January 2027 .\nQuestion: What is the last date for CGPSC State Service Exam SSE Recruitment 2027 ? Answer: The last date for online application for this recruitment is 02 February 2027 .\nQuestion: What is the age limit for CGPSC State Service Exam SSE Recruitment 2027? Answer: The age limit for candidates applying for this recruitment is as per the rules of CGPSC State Service Exam SSE .\nQuestion: What is the eligibility for CGPSC State Service Exam SSE Recruitment 2027? Answer: All candidates who have passed the graduate examination from any recognized board in India are eligible to apply for this recruitment. Before applying, candidates should thoroughly read the official information.\nQuestion: What is the official website of CGPSC? Answer: The official website of CGPSC is https://www.psc.cg.gov.in/.\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 CGPSC State Service Exam SSE Recruitment 2027 | Skip to content\n™ CGPSC State Service Exam SSE Recruitment 2027\nPost Date:\nDecember 30, 2026\n4:50 pm\nChhattisgarh Public Service Commission (CGPSC)\n,\nhas released a\nNotification\non its\nofficial website\nfor the recruitment of\nState Service Exam SSE\nPosts.\nThis recruitment is for\n143 posts.\nCGPSC\nApplication Form will start on\n04 January 2027\n& the candidates can apply until\n02 February 2027.\nThe Minimum age required is\n21 Years\n& The Maximum Age Is\n40 Years\nas on\n01 January 2026.\nCandidates must check the complete details for\nCGPSC State Service Exam SSE Recruitment 2027\nwhich has given below.\nDownload App Now\nWhatsApp\nTelegram\nCGPSC State Service Exam SSE Online Form 2027\nCGPSC State Service Exam SSE Examination 2027 : Short Details Important Dates\nOnline Apply Start Date :\n04 January 2027\nOnline Apply Last Date :\n02 February 2027\nLast Date For Fee Payment :\n02 February 2027\nCorrection Date :\n03 – 05 February 2027\nCorrection Date :\n06 – 08 February 2027 With Late Fee\nPre Exam Date : 25 April 2027\nMains Exam Date : 03 – 06 August 2027\nAdmit Card :\nBefore Exam\nResult Date :\nWill Be Updated Here Soon\nCandidates are advised to confirm from the\nCGPSC\nofficial website.\nApplication Fee\nFor\nGeneral / Other State\n:\n₹\n400/-\nFor\nDomicile (Chhattisgarh)\n:\n₹\n300/-\nFor\nCorrection Charge\n:\n₹\n500/-\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nCGPSC State Service Exam SSE Notification 2027 : Age Limits As On 01 January 2026.\nMinimum Age :\n21 Years\nMaximum Age :\n28 –\n40 Years (Post Wise)\nCGPSC\nprovides age relaxation for the\nState Service Exam SSE\nas per their regulations.\nTotal Post\n143 Posts\nDownload App Now\nCGPSC State Service Exam SSE Recruitment 2027 : Vacancy Details\nPost Name\nEligibility Criteria\nState Service Exam SSE\nCandidate must have a Graduate Degree in any stream from a recognized university.\nCheck Official Notification For Post Wise Eligibility Details.\nYou May Also Check :\nLIC HFL Junior Assistant Recruitment 2027\nHow To Fill CGPSC State Service Exam SSE Online Form 2027\nInterested candidates who wish to apply for the\nCGPSC\npost can submit their application online before\n02 February 2027.\nUse the click here link provided below under important link section to apply directly.\nAlternatively, visit\n\nPORTAL SOURCE [2]:\nParticulars | Details\nCommission | Chhattisgarh Public Service Commission (CGPSC)\nExamination | State Service Examination 2025\nUpdate | Interview Call Letter and Required Proformas\nStatus | Releas",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=all)",
-          "Harvested sarkariresult.com.cm (8676 chars, 2 official links extracted)",
-          "Harvested freejobalert.com (8291 chars, 2 official links extracted)",
-          "Double-Verification consensus: 0/5 fields cross/official-verified",
-          "Stage1 OptionA succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 08:16:21 PM IST"
-      }
-    },
-    {
-      "id": "1df89d642d7a",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "1df89d642d7a",
-        "intent_signature": "459770cfa7__latest_jobs",
-        "title": "MPPSC Pre 2027 Online Form",
-        "dept": "MPPSC Pre",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Technical_PSU",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "mp",
-        "state_name": "Madhya Pradesh",
-        "scope": "state",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798812109,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "No. Of Post",
-        "link": "https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
-        "updatedAt": "2027-01-01T19:32:05.988411+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "summary": "Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-        "unique_quote": "⚡ [MPPSC Pre Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
-        "pay_scale": "",
-        "feeGen": "For General, Other State : ₹ 500/",
-        "feeSc": "For MP Reserve Category : ₹ 250/",
-        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 33 Years",
-        "application_fee": [
-          "For General, Other State : ₹ 500/",
-          "For MP Reserve Category : ₹ 250/",
-          "For Correction Charge : ₹ 50/"
-        ],
-        "age_criteria": [
-          "Minimum Age : 21 Years",
-          "Maximum Age : 33 Years",
-          "Maximum Age : 40 Years",
-          "MPPSC provides age relaxation for the Pre Examination position as per their regulations."
-        ],
-        "eligibility_list": [
-          "MPPSC provides age relaxation for the Pre Examination position as per their regulations.",
-          "Exam Name Eligibility Criteria",
-          "State Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
-          "Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
-          "State Forest Services Examination SFSE Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.",
-          "Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university."
-        ],
-        "post_qual_rows": [
-          [
-            "State Services Examination SSE",
-            "Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
-            ""
-          ],
-          [
-            "State Forest Services Examination SFSE",
-            "Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: MPPSC Pre 2027 Online Form\nOverview: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPPSC Pre (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General, Other State : ₹ 500/\nApplication Fee (SC/ST/PH): For MP Reserve Category : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 33 Years\nQualification Summary: No. Of Post",
-        "selection_process": [
-          "Pre Examination Interview",
-          "Mains Examination"
-        ],
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Studies Paper-I (Prelims Screening)",
-            "qs": "100–150",
-            "marks": "150–200",
-            "duration": "2 Hours"
-          },
-          {
-            "subject": "2. CSAT / Aptitude Paper-II (Qualifying)",
-            "qs": "80–100",
-            "marks": "200",
-            "duration": "2 Hours"
-          },
-          {
-            "subject": "3. Mains Written Papers + Personality Interview",
-            "qs": "Descriptive",
-            "marks": "Merit Stage",
-            "duration": "Multi-Day"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Exam Mode: 3-Tier Civil Services Selection (Prelims Objective → Mains Written → Personality Test / Interview).",
-          "Negative Marking: 1/3rd mark deduction in Prelims; State-specific History, Geography & Schemes carry 25%–35% weightage."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. INDIAN POLITY, HISTORY & CULTURE",
-            "topics": [
-              "Indian Constitution, Parliament, Federalism & Panchayati Raj",
-              "Ancient, Medieval & Modern Indian History & Freedom Movement",
-              "Art, Culture, Architecture & Social Reform Movements",
-              "Governance, Public Policy & Constitutional Bodies"
-            ]
-          },
-          {
-            "title": "2. GEOGRAPHY, ENVIRONMENT & ECOLOGY",
-            "topics": [
-              "Physical, Indian & World Geography, Climate & Rivers",
-              "Biodiversity, Climate Change, National Parks & Ramsar Sites",
-              "Environmental Acts, Disaster Management & Sustainable Dev",
-              "State-Specific Physical Features, Agriculture & Minerals"
-            ]
-          },
-          {
-            "title": "3. INDIAN ECONOMY, SCIENCE & STATE SPECIAL",
-            "topics": [
-              "National Income, Inflation, RBI, Union & State Budgets",
-              "Government Welfare Schemes, NITI Aayog & Social Sectors",
-              "Science & Tech (ISRO, Biotech, AI, Defence & Everyday Science)",
-              "State History, Administration, Economy & Current Affairs"
-            ]
-          },
-          {
-            "title": "4. CSAT, COMPREHENSION & ETHICS / ESSAY",
-            "topics": [
-              "Reading Comprehension, Logical Reasoning & Decision Making",
-              "Basic Numeracy & Data Interpretation (Class 10 Level)",
-              "Mains Essay Writing, Ethics & Case Studies",
-              "Current National & International Events (Last 12–18 Months)"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. STANDARD GS & NCERT FOUNDATION",
-            "items": [
-              "Revise Polity, Modern History, Geography & Economy standard sources daily",
-              "Solve 50 previous-year UPSC / State PSC Prelims MCQs with option elimination",
-              "Maintain crisp micro-notes on Constitutional Articles & Committees"
-            ]
-          },
-          {
-            "title": "2. STATE SPECIAL GK & BUDGET SCHEMES",
-            "items": [
-              "Study State-specific History, Geography, Tribes, Art & Administrative structure",
-              "Revise latest Economic Survey, Union & State Budgets & flagship schemes",
-              "Cover last 12 months National, International & State Current Affairs"
-            ]
-          },
-          {
-            "title": "3. CSAT & MAINS ANSWER WRITING",
-            "items": [
-              "Practice 2 Comprehension passages + 15 CSAT reasoning/math questions daily",
-              "Write 2 structured Mains answers (Intro–Body–Data–Way Forward) daily",
-              "Incorporate Supreme Court judgments, committee names & maps in answers"
-            ]
-          },
-          {
-            "title": "4. FULL PRELIMS / MAINS MOCK & REVIEW",
-            "items": [
-              "Attempt 1 full 2-hour GS mock every weekend & analyze accuracy vs attempts",
-              "Revise wrong-question notebook every Sunday to lock high-yield facts",
-              "For Interview: prepare DAF profile, state issues & balanced policy opinions"
-            ]
-          }
-        ],
-        "exam_archetype": "Civil_State_PSC",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "State_PSC_Civil",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "MPPSC Pre 2027 Online Form",
-        "organization": "Madhya Pradesh Public Service Commission MPPSC",
-        "state": "Madhya Pradesh",
-        "short_summary": "Madhya Pradesh Public Service Commission MPPSC has released a Notification for State Services Examination (SSE) & State Forest Services (SFSE) Posts for 397 vacancies. Eligible candidates can apply online.",
-        "qualification_summary": "Candidates must hold a Bachelor’s degree in any stream or Science, Engineering, or Technology from a recognized university.",
-        "total_posts": "397",
-        "post_classifications": [
-          "State Services Examination SSE — 361 Posts",
-          "State Forest Services Examination SFSE — 36 Posts"
-        ],
-        "eligibility": [
-          "State Services Examination SSE: Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
-          "State Forest Services Examination SFSE: Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university."
-        ],
-        "important_dates": {
-          "notification_release_date": "29 December 2026",
-          "apply_start_date": "26 December 2026",
-          "last_date": "08 January 2027",
-          "extended_date": "",
-          "admit_card_date": "28 January 2027",
-          "prelims_exam_date": "07 February 2027",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹ 500/-",
-          "obc_ews": "₹ 500/-",
-          "sc_st_pwbd_female": "₹ 250/-",
-          "payment_mode": "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21 Years",
-          "maximum_age": "33 - 40 Years",
-          "age_as_on": "01 January 2027",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
-        "verified_links": [
-          {
-            "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
-            "label": "Apply Online Link",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-3.5-flash-lite",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: MPPSC Pre 2027 Online Form\n\nEXISTING OVERVIEW: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: MPPSC Pre 2027 Online Form\nOverview: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPPSC Pre (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General, Other State : ₹ 500/\nApplication Fee (SC/ST/PH): For MP Reserve Category : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 33 Years\nQualification Summary: No. Of Post\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 33 Years\n\nEXISTING FEEGEN: For General, Other State : ₹ 500/\n\nEXISTING FEESC: For MP Reserve Category : ₹ 250/\n\nEXISTING APPLICATION_FEE:\nFor General, Other State : ₹ 500/\nFor MP Reserve Category : ₹ 250/\nFor Correction Charge : ₹ 50/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 33 Years\nMaximum Age : 40 Years\nMPPSC provides age relaxation for the Pre Examination position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nMPPSC provides age relaxation for the Pre Examination position as per their regulations.\nExam Name Eligibility Criteria\nState Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.\nCandidates must hold a Bachelor’s degree in any stream from a recognized university.\nState Forest Services Examination SFSE Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\nCandidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\n\nEXISTING SELECTION_PROCESS:\nPre Examination Interview\nMains Examination\n\nPORTAL SOURCE [1]:\nExam Name | No. Of Post\nState Services Examination SSE | 361\nState Forest Services Examination SFSE | 36\nExam Name | Eligibility Criteria\nState Services Examination SSE | Candidates must hold a Bachelor’s degree in any stream from a recognized university.\nState Forest Services Examination SFSE | Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\nYou May Also Check : UP Police Constable Recruitment 2026\nHow To Fill MPPSC Pre 2027 Online Form\nInterested candidates who wish to apply for the MPPSC post can submit their application online before 08 January 2027. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of MPPSC to complete the application process online. Make sure to complete the application before the deadline 08 January 2027. Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nMPPSC Pre Recruitment 2027 : Mode Of Selection\nPre Examination Mains Examination Interview\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Click Here\nCheck Official Notification | SSE | SFSE\nCheck | Click Here\nMPPSC Official Website | Click Here\nMPPSC Pre Recruitment 2027 : Important Question\nQuestion: When will the online application for MPPSC Pre Recruitment 2027 Start? Answer: The online application for this recruitment has started on 26 December 2026 .\nQuestion: What is the last date for MPPSC Pre Recruitment 2027 ? Answer: The last date for online application for this recruitment is 08 January 2027 .\nQuestion: What is the age limit for MPPSC Pre Recruitment 2027? Answer: The age limit for candidates applying for this recruitment is as per the rules of MPPSC Pre . For detailed age information, please refer to the official notification .\nQuestion: What is the eligibility for MPPSC Pre Recruitment 2027? Answer: All candidates who have passed the graduation examination from any recognized board in India are eligible to apply for this recruitment. Before applying, candidates should thoroughly read the official information.\nQuestion: What is the official website of MPPSC? Answer: The official website of MPPSC is https://mppsc.mp.gov.in/.\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 MPPSC Pre Recruitment 2027 | Skip to content\n™ MPPSC Pre Recruitment 2027\nPost Date:\nDecember 29, 2026\n10:26 am\nMadhya Pradesh Public Service Commission MPPSC\n,\nhas released a\nNotification\non its\nofficial website\nfor the examination of\nState Services Examination (SSE) & State Forest Services (SFSE) Posts\n. This recruitment is for\n397 posts\n.\nMPPSC\nApplication Form has started on\n26 December 2026\n& the candidates can apply until\n08 January 2027\n. The\nMinimum age required is 21 Years & The Maximum Age Is 33 – 40 Years as on 01 January 2027.\nCandidates must check the complete details for\nMPPSC Pre 2027 Online Form\nwhich has given below.\n(Advt. No: 15-16/2026)\nDownload App Now\nWhatsApp\nTelegram\nMPPSC Pre 2027 Online Form\nMPPSC Pre Examination 2027 : Short Details Important Dates\nOnline Apply Start Date :\n26 December 2026\nOnline Apply Last Date :\n08 January 2027\nLast Date For Fee Payment :\n08 January 2027\nLast Date With Late Fee Payment :\n09 – 12 January 2027\nCorrection Last Date :\n28 December 2026 – 13 January 2027\nExam Date : 07 February 2027\nAdmit Card :\n28 January 2027\nResult Date :\nWill Be Updated Here Soon\nCandidates are advised to confirm from the\nMPPSC\nofficial website.\nApplication Fee\nFor\nGeneral, Other State\n:\n₹ 500/-\nFor\nMP Reserve Category\n:\n₹ 250/-\nFor\nPortal Charge Extra\n:\n₹ 40/-\nFor\nCorrection Charge\n:\n₹ 50/-\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nMPPSC Recruitment 2027 : Age Limits As On 01 January 2027\nSSE : For Uniformed Post\nMinimum Age :\n21 Years\nMaximum Age :\n33 Years\nSSE : For Other Post\nMinimum Age :\n21 Years\nMaximum Age :\n40 Years\nSFSE: ACF\nMinimum Age :\n21 Years\nMaximum Age :\n40 Years\nSFSE: Forest Ranger\nMinimum Age :\n21 Years\nMaximum Age :\n33 Years\nMPPSC\nprovides age relaxation for the\nPre Examination\nposition as per their regulations.\nTotal Post\n397 Posts\nDownload App Now\nMPPSC Pre Recruitment 2027 : Vacancy Details\nExam Name\nNo. Of Post\nState Services Examination SSE\n361\nState Forest Services Examination SFSE\n36\nExam Name\nEligibility Criteria\nState Services Examination SSE\nCandidates must hold a Bachelor’s degree in any stream from a recognized university.\nState Forest Services Examination SFSE\nCandidates must have a Bachelor’s degree in Sc",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=mp)",
-          "Harvested sarkariresult.com.cm (8956 chars, 4 official links extracted)",
-          "Double-Verification consensus: 0/6 fields cross/official-verified",
-          "Stage1 OptionA failed (KEY3:gemini-flash-lite-latest HTTP 503 (transient))",
-          "Stage1 OptionA succeeded (KEY3:gemini-3.5-flash-lite)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 08:16:36 PM IST"
-      }
-    },
-    {
-      "id": "rev_491068c811cd985d",
+      "id": "rev_b326d2701a634ff8",
       "origin": "trending_review",
       "original_post": {
-        "id": "rev_491068c811cd985d",
-        "trend_hash": "491068c811cd985d",
-        "slug": "crpf-paramedical-recruitment-2027-applications-open-for-502-posts-at-rect-crpf-gov-in-check-elig",
-        "title": "CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "Central Reserve Police Force",
-        "state": "All India",
-        "short_summary": "The Central Reserve Police Force (CRPF) has started the online application process for 502 paramedical staff vacancies under Advertisement No. PMS-2027/2027.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "December 17, 2026",
-          "apply_start_date": "January 1, 2027",
-          "last_date": "January 30, 2027",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "502",
-        "post_classifications": [
-          "SI (Staff Nurse)",
-          "HC (Physiotherapy Assistant)",
-          "Constable (Safai Karamchari)",
-          "HC (X-Ray Assistant)",
-          "Constable (Kitchen Service)",
-          "ASI (Laboratory Technician)",
-          "Constable (Ward Boy/Girl)",
-          "Inspector",
-          "Sub-Inspector",
-          "Assistant Sub-Inspector",
-          "Head Constable",
-          "Constable"
-        ],
-        "eligibility": [
-          "Class 10 qualification",
-          "B.Sc. degrees",
-          "Specialised diplomas",
-          "Relevant nursing, radiography, laboratory, physiotherapy or other technical credentials"
-        ],
-        "category_wise_fees": {
-          "general_ur": "Rs. 200 for Group B posts, Rs. 100 for Group C posts",
-          "obc_ews": "Rs. 200 for Group B posts, Rs. 100 for Group C posts",
-          "sc_st_pwbd_female": "exempted",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "18 years",
-          "maximum_age": "below 30 years",
-          "age_as_on": "",
-          "obc_relaxation": "as per government rules",
-          "sc_st_relaxation": "as per government rules",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [
-          "photograph",
-          "signature",
-          "required documents"
-        ],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 50,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 40,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 02:06:34 PM IST",
-          "verified_epoch_ms": 1798792594808,
-          "trace": [
-            "Hop0 crawled source (17601 chars, 1 official links)",
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-          ]
-        }
+        "id": "rev_b326d2701a634ff8",
+        "title": "Ayub registers highest Pakistan List A score with 264*",
+        "category": "Result",
+        "dept": "Ayub registers highest",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "",
+        "post_timestamp": 1798821361
       },
       "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
       "repaired": {
-        "title": "CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary",
-        "organization": "Central Reserve Police Force (CRPF)",
+        "title": "Ayub registers highest Pakistan List A score with 264*",
+        "organization": "Ayub registers highest",
         "state": "All India",
-        "short_summary": "Central Reserve Police Force has released recruitment details for Paramedical posts.",
+        "short_summary": "Saim Ayub scored 264 in a List A match, recording the highest Pakistan List A score.",
         "qualification_summary": "",
-        "total_posts": "502",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "prelims_result_date": "",
+          "mains_exam_date": "",
+          "admit_card_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {},
+        "category_wise_age_limit": {},
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\nsaim ayub 264 scorecard\n\nSOURCE REFERENCE PAGE:\n",
+        "trace": [
+          "Hop0 crawled source (0 chars, 0 official links)",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:06:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_858386775093b1c5",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_858386775093b1c5",
+        "title": "SI-MET Confidential Assistant to Principal Recruitment 2027",
+        "category": "Latest Job",
+        "dept": "SI-MET",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "",
+        "post_timestamp": 1798821368
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "SI-MET Confidential Assistant to Principal Recruitment 2027",
+        "organization": "SI-MET",
+        "state": "All India",
+        "short_summary": "SI-MET Confidential Assistant to Principal Recruitment 2027",
+        "qualification_summary": "",
+        "total_posts": "",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
@@ -1034,41 +121,168 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "best_official_url": "https://crpf.mha.gov.in/Upload/Document/GCSLG_ENG-255.pdf",
-        "verified_links": [
-          {
-            "url": "https://crpf.mha.gov.in/index",
-            "label": "Home | Central Reserve Police Force, Ministry of Home Affairs ...",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://crpf.mha.gov.in/",
-            "label": "CRPF",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://crpf.mha.gov.in/User-Login",
-            "label": "User Login - Central Reserve Police Force",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
         ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\nSI-MET Confidential Assistant to Principal Recruitment 2027",
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:06:08 PM IST"
+      }
+    },
+    {
+      "id": "rev_4f995ed4d684e14d",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_4f995ed4d684e14d",
+        "title": "CUTN Subject Experts Recruitment 2027",
+        "category": "Latest Job",
+        "dept": "CUTN Subject Experts",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "",
+        "post_timestamp": 1798821374
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "CUTN Subject Experts Recruitment 2027",
+        "organization": "CUTN Subject Experts",
+        "state": "All India",
+        "short_summary": "CUTN Subject Experts Recruitment 2027",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\nCUTN Subject Experts Recruitment 2027",
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:06:14 PM IST"
+      }
+    },
+    {
+      "id": "rev_0fbb55d4785b0178",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_0fbb55d4785b0178",
+        "title": "Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF",
+        "category": "Answer Key",
+        "dept": "Andhra Pradesh Public Service Commission (APPSC)",
+        "state_name": "Andhra Pradesh",
+        "link": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "02.01.2027",
+        "total_vacancy": "",
+        "post_timestamp": 1798821381
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF",
+        "organization": "Andhra Pradesh Public Service Commission (APPSC)",
+        "state": "Andhra Pradesh",
+        "short_summary": "The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "prelims_exam_date": "20.12.2026 to 24.12.2026",
+          "mains_exam_date": "",
+          "answer_key_date": "30.12.2026",
+          "last_date": "02.01.2027"
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {},
+        "category_wise_age_limit": {},
+        "document_verification_requirements": [],
+        "best_official_url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
+        "verified_links": [],
         "verified_pdfs": [
           {
-            "url": "https://crpf.mha.gov.in/Upload/Document/GCSLG_ENG-255.pdf",
-            "label": "Group Centre CRPF, Siliguri intends to appoint following posts for Montessori School ",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          },
-          {
-            "url": "https://crpf.mha.gov.in/Upload/Document/Press%20release%20Neemuch-532.pdf",
-            "label": "Hon’ble Union Minister of Home Affairs and Minister of Cooperation, Shri Amit Shah, D",
+            "url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
+            "label": "Download APPSC Assistant Professor and Lecturer Answer Key 2026 Web Note PDF",
+            "role": "answer_key_url",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": true
@@ -1076,57 +290,59 @@
         ]
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "official_links"
-        ],
-        "resolved_reasons": [
-          "official_links"
-        ],
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [],
+        "resolved_reasons": [],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary\n\nOFFICIAL GOVT PORTAL (https://crpf.mha.gov.in/index):\nHome | Central Reserve Police Force, Ministry of Home Affairs, Government of India\nSkip to main content\nCentral Reserve Police Force\nMinistry of Home Affairs, Government of India\n: Home page\nSearch this website\nSearch\nGo to main content\nSitemap\nहिन्दी\nAccessibility\nScreen Reader Access\nLogin\nMenu\nSearch this website\nSearch this website\nSearch\nClose\nAccessibility Controls\nDark Contrast\nInvert\nSaturation\nNormal\nText Size Increase\nText Size Decrease\nHighlight Links\nHide Images\nLarge Cursor\nDefault Cursor\nText Spacing\nText size 100 %\nReset Filter\nReset Text\nScreen Reader Access\nCentral Reserve Police Force: home page\nWelcome to Official Website of Central Reserve Police Force\nCentral Reserve Police Force\nSlide 1 of 10\nPrevious slide\nNext slide\nGo to slide 1\nGo to slide 2\nGo to slide 3\nGo to slide 4\nGo to slide 5\nGo to slide 6\nGo to slide 7\nGo to slide 8\nGo to slide 9\nGo to slide 10\nPlay slideshow\nMessage from the Director General\n“\nIt is a matter of great pride to lead the country's oldest and largest Central Armed Police Force - Central Reserve Police Force.\nSh. G P Singh, Director General\nRead the message\n: Sh. G P Singh\nAbout CRPF\nThe Central Reserve Police Force, initially established as the Crown Representatives Police on July 27, 1939, assumed its current name when the CRPF Act was passed on December 28, 1949, marking 87 years of glorious history. The force has since evolved into a substantial and diverse organization with a Directorate, 04 Zonal Headquarters, 21 Administrative Sectors, 2 Operational Sectors, 39 Administrative Ranges, 17 Operational Ranges, 43 Group Centres, 22 Training Institutions, 4 Composite Hospitals (with 100-bed facilities), 18 Composite Hospitals (with 50-bed facilities), 6 Field Hospitals, 3 Central Weapon Store (CWS), 9 Arms Work Shop (AWS), 200 General Duty Battalions (GD Bns), 8 VIP Security Battalions (Alongwith 1 VIP Security Group), 6 Mahila Battalions, 16 Rapid Action Force (RAF) Battalions, 10 CoBRA Battalions, 7 Signal Battalions, and 1 Special Duty Group (SDG).\nRead more about CRPF\nHistory Of CRPF\nOrganization Chart\nMartyr's Gallery\nLeadership\nSh. Narendra Modi\nHonorable Prime Minister of India\nSh. Amit Shah\nMinister of Home Affairs of India\nServices and notices\nImportant notifications\nTenders\nServices\nImportant notifications\nGroup Centre CRPF, Siliguri intends to appoint following posts for Montessori School (Academic Year 2027-28) on purely temporary contractual basis\n(PDF, 238 KB)\n30/12/2026\nHon’ble Union Minister of Home Affairs and Minister of Cooperation, Shri Amit Shah, Dedicates the ‘Parakram Pratima’ of Veer Lachit Borphukan at CRPF Group Centre Neemuch\n(PDF, 200 KB)\n28/12/2026\nUNSAAT (United Nations Selection Assistance and Assessment Team) 2027-29 for Police Officers\n(PDF, 4.4 MB)\n24/12/2026\nRegarding the appointment of special staff on a temporary basis for the\n(PDF, 789 KB)\n21/12/2026\nDraft Recruitment Rules in r/o AC (GD) for seeking comments of stakeholder for amendment/revision of RRs (Draft RRs attached).\n(PDF, 114 KB)\n09/12/2026\nAll notifications\nTenders\nRepair and maintenance of 21 Nos. Type-I / II & III family quarters at, GC, CRPF Gandhinagar, Gujarat.\n(PDF, 1.5 MB)\n26/12/2026\nPublication Of Tender Notice 361122026 Pistol 9mm with Accessories\n(PDF, 55 KB)\n08/12/2026\nAll tenders\nServices\nTenders\nMeeting\nRight To Information\nProperty Return\nMadadgaar\nWelfare\nWhat's new\n27/05/2026\nAdmission in two years MCA course in 1st Year in RJIT, BSF Tekanpur for the year 2026-27\n18/05/2026\nMOU between Central Reserve Police Force and Arunachal university of Studies Namsai A.P\n24/04/2026\nMOU between Central Reserve Police Force and Resonance,Dholabhata,Ajmer\n24/04/2026\nMOU between Central Reserve Police Force and Science Academy,Martindale Bridge,Ajmer\n24/04/2026\nMOU between Central Reserve Police Force and Inventor Edu Private Ltd. IPA Building,Neeti Marg,Near Ajmar Club,Ajmer\nAll news\nRecent documents\nGroup Centre CRPF, Siliguri intends to appoint following posts for Montessori School (Academic Year 2027-28) on purely temporary contractual basis\n30/12/2026\nPDF, 238 KB\nHon’ble Union Minister of Home Affairs and Minister of Cooperation, Shri Amit Shah, Dedicates the ‘Parakram Pratima’ of Veer Lachit Borphukan at CRPF Group Centre Neemuch\n28/12/2026\nPDF, 200 KB\nUNSAAT (United Nations Selection Assistance and Assessment Team) 2027-29 for Police Officers\n24/12/2026\nPDF, 4.4 MB\nRegarding the appointment of special staff on a temporary basis for the\n21/12/2026\nPDF, 789 KB\nView more\n: Recent documents\nExplore User Personas\nFor Citizens\nKnow the force, its news and how to reach it for help or information.\nFor Serving / Retired Personnel\nOrders, welfare, medical care, pension and help during and after service.\nFor Business Owners\nTenders, specifications and how to supply to CRPF.\nCareer Opportunities\nRecruitment notices, results and life in training.\nSlide 1 of 4\nPrevious slide\nGo to slide 1\nGo to slide 2\nGo to slide 3\nGo to slide 4\nNext slide\nImportant links\nInformation about downloading the Digital life certificate online by Pensioners from home and submitting to concerned Bank.\n(PNG, 1.2 MB)\nVideo of Pensioner downloading Jivan Praman Certificate and submit to concerned Bank using face authentication\nNational Commision for Protection of Child Rights with CAPF on SAHARA- Telecounselling Portal\n(opens an external website in a new window)\nCareer Counselling Assistance for CRPF Wards\n(opens a website outside the gov.in and nic.in domains in a new window)\nVisit Bharatkeveer.gov.in to contribute directly into the accounts of the kins of our Martyrs\n(opens an external website in a new window)\nPay Shradhanjali to our Bravehearts/Martrys\nAZADI KA AMRIT MAHOTSAV -Rendering of the National Anthem\n(opens a website outside the gov.in and nic.in domains in a new window)\nAyushman CAPF Scheme-State and District wise list of PMJAY Empanelled Hospitals\n(PDF, 152 KB)\nSocial media\nSkip the social media feeds\nFacebook\ncrpf.india1939\n(opens a website outside the gov.in a\n\nOFFICIAL GOVT PORTAL (https://crpf.mha.gov.in/):\nहोम | केन्द्रीय रिजर्व पुलिस बल, भारत सरकार, गृह मंत्रालय\nमुख्य विषयवस्तु पर जाएं\nकेन्द्रीय रिजर्व पुलिस बल\nभारत सरकार, गृह मंत्रालय\n: मुखपृष्ठ\nइस वेबसाइट में खोजें\nखोजें\nमुख्य विषयवस्तु पर चलें\nसाइट मैप\nEnglish\nसुगम्यता\nस्क्रीन रीडर एक्सेस\nलॉग इन\nमेनू\nइस वेबसाइट में खोजें\nइस वेबसाइट में खोजें\nखोजें\nबंद करें\nसुगम्यता नियंत्रण\nगहरा कंट्रास्ट\nरंग उलटें\nसंतृप्ति\nसामान्य\nफ़ॉन्ट का आकार बढ़ाएँ\nफ़ॉन्ट का आकार घटाएँ\nलिंक हाइलाइट करें\nचित्र छिपाएँ\nबड़ा कर्सर\nसामान्य कर्सर\nपाठ अंतराल\nअक्षर का आकार 100 %\nफ़िल्टर रीसेट करें\nअक्षर का आकार रीसेट करें\nस्क्रीन रीडर एक्सेस\nकेन्द्रीय रिजर्व पुलिस बल: मुखपृष्ठ\nWelcome to Official Website of Central Reserve Police Force\nकेन्द्रीय रिजर्व पुलिस बल\nस्लाइड 1 / 10\nपिछली स्लाइड\nअगली स्लाइड\nस्लाइड 1 पर जाएँ\nस्लाइड 2 पर जाएँ\nस्लाइड 3 पर जाएँ\nस्लाइड 4 पर जाएँ\nस्लाइड 5 पर जाएँ\nस्लाइड 6 पर जाएँ\nस्लाइड 7 पर जाएँ\nस्लाइड 8 पर जाएँ\nस्लाइड 9 पर जाएँ\nस्लाइड 10 पर जाएँ\nस्लाइड शो चलाएँ\nमहानिदेशक का संदेश\n“\nदेश के सबसे पुराने व सबसे बड़े केंद्रीय सशस्त्र पुलिस बल- केंद्रीय रिजर्व पुलिस बल का नेतृत्व करना मेरे लिए बहुत ही गौरव की बात है।\nश्री जी पी सिंह, महानिदेशक\nसंदेश पढ़ें\n: श्री जी पी सिंह\nकेन्द्रीय रिजर्व पुलिस बल के बारे में\nकेंद्रीय रिजर्व पुलिस बल 27 जुलाई,1939 को क्राउन रिप्रेजेंटेटिव पुलिस के रूप में अपने अस्तित्व में आया।28 दिसंबर 1949 को केन्द्रीय रिजर्व पुलिस बल अधिनियम लागू होने पर यह केंद्रीय रिजर्व पुलिस बल बना जो इसके गौरवशाली इतिहास के 87 वर्षों का परिचायक है। तब से यह बल एक सुदृढ़ एवं बहुआयामी संगठन के रूप में विकसित हुआ है,जिसमें महानिदेशालय सहित 04 अंचल मुख्यालय,21 प्रशासनिक सेक्टर,02 परिचालन सेक्टर,39 प्रशासनिक रेंज,17 परिचालन रेंज,43 ग्रुप केंद्र,22 प्रशिक्षण संस्थान,04 संयुक्त अस्पताल (100 बिस्तरों की सुविधा युक्त),18 संयुक्त अस्पताल (50 बिस्तरों की सुविधा युक्त),06 फील्ड अस्पताल,03 केंद्रीय शस्त्",
+        "evidence_excerpt": "TRENDING SNIPPET:\nTelangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF\n\nPORTAL SOURCE [1]:\nParticulars | Details\nCommission | Andhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment | Assistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam | Screening/Written Test (Computer-Based Test)\nExam Dates | 20.12.2026 to 24.12.2026\nKey Type | Initial answer keys and individual response sheets\nAnswer Key Released On | 30.12.2026\nObjection Mode | Online only\nOfficial Website | https://psc.ap.gov.in\nEvent | Date\nScreening/Written Test (CBT) | 20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted | 30.12.2026\nWeb Note Date | 30/12/2026\nOnline Objection Window | 31.12.2026 to 02.01.2027\nPost | Answer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT | Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nDescription | Link\nInitial Answer Key Web Note PDF | Download APPSC Initial Answer Key Web Note PDF\nAnswer Key, Response Sheet and Objection Link | APPSC Official Website psc.ap.gov.in\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here APPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nAPPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet\nUpdated\nDecember 31, 2026 09:27 AM\nby\nAbisha Muthukumar\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nThe Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. The keys and individual response sheets were put on the Commission's website on 30.12.2026. If you think an answer is wrong, you can object online from 31.12.2026 to 02.01.2027. Below you will find the exam dates, the download link, the steps to download and the objection rules.\nOfficial Answer Key PDF:\nDownload APPSC Assistant Professor and Lecturer Answer Key 2026 Web Note PDF\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Overview\nAPPSC conducted the computer-based test for Assistant Professors in various Universities and Lecturers in RGUKT from 20.12.2026 to 24.12.2026. The table below gives the main facts.\nParticulars\nDetails\nCommission\nAndhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment\nAssistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam\nScreening/Written Test (Computer-Based Test)\nExam Dates\n20.12.2026 to 24.12.2026\nKey Type\nInitial answer keys and individual response sheets\nAnswer Key Released On\n30.12.2026\nObjection Mode\nOnline only\nOfficial Website\nhttps://psc.ap.gov.in\nAPPSC Assistant Professor and Lecturer 2026 Important Dates\nThe initial answer keys came out on 30.12.2026, and objections will be accepted online from 31.12.2026 to 02.01.2027. All the dates printed in the web note are listed below.\nEvent\nDate\nScreening/Written Test (CBT)\n20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted\n30.12.2026\nWeb Note Date\n30/12/2026\nOnline Objection Window\n31.12.2026 to 02.01.2027\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Download Link\nThe initial answer keys and individual response sheets for both the Assistant Professor and RGUKT Lecturer posts are on the Commission's website. Use the link below to open them.\nPost\nAnswer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT\nOpen APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nHow to Download\n\nVERIFIED OFFICIAL PDF (https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf):\nANDHRA PRADESH PUBLIC SERVICE COMMISSION: VIJAYAWADA \nRECRUITMENT TO THE POSTS OF ASSISTANT PROFESSORS IN VARIOUS UNIVERSITIES \nAND LECTURERS IN RGUKT, ANDHRA PRADESH \nNotification on Initial keys \nWeb Note \n \n      The Commission has conducted the Screening/Written Test \n(Computer-Based Test) for the posts of Assistant Professors in various Universities \nand Lecturers in RGUKT. The examinations were held from 20.12.2026 to 24.12. \n2026. The initial answer keys and individual response sheets were hosted on the \nCommission’s website on 30.12.2026. \n                Candidates who wish to raise objections to any question or answer \nkey may submit their objections through the link provided on the Commission’s \nwebsite i.e., https://psc.ap.gov.in . Objections will be accepted online only \nfrom 31.12.2026 to 02.01.2027. Objections submitted through post, WhatsApp, \nSMS, telephone, individual submissions, or any other mode will not be \naccepted. Further, objections received after the prescribed deadline will not \nbe considered. \n \nDate:  30/12/2026                                        Sd/-           \nPlace: Vijayawada.                                                                       Secretary (FAC)  ",
         "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Official portal verified & parsed (crpf.mha.gov.in)",
-          "Official portal verified & parsed (crpf.mha.gov.in)",
-          "Official portal verified & parsed (crpf.mha.gov.in)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Parsed official PDF (3107 chars)",
-          "Stage1 OptionA succeeded (KEY4:gemini-flash-lite-latest)"
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (9876 chars, 2 official links extracted)",
+          "Double-Verification consensus: 0/2 fields cross/official-verified",
+          "Verified & parsed PDF (1219 chars)",
+          "Verified 0 working official links + 1 official PDFs",
+          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 08:17:02 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 10:06:21 PM IST"
       }
     },
     {
-      "id": "rev_f6072fdf0b7901b8",
+      "id": "rev_19cbc7d370a6dce0",
       "origin": "trending_review",
       "original_post": {
-        "id": "rev_f6072fdf0b7901b8",
-        "trend_hash": "f6072fdf0b7901b8",
-        "slug": "icmr-nirwoh-scientist-d-recruitment-2027",
-        "title": "ICMR-NIRWoH Scientist D Recruitment 2027",
+        "id": "rev_19cbc7d370a6dce0",
+        "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
         "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "ICMR-NIRWoH Scientist D",
+        "dept": "GKK",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "8",
+        "post_timestamp": 1798821385
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
+        "organization": "GKK",
         "state": "All India",
-        "short_summary": "ICMR-NIRWoH Scientist D Recruitment 2027 — Verified official update queued for admin review.",
-        "status": "pending_review",
-        "published": false,
+        "short_summary": "GKK has released a recruitment notification for 8 posts through offline application form.",
+        "qualification_summary": "",
+        "total_posts": "8",
+        "post_classifications": [],
+        "eligibility": [],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
-          "last_date": "12 January 2027",
+          "last_date": "",
           "extended_date": "",
           "admit_card_date": "",
           "prelims_exam_date": "",
           "mains_exam_date": ""
         },
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
+        "fee_last_date": "",
         "category_wise_fees": {
           "general_ur": "",
           "obc_ews": "",
@@ -1142,72 +358,265 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_ZeroLLM_Deterministic",
-          "double_verified": false,
-          "verification_score": 32,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "total_posts",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 40,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 02:06:36 PM IST",
-          "verified_epoch_ms": 1798792596446,
-          "trace": [
-            "Hop0 crawled source (19692 chars, 2 official links)",
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-          ]
-        }
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\nGKK Recruitment 2027: 8 Posts, Offline Form",
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:06:25 PM IST"
+      }
+    },
+    {
+      "id": "rev_e7490688b61d5a40",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_e7490688b61d5a40",
+        "title": "CISF Driver Result 2027",
+        "category": "Result",
+        "dept": "CISF",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "1,512",
+        "post_timestamp": 1798821389
       },
       "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
       "repaired": {
-        "title": "ICMR-NIRWoH Scientist D Recruitment 2027",
-        "organization": "ICMR-NIRWoH",
+        "title": "CISF Driver Result 2027",
+        "organization": "CISF",
         "state": "All India",
-        "short_summary": "ICMR-NIRWoH has announced recruitment for Scientist D in 2027.",
+        "short_summary": "CISF Driver Result 2027 Out for 1,512 Posts, Check Marks.",
+        "qualification_summary": "",
+        "total_posts": "1,512",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "prelims_exam_date": "",
+          "prelims_result_date": "",
+          "mains_exam_date": "",
+          "admit_card_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {},
+        "category_wise_age_limit": {},
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "official_links"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "official_links"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\n1,512 Posts: CISF Driver Result 2027 Out, Check Marks",
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:06:29 PM IST"
+      }
+    },
+    {
+      "id": "rev_f87f27ed74a9c610",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_f87f27ed74a9c610",
+        "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
+        "category": "Latest Job",
+        "dept": "Government Jobs In",
+        "state_name": "All India",
+        "link": "https://india.gov.in/",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "1668",
+        "post_timestamp": 1798821427
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
+        "organization": "Government Jobs In",
+        "state": "All India",
+        "short_summary": "Government Jobs 2027: The vacancies include positions for graduates, Class 10 pass candidates, and those with technical qualifications.",
+        "qualification_summary": "",
+        "total_posts": "1668",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://india.gov.in/",
+        "verified_links": [
+          {
+            "url": "https://india.gov.in/",
+            "label": "Home | National Portal of India",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.pmindia.gov.in/en/our-government/",
+            "label": "Our Government | Prime Minister of India",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://india.gov.in/help",
+            "label": "Screen Reader",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://web.umang.gov.in/landing/services",
+            "label": "Online Services",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.myscheme.gov.in/search",
+            "label": "Government Schemes",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.investindia.gov.in/one-district-one-product",
+            "label": "ODOP Products",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.myscheme.gov.in/find-scheme",
+            "label": "Check Your Eligibility",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\nGovernment Jobs 2027: The vacancies include positions for graduates, Class 10 pass candidates, and those with technical qualifications.\n\nSOURCE REFERENCE PAGE:\nMSN\n\nPORTAL SOURCE [1]:\nUP Police SI Online Form 2027 (1668 Vacancies) | IBPS RRB XIV Reserve List 2026 | RRB ALP CBT 1 Result CEN 01/2026 Out\nUPSC CDS I Final Result 2026 Out | UPSRTC Conductor Online Form 2026 (4087 Vacancy) | UP Police Constable Online Form 2026 (2954 Vacancy)\nRRB 35600 Group D Online Form 2027 | SER Act Apprentice Online Form 2026 27 (3565 Vacancy) | MP Anganwadi AWW, AWH Online Form 2026 (3125 Vacancy)\nCUET PG Registration 2027 | CA Intermediate Admit Card January 2027 | AP LAWCET 2026 Spot Round Counselling\nAISSEE Application Correction Window 2027 | WB HS Semester 4 Routine 2027 | HPBOSE HP Board 10th, 12th Date Sheet 2027\nCLAT Answer Key 2027 Out | IAT Exam Date 2027 | NEET SS Admit Card 2026 Out Free Job Alert 2027: Latest Govt Jobs & | Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nState Govt Jobs:\nOdisha\nKarnataka\nPunjab\nAndhra Pradesh\nWest Bengal\nChhattisgarh\nHimachal Pradesh\nJharkhand\nRajasthan\nBihar\nTelangana\nDelhi\nAN\nAR\nAS\nCH\nDD\nDN\nGA\nGJ\nHR\nJK\nKL\nLD\nMH\nML\nMN\nMP\nMZ\nNL\nPY\nSK\nTN\nTR\nUK\nUP\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDear users always type .Com after .Beware of duplicate websites with name. is India's leading government job notification portal, trusted by over 1 crore monthly visitors since 2011. Get daily updates on vacancies from UPSC, SSC, Railway (RRB), Banking (IBPS, SBI), State PSC, Police, Defence, and Teaching recruitment boards across all Indian states.\nFree Job Alert 2027: Latest Government Jobs, , Results & Admit Cards\nDownload\nMobile APP\nJoin WhatsApp\n3 Lakhs+ members\nTap to Join\n→\nAdd Add Now\nPreferred Source\nClick Checkbox →\nAdd Add Now\nPreferred Source\nClick Checkbox\nJoin WhatsApp\n3 Lakhs+ members\nTap to Join Today on LIVE\n121\nNew jobs\n1,054 posts · last 24 hrs\n0\nAdmit cards, results & keys\nlast 24 hrs\n618\nClosing this week\n11,919 posts\n1,972\nOpen jobs now\n1,20,450 posts\nClosing Soon\n3 DAYS LEFT\nUP Police SI Online Form 2026 (1668 Vacancies)\n5 DAYS LEFT\nASRB ICAR Various Technical Assistant Posts Online Form 2026 (1393 Vacancy)\n5 DAYS LEFT\nTNPSC CTSE Non Interview Post II Notification 2026 (1166 Vacancy)\n7 DAYS LEFT\nUPSRTC Conductor Online Form 2026 (4087 Vacancy)\nNew Updates\nToday's latest government job notifications and recruitment updates across India\nSER Act Apprentice Online Form 2026-27 (3565 Vacancy)\nOSSSC Junior Assistant Online Form 2026 (1712 Vacancy)\nOSSSC Pharmacy Officer Online Form 2026 (1108 Vacancy)\nRRB 35600 Group D Online Form 2027\nDSSSB Advt 07/2026 Online Form 2026 (1994 Vacancy)\nPSPCL Clerk Online Form 2026 (450 Vacancy)\nUIIC 400 Assistant Online Form 2026\nIndian Navy SSC Officer Online Form 2027 (270 Vacancy)\nIIT Delhi Non Teaching Online Form 2026 (200 Vacancy)\nNational Seeds Corporation 177 Trainee Online Form 2027\nNABARD Grade A Assistant Manager Notification OUT 2026-27\nBARC OCES DGFS Scientific Officer Online Form 2027\nView All\nUpcoming Last Date Alerts\n(618 jobs closing this week)\nView All →\nUP Police SI Online Form 2027 (1668 Vacancies)\nIBPS RRB XIV Reserve List 2026\nRRB ALP CBT 1 Result CEN 01/2026 Out\nUPSC CDS I Final Result 2026 Out\nUPSRTC Conductor Online Form 2026 (4087 Vacancy)\nUP Police Constable Online Form 2026 (2954 Vacancy)\nRRB 35600 Group D Online Form 2027\nSER Act Apprentice Online Form 2026\n27 (3565 Vacancy)\nMP Anganwadi AWW, AWH Online Form 2026 (3125 Vacancy)\nJobs by Education\n10TH (61,546 posts)\n8TH (596 posts)\n12TH (31,876 posts)\nDiploma (17,208 posts)\nITI (21,025 posts)\nB.Tech/B.E (14,163 posts)\nB.com (2,901 posts)\nAny Graduate (15,581 posts)\nAny Post Graduate (4,149 posts)\nView All\n1\nGet Free\nJob Alerts\n&\nEducation Updates\nby your state, qualification & Interest\nCreate Free Account\n›\nLogin\nJob Notifications\nLatest central and state government recruitment notifications with apply online links\nBECIL Various Posts Online Form 2027 (46 Vacancy)\nWAPCOS Various Posts Online Form 2026 (33 Vacancy)\nRRB 35600 Group D Online Form 2027\nWAPCOS Consultants Posts Online Form 2026 (195 Vacancy)\nDS\n\nOFFICIAL GOVT PORTAL (https://india.gov.in/):\nHome | National Portal of India\nOkay\nCancel\nAccessibility Tools\nContrast Adjustment\nHigh Contrast\nNormal\nText Size\nIncrease Text\nDecrease Text\nReset Text\nText Spacing\nLine Height\nOthers\nHide Images\nBig Cursor\nScreen Reader\nScroll\nWhere Government Information Converges\nOnline Services\nGovernment Schemes\nCitizen Engagements\nODOP Products\nGovernment Schemes\nFind Personalised Schemes\nCheck Your Eligibility\nNews / Press Release\nPress Information Bureau\nNews on All India Radio\nDoordarshan News\nWeb Directory\n404\nThe page you’re looking for is not available.\nIndia.gov.in is currently under technical maintenance.\nGo to Homepage\n\nOFFICIAL GOVT PORTAL (https://www.pmindia.gov.in/en/our-government/):\nOur Government | Prime Minister of India\nभारत सरकार\nGovernment of India\nSkip to main content\nA\n-\nA\nA\n+\nA\nA\nSearch\nSearch\nLanguage\nEnglish\nHindi\nUrdu\nTamil\nMarathi\nBengali\nMalayalam\nGujarati\nTelugu\nKannada\nOdia\nPunjabi\nAssamese\nManipuri\nPRIME MINISTER OF INDIA\nPMINDIA\nMenu\nHome\nNews\nNews Updates\nMedia Coverage\nMann Ki Baat\nPrime Minister’s Office\nMessage from the Prime Minister\nQuest for Transparency\nRight to Information (RTI)\nList of Officers (PMO)\nPM’s Interviews\nPM’s Funds\nPM National Relief Fund\nNational Defence Fund\nPM CARES Fund\nPM’s Visits\nInternational Visits\nDomestic Visits\nKnow Your Prime Minister\nKnow the PM\nFormer Prime Ministers\nGovernance Track Record\nOne Year\nTwo Years\nThree Years\nFour Years\nMedia Library\nPhoto Gallery\nWatch Live/Videos\nPM’s Speeches\nPM’s Speeches (Videos)\nInfographics & Quotes\nStalwarts\nArchive\nSocial Media Updates\nInteract with PM\nReports\nE-Books\nPortfolios of the Union Council of Ministers\nDownload PMO Mobile App\nClose Menu\nHOME\nOur Government",
+        "trace": [
+          "Hop0 crawled source (3 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (16789 chars, 0 official links extracted)",
+          "Official portal verified & parsed (india.gov.in)",
+          "Official portal verified & parsed (pmindia.gov.in)",
+          "Double-Verification consensus: 0/1 fields cross/official-verified",
+          "Verified 7 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:07:07 PM IST"
+      }
+    },
+    {
+      "id": "rev_3566cffe06f8ec53",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_3566cffe06f8ec53",
+        "title": "NIHFW recruitment 2027: Job openings for accountant and more, apply by January 18",
+        "category": "Latest Job",
+        "dept": "The National Institute of Health and Family Welfare (NIHFW)",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "",
+        "post_timestamp": 1798821430
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "NIHFW recruitment 2027: Job openings for accountant and more, apply by January 18",
+        "organization": "The National Institute of Health and Family Welfare (NIHFW)",
+        "state": "All India",
+        "short_summary": "The National Institute of Health and Family Welfare (NIHFW), an autonomous body funded by the Ministry of Health and Family Welfare of the Government of India, has job openings for accountant and more.",
         "qualification_summary": "",
         "total_posts": "",
         "post_classifications": [],
@@ -1242,230 +651,35 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
         "original_reasons": [
+          "important_dates",
           "total_posts",
           "eligibility",
           "category_wise_fees",
           "category_wise_age_limit",
           "official_links"
         ],
-        "resolved_reasons": [
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
           "total_posts",
           "eligibility",
           "category_wise_fees",
-          "category_wise_age_limit"
-        ],
-        "remaining_reasons": [
+          "category_wise_age_limit",
           "official_links"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: ICMR-NIRWoH Scientist D Recruitment 2027",
+        "evidence_excerpt": "TRENDING SNIPPET:\nNew Delhi, January 1 (Daily Kiran) : The National Institute of Health and Family Welfare (NIHFW), an autonomous body funded by the Ministry of Health and Family Welfare of the Government of India, has ...\n\nSOURCE REFERENCE PAGE:\nMSN\n\nPORTAL SOURCE [1]:\nRegistration: Free Government Job Alerts Government Jobs | Results | Admit Cards\n←\nBack to Create your free account\nJob alerts for your qualification and state, and college guidance for students.\nSign up with Google\nNo password to remember, and no confirmation email.\nor\nI am a\nJob seeker\nStudent\nFull name\n*\nEmail address\n*\nPassword\n*\nUse 8+ characters with letters and numbers.\nConfirm password\n*\nMobile number\n(optional)\n+91\nDate of birth\n*\nGender\n*\nSelect\nMale\nFemale\nOther\nPrefer not to say\nHighest qualification\n*\nSelect qualification\nBelow 10th\n10th / Matriculation\n12th / Intermediate\nITI\nDiploma\nGraduate\nANM\nB.A\nB.Arch\nB.B.A\nB.Com\nB.Des\nB.Ed\nB.El.Ed\nB.Lib\nB.Optom\nB.Pharma\nB.Plan\nB.Sc\nB.Tech/B.E\nB.Voc\nBAMS\nBASLP\nBBM\nBCA\nBDS\nBFA\nBFSc\nBHA\nBHM\nBHMS\nBMLT\nBOT\nBPEd\nBPMT\nBPT\nBSMS\nBSW\nBUMS\nBVA\nBVSC\nD.El.Ed\nD.P.Ed\nD.Pharm\nDLT\nDMLT\nDNB\nDNB Pathology\nGNM\nLLB\nMBBS\nPost Graduate\nCA\nCS\nDM\nICWA\nLLM\nM.A\nM.Arch\nM.Ch\nM.Com\nM.Des\nM.E/M.Tech\nM.Ed\nM.Lib\nM.P.Ed\nM.Pharma\nM.Plan\nM.Sc\nM.Th\nM.Voc\nMASLP\nMaster of Dental Surgery\nMBA/PGDM\nMCA\nMCM\nMD Pathology\nMFA\nMFSc\nMHA\nMHM\nMHS\nMLT\nMOT\nMPA\nMPH\nMPO\nMPT\nMS\nMS/MD\nMSW\nMVSC\nPG Diploma\nPGDBA\nPGDBM\nPGDCA\nPGDMLT\nPGP\nDoctorate / PhD\nState\n*\nSelect state\nAndaman and Nicobar Island\nAndhra Pradesh\nArunachal Pradesh\nAssam\nBihar\nChandigarh\nChhattisgarh\nDadra and Nagar Haveli\nDaman and Diu\nDelhi\nGoa\nGujarat\nHaryana\nHimachal Pradesh\nJammu and Kashmir\nJharkhand\nKarnataka\nKerala\nLakshadweep\nMadhya Pradesh\nMaharashtra\nManipur\nMeghalaya\nMizoram\nNagaland\nOdisha\nPuducherry\nPunjab\nRajasthan\nSikkim\nTamil Nadu\nTelangana\nTripura\nUttar Pradesh\nUttarakhand\nWest Bengal\nCity\n*\nSelect state first\nPreferred job categories\n(optional)\nBanking\nSSC\nRailways\nUPSC\nDefence\nTeaching\nState PSC\nPolice\nPSU\nGovt Engineering\nCurrently studying in\n*\nSelect\nClass 10\nClass 11\nClass 12\nITI\nGraduate\nPost Graduate\nMaster Degree\nOther\nState\n*\nSelect state\nAndaman and Nicobar Island\nAndhra Pradesh\nArunachal Pradesh\nAssam\nBihar\nChandigarh\nChhattisgarh\nDadra and Nagar Haveli\nDaman and Diu\nDelhi\nGoa\nGujarat\nHaryana\nHimachal Pradesh\nJammu and Kashmir\nJharkhand\nKarnataka\nKerala\nLakshadweep\nMadhya Pradesh\nMaharashtra\nManipur\nMeghalaya\nMizoram\nNagaland\nOdisha\nPuducherry\nPunjab\nRajasthan\nSikkim\nTamil Nadu\nTelangana\nTripura\nUttar Pradesh\nUttarakhand\nWest Bengal\nCity\n*\nSelect state first\nWhat do you want to study next?\n*\nSelect\n11th\n12th\nITI\nUG\nDiploma\nB.E / B.Tech\nB.Sc\nB.A / B.Com\nMBBS / BDS\nOther UG program\nM.E / M.Tech\nM.Sc\nM.A / M.Com\nMD / MS\nMBA\nJob / Govt exam prep\nPh.D\nOther\nInterested stream\n(optional)\nSelect stream\nEngineering\nMedical\nManagement\nLaw\nScience\nArts & Humanities\nCommerce\nDesign\nComputer Applications\nOther\nPreparing for any entrance exam?\n(optional)\nJEE Main / Advanced\nNEET\nState CET\nGATE\nCAT\nNEET PG\nUGC NET\nCUET UG\nCLAT\nVITEEE\nBITSAT\nOther\nEmail me job alerts: new jobs for my profile every morning and last-date reminders for jobs I save (you can stop them any time).\nI agree to the\nTerms and Privacy Policy\n.\nCreate Account\nAlready have an account?\nLog in",
         "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Stage1 OptionA succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 08:17:06 PM IST"
-      }
-    },
-    {
-      "id": "rev_8e74e0f3a7d1013c",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_8e74e0f3a7d1013c",
-        "trend_hash": "8e74e0f3a7d1013c",
-        "slug": "osssc-recruitment-2027-for-1108-pharmacy-officer-posts-notification-out-check-details",
-        "title": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "OSSSC recruitment 2027",
-        "state": "All India",
-        "short_summary": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details — Verified official update queued for admin review.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "1108",
-        "post_classifications": [],
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_ZeroLLM_Deterministic",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 37,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 02:06:37 PM IST",
-          "verified_epoch_ms": 1798792597228,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-          ]
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "SSC",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details",
-        "organization": "Odisha Sub-Ordinate Staff Selection Commission (OSSSC)",
-        "state": "Odisha",
-        "short_summary": "Odisha Sub-Ordinate Staff Selection Commission (OSSSC) has released notification for 1108 Pharmacy Officer posts under Advt No. IIE-98/2026-4041/OSSSC. Eligible candidates can apply online from 22 January 2027 to 22 February 2027.",
-        "qualification_summary": "+2 Science (CHSE Odisha or equivalent) and Diploma in Pharmacy/B.Pharm from Government Medical College & Hospitals of the State or AICTE-approved recognised private institution with examination conducted by Odisha Pharmacy Board, valid registration in State Pharmacist Council, and ability to speak, read and write Odia.",
-        "total_posts": "1108",
-        "post_classifications": [
-          "Pharmacy Officer"
-        ],
-        "eligibility": [
-          "Must have passed +2 Science (CHSE Odisha or equivalent)",
-          "Must possess Diploma in Pharmacy/B.Pharm from Government Medical College & Hospitals of the State or AICTE-approved recognised private institution with examination conducted by Odisha Pharmacy Board",
-          "Must have valid registration in State Pharmacist Council",
-          "Must be able to speak, read and write Odia"
-        ],
-        "important_dates": {
-          "notification_release_date": "30 December 2026",
-          "apply_start_date": "22 January 2027",
-          "last_date": "22 February 2027",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "Rs. 500",
-          "obc_ews": "Rs. 500",
-          "sc_st_pwbd_female": "Exempted",
-          "payment_mode": "Online"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21 years",
-          "maximum_age": "42 years",
-          "age_as_on": "as on the date of advertisement",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [
-          "Educational certificates and mark sheets",
-          "Diploma/B.Pharm certificate",
-          "Valid registration in State Pharmacist Council",
-          "Odia pass certificate of ME standard or equivalent",
-          "Category certificate if applicable"
-        ],
-        "best_official_url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-        "verified_links": [
-          {
-            "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-            "label": "Download OSSSC notification PDF",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-            "label": "Apply online for OSSSC Recruitment 2026",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "resolved_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details\n\nPORTAL SOURCE [1]:\nOrganisation | Odisha Sub-Ordinate Staff Selection Commission (OSSSC), Bhubaneswar\nPost Name | Pharmacy Officer\nNo of Posts | 1108\nAdvt No | IIE-98/2026-4041/OSSSC\nJob Type | Full Time\nPay | Pay Scale Rs. 25500-81100, Pay Matrix Level-7, Cell-01 (ORSP Rules 2017)\nPlace of Posting | 21 District establishments under Health & Family Welfare Department, Government of Odisha\nQualification | +2 Science (CHSE Odisha or equivalent) and Diploma in Pharmacy/B.Pharm from Government Medical College & Hospitals of the State or AICTE-approved recognised private institution with examination conducted by Odisha Pharmacy Board; valid registration in State Pharmacist Council; ability to speak, read and write Odia\nAge Limit | Must have attained the age of 21 years and must not be above the age of 42 years (as on the date of advertisement)\nApply Mode | Online\nStart Date | 22 January 2027\nLast Date | 22 February 2027\nCategory | Application Fee\nAll applicants other than SC, ST and PwDs | Rs. 500\nSC/ST/PwDs | Exempted\nEvent | Date\nDate of Advertisement | 30 December 2026\nOnline Registration/Re-registration Start | 22 January 2027\nOnline Registration/Re-registration End | 15 February 2027\nSubmission of Online Application Start | 22 January 2027\nSubmission of Online Application Last Date | 22 February 2027\nPart / Paper | Subject | Questions | Marks | Duration\nOne Paper | Questions on subjects as per syllabus of Diploma in Pharmacy | 60 | 60 | 2 hours\nOne Paper | Questions based on practical skills | 25 | 25 | 2 hours\nOne Paper | Arithmetic (High School Certificate Standard) | 10 | 10 | 2 hours\nOne Paper | English (High School Certificate Standard) | 5 | 5 | 2 hours\nLink Description | Link\nOfficial Notification PDF | Download OSSSC notification PDF\nApply Online | Apply online for OSSSC Recruitment 2026\nOfficial Website | Visit OSSSC official website\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here OSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nOSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts\nUpdated\nDecember 31, 2026 09:30 AM\nby\nKarthik Rajan\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nOdisha Sub-Ordinate Staff Selection Commission (OSSSC) has released Notification No. IIE-98/2026-4041/OSSSC for the recruitment of 1,108 Pharmacy Officer posts. Eligible candidates can apply online at osssc.gov.in from 22 January 2027 to 22 February 2027.\nOdisha Sub-Ordinate Staff Selection Commission (OSSSC), Bhubaneswar, has invited applications for 1108 posts of Pharmacy Officer under Advt No. IIE-98/2026-4041/OSSSC. The online application is open from 22 January 2027 to 22 February 2027.\nThe post is for 21 District establishments under Health & Family Welfare Department, Government of Odisha. Qualification required: +2 Science (CHSE Odisha or equivalent) and Diploma in Pharmacy/B.Pharm from Government Medical College & Hospitals of the State or AICTE-approved recognised private institution with examination conducted by Odisha Pharmacy Board; valid registration in State Pharmacist Council; ability to speak, read and write Odia. The pay is Scale Rs. 25500-81100, Pay Matrix Level-7, Cell-01 (ORSP Rules 2017). The application fee is Rs. 500 for All applicants other than SC, ST and PwDs. Selection is by written Test (100 marks, MCQ, OMR/CBRE mode), document Verification and physical Counselling/District Allocation (optional, if the Commission decides). Eligibility, dates and the steps to apply are given below.\nKey Points\nLast date:\n22 Feb",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=SSC",
+          "Hop0 crawled source (3 chars, 0 official links)",
           "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (17594 chars, 2 official links extracted)",
-          "Double-Verification consensus: 0/8 fields cross/official-verified",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+          "Harvested user.freejobalert.com (2991 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 08:17:13 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 10:07:10 PM IST"
       }
     }
   ]

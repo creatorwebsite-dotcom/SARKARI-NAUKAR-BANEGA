@@ -1,20 +1,656 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 08:18:37 PM IST",
-  "last_synced_epoch_ms": 1798814189898,
+  "last_synced_ist": "01 Jan 2027, 10:08:01 PM IST",
+  "last_synced_epoch_ms": 1798821431406,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 87,
-  "added_this_run": 6,
+  "total_pending_review": 89,
+  "added_this_run": 8,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 20,
-    "skipped_in_review": 14,
-    "skipped_blog": 4,
+    "skipped_live": 19,
+    "skipped_in_review": 19,
+    "skipped_blog": 2,
     "skipped_processed": 56
   },
   "items": [
+    {
+      "id": "rev_b326d2701a634ff8",
+      "trend_hash": "b326d2701a634ff8",
+      "slug": "ayub-registers-highest-pakistan-list-a-score-with-264",
+      "title": "Ayub registers highest Pakistan List A score with 264*",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "Ayub registers highest",
+      "state": "All India",
+      "short_summary": "Saim Ayub scored 264 in a List A match, recording the highest Pakistan List A score.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 80,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:06:01 PM IST",
+        "verified_epoch_ms": 1798821361612,
+        "trace": [
+          "Hop0 crawled source (0 chars, 0 official links)",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 60,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Subject-Wise Syllabus Cards",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_858386775093b1c5",
+      "trend_hash": "858386775093b1c5",
+      "slug": "si-met-confidential-assistant-to-principal-recruitment-2027",
+      "title": "SI-MET Confidential Assistant to Principal Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "SI-MET",
+      "state": "All India",
+      "short_summary": "SI-MET Confidential Assistant to Principal Recruitment 2027",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:06:08 PM IST",
+        "verified_epoch_ms": 1798821368007,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_4f995ed4d684e14d",
+      "trend_hash": "4f995ed4d684e14d",
+      "slug": "cutn-subject-experts-recruitment-2027",
+      "title": "CUTN Subject Experts Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "CUTN Subject Experts",
+      "state": "All India",
+      "short_summary": "CUTN Subject Experts Recruitment 2027",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:06:14 PM IST",
+        "verified_epoch_ms": 1798821374725,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_19cbc7d370a6dce0",
+      "trend_hash": "19cbc7d370a6dce0",
+      "slug": "gkk-recruitment-2027-8-posts-offline-form",
+      "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "GKK",
+      "state": "All India",
+      "short_summary": "GKK has released a recruitment notification for 8 posts through offline application form.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "8",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 60,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:06:25 PM IST",
+        "verified_epoch_ms": 1798821385627,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_e7490688b61d5a40",
+      "trend_hash": "e7490688b61d5a40",
+      "slug": "cisf-driver-result-2027",
+      "title": "CISF Driver Result 2027",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "CISF",
+      "state": "All India",
+      "short_summary": "CISF Driver Result 2027 Out for 1,512 Posts, Check Marks.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "1,512",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:06:29 PM IST",
+        "verified_epoch_ms": 1798821389912,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 75,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_f87f27ed74a9c610",
+      "trend_hash": "f87f27ed74a9c610",
+      "slug": "government-jobs-in-2027-over-25-000-vacancies-check-last-dates-to-apply",
+      "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Government Jobs In",
+      "state": "All India",
+      "short_summary": "Government Jobs 2027: The vacancies include positions for graduates, Class 10 pass candidates, and those with technical qualifications.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1668",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://india.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://india.gov.in/",
+            "label": "Home | National Portal of India",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.pmindia.gov.in/en/our-government/",
+            "label": "Our Government | Prime Minister of India",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://india.gov.in/help",
+            "label": "Screen Reader",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://web.umang.gov.in/landing/services",
+            "label": "Online Services",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.myscheme.gov.in/search",
+            "label": "Government Schemes",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.investindia.gov.in/one-district-one-product",
+            "label": "ODOP Products",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.myscheme.gov.in/find-scheme",
+            "label": "Check Your Eligibility",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 50,
+        "working_official_links_count": 7,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com",
+          "OFFICIAL:india.gov.in",
+          "OFFICIAL:pmindia.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:07:07 PM IST",
+        "verified_epoch_ms": 1798821427165,
+        "trace": [
+          "Hop0 crawled source (3 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (16789 chars, 0 official links extracted)",
+          "Official portal verified & parsed (india.gov.in)",
+          "Official portal verified & parsed (pmindia.gov.in)",
+          "Double-Verification consensus: 0/1 fields cross/official-verified",
+          "Verified 7 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
+    {
+      "id": "rev_3566cffe06f8ec53",
+      "trend_hash": "3566cffe06f8ec53",
+      "slug": "nihfw-recruitment-2027-job-openings-for-accountant-and-more-apply-by-january-18",
+      "title": "NIHFW recruitment 2027: Job openings for accountant and more, apply by January 18",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "The National Institute of Health and Family Welfare (NIHFW)",
+      "state": "All India",
+      "short_summary": "The National Institute of Health and Family Welfare (NIHFW), an autonomous body funded by the Ministry of Health and Family Welfare of the Government of India, has job openings for accountant and more.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "user.freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 10:07:10 PM IST",
+        "verified_epoch_ms": 1798821430764,
+        "trace": [
+          "Hop0 crawled source (3 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested user.freejobalert.com (2991 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+      }
+    },
     {
       "id": "rev_d2b5ee3a7a084e89",
       "trend_hash": "d2b5ee3a7a084e89",
@@ -6062,387 +6698,6 @@
           "Option B Backup LLM succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
         ]
       }
-    },
-    {
-      "id": "rev_29ece579b6ba0d25",
-      "trend_hash": "29ece579b6ba0d25",
-      "slug": "dsssb-recruitment-2027-registration-to-begin-for-1-994-posts-from-jan-7-eligibility-salary-and-n",
-      "title": "DSSSB Recruitment 2027: Registration To Begin For 1,994 Posts From Jan 7; Eligibility, Salary And Notification PDF Here",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
-      "state": "All India",
-      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced 1,994 vacancies for teaching and non-teaching posts under Advertisement Number 07/2026. Online applications will open on January 7, 2027, and close on February 5, 2027.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "30th December 2026",
-        "apply_start_date": "7th January 2027",
-        "last_date": "5th February 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1,994",
-      "post_classifications": [
-        "Group B And Group C"
-      ],
-      "eligibility": [
-        "Assistant Teacher (Nursery): Class 12 with at least 45 per cent marks, plus a two-year diploma or relevant certificate in Nursery Teacher Education.",
-        "PGT Computer Science: A relevant degree in Computer Science or IT, along with other prescribed conditions.",
-        "Music Teacher: A BA with Music or another recognised qualification mentioned in the notification.",
-        "Librarian: A degree or diploma in Library Science, along with the prescribed experience or a computer application certificate.",
-        "Drawing Teacher: A prescribed degree or diploma in Drawing, Painting or Fine Arts."
-      ],
-      "category_wise_fees": {
-        "general_ur": "Rs 100",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "Exempted",
-        "payment_mode": "Online"
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "18",
-        "maximum_age": "32",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [
-        "Document verification"
-      ],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://cdn.testbook.com/1798633370218-final_advt_07-2026_1.pdf/1798633370.pdf?_gl=1*sd2129*_gcl_au*MTg3NTkxNTc0My4xNzkyNjcwODMz*_ga*NDQ0NTE2NzMyLjE3OTE5NTc0Mzk.*_ga_SW03JD4RXW*czE3OTg3MDA1NjAkbzcxJGcwJHQxNzk4NzAwNTYwJGo2MCRsMCRoMA..",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": [
-          {
-            "url": "https://cdn.testbook.com/1798633370218-final_advt_07-2026_1.pdf/1798633370.pdf?_gl=1*sd2129*_gcl_au*MTg3NTkxNTc0My4xNzkyNjcwODMz*_ga*NDQ0NTE2NzMyLjE3OTE5NTc0Mzk.*_ga_SW03JD4RXW*czE3OTg3MDA1NjAkbzcxJGcwJHQxNzk4NzAwNTYwJGo2MCRsMCRoMA..",
-            "label": "DSSSB Notification 2027 PDF: Click to Download",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": false,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 70,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:47:24 PM IST",
-        "verified_epoch_ms": 1798741044737,
-        "trace": [
-          "Hop0 crawled source (6913 chars, 1 official links)",
-          "Verified & parsed PDF (14000 chars)",
-          "Verified 0 working official links + 1 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_39a7bca9a8625b75",
-      "trend_hash": "39a7bca9a8625b75",
-      "slug": "dsssb-recruitment-apply-for-1-994-government-positions-from-january-7",
-      "title": "DSSSB Recruitment: Apply for 1,994 government positions from January 7",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "DSSSB",
-      "state": "All India",
-      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced recruitment for 1,994 government positions with the application process starting on January 7.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "January 7",
-        "last_date": "February 5",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 44,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:47:26 PM IST",
-        "verified_epoch_ms": 1798741046626,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a45c56f215ec0e52",
-      "trend_hash": "a45c56f215ec0e52",
-      "slug": "rms-cet-answer-key-2026-out-with-omr-sheets-challenge-by-january-2-rs-200-each-marks-needed-for-",
-      "title": "RMS CET Answer Key 2026 Out With OMR Sheets: Challenge by January 2, Rs 200 Each; Marks Needed for Class 6, 9",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "RMS CET Answer",
-      "state": "All India",
-      "short_summary": "RMS CET Answer Key 2026 Out With OMR Sheets: Challenge by January 2, Rs 200 Each; Marks Needed for Class 6, 9 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:35:06 PM IST",
-        "verified_epoch_ms": 1798740306816,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_2b89720ae7a2ddbf",
-      "trend_hash": "2b89720ae7a2ddbf",
-      "slug": "osssc-pharmacist-officer-recruitment-2027-notification-out-for-1108-posts-apply-online",
-      "title": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "OSSSC Pharmacist Officer",
-      "state": "All India",
-      "short_summary": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1108",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:35:38 PM IST",
-        "verified_epoch_ms": 1798740338337,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0788233a088fa04a",
-      "trend_hash": "0788233a088fa04a",
-      "slug": "osssc-junior-assistant-recruitment-2027-notification-out-for-1712-district-cadre-group-c-posts",
-      "title": "OSSSC Junior Assistant Recruitment 2027 Notification Out For 1712 District Cadre Group C Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "OSSSC Junior Assistant",
-      "state": "All India",
-      "short_summary": "OSSSC Junior Assistant Recruitment 2027 Notification Out For 1712 District Cadre Group C Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 66,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:36:09 PM IST",
-        "verified_epoch_ms": 1798740369834,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6567,6 +6822,14 @@
     "fda03d3dc6aec7d9": 1798814171,
     "b690475a7666be21": 1798814176,
     "580c771e57913e45": 1798814183,
-    "40dcb364a33e6f0d": 1798814189
+    "40dcb364a33e6f0d": 1798814189,
+    "b326d2701a634ff8": 1798821361,
+    "858386775093b1c5": 1798821368,
+    "4f995ed4d684e14d": 1798821374,
+    "0fbb55d4785b0178": 1798821381,
+    "19cbc7d370a6dce0": 1798821385,
+    "e7490688b61d5a40": 1798821389,
+    "f87f27ed74a9c610": 1798821427,
+    "3566cffe06f8ec53": 1798821430
   }
 }
