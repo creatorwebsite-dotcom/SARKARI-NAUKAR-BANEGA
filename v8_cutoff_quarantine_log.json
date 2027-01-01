@@ -1,9 +1,9 @@
 {
-  "last_updated_ist": "01 Jan 2027, 06:47:23 PM IST",
+  "last_updated_ist": "01 Jan 2027, 07:47:38 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "01 Jan 2027, 06:47:23 PM IST",
+    "run_at_ist": "01 Jan 2027, 07:47:38 PM IST",
     "window": "2026-12-12 .. 2027-01-01",
-    "bing_news_urls": 6,
+    "bing_news_urls": 5,
     "relevant_articles_fetched": 7,
     "articles_via_md_reader": 0,
     "articles_fetch_failed": 0,
@@ -20,16 +20,16 @@
     "sample_titles": [
       "Kerala Psc Instrumentation Assistant Selection Process Exam 2027 | Kerala PSC Instrumentation Assistant Selection Process 2027: Exam"
     ],
-    "gemini_calls_used": 7,
-    "active_model": "gemini-3.5-flash-lite",
+    "gemini_calls_used": 11,
+    "active_model": "gemini-flash-lite-latest",
     "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 8,
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 18,
     "bundle_errors": [],
-    "last_error": "",
-    "elapsed_sec": 68.3
+    "last_error": "HTTP 503 on gemini-3.5-flash-lite: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+    "elapsed_sec": 83.6
   },
   "quarantined": [
     {
