@@ -1,48 +1,76 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 04:06:20 AM IST",
+  "audited_at_ist": "02 Jan 2027, 04:17:21 AM IST",
   "dry_run": false,
-  "items_audited": 3,
+  "items_audited": 6,
   "summary": {
     "auto_published_live_count": 2,
     "auto_published_ids": [
-      "rev_1483d0d6a6df22cd",
-      "rev_d9d7de37a08e3436"
+      "99027e54344a",
+      "69eca78d9c0c"
     ],
-    "held_in_review_count": 1,
-    "total_live_portal_posts": 189,
+    "held_in_review_count": 4,
+    "total_live_portal_posts": 191,
     "part_counts": {
-      "part1_latest": 42,
+      "part1_latest": 44,
       "part2_results_admit": 114,
       "part3_keys_syl_adm": 33
     }
   },
   "published_posts": [
     {
-      "id": "rev_1483d0d6a6df22cd",
-      "title": "DSSSB Caretaker Result 2026",
-      "category": "results",
-      "link": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
-      "all_links_count": 3,
-      "pattern_rows": 1,
+      "id": "99027e54344a",
+      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "category": "latest_jobs",
+      "link": "https://www.joinindiannavy.gov.in/files/normalisation.pdf",
+      "all_links_count": 5,
+      "pattern_rows": 3,
       "syllabus_cards": 4,
       "prep_cards": 4
     },
     {
-      "id": "rev_d9d7de37a08e3436",
-      "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Check Key Differences, Purpose, Uses & Details",
-      "category": "admit_cards",
-      "link": "https://jeemain.nta.nic.in/",
-      "all_links_count": 8,
-      "pattern_rows": 3,
-      "syllabus_cards": 3,
+      "id": "69eca78d9c0c",
+      "title": "NTA CMAT 2027 Online Form",
+      "category": "latest_jobs",
+      "link": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
+      "all_links_count": 5,
+      "pattern_rows": 5,
+      "syllabus_cards": 4,
       "prep_cards": 4
     }
   ],
   "held_posts": [
     {
-      "id": "rev_637b090fb37c693b",
-      "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+      "id": "80d3e6c6d2ba",
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "score": 90,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF"
+      ]
+    },
+    {
+      "id": "rev_b326d2701a634ff8",
+      "title": "Ayub registers highest Pakistan List A score with 264*",
+      "score": 60,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Subject-Wise Syllabus Cards",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_858386775093b1c5",
+      "title": "SI-MET Confidential Assistant to Principal Recruitment 2027",
+      "score": 80,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "rev_4f995ed4d684e14d",
+      "title": "CUTN Subject Experts Recruitment 2027",
       "score": 70,
       "blockers": [
         "Missing Verified State-Matched Official Working Link / PDF",

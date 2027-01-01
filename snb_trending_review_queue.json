@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 04:06:20 AM IST",
+  "last_synced_ist": "02 Jan 2027, 04:17:21 AM IST",
   "last_synced_epoch_ms": 1798842962206,
   "trigger_source": "cron-job.org",
   "total_pending_review": 85,
@@ -1172,7 +1172,7 @@
           "Missing Verified Subject-Wise Syllabus Cards",
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:17:21 AM IST"
       }
     },
     {
@@ -1259,7 +1259,7 @@
           "Missing Verified State-Matched Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:17:21 AM IST"
       }
     },
     {
@@ -1341,12 +1341,13 @@
           "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
         ],
         "stage2_audited": true,
-        "stage2_score": 80,
+        "stage2_score": 70,
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF",
-          "Missing Verified Apply/Last Date"
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:17:21 AM IST"
       }
     },
     {
