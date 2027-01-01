@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 06:05:51 PM IST",
+  "last_synced_ist": "01 Jan 2027, 06:13:28 PM IST",
   "last_synced_epoch_ms": 1798806951614,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 88,
+  "total_pending_review": 87,
   "added_this_run": 0,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
@@ -88,7 +88,7 @@
         "stage2_blockers": [
           "Missing Verified Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
       }
     },
     {
@@ -203,7 +203,7 @@
           "Missing Verified Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
       }
     },
     {
@@ -402,7 +402,7 @@
         "stage2_blockers": [
           "Missing Verified Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
       }
     },
     {
@@ -462,77 +462,7 @@
           "Missing Verified Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
-      }
-    },
-    {
-      "id": "rev_04b2ef3f6e6c515f",
-      "trend_hash": "04b2ef3f6e6c515f",
-      "slug": "jee-main-2027-schedule-out-starts-jan-20",
-      "title": "JEE Main 2027 Schedule Out, Starts Jan 20",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "JEE Main 2027",
-      "state": "All India",
-      "short_summary": "JEE Main 2027 schedule is out, featuring 6 days and 2 shifts, starting from Jan 20.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:06:09 PM IST",
-        "verified_epoch_ms": 1798799769893,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
       }
     },
     {
