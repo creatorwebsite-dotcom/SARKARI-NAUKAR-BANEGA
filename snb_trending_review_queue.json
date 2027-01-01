@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 08:08:22 PM IST",
+  "last_synced_ist": "01 Jan 2027, 08:18:37 PM IST",
   "last_synced_epoch_ms": 1798814189898,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 88,
+  "total_pending_review": 87,
   "added_this_run": 6,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
@@ -1478,7 +1478,13 @@
           "Hop0 crawled source (17601 chars, 1 official links)",
           "Verified 0 working official links + 0 official PDFs",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 08:18:37 PM IST"
       }
     },
     {
@@ -1552,80 +1558,14 @@
           "Hop0 crawled source (19692 chars, 2 official links)",
           "Verified 0 working official links + 0 official PDFs",
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_8e74e0f3a7d1013c",
-      "trend_hash": "8e74e0f3a7d1013c",
-      "slug": "osssc-recruitment-2027-for-1108-pharmacy-officer-posts-notification-out-check-details",
-      "title": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "OSSSC recruitment 2027",
-      "state": "All India",
-      "short_summary": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1108",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
         ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:06:37 PM IST",
-        "verified_epoch_ms": 1798792597228,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 08:18:37 PM IST"
       }
     },
     {
