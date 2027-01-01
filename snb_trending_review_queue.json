@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 06:13:28 PM IST",
+  "last_synced_ist": "01 Jan 2027, 06:19:16 PM IST",
   "last_synced_epoch_ms": 1798806951614,
   "trigger_source": "cron-job.org",
   "total_pending_review": 87,
@@ -88,7 +88,7 @@
         "stage2_blockers": [
           "Missing Verified Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
       }
     },
     {
@@ -203,7 +203,7 @@
           "Missing Verified Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
       }
     },
     {
@@ -402,7 +402,7 @@
         "stage2_blockers": [
           "Missing Verified Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
       }
     },
     {
@@ -457,12 +457,11 @@
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
         ],
         "stage2_audited": true,
-        "stage2_score": 40,
+        "stage2_score": 70,
         "stage2_blockers": [
-          "Missing Verified Official Working Link / PDF",
-          "Missing Verified Apply/Last Date"
+          "Missing Verified Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 06:13:28 PM IST"
+        "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
       }
     },
     {
@@ -639,7 +638,14 @@
           "Hop0 crawled source (26150 chars, 2 official links)",
           "Verified 1 working official links + 1 official PDFs",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 40,
+        "stage2_blockers": [
+          "Missing Verified Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
       }
     },
     {
