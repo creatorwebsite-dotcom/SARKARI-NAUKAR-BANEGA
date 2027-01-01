@@ -1,168 +1,128 @@
 {
   "schema_version": "1.0",
-  "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "02 Jan 2027, 02:16:39 AM IST",
-  "total_transferred": 6,
-  "stage1_fully_repaired": 4,
-  "quarantined_this_run": 0,
-  "remaining_review_backlog": 74,
+  "stage": "TRENDING_6AI_TO_STAGE2_INSTANT_HANDOFF",
+  "generated_at_ist": "02 Jan 2027, 04:06:02 AM IST",
+  "total_transferred": 3,
   "items": [
     {
-      "id": "rev_76cbb7ea26e6348c",
-      "origin": "live_schema_repair",
+      "id": "rev_1483d0d6a6df22cd",
+      "origin": "trending_review",
       "original_post": {
-        "id": "rev_76cbb7ea26e6348c",
-        "title": "Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections",
-        "category": "answer_keys",
-        "dept": "Andhra Pradesh Public Service Commission (APPSC), Vijayawada",
-        "state_name": "Andhra Pradesh",
-        "link": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-        "releaseDate": "30 Dec 2026",
+        "id": "rev_1483d0d6a6df22cd",
+        "title": "DSSSB Caretaker Result 2026",
+        "category": "Result",
+        "dept": "Delhi Subordinate Services Selection Board (DSSSB)",
+        "state_name": "Delhi",
+        "link": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
+        "releaseDate": "",
         "applyStartDate": "",
-        "lastDate": "02 Jan 2027",
-        "total_vacancy": "",
-        "post_timestamp": 1798835953,
-        "intent_signature": "telangana___answer_keys",
-        "category_label": "Answer Key",
-        "primary_intent": "INTENT_ANSWER_KEY",
-        "exam_field": "Police_Defence",
-        "source": "Official Portal Verified",
-        "status": "live",
-        "isVerified": true,
-        "qualityScore": 100,
-        "reviewReasons": [
-          "Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "notificationDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "2027-01-02",
-        "datePostedIso": "2027-01-02",
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": true,
-        "isClosingNear7Days": false,
-        "rightEndTag": "Today Last Date",
-        "rightEndBadgeHtml": "<span style='background:#dc2626; color:#ffffff; font-size:10.5px; font-weight:900; padding:2px 7px; border-radius:4px; margin-left:6px;'>⏳ Today Last Date</span>",
-        "vacancy_number": 0,
-        "qual": "",
-        "updatedAt": "2027-01-02T02:09:13+05:30",
-        "cf": "jobs_content_keys_syl_adm.json",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "all",
-        "scope": "state",
-        "rushScore": 100,
-        "isTrendingTop6": false
+        "lastDate": "",
+        "total_vacancy": "84",
+        "post_timestamp": 1798842949
       },
-      "original_content": {
-        "overview": "Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.",
-        "summary": "Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.",
-        "unique_quote": "🎯 [Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections Mission]: Har step verified data aur disciplined mock practice ke sath apni selection seat pakki karein!",
-        "pay_scale": "",
-        "intent": "answer_key",
-        "important_dates": {
-          "release_date": "30 Dec 2026",
-          "notification_date": "",
-          "apply_start_date": "",
-          "last_date": "02 Jan 2027",
-          "extended_date": "",
-          "fee_last_date": "",
-          "exam_date": "20.12.2026 to 24.12.2026",
-          "admit_card_date": "",
-          "answer_key_date": "30 Dec 2026",
-          "result_date": ""
-        },
-        "feeGen": "",
-        "feeSc": "",
-        "application_fee": [],
-        "ageLimitText": "",
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [],
-        "category_vacancy_rows": [],
-        "plain_short_description": "Post Title: Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections\nOverview: Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.\nOrganization / Board: Andhra Pradesh Public Service Commission (APPSC), Vijayawada\nCategory: Answer Key | Sector: Govt\nLast Date to Apply: 02 Jan 2027",
-        "post_classifications": [],
-        "selection_process": [],
-        "exam_pattern_table": [],
-        "exam_pattern_highlights": [],
-        "syllabus_cards": [],
-        "prep_checklist_cards": [],
-        "plan_90_days": [],
-        "plan_30_days": [],
-        "document_verification_requirements": [],
-        "exam_archetype": "Police_Defence",
-        "verified_official_links": [
-          {
-            "url": "https://www.spmvv.ac.in/",
-            "label": "Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in",
-            "http_status": 200,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_official_pdfs": [
-          {
-            "url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-            "label": "Official Link",
-            "http_status": 200,
-            "is_pdf_verified": true
-          }
-        ],
-        "audit_meta": {
-          "stage1_engine": "OptionA_6AI_gemini-flash-lite-latest",
-          "stage2_engine": "Stage2_OptionA_gemini-flash-lite-latest",
-          "stage3_triple_verified": true,
-          "verification_score": 100,
-          "checks_passed": "4/4",
-          "auto_published_live": true,
-          "remaining_blockers": [],
-          "audited_at_ist": "02 Jan 2027, 02:09:13 AM IST",
-          "trace": [
-            "Stage2 Skydive verified intent=answer_key -> answer_keys (Police_Defence)",
-            "Stage2 Independent OptionA succeeded (KEY4:gemini-flash-lite-latest)"
-          ]
-        },
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "answer_key",
-        "db_category": "answer_keys",
-        "category_label": "Answer Key",
-        "primary_intent": "INTENT_ANSWER_KEY",
-        "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "answer_keys",
-          "allowed_dates": [
-            "prelims_exam_date",
-            "mains_exam_date",
-            "answer_key_date",
-            "last_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": false,
-          "include_eligibility": false,
-          "include_dv_docs": false
-        }
-      },
+      "original_content": {},
       "repaired": {
-        "title": "Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections",
-        "organization": "Andhra Pradesh Public Service Commission (APPSC)",
-        "state": "Andhra Pradesh",
-        "short_summary": "Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can raise objections online from 31.12.2026 to 02.01.2027.",
-        "qualification_summary": "Assistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh",
-        "total_posts": "2027",
+        "title": "DSSSB Caretaker Result 2026",
+        "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
+        "state": "Delhi",
+        "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has released the marks and provisional e-dossier shortlist for the Caretaker (Male) written examination under Post Code 35/24.",
+        "qualification_summary": "",
+        "total_posts": "84",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
-          "prelims_exam_date": "20.12.2026 to 24.12.2026",
+          "notification_release_date": "",
+          "prelims_exam_date": "12.12.2025",
+          "prelims_result_date": "23 December 2026",
           "mains_exam_date": "",
-          "answer_key_date": "30.12.2026",
-          "last_date": "02.01.2027"
+          "admit_card_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {},
+        "category_wise_age_limit": {},
+        "document_verification_requirements": [],
+        "best_official_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
+        "verified_links": [
+          {
+            "url": "https://dsssb.delhi.gov.in/",
+            "label": "dsssb.delhi.gov.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://dsssb.delhi.gov.in/results",
+            "label": "Open DSSSB Results Page",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": [
+          {
+            "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
+            "label": "Download DSSSB Caretaker Result 2026 PDF",
+            "role": "result_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [],
+        "resolved_reasons": [],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "TRENDING SNIPPET:\n140.87 Cutoff: DSSSB Meter Relay Tester Result Out\n\nPORTAL SOURCE [1]:\nParticulars | Details\nOrganisation | Delhi Subordinate Services Selection Board (DSSSB)\nDepartment | Department of Women and Child Development\nPost Name | Caretaker (Male)\nAdvertisement No. | 05/24 (read with Corrigendum dated 08.07.2025)\nPost Code | 35/24\nTotal Vacancies | 84 (UR-36, OBC-22, SC-12, ST-06, EWS-08)\nExam Mode | Written Examination (Online Mode), One Tier (General)\nCandidates Appeared | 597\nNotice No. | 398\nResult Status | Marks Released; Provisional E-Dossier Shortlist Released\nState | Delhi\nOfficial Website | dsssb.delhi.gov.in\nEvent | Date\nClosing Date of Application | 17/04/2024\nCorrigendum Date | 08.07.2025\nOnline Written Examination | 12.12.2025\nMarks and E-Dossier Notice Released | 23 December 2026\nE-Dossier Upload Starts | 06/01/2027\nE-Dossier Upload Last Date | 20/01/2027\nCategory | Vacancies | Candidates Shortlisted | Minimum Marks (out of 200)\nUR | 36 | 76 | 130.65\nEWS | 08 | 28 (8 in UR) | 104.52\nOBC | 22 | 72 (24 in UR) | 103.52\nSC | 12 | 36 (8 in UR) | 113.82\nST | 06 | 17 (1 in UR) | 98.74\nIncl. PwBD (Cat. a) | 01 | 01 | 91.71\nIncl. PwBD (Cat. b) | 01 | 01 | 95.98\nIncl. PwBD (Cat. c) | 01 | 06 (1 in SC) | 81.41\nIncl. PwBD (Cat. d&e) | 01 | 01 | 83.17\nIncl. ExSM | 08 | 07 | 81.41\nIncl. SP | 04 | 17 (3 in UR, 3 in OBC & 1 in PwBD) | 82.91\nImportant Links | Access Link\nCaretaker Marks and E-Dossier Notice PDF | Download DSSSB Caretaker Result 2026 PDF\nDSSSB Results Page | Open DSSSB Results Page\nOfficial Website | Visit dsssb.delhi.gov.in\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here DSSSB Caretaker Result 2026 Out - Check Marks, Cut Off & E-Dossier Shortlist (Post Code 35/24) Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nDSSSB Caretaker Result 2026 Out - Check Marks, Cut Off & E-Dossier Shortlist (Post Code 35/24)\nUpdated\nDecember 31, 2026 03:41 PM\nby\nKarthik Rajan\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nThe Delhi Subordinate Services Selection Board (DSSSB) has released the marks for the Caretaker (Male) written exam under Post Code 35/24. Marks of the 597 candidates who took the online exam on 12.12.2025 can now be seen in the OARS module. Candidates who scored at or above their category's minimum marks have been provisionally shortlisted to upload e-dossiers from 06/01/2027. Below you will find the category-wise minimum marks, the number of candidates shortlisted and the e-dossier instructions.\nOfficial Result PDF:\nDownload DSSSB Caretaker Result 2026 PDF\nDSSSB Caretaker Result 2026 Overview\nDSSSB advertised 84 vacancies for Caretaker (Male) in the Department of Women and Child Development under Advertisement No. 05/24. This table sums up the main points of Notice No. 398.\nParticulars\nDetails\nOrganisation\nDelhi Subordinate Services Selection Board (DSSSB)\nDepartment\nDepartment of Women and Child Development\nPost Name\nCaretaker (Male)\nAdvertisement No.\n05/24 (read with Corrigendum dated 08.07.2025)\nPost Code\n35/24\nTotal Vacancies\n84 (UR-36, OBC-22, SC-12, ST-06, EWS-08)\nExam Mode\nWritten Examination (Online Mode), One Tier (General)\nCandidates Appeared\n597\nNotice No.\n398\nResult Status\nMarks Released; Provisional E-Dossier Shortlist Released\nState\nDelhi\nOfficial Website\ndsssb.delhi.gov.in\nDSSSB Caretaker 2026 Important Dates\nThe Caretaker (Male) online exam took place on 12.12.2025, and the e-dossier link is open for 15 days only. All the dates printed in the notice are listed below.\nEvent\nDate\nClosing Date of Application\n17/04/2024\nCorrigendum Date\n08.07.2025\nOnline Written Examination\n12.12.2025\nMarks and E-Dossier Notice Released\n23 December 202\n\nVERIFIED OFFICIAL PDF (https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf):\nGOVERNMENT OF NCT OF DELHI\nDELHI SUBORDINATE SERVICES SELECTION BOARD\nFC.18, INSTITUTIONAL AREA, KARKARDOOMA, DELHI.92\nN o. F.4 (123)/D S S SB I CC-rv /2025fl562-1'659\nNOTICE NO. 398\nDated: -31.fl42026\n- Notice for and\ntaker (Male\n1, The DSSSB vide its advertisement no. 05/24 read with Corrigendum dated 08.07.2025,\nhad advertised Totat 84 vacancies (UR-36, OBC-22, SC-12, 5T-06, EWS-08 lncluding [PwBD\n[(Cat.-a)-01, (Cat.-b)-Ol, (Cat.-c)-l, (Cat.-d&e)-1, lncl. ExSM-O8 & !ncl. SP-04]) for the Post of\nCaretaker (Male) in Department of Women and Child Development under Post code 35124.\n2. The written examination (online mode) One Tier (General) for recruitment in respect\nof this post was conducted on12.12.2025.\n3. The marks obtained by 597 candidates who appeared in online examination held on\n7212j025 have been uploaded on Board's website. Candidates can view their marks by\ntogging into their account in OARS module onU^{-@'\n4. Based on the performance in the examination, the candidates who have secured equal\nor more than the minimum marks for catling e-dossier as per details given below are being\nprovisionally shortlisted and allowed to upload e-dossier subject to attaining minimum\nqualifying marks and correctness of the information furnished by the candidates in their\nonline application form.\n!of\nand\nthe\nChild Development.\nCategory UR EWS oBc sc ST\nlncl.\nPwBD\n(Cat.a)\nlncl.\nPwBD\n(cat.b)\nlncl.\nPwBD\n(Cat.c)\nlncl.\nPwBD\n(Cat.d&\nel\nlncl.\nExSM\nlncl. SP\nNo. of\nVacancies\n36 08 22 !2 06 01 01 01 01 08 04\nNo. of\ncandidates\nshortlisted\nfor calling\nof e-\ndossiers\n76 28\n(8 in\nUR)\n72\n(24 in\nUR\n36\n(8 in UR)\nt7\n(1 in\nUR)\n01 01 06\n(1 in\nsc)\n01 07 t7\n(3 in\nUR,3\nin OBC\n& 1in\nPwBD)\nThe\nminimum\nmarks for\ncalling of e-\ndossier\npurpose\n(out of zoo\nmarks)\n130.65 L04.52 103.52 LL3,82 98.74 9L.7t 9s.98 8L,4L 83.L7 81.41 82.9L\ng.M \\ft4 u3\n5. The shortlisted candidates for the above-mentioned post/post code are hereby\ninJormed to fill the e-dossier and upJoad all the documents of Educational Certificate/\nProfessional/Experience Certificates/Degree and Marks sheets/Caste Certificate/Proof of\nGovt. Servant/Ex Servicemen/Admit Cards, etc., as applicable in the e-dossier module in\nOARS link in their individual accounts in OARS module.\n6. Kindly note that the e-dossier link will be activated to only those candidates who are\nprovisionally shortlisted to upload e-dossier as per details given in para 4 above.\n7. All the candidates who have been shortlisted for falling in consideration zone of\nselection MUST upload their all requisite/applicable documents in the said link in stipulated\ntime.\n8. The e-dossier link shall be active for L5 days only f.rorn 06/01'/2027 to 20/07/2027. The\ncandidate uploading e-dossier should ensure that he fulfills all the eligibility criteria/all\nessential qualifications as per RRs for the Post as on date of Closing date of application, i.e.\n17 /04/2024.\ng. The above shortlisted candidates are also being separately informed through SMS and\ne-mail on their registered mobile number and e-mail ID as an additional facility. If any\ncandidate fails to upload the e-dossier during their above said period, his/her candidature\nwill be rejected and no further opportunity rvill be given on whatsoever ground.\n10. A1l the candidates who have been shortlisted for uploading e-dossiers MUST upload\ntheir all requisite/applicable documents in the said link in stipulated time i.e.06/01./2027 to\n2O/0y2027. It is reiterated that if the candidate fails to upload his/her documents on or before\nthe date as mentioned above he/she will not be given any further opportunity and his/her\ncandidature will be treated as cancelled.\n1L. Further, in case the candidates are unable to upload the documents within above\nstipulated time period due to any technical glitch in OARS module, they may report the same\nalongwith supporting evidence such as screenshots at e-mail of DSSSB helpdesk i'e.helpde-qk-\ndsssb@delhi.eov.in A rnindorn, of next 48 hours (after expiry of e-dossier submission period)\nwill be provicled for reportil-rg such technical glitches. In case where technical glitch is\nsubstantiated, an additional period of three days *i11be granted for uploading the documents\nin e-dossier system. However, this facility will be available only to those candidates rvho\nreport the technical gtitch within the specified timeline.\n12. Mere asking the candidate for up-loading documents in the e-dossier module does not\nconJer upon him/her any right to selection to the applied post. Finai selection will be made\npurely on the basis of merit agai-r:rst the notified vacancies provided the candidate falling in\nthe zone of consideration fulfills all the required eligibilify conditions.\n13. The above short listing of candidates for calling of e-dossier for the post code 35 /24 is\nsubjectto outcome of pendingcases, i.e. OA No.1790/24,OANo.1789/24,OA No.811/25 &\noA No. '1691/z|pending before Hon'ble CAT, Delhi and others if any.\n1.4. While every care has been taken in preparing the list of shortlisted candidates, DSSSB\nreserves the right fo rectify errors and omissions if any, detected at any later stage.\nThis issue with the prior approval of the Chairperson, DSSS\n''K4L\nq5\n2/3\nDEPUTY SECRETARY, DSSSB\nNo. F.4 (123yDSSsB/Cc-rv/202517662-1.569 Dated: -3W42026\nCopy forwarded for information to:\n1. The Secretary, Department of Women and Child Development, 2nd Floor, Maharana\nPratap ISBT Building, Kashmere Gate, Delhi-110006.\n2. IIS to Chairperson/ DSSSB.\n3. PS to Member, DSSSB.\n4. [tS to COE, DSSSB.\n5. Dy. Secretary (P&P), DSSSB.\n6. Dy. Director, IT Branch with the request to upload on the website of the Board.\n7. Asstt. Director (Plaruring), DSSSB.\n8. Notice Board/Guard File.\nDEPUTY SECRETARY, DSSSB\n3/3",
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (12193 chars, 3 official links extracted)",
+          "Double-Verification consensus: 0/2 fields cross/official-verified",
+          "Verified & parsed PDF (5737 chars)",
+          "Verified 2 working official links + 1 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "02 Jan 2027, 04:05:49 AM IST"
+      }
+    },
+    {
+      "id": "rev_637b090fb37c693b",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_637b090fb37c693b",
+        "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+        "category": "Latest Job",
+        "dept": "VBSPU Recruitment 2027:",
+        "state_name": "All India",
+        "link": "",
+        "releaseDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "7",
+        "post_timestamp": 1798842954
+      },
+      "original_content": {},
+      "repaired": {
+        "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+        "organization": "VBSPU Recruitment 2027:",
+        "state": "All India",
+        "short_summary": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+        "qualification_summary": "",
+        "total_posts": "7",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
         },
         "fee_last_date": "",
         "category_wise_fees": {
@@ -180,292 +140,104 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "best_official_url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-        "verified_links": [
-          {
-            "url": "https://www.spmvv.ac.in/",
-            "label": "Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": [
-          {
-            "url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-            "label": "Official Link / Notice",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
         "original_reasons": [
-          "Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
         ],
-        "resolved_reasons": [
-          "Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
         ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections\n\nEXISTING OVERVIEW: Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.\n\nEXISTING SUMMARY: Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections\nOverview: Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.\nOrganization / Board: Andhra Pradesh Public Service Commission (APPSC), Vijayawada\nCategory: Answer Key | Sector: Govt\nLast Date to Apply: 02 Jan 2027\n\nPORTAL SOURCE [1]:\nParticulars | Details\nCommission | Andhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment | Assistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam | Screening/Written Test (Computer-Based Test)\nExam Dates | 20.12.2026 to 24.12.2026\nKey Type | Initial answer keys and individual response sheets\nAnswer Key Released On | 30.12.2026\nObjection Mode | Online only\nOfficial Website | https://psc.ap.gov.in\nEvent | Date\nScreening/Written Test (CBT) | 20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted | 30.12.2026\nWeb Note Date | 30/12/2026\nOnline Objection Window | 31.12.2026 to 02.01.2027\nPost | Answer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT | Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nDescription | Link\nInitial Answer Key Web Note PDF | Download APPSC Initial Answer Key Web Note PDF\nAnswer Key, Response Sheet and Objection Link | APPSC Official Website psc.ap.gov.in\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here APPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nAPPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet\nUpdated\nDecember 31, 2026 09:27 AM\nby\nAbisha Muthukumar\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nThe Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. The keys and individual response sheets were put on the Commission's website on 30.12.2026. If you think an answer is wrong, you can object online from 31.12.2026 to 02.01.2027. Below you will find the exam dates, the download link, the steps to download and the objection rules.\nOfficial Answer Key PDF:\nDownload APPSC Assistant Professor and Lecturer Answer Key 2026 Web Note PDF\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Overview\nAPPSC conducted the computer-based test for Assistant Professors in various Universities and Lecturers in RGUKT from 20.12.2026 to 24.12.2026. The table below gives the main facts.\nParticulars\nDetails\nCommission\nAndhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment\nAssistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam\nScreening/Written Test (Computer-Based Test)\nExam Dates\n20.12.2026 to 24.12.2026\nKey Type\nInitial answer keys and individual response sheets\nAnswer Key Released On\n30.12.2026\nObjection Mode\nOnline only\nOfficial Website\nhttps://psc.ap.gov.in\nAPPSC Assistant Professor and Lecturer 2026 Important Dates\nThe initial answer keys came out on 30.12.2026, and objections will be accepted online from 31.12.2026 to 02.01.2027. All the dates printed in the web note are listed below.\nEvent\nDate\nScreening/Written Test (CBT)\n20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted\n30.12.2026\nWeb Note Date\n30/12/2026\nOnline Objection Window\n31.12.2026 to 02.01.2027\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Download Link\nThe initial answer keys and individual response sheets for both the Assistant Professor and RGUKT Lecturer posts are on the Commission's website. Use the link below to open them.\nPost\nAnswer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT\nOpen APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nHow to Download\n\nVERIFIED OFFICIAL PDF (https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf):\nANDHRA PRADESH PUBLIC SERVICE COMMISSION: VIJAYAWADA \nRECRUITMENT TO THE POSTS OF ASSISTANT PROFESSORS IN VARIOUS UNIVERSITIES \nAND LECTURERS IN RGUKT, ANDHRA PRADESH \nNotification on Initial keys \nWeb Note \n \n      The Commission has conducted the Screening/Written Test \n(Computer-Based Test) for the posts of Assistant Professors in various Universities \nand Lecturers in RGUKT. The examinations were held from 20.12.2026 to 24.12. \n2026. The initial answer keys and individual response sheets were hosted on the \nCommission’s website on 30.12.2026. \n                Candidates who wish to raise objections to any question or answer \nkey may submit their objections through the link provided on the Commission’s \nwebsite i.e., https://psc.ap.gov.in . Objections will be accepted online only \nfrom 31.12.2026 to 02.01.2027. Objections submitted through post, WhatsApp, \nSMS, telephone, individual submissions, or any other mode will not be \naccepted. Further, objections received after the prescribed deadline will not \nbe considered. \n \nDate:  30/12/2026                                        Sd/-           \nPlace: Vijayawada.                                                                       Secretary (FAC)  ",
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "TRENDING SNIPPET:\nVBSPU Recruitment 2027: Walk-in for 7 Vacancies",
         "trace": [
-          "Skydive routed -> intent=answer_key, cat=answer_keys, field=Police_Defence",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (9878 chars, 2 official links extracted)",
-          "Double-Verification consensus: 0/2 fields cross/official-verified",
-          "Parsed official PDF (1219 chars)",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "02 Jan 2027, 02:15:54 AM IST"
+        "repaired_at_ist": "02 Jan 2027, 04:05:54 AM IST"
       }
     },
     {
-      "id": "rev_d2b5ee3a7a084e89",
+      "id": "rev_d9d7de37a08e3436",
       "origin": "trending_review",
       "original_post": {
-        "id": "rev_d2b5ee3a7a084e89",
-        "trend_hash": "d2b5ee3a7a084e89",
-        "slug": "jee-main-2027-42-percentile-what-s-next-check-rank-and-college-options",
-        "title": "JEE Main 2027 42 Percentile: What’s Next? Check Rank and College Options",
-        "category": "Admission",
-        "intent": "admission",
-        "primary_cta": "Apply / Admission Portal",
-        "organization": "National Testing Agency (NTA)",
-        "state": "All India",
-        "short_summary": "Details regarding JEE Main 2027 including exam dates, city intimation, and syllabus for Session 1 and Session 2.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "December 30, 2026",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "28 January 2027"
-        },
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": "Online (UPI / Debit Card / Credit Card / Net Banking)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-            "official_website": "https://jeemain.nta.nic.in/"
-          },
-          "official_links": [
-            {
-              "url": "https://jeemain.nta.nic.in/",
-              "label": "jeemain.nta.nic.in",
-              "role": "official_website",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": false
-            },
-            {
-              "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-              "label": "JEE Main Information Bulletin 2027",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": false
-            },
-            {
-              "url": "https://www.nta.gov.in/",
-              "label": "NTA Official Website",
-              "role": "official_website",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": false
-            },
-            {
-              "url": "https://nta.ac.in/",
-              "label": "National Testing Agency",
-              "role": "official_website",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": false
-            }
-          ],
-          "official_pdfs": [
-            {
-              "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
-              "label": "Click to Download",
-              "role": "official_website",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            },
-            {
-              "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
-              "label": "Syllabus",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            },
-            {
-              "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
-              "label": "Information Bulletin",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            },
-            {
-              "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
-              "label": "FAQ",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            }
-          ]
-        },
-        "verification_meta": {
-          "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-          "double_verified": true,
-          "verification_score": 94,
-          "working_official_links_count": 4,
-          "verified_pdfs_count": 4,
-          "portals_crawled": [
-            "freejobalert.com",
-            "OFFICIAL:jeemain.nta.nic.in",
-            "OFFICIAL:nta.gov.in",
-            "OFFICIAL:nta.gov.in"
-          ],
-          "portals_blocked": [],
-          "cross_verified_fields_count": 0,
-          "field_verification_badges": {
-            "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
-            "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
-          },
-          "needs_manual_check": [
-            "eligibility",
-            "category_wise_age_limit"
-          ],
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "trend_score": 60,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 08:06:01 PM IST",
-          "verified_epoch_ms": 1798814161896,
-          "trace": [
-            "69-Portal Discovery: found 1 matching private portals + 3 official hits (state=all)",
-            "Harvested freejobalert.com (18825 chars, 4 official links extracted)",
-            "Official portal verified & parsed (jeemain.nta.nic.in)",
-            "Official portal verified & parsed (nta.gov.in)",
-            "Official portal verified & parsed (nta.gov.in)",
-            "Double-Verification consensus: 0/3 fields cross/official-verified",
-            "Verified & parsed PDF (14000 chars)",
-            "Verified & parsed PDF (13723 chars)",
-            "Verified 4 working official links + 4 official PDFs",
-            "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
-          ],
-          "stage2_audited": true,
-          "stage2_score": 90,
-          "stage2_blockers": [
-            "Missing Verified Age Limit & Relaxation"
-          ],
-          "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
-        }
+        "id": "rev_d9d7de37a08e3436",
+        "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Check Key Differences, Purpose, Uses & Details",
+        "category": "Admit Card",
+        "dept": "National Testing Agency (NTA)",
+        "state_name": "All India",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+        "releaseDate": "4 January 2027",
+        "applyStartDate": "",
+        "lastDate": "",
+        "total_vacancy": "2027",
+        "post_timestamp": 1798842961
       },
       "original_content": {},
-      "skydive": {
-        "intent": "admission",
-        "db_category": "admissions",
-        "category_label": "Admission",
-        "primary_intent": "INTENT_ADMISSION",
-        "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "admissions",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": false,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
       "repaired": {
-        "title": "JEE Main 2027 42 Percentile: What’s Next? Check Rank and College Options",
+        "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Check Key Differences, Purpose, Uses & Details",
         "organization": "National Testing Agency (NTA)",
         "state": "All India",
-        "short_summary": "Details regarding JEE Main 2027 including exam dates, city intimation, and syllabus for Session 1 and Session 2.",
-        "qualification_summary": "Candidates who have passed or are appearing in the qualifying examination (Class 12 or equivalent) as per NTA guidelines.",
-        "total_posts": "",
+        "short_summary": "Details regarding JEE Main 2027 Session 1 including city intimation, application forms, and public notices released by the National Testing Agency.",
+        "qualification_summary": "",
+        "total_posts": "2027",
         "post_classifications": [],
-        "eligibility": [
-          "Candidates must have passed Class 12 or equivalent examination from a recognized board.",
-          "Candidates appearing in Class 12 or equivalent examination in 2027 are also eligible to apply."
-        ],
+        "eligibility": [],
         "important_dates": {
-          "notification_release_date": "December 30, 2026",
-          "apply_start_date": "24 October 2026",
-          "last_date": "22 November 2026",
-          "extended_date": "26 November 2026",
-          "admit_card_date": "13 January 2027",
-          "prelims_exam_date": "28 January 2027"
+          "notification_release_date": "4 January 2027",
+          "admit_card_date": "4 January 2027",
+          "prelims_exam_date": "10 January 2027",
+          "mains_exam_date": ""
         },
         "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹1",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "₹ 800",
-          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
+        "category_wise_fees": {},
+        "category_wise_age_limit": {},
         "document_verification_requirements": [],
-        "best_official_url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
+        "best_official_url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
         "verified_links": [
           {
             "url": "https://jeemain.nta.nic.in/",
-            "label": "jeemain.nta.nic.in",
+            "label": "Joint Entrance Examination (Main) | India",
+            "role": "official_website",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": false
           },
           {
-            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-            "label": "JEE Main Information Bulletin 2027",
+            "url": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+            "label": "Online Application Form for JEE (Main) 2027 – Session 1",
+            "role": "official_website",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": false
           },
           {
-            "url": "https://www.nta.gov.in/",
-            "label": "NTA Official Website",
+            "url": "https://www.nta.gov.in/exams/jee/",
+            "label": "National Testing Agency - JEE Main",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.nta.gov.in/hi/exams/jee/",
+            "label": "राष्ट्रीय परीक्षा एजेंसी - JEE Main",
+            "role": "official_website",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": false
@@ -473,6 +245,7 @@
           {
             "url": "https://nta.ac.in/",
             "label": "National Testing Agency",
+            "role": "official_website",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": false
@@ -480,15 +253,9 @@
         ],
         "verified_pdfs": [
           {
-            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
-            "label": "Click to Download",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          },
-          {
             "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
             "label": "Syllabus",
+            "role": "notification_pdf_url",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": true
@@ -496,6 +263,7 @@
           {
             "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
             "label": "Information Bulletin",
+            "role": "notification_pdf_url",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": true
@@ -503,6 +271,7 @@
           {
             "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
             "label": "FAQ",
+            "role": "notification_pdf_url",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": true
@@ -510,843 +279,25 @@
         ]
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "resolved_reasons": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "original_reasons": [],
+        "resolved_reasons": [],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: JEE Main 2027 42 Percentile: What’s Next? Check Rank and College Options\n\nEXISTING SUMMARY: Details regarding JEE Main 2027 including exam dates, city intimation, and syllabus for Session 1 and Session 2.\n\nEXISTING VERIFIED DATES:\nnotification_release_date: December 30, 2026\nprelims_exam_date: 28 January 2027\n\nEXISTING VERIFIED FEES:\npayment_mode: Online (UPI / Debit Card / Credit Card / Net Banking)\n\nPORTAL SOURCE [1]:\nParticulars | Details\nConducting Authority | National Testing Agency (NTA)\nExam Name | Joint Entrance Examination (JEE) Main 2027\nTotal Listed Exam Cities | 310\nExam Cities in India | 301\nExam Cities Outside India | 9\nExam Sessions | January and April 2027\nSession 1 Exam Date | 20, 21, 22, 23, 24 and 28 January 2027\nSession 2 Exam Date | 2 to 7 April 2027\nSession 1 City Intimation Slip | 30 December 2026 (Scheduled)\nSession 1 Admit Card | 13 January 2027 (Scheduled)\nMaximum Exam City Preferences | 4 Cities\nExam Mode | Computer-Based Test, except B.Arch Drawing Test\nExam City List Status | Published\nOfficial Website | jeemain.nta.nic.in\nState / Union Territory | Number of Exam Cities | Selected Exam Cities and Codes\nAndaman and Nicobar Islands | 1 | Port Blair (AN01)\nAndhra Pradesh | 28 | Guntur (AP07), Vijayawada (AP17), Visakhapatnam (AP18), Tirupati (AP16)\nArunachal Pradesh | 1 | Itanagar/Naharlagun/Papum Pare (AL01)\nAssam | 5 | Guwahati (AM02), Dibrugarh (AM01), Silchar (AM04)\nBihar | 11 | Patna (BR07), Gaya (BR05), Muzaffarpur (BR06)\nChandigarh | 1 | Chandigarh/Panchkula (CH01)\nChhattisgarh | 5 | Raipur (CG03), Bilaspur (CG02), Bhilai Nagar/Durg (CG01)\nDadra and Nagar Haveli | 1 | Silvassa (DN01)\nDaman and Diu | 1 | Diu (DD02)\nDelhi | 1 | Delhi/New Delhi (DL01)\nGoa | 1 | Panaji/Madgaon/Margao (GO01)\nGujarat | 15 | Ahmedabad (GJ01), Surat (GJ11), Vadodara (GJ12), Rajkot (GJ10)\nHaryana | 4 | Ambala (HR01), Kurukshetra (HR07), Faridabad (HR03), Gurugram (HR04)\nHimachal Pradesh | 7 | Shimla (HP06), Mandi (HP08), Kangra/Palampur (HP04)\nJammu and Kashmir | 5 | Jammu (JK02), Srinagar (JK04), Baramulla (JK01)\nJharkhand | 6 | Ranchi (JH04), Jamshedpur (JH03), Dhanbad (JH02)\nKarnataka | 14 | Bengaluru (KK20), Mysuru (KK14), Mangaluru (KK12), Hubli (KK27)\nKerala | 14 | Thiruvananthapuram (KL17), Kozhikode (KL12), Ernakulam/Moovattupuzha (KL04)\nLadakh | 2 | Leh (LL01), Kargil (LL02)\nLakshadweep | 1 | Kavaratti (LD01)\nMadhya Pradesh | 9 | Bhopal (MP03), Indore (MP07), Jabalpur (MP08), Gwalior (MP06)\nMaharashtra | 30 | Mumbai/Navi Mumbai (MR16), Pune (MR22), Nagpur (MR17), Nashik (MR19)\nManipur | 3 | Imphal (MN01), Churachandpur (MN03), Kakching (MN04)\nMeghalaya | 2 | Shillong (MG01), Tura (MG04)\nMizoram | 1 | Aizawl (MZ01)\nNagaland | 2 | Dimapur (NL01), Kohima (NL02)\nOdisha | 20 | Bhubaneswar (OR04), Cuttack (OR05), Rourkela (OR08), Sambalpur (OR09)\nPuducherry | 1 | Puducherry (PO01)\nPunjab | 7 | Amritsar (PB01), Ludhiana (PB05), Jalandhar (PB04), Bathinda (PB02)\nRajasthan | 13 | Jaipur (RJ06), Jodhpur (RJ07), Kota (RJ08), Udaipur (RJ11)\nSikkim | 1 | Gangtok (SM01)\nTamil Nadu | 29 | Chennai (TN01), Coimbatore (TN02), Madurai (TN08), Salem (TN11)\nTelangana | 13 | Hyderabad/Secunderabad (TL01), Warangal (TL07), Karimnagar (TL02)\nTripura | 1 | Agartala (TA01)\nUttar Pradesh | 27 | Lucknow (UP12), Kanpur (UP11), Varanasi (UP18), Prayagraj (UP03)\nUttarakhand | 5 | Dehradun (UK01), Haldwani (UK02), Roorkee (UK06)\nWest Bengal | 13 | Kolkata (WB10), Durgapur (WB04), Siliguri (WB11), Howrah (WB07)\nTotal | 301 | -\nCountry | Exam City | City Code\nBahrain | Manama | ZZ01\nKuwait | Kuwait City | ZZ10\nNepal | Kathmandu | ZZ05\nOman | Muscat | ZZ06\nQatar | Doha | ZZ03\nSaudi Arabia | Riyadh | ZZ07\nUnited Arab Emirates | Dubai | ZZ04\nUnited Arab Emirates | Abu Dhabi | ZZ17\nUnited Arab Emirates | Sharjah | ZZ08\nEvent | Session 1 | Session 2\nExam City Intimation Slip | 30 December 2026 | 12 March 2027\nAdmit Card Release | 13 January 2027 | 25 March 2027\nExam Dates | 20, 21, 22, 23, 24 and 28 January 2027 | 2 to 7 April 2027\nParticulars | City Intimation Slip | Admit Card\nPurpose | Advance information for travel planning | Examination entry and candidate verification\nExam City | Available | Available\nExact Centre Address | Generally Not Provided | Provided\nReporting Time | Generally Not Provided | Provided\nValid for Exam Entry | No | Yes\nParticulars | Link\nJEE Main Exam Centre List 2027 PDF | Click to Download\nJEE Main Information Bulletin 2027 | Click Here\nJEE Main Session 1 City Intimation Slip 2027 | Available Soon\nJEE Main Session 1 Admit Card 2027 | Available Soon\nOfficial JEE Main Website | Click Here\nNTA Official Website | Click Here\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here JEE Main Exam Centre List 2027 Out - Download State Wise Exam Cities and City Codes PDF Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nM\n\nOFFICIAL GOVT PORTAL (https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/):\nOnline Application Form for JEE (Main) 2027 – Session 1 | Joint Entrance Examination (Main) | India\nभारत सरकार\n/\nGovernment of India\nशिक्षा मंत्रालय\n/\nMinistry of Education\nउच्च शिक्षा विभाग\n/\nDepartment of Higher Education\nसंयुक्त प्रवेश परीक्षा (मुख्य)\nJoint Entrance Examination (Main)\nJEE(Main)\nMenu Toggle\nMore\nClose\nHome\nOnline Application Form for JEE (Main) 2027 – Session 1\nShare on Facebook\nShare on X (formerly Twitter)\nShare on Linkedin\nOnline Application Form for JEE (Main) 2027 – Session 1\nPublish Date:\nOctober 24, 2026\nOnline Application Form for JEE (Main) 2027 – Session 1\n\nOFFICIAL GOVT PORTAL (https://www.nta.gov.in/exams/jee/):\nNational Testing Agency - Joint Entrance Examination (Main), JEE (Main)\nSkip to main content\nIN\nभारत सरकार\n·\nGovernment of India\nSkip to main content\nRegister\nEn\nEnglish\nA−\nA\nA+\nHigh contrast\nDark mode\nराष्ट्रीय परीक्षा एजेंसी\nNational Testing Agency\nExcellence in Assessment\nSearch notices, results and documents\nVisit old website\nMenu\nJoint Entrance Examination (Main), JEE (Main)\nLast reviewed\n16 September 2026\nAlso in\nहिंदी\nLoading exam details…\n\nOFFICIAL GOVT PORTAL (https://www.nta.gov.in/hi/exams/jee/):\nराष्ट्रीय परीक्षा एजेंसी - संयुक्त प्रवेश परीक्षा (मुख्य), जेईई (मेन)\nमुख्य पृष्ठ पर जाएँ\nIN\nभारत सरकार\n·\nGovernment of India\nमुख्य पृष्ठ पर जाएँ\nपंजीकरण\nअ\nहिंदी\nA−\nA\nA+\nउच्च कंट्रास्ट\nडार्क मोड\nराष्ट्रीय परीक्षा एजेंसी\nNational Testing Agency\nExcellence in Assessment\nसूचनाएँ, परिणाम और दस्तावेज़ खोजें\nपुरानी वेबसाइट देखें\nमेनू\nसंयुक्त प्रवेश परीक्षा (मुख्य), जेईई (मेन)\nअंतिम समीक्षा\n16 सितंबर 2026\nयह पृष्ठ\nEnglish\nपरीक्षा की जानकारी लोड हो रही है…\n\nVERIFIED OFFICIAL PDF (https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49):\nInformation Bulletin-Joint Entrance Examination (Main) – 2027 \n1 \n \na \n\nInformation Bulletin-Joint Entrance Examination (Main) – 2027 \n1 \n \nVision \nThe right candidates joining best institutions will give India her demographic \ndividend. \nMission \nTo improve equity and quality in education by administering research based valid, \nreliable, efficient, transparent, fair and international level assessments. The best \nsubject matter experts and IT delivery professionals will ensure that the current \ngaps in existing assessment systems are properly identified and bridged. \nCore Values \nNTA will create system which will promote teaching (by teachers), learning (by \nstudents) and assessment (by parents and institutions). NTA strongly believes in \nquality, efficiency, effectiveness, equity and security of assessment. To practice \nthese values, NTA will constantly engage with its stakeholders, viz. students, \nparents, teachers, experts and partner institutions.\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \nInformation Bulletin-Joint Entrance Examination (Main) – 2027 \n2 \n \nTABLE OF CONTENTS \n \n \nS. NO. CONTENT PAGE NO. \n LIST OF ABBREVIATIONS 4 \n Important Information and Dates at a Glance 5-12 \nChapter-1 Introduction 13-14 \n1.1 About National Testing Agency (NTA) \n1.2 About Joint Entrance Examination (Main) – 2027 \n1.3 Role of NTA \nChapter-2 Examination Scheme 15-20 \n2.1 Mode of Examination \n2.2 Choice of Medium of Question Papers \n2.3 Scheme of Examination \n2.4 Pattern of Examination \n2.5 Duration of Test \n2.6 Syllabus of Examination \nChapter-3 Eligibility & Qualifications 21-22 \n3.1 Age Criteria \n3.2 List of Qualifying Examination \n3.3 Year of Appearance in Qualifying Examination \n3.4 State of Eligibility \nChapter-4 Reservations 23-26 \n4.1 Reservations \n4.2 Provisions relating to Persons with Disability (PwD)/ Persons with Benchmark Disability (PwBD) \n4.3 Scribe and Compensatory Time \n4.4 Reservation Policy of State Government \nChapter-5 Choice of Examination Cities 27 \nChapter-6 e-Admit Card 28 \nChapter-7 Schedule of Examination 29 \nChapter-8 Important Instructions for the Candidates 30-32 \nChapter-9 Unfair Means Practices  33-34 \n9.1 Definition \n9.2 Punishment for Using Unfair Means Practices \n9.3 Cancellation of Result \nChapter -10 Barred Items  35 \n10.1 Barred Items \nChapter-11 Key Challenge and Result 36-39 \n11.1 Display of Provisional Answer Keys for Challenges \n11.2 Display of QP Attempted/Recorded Responses \n11.3 NTA Score for Paper-1 and Paper-2 \nChapter-12 Miscellaneous 40 \nInformation Bulletin-Joint Entrance Examination (Main) – 2027 \n3 \n \n12.1 Correspondence with NTA \n12.2 Weeding out Rules \n12.3 Legal Jurisdiction \nAnnexures 41 \nAnnexure I Certificate regarding the physical limitation of an examinee to write 42 \nAnnexure II \nCertificate for a person with specified disability covered under \nthe definition of Section 2 (s) of the RPwD Act, 2016 but not \ncovered under the definition of Section 2(r) of the said Act, i.e. \npersons having less than 40% disability and having difficulty \nin writing \n43 \nAnnexure III Letter of Undertaking for Using Own Scribe 44 \nAppendices 45 \nAppendix I Payment of Exam Fee - Procedure/ Mode / Service Provider, Service Charges and Helpdesk 46-47 \nAppendix II List of Examination Cities for JEE (Main)- 2027 48-55 \nAppendix III Computer Based Test (CBT) Guidelines 56-61 \nAppendix IV \nProcedure to be adopted for compilation of NTA scores for \nMulti-Session Papers (Normalization procedure based on \nPercentile Score) \n62-65 \nAppendix V Gazette of India Notification for PwBD Candidate (specified disability) 66-68 \nAppendix VI Replica of Online Application Form -JEE (Main) - 2027 Examination 69-91 \n \n \n \n  \nInformation Bulletin-Joint Entrance Examination (Main) – 2027 \n4 \n \nLIST OF ABBREVIATIONS \n \nAICTE All India Council for Technical Education \nAIU Association of Indian Universities \nB. Arch. Bachelor of Architecture \nB.E. Bachelor of Engineering \nB. Planning Bachelor of Planning \nB. Tech. Bachelor of Technology \nCSAB Central Seat Allocation Board \nCFTI Centrally Funded Technical Institute \nCBT Computer Based Test \nCoA Council of Architecture \nDASA Direct Admission of Students Abroad \nDePwD Department of Empowerment of Persons with Disabilities \nEWS Economically Weaker Section \nFAQ Frequently Asked Questions \nGCE General Certificate of Education \nGST Goods and Service Tax \nGen-EWS General-Economically Weaker Section \nGoI Government of India \nIIIT Indian Institute of Information ",
+        "evidence_excerpt": "TRENDING SNIPPET:\nJEE Main 2027 City Intimation Slip vs Admit Card: Check Key Differences, Purpose, Uses & Details\n\nPORTAL SOURCE [1]:\nParticulars | Details\nOrganisation Name | Garden Reach Shipbuilders & Engineers Limited (GRSE)\nEmployment Notification Number | 2026/05 (J&OP)\nPost Name | Journeyman and Driver (Vehicle) - Skilled Grade-III\nTotal Vacancies | 58\nJourneyman Vacancies | 55\nDriver (Vehicle) Vacancies | 3\nAdmit Card Release Date | 4 January 2027\nAdmit Card Status | To Be Released\nWritten Exam Date | 10 January 2027\nExam Mode | Offline - OMR-Based Written Test\nExam Duration | 2 Hours\nTotal Questions | 100\nMaximum Marks | 100\nExam Centres | Kolkata and Ranchi, subject to official allotment\nSelection Process | Written Test, Document Verification and Practical (Trade) Test\nOfficial Website | grse.in\nParticulars | Important Links\nGRSE Journeyman and Driver Admit Card 2026-27 | Download Admit Card (From 4 January 2027)\nGRSE Recruitment Portal | Click Here\nGRSE Journeyman Recruitment Notification PDF | Download PDF\nGRSE Journeyman Written Test Syllabus | Download PDF\nOfficial Exam Date and Recruitment Updates | Check Here\nEvent | Date\nOnline Application Start Date | 30 October 2026\nOnline Application Last Date | 28 November 2026\nWritten Exam Admit Card Release Date | 4 January 2027\nWritten Examination Date | 10 January 2027\nPost Name | Vacancies\nJourneyman (Various Trades) | 55\nDriver (Vehicle) - Skilled Grade-III | 3\nTotal | 58\nPart | Subject | Marks\nPart I | Trade-Specific Subject Knowledge | 80\nPart II | General Knowledge, General Aptitude, Reasoning, Mental Ability and Numerical Ability | 20\nTotal | 100\nCategory | Journeyman | Driver (Vehicle)\nGeneral Qualifying Standard | 50% | 40%\nSC/ST/OBC | 45% | 35% for OBC\nPwBD | 40% | 30% GRSE Journeyman Admit Card 2026-27 - Download Call Letter for January 10 Exam Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nGRSE Journeyman Admit Card 2026-27 - Download Call Letter for January 10 Exam\nUpdated\nDecember 31, 2026 03:33 PM\nby\nJ Divya\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nGRSE Journeyman Admit Card 2026-27 will be released on 4 January 2027 for the written exam on 10 January. Check the call letter download link at grse.in.\nGarden Reach Shipbuilders & Engineers Limited (GRSE) will release the GRSE Journeyman Admit Card 2026-27 on 4 January 2027 for recruitment to 58 Journeyman and Driver (Vehicle) vacancies under Employment Notification No. 2026/05 (J&OP). Candidates who applied for the recruitment can download their written examination admit cards through the official website, grse.in.\nThe GRSE Journeyman and Driver written examination is scheduled to be conducted on 10 January 2027 (Sunday). The examination will be conducted in pen-and-paper mode using OMR answer sheets. Candidates can check the admit card download link, examination schedule, qualifying marks and important instructions below.\nGRSE Journeyman Admit Card 2026 - Overview\nGRSE has officially announced the written examination date and admit card release schedule for the Journeyman and Driver recruitment examination.\nParticulars\nDetails\nOrganisation Name\nGarden Reach Shipbuilders & Engineers Limited (GRSE)\nEmployment Notification Number\n2026/05 (J&OP)\nPost Name\nJourneyman and Driver (Vehicle) - Skilled Grade-III\nTotal Vacancies\n58\nJourneyman Vacancies\n55\nDriver (Vehicle) Vacancies\n3\nAdmit Card Release Date\n4 January 2027\nAdmit Card Status\nTo Be Released\nWritten Exam Date\n10 January 2027\nExam Mode\nOffline - OMR-Based Written Test\nExam Duration\n2 Hours\nTotal Questions\n100\nMaximum Marks\n100\nExam Centres\nKolkata and Ranchi, subject to official allotment\nSelection Process\nWritten Test, Document Verification and Practical (Trade) Test\nOf\n\nOFFICIAL GOVT PORTAL (https://jeemain.nta.nic.in/):\nJoint Entrance Examination (Main) | India\nभारत सरकार\n/\nGovernment of India\nशिक्षा मंत्रालय\n/\nMinistry of Education\nउच्च शिक्षा विभाग\n/\nDepartment of Higher Education\nसंयुक्त प्रवेश परीक्षा (मुख्य)\nJoint Entrance Examination (Main)\nJEE(Main)\nMenu Toggle\nMore\nClose\nLATEST NEWS\nJEE (Main) 2027 (Session 1) – City Intimation is live!\nOnline Application Form for JEE (Main) 2027 – Session 1\nPublic Notices\nNews & Events\nPublic Notices\nSchedule of Joint Entrance Examination (Main) 2027 – (Session 1)-reg.\nSeeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) – 2027 (Session 1) examination -reg.\nAdvance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 – (Session 1) examination – reg.\nFacility to withdraw candidature with partial refund of application fee – JEE (Main) 2027-(Session 1) – reg.\nRe-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) – 2027 (Session 1)\nCorrection in Particulars of Online Application Form of Joint Entrance Examination(Main) – 2027 (Session 1) – Reg.\nClarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1)\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1)\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg.\nView All\nNews & Events\nNo post to display\nINTRODUCTION\nThe Ministry of Education (MoE), Government of India (GoI) has established the National Testing Agency (NTA) as an independent, autonomous, and self-sustained premier testing organization under the Societies Registration Act (1860) for conducting efficient, transparent, and international standardized tests in order to assess the competency of candidates for admission to premier higher education institutions with a mission to improve equity and quality in education by developing and administering research-based valid, reliable, efficient, transparent, fair and international level assessments.\nNTA has created a system that is promoting teaching (by teachers), learning (by students), and assessment (by parents and institutions). NTA strongly believes in the quality, efficiency, effectiveness, equity, and security of assessments. To practice these values, NTA is constantly engaging with its stakeholders, viz. students, parents, teachers, experts, and partner institutions\nCandidate Activity\nJEE (Main) 2027 (Session 1) – Scribe Details\nJEE (Main) 2027 (Session 1) – City Intimation\nJEE (Main) 2027 (Session 1) – Candidature Withdrawal & Fee Refund\nJEE Main 2027 (Session 1) – Himachal Pradesh Category Correction Window\nJEE (Main) 2027 – Session 1 Application Correction Window\nHelpdesk\nContact US\nAdditional Links\nMinistry Of Education\nImportant Links\nNational Testing Agency\nNational Testing Abhyas\nJEE Advance\nJoSAA\nCSAB\n\nOFFICIAL GOVT PORTAL (https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/):\nOnline Application Form for JEE (Main) 2027 – Session 1 | Joint Entrance Examination (Main) | India\nभारत सरकार\n/\nGovernment of India\nशिक्षा मंत्रालय\n/\nMinistry of Education\nउच्च शिक्षा विभाग\n/\nDepartment of Higher Education\nसंयुक्त प्रवेश परीक्षा (मुख्य)\nJoint Entrance Examination (Main)\nJEE(Main)\nMenu Toggle\nMore\nClose\nHome\nOnline Application Form for JEE (Main) 2027 – Session 1\nShare on Facebook\nShare on X (formerly Twitter)\nShare on Linkedin\nOnline Application Form for JEE (Main) 2027 – Session 1\nPublish Date:\nOctober 24, 2026\nOnline Application Form for JEE (Main) 2027 – Session 1\n\nOFFICIAL GOVT PORTAL (https://www.nta.gov.in/exams/jee/):\nNational Testing Agency - Joint Entrance Examination (Main), JEE (Main)\nSkip to main content\nIN\nभारत सरकार\n·\nGovernment of India\nSkip to main content\nRegister\nEn\nEnglish\nA−\nA\nA+\nHigh contrast\nDark mode\nराष्ट्रीय परीक्षा एजेंसी\nNational Testing Agency\nExcellence in Assessment\nSearch notices, results and documents\nVisit old website\nMenu\nJoint Entrance Examination (Main), JEE (Main)\nLast reviewed\n16 September 2026\nAlso in\nहिंदी\nLoading exam details…\n\nVERIFIED OFFICIAL PDF (https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf):\nSyllabus for JEE Main Paper 1 (B.E./B.Tech.)- Mathematics, Physics and Chemistry\nMATHEMATICS UNIT 1: SETS, RELATIONS AND FUNCTIONS:\nSets and their representation; Union, intersection and complement of sets and\ntheir algebraic properties; Power set; Relations, type of relations, equivalence\nrelations, functions; one-one, into and onto functions, the composition of\nfunctions.\nUNIT 2: COMPLEX NUMBERS AND QUADRATIC EQUATIONS:\nComplex numbers as ordered pairs of reals, Representation of complex numbers\nin the form a + ibandtheirrepresentationinaplane,Arganddiagram,algebraof\ncomplex numbers, modulus and argument (or amplitude) of a complex number,\nQuadratic equations in real and complex number systems and their solutions;\nRelations between roots and coefficients, nature of roots, the formation of\nquadraticequationswithgivenroots.\nUNIT3: MATRICES AND DETERMINANTS:\nMatrices, algebra of matrices, type of matrices, determinants and matrices of\norder two and three, evaluation of determinants, area of triangles using\ndeterminants; Adjoint and inverse of a square matrix; Test of consistency and\nsolutionofsimultaneouslinearequationsintwoorthreevariablesusingmatrices.\nUNIT 4: PERMUTATIONS AND COMBINATIONS:\nThefundamentalprincipleofcounting, permutationsandcombinations;Meaning\nof P(n, r)and C(n, r).Simpleapplications.\nUNIT 5: BINOMIAL THEOREM AND ITS SIMPLE APPLICATIONS:\nBinomialtheoremforapositiveintegralindex,generaltermand middletermand\nsimpleapplications.\nUNIT 6: SEQUENCE AND SERIES:\nArithmeticand Geometric progressions, insertionof arithmetic, geometric means\nbetweentwogivennumbers,RelationbetweenA.MandG.M.\nUNIT 7: LIMIT, CONTINUITY AND DIFFERENTIABILITY:\nReal–valued functions, algebra of functions; polynomial, rational, trigonometric,\nlogarithmic and exponential functions; inverse functions. Graphs of simple\nfunctions. Limits, continuity and differentiability. Differentiation of the sum,\ndifference, product and quotient of two functions. Differentiation of\ntrigonometric, inverse trigonometric, logarithmic, exponential, composite and\nimplicit functions; derivatives of order upto two, Applications of derivatives:\nRate of change of quantities, monotonic-Increasing and decreasing functions,\nMaximaandminimaoffunctionsofonevariable.\nUNIT 8: INTEGRAL CALCULAS:\nIntegral as an anti-deriva",
         "trace": [
-          "Skydive routed -> intent=admission, cat=admissions, field=Technical_PSU",
-          "69-Portal Discovery: found 1 matching private portals + 3 official hits (state=all)",
-          "Harvested freejobalert.com (18825 chars, 4 official links extracted)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (14191 chars, 0 official links extracted)",
+          "Official portal verified & parsed (jeemain.nta.nic.in)",
           "Official portal verified & parsed (jeemain.nta.nic.in)",
           "Official portal verified & parsed (nta.gov.in)",
-          "Official portal verified & parsed (nta.gov.in)",
-          "Double-Verification consensus: 0/3 fields cross/official-verified",
-          "Parsed official PDF (16000 chars)",
-          "Parsed official PDF (16000 chars)",
-          "Stage1 OptionA succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 02:16:10 AM IST"
-      }
-    },
-    {
-      "id": "rev_b690475a7666be21",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_b690475a7666be21",
-        "trend_hash": "b690475a7666be21",
-        "slug": "central-university-of-punjab-invites-applications-for-50-pg-programmes-through-cuet-pg-2027",
-        "title": "Central University of Punjab Invites Applications for 50 PG Programmes through CUET (PG) 2027",
-        "category": "Admission",
-        "intent": "admission",
-        "primary_cta": "Apply / Admission Portal",
-        "organization": "National Testing Agency (NTA)",
-        "state": "All India",
-        "short_summary": "National Testing Agency (NTA) has started CUET PG 2027 registration for admission to postgraduate programmes across participating universities.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "21 December 2026",
-          "apply_start_date": "21 December 2026",
-          "last_date": "11 January 2027",
-          "extended_date": "",
-          "admit_card_date": "23 February 2027",
-          "prelims_exam_date": "2 March 2027"
-        },
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": "Online (Credit Card / Debit Card / Net Banking / UPI)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "https://nta.gov.in/exams/cuet-pg/",
-            "notification_pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
-            "official_website": "https://nta.gov.in/"
-          },
-          "official_links": [
-            {
-              "url": "https://nta.gov.in/exams/cuet-pg/",
-              "label": "CUET PG Registration 2027 - Apply Online",
-              "role": "apply_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": false
-            },
-            {
-              "url": "https://nta.gov.in/",
-              "label": "NTA Official Website",
-              "role": "official_website",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": false
-            }
-          ],
-          "official_pdfs": [
-            {
-              "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
-              "label": "CUET PG 2027 Notification PDF - Download Here",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            },
-            {
-              "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
-              "label": "Download PDF",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            }
-          ]
-        },
-        "verification_meta": {
-          "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-          "double_verified": true,
-          "verification_score": 100,
-          "working_official_links_count": 2,
-          "verified_pdfs_count": 2,
-          "portals_crawled": [
-            "freejobalert.com"
-          ],
-          "portals_blocked": [],
-          "cross_verified_fields_count": 0,
-          "field_verification_badges": {
-            "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:last_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:admit_card_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
-            "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
-          },
-          "needs_manual_check": [
-            "eligibility",
-            "category_wise_age_limit"
-          ],
-          "trend_heat": "⚡ Trending Now",
-          "trend_score": 50,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 08:06:16 PM IST",
-          "verified_epoch_ms": 1798814176071,
-          "trace": [
-            "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=punjab)",
-            "Harvested freejobalert.com (19327 chars, 4 official links extracted)",
-            "Double-Verification consensus: 0/6 fields cross/official-verified",
-            "Verified & parsed PDF (5143 chars)",
-            "Verified 2 working official links + 2 official PDFs",
-            "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
-          ],
-          "stage2_audited": true,
-          "stage2_score": 90,
-          "stage2_blockers": [
-            "Missing Verified Age Limit & Relaxation"
-          ],
-          "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "admission",
-        "db_category": "admissions",
-        "category_label": "Admission",
-        "primary_intent": "INTENT_ADMISSION",
-        "live_cf": "jobs_content_keys_syl_adm.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "admissions",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": false,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "Central University of Punjab Invites Applications for 50 PG Programmes through CUET (PG) 2027",
-        "organization": "National Testing Agency (NTA)",
-        "state": "All India",
-        "short_summary": "National Testing Agency (NTA) has started CUET PG 2027 registration for admission to postgraduate programmes across participating universities.",
-        "qualification_summary": "Candidates must refer to the eligibility requirements of the respective postgraduate programmes offered by participating Central Universities and institutions as per the CUET PG 2027 Information Bulletin.",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [
-          "Candidates must have passed a Bachelor's degree or equivalent examination from a recognized university/institution for admission to postgraduate programmes."
-        ],
-        "important_dates": {
-          "notification_release_date": "21 December 2026",
-          "apply_start_date": "21 December 2026",
-          "last_date": "11 January 2027",
-          "extended_date": "",
-          "admit_card_date": "23 February 2027",
-          "prelims_exam_date": "2 March 2027"
-        },
-        "fee_last_date": "11 January 2027",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": "Online (Credit Card / Debit Card / Net Banking / UPI)"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [
-          "Aadhaar Card",
-          "UDID Card (if applicable)",
-          "Category Certificate (if applicable)"
-        ],
-        "best_official_url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
-        "verified_links": [
-          {
-            "url": "https://nta.gov.in/exams/cuet-pg/",
-            "label": "CUET PG Registration 2027 - Apply Online",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://nta.gov.in/",
-            "label": "NTA Official Website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": [
-          {
-            "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
-            "label": "CUET PG 2027 Notification PDF - Download Here",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          },
-          {
-            "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
-            "label": "Download PDF",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "resolved_reasons": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: Central University of Punjab Invites Applications for 50 PG Programmes through CUET (PG) 2027\n\nEXISTING SUMMARY: National Testing Agency (NTA) has started CUET PG 2027 registration for admission to postgraduate programmes across participating universities.\n\nEXISTING VERIFIED DATES:\nnotification_release_date: 21 December 2026\napply_start_date: 21 December 2026\nlast_date: 11 January 2027\nadmit_card_date: 23 February 2027\nprelims_exam_date: 2 March 2027\n\nEXISTING VERIFIED FEES:\npayment_mode: Online (Credit Card / Debit Card / Net Banking / UPI)\n\nPORTAL SOURCE [1]:\nParticulars | Details\nExam Conducting Authority | National Testing Agency (NTA)\nExam Name | Common University Entrance Test (Postgraduate)\nExam Short Name | CUET PG 2027\nAcademic Session | 2027-28\nExam Level | National Level\nAdmission Type | Postgraduate Programmes\nTotal Subjects | 109\nParticipating Institutions | Central, State, Deemed and Private Universities and Other Participating Institutions\nNotification Release Date | 21 December 2026\nRegistration Status | Started\nRegistration Start Date | 21 December 2026\nRegistration Last Date | 11 January 2027 (11:50 PM)\nApplication Mode | Online\nRegistration Platform | My NTA Profile\nLate Application Window | 12 to 15 January 2027\nLate Application Fee | Rs. 500 (Additional)\nExam Date | 2 March 2027 Onwards\nExam Mode | Computer-Based Test (CBT)\nExam Duration | 90 Minutes per Paper\nOfficial Website | nta.gov.in/exams/cuet-pg\nEvent | Date\nCUET PG 2027 Notification Release | 21 December 2026\nOnline Registration Start Date | 21 December 2026\nLast Date to Apply Online | 11 January 2027 (11:50 PM)\nLast Date for Regular Application Fee Payment | 11 January 2027 (11:50 PM)\nApplication Submission with Late Fee | 12 to 15 January 2027 (11:50 PM)\nApplication Form Correction Window | 16 to 18 January 2027 (11:50 PM)\nExam City Intimation Slip Release | 10 February 2027\nAdmit Card Release Date | 23 February 2027\nCUET PG 2027 Exam Date | 2 March 2027 Onwards\nParticulars | Details\nRegular Application Fee | As Prescribed in the CUET PG 2027 Information Bulletin\nAdditional Late Application Fee | Rs. 500\nRegular Fee Payment Last Date | 11 January 2027\nLate Application Period | 12 to 15 January 2027\nPayment Mode | Credit Card, Debit Card, Net Banking or UPI\nParticulars | Details\nExamination Start Date | 2 March 2027 Onwards\nExamination Mode | Computer-Based Test (CBT)\nTotal Subjects Offered | 109\nExamination Duration | 90 Minutes per Paper\nSubject-Wise Examination Schedule | To Be Announced\nParticulars | Link\nCUET PG Registration 2027 Apply Online | Apply Online\nCUET PG 2027 Notification PDF | Download PDF\nCUET PG 2027 Information Bulletin | Official Portal\nNTA Aadhaar, UDID and Category Certificate Advisory | Download PDF\nCUET PG 2027 Official Website | Click Here\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here\nNTA Official Website | Click Here CUET PG Registration 2027 Started - Apply Online, Last Date, Eligibility and Exam Date Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nCUET PG Registration 2027 Started - Apply Online, Last Date, Eligibility and Exam Date\nUpdated\nDecember 22, 2026 11:31 AM\nby\nDheshni Rani\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nNational Testing Agency (NTA) has started CUET PG 2027 registration for admission to postgraduate programmes across participating universities. Candidates can apply from 21 December 2026 to 11 January 2027. The entrance examination will commence on 2 March 2027.\nThe CUET PG Registration 2027 has started on 21 December 2026 through the official website of the National Testing Agency (NTA). The Common University Entrance Test for Postgraduate programmes (CUET PG) 2027 will be conducted for admission to postgraduate courses offered by Central Universities and other participating universities and institutions. Eligible candidates can submit their online application forms until 11 January 2027 at 11:50 PM. The computer-based entrance examination is scheduled to begin on 2 March 2027.\nCandidates who wish to pursue postgraduate programmes such as MA, MSc, MCom, MCA, MBA and other participating university courses m\n\nVERIFIED OFFICIAL PDF (https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf):\n \n \nNational Testing Agency (NTA), 5th Floor, Government of India Press Building, \nMinto Road, New Delhi - 110002 \n \n                Helpline Number: +011-69227700/ 011-40759000,  e-mail: cuet-pg@nta.ac.in, Website: https://nta.gov.in/exams/cuet-pg  \nPUBLIC NOTICE \n21 December 2026 \nSubject: Inviting Online Application Forms for the Common University Entrance \nTest [CUET (PG] - 2027 for Admission to Postgraduate Programmes into Central \nUniversities and Other Participating Universities / Institutions / Organizations / \nAutonomous Colleges – reg. \nThe National Testing Agency has been mandated by the Ministry of Education \nand UGC to conduct a Common University Entrance Test (CUET) for admission into \nall Postgraduate Programmes in all Central Universities, other participating \nUniversities / Institutions / Organizations / Autonomous Colleges since 2022. The \nCUET (PG) provides a single window opportunity to students seeking admission in \nany of the Central Universities (CUs) or other participating organizations (including \nState Universities, Deemed and Private Universities) across the Country. \n2. CUET (PG) - 2027 will be conducted in the Computer Based Test (CBT) as per \nthe details given below: \nEvents Tentative Date(s) \nOnline registration and submission of Application \nForm \n21 December 2026 to 11 January \n2027(up to 11:50 PM) \nLast Date for successful transaction of application \nfee (through Credit /Debit Card/Net Banking/UPI) \n11 January 2027(up to 11:50 PM) \nLate submission of online application form with late fee of Rs. 500/- \nSubmission of online application Form with Late \nFee \n12-15 January 2027(up to 11:50 PM) \nCorrection in the Particulars in the online \nApplication Form  \n16-18 January 2027(up to 11:50 PM) \nIntimation of the cities of exam centres 10 February 2027 \nDownloading of the e-Admit Card from the NTA \nwebsite \n23 February 2027 \nDate of Examination 2nd March 2027 onwards \nDuration of Examination 90 minutes Each Paper \nExam Centre, Date and Shift Will be indicated on the e-Admit \nCard \nDisplay of Recorded Responses and Provisional \nAnswer- Keys on the Website for inviting \nchallenge(s) from Interested candidates. \nTo be notified later \nDeclaration of Result on the NTA website To be notified later \nWebsite(s) https://nta.gov.in/  &  \nhttps://nta.gov.in/exams/cuet-pg/  \nEmail ID cuet-pg@nta.ac.in  \nHelpline Number 011-40759000 / 011-69227700 \n \n \n \nNational Testing Agency (NTA), 5th Floor, Government of India Press Building, \nMinto Road, New Delhi - 110002 \n \n                Helpline Number: +011-69227700/ 011-40759000,  e-mail: cuet-pg@nta.ac.in, Website: https://nta.gov.in/exams/cuet-pg  \n3. The details of the programmes offered by Central Universities (CUs), State \nUniversities, and other participating Universities / Organizations are available on \ntheir respective websites as well as on https://nta.gov.in/exams/cuet-pg  \n \n4. Candidates must carefully refer to the eligibility requirements of the \nprogrammes offered by various Central Universities and participating universities \n/ organizations in this regard. The list of participating universities is dynamic. \nCandidates are advised to regularly visit NTA website(s) www.nta.gov.in , \nhttps://nta.gov.in/exams/cuet-pg   for the latest updates regarding the examination \nand participating universities. A total of 109 subjects is being offered in the CUET \n(PG) – 2027. \n5. For information on Programme/ Courses/ Discipline, Scheme, Timing, \neligibility, and other information, candidates are requested to please check the \nInformation Bulletin of CUET (PG) - 2027 available on the website: \nhttps://nta.gov.in/exams/cuet-pg   \n6. Important Instructions:  \n \na) Candidates can apply for CUET (PG)-2027 through the “Online” mode only from \nthe website https://nta.gov.in/exams/cuet-pg . \nb) The candidate should provide the required details to create My NTA Profile. After \nthe My NTA Profile is created, the candidate may select the CUET (PG) tab and fill \nin the Registration Form through MeriPehchaan/APAAR. After verification, the \ncandidate can proceed to complete the Registration Form, and an application \nnumber will be generated, which will be required for all future \nreference/correspondence. For subsequent logins, the candidate will be able to log \nin directly with the registered mobile number and the created password/OTP. \nc) Only one application is to be submitted by a candidate. Under no circumstances, \ncandidates will be allowed to fill more than one Application Form. Strict action \nwill be taken, even at a later stage, against such candidates who have filled more \nthan one Application Form. \nd) Candidates must strictly follow the instructions given in the Information Bulletin \non the NTA website. Candidates not complying with the instructions shall be \nsummarily disqualified.  \ne) Candidates must ensure that the e-mail address and Mobile Number provided in \nthe Online Application Form are their own or Parents/Guardians' only as all \ninformation/ communication will be sent by NTA through e-mail on the \nregistered e-mail address or SMS on the registered Mobile Number only.  \n \n \n \n \n",
-        "trace": [
-          "Skydive routed -> intent=admission, cat=admissions, field=Technical_PSU",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=punjab)",
-          "Harvested freejobalert.com (19327 chars, 4 official links extracted)",
           "Double-Verification consensus: 0/6 fields cross/official-verified",
-          "Parsed official PDF (5144 chars)",
-          "Stage1 OptionA succeeded (KEY3:gemini-flash-lite-latest)"
+          "Verified & parsed PDF (14000 chars)",
+          "Verified & parsed PDF (13723 chars)",
+          "Verified 5 working official links + 3 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "02 Jan 2027, 02:16:19 AM IST"
-      }
-    },
-    {
-      "id": "rev_580c771e57913e45",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_580c771e57913e45",
-        "trend_hash": "580c771e57913e45",
-        "slug": "ggsgh-senior-resident-recruitment-2027",
-        "title": "GGSGH Senior Resident Recruitment 2027",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "Office of the Medical Superintendent, Guru Gobind Singh Govt. Hospital (GGSGH)",
-        "state": "Delhi",
-        "short_summary": "Office of the Medical Superintendent, Guru Gobind Singh Govt. Hospital (GGSGH) has released the Recruitment 2027 notification for 4 Senior Resident posts. Interested candidates can appear for the walk-in interview on 6 January 2027.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "1 January 2027",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "6 January 2027",
-          "mains_exam_date": ""
-        },
-        "total_posts": "4",
-        "post_classifications": [
-          "Senior Resident (Radiology)",
-          "Senior Resident (Eye)"
-        ],
-        "eligibility": [
-          "MBBS with P.G. Degree/Diploma/DNB/ or three year experience in concerned specialty from a recognized university/Institution",
-          "Valid registration with Delhi Medical Council"
-        ],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "45 years",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [
-          "Original certificates"
-        ],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": [
-            {
-              "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf",
-              "label": "Download GGSGH notification PDF",
-              "role": "notification_pdf_url",
-              "http_status": 200,
-              "is_official": true,
-              "is_pdf_verified": true
-            }
-          ]
-        },
-        "verification_meta": {
-          "engine_used": "OptionA_6AI_gemini-3.5-flash-lite",
-          "double_verified": true,
-          "verification_score": 74,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 1,
-          "portals_crawled": [],
-          "portals_blocked": [],
-          "cross_verified_fields_count": 0,
-          "field_verification_badges": {},
-          "needs_manual_check": [
-            "category_wise_fees"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 31,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 08:06:23 PM IST",
-          "verified_epoch_ms": 1798814183940,
-          "trace": [
-            "Hop0 crawled source (22021 chars, 2 official links)",
-            "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-            "Double-Verification consensus: 0/0 fields cross/official-verified",
-            "Verified & parsed PDF (1 chars)",
-            "Verified 0 working official links + 1 official PDFs",
-            "Option A failed (CUTOFF_KEY:gemini-flash-lite-latest HTTP 503 (transient))",
-            "Option A Primary succeeded (CUTOFF_KEY:gemini-3.5-flash-lite)"
-          ],
-          "stage2_audited": true,
-          "stage2_score": 90,
-          "stage2_blockers": [
-            "Missing Verified Apply/Last Date"
-          ],
-          "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "GGSGH Senior Resident Recruitment 2027",
-        "organization": "Guru Gobind Singh Govt. Hospital",
-        "state": "Delhi",
-        "short_summary": "Office of the Medical Superintendent, Guru Gobind Singh Govt. Hospital (GGSGH) has released the Recruitment 2027 notification for Senior Resident posts. Candidates can appear for the walk-in interview on 6 January 2027.",
-        "qualification_summary": "MBBS with P.G. Degree/Diploma/DNB/ or three year experience in concerned specialty",
-        "total_posts": "4",
-        "post_classifications": [],
-        "eligibility": [
-          "MBBS with P.G. Degree/Diploma/DNB/ or three year experience in concerned specialty from a recognized university/Institution",
-          "Valid registration with Delhi Medical Council"
-        ],
-        "important_dates": {
-          "notification_release_date": "1 January 2027",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "6 January 2027",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "45 years",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf",
-        "verified_links": [],
-        "verified_pdfs": [
-          {
-            "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf",
-            "label": "Download GGSGH notification PDF",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "category_wise_fees"
-        ],
-        "resolved_reasons": [
-          "category_wise_fees"
-        ],
-        "remaining_reasons": [],
-        "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: GGSGH Senior Resident Recruitment 2027\n\nEXISTING SUMMARY: Office of the Medical Superintendent, Guru Gobind Singh Govt. Hospital (GGSGH) has released the Recruitment 2027 notification for 4 Senior Resident posts. Interested candidates can appear for the walk-in interview on 6 January 2027.\n\nEXISTING VERIFIED DATES:\nnotification_release_date: 1 January 2027\nprelims_exam_date: 6 January 2027\n\nEXISTING VERIFIED AGE LIMIT:\nmaximum_age: 45 years\n\nEXISTING VERIFIED ELIGIBILITY:\nMBBS with P.G. Degree/Diploma/DNB/ or three year experience in concerned specialty from a recognized university/Institution\nValid registration with Delhi Medical Council\n\nVERIFIED OFFICIAL PDF (https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf):\n1",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Parsed official PDF (1 chars)",
-          "Stage1 OptionA succeeded (KEY4:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 02:16:27 AM IST"
-      }
-    },
-    {
-      "id": "rev_40dcb364a33e6f0d",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_40dcb364a33e6f0d",
-        "trend_hash": "40dcb364a33e6f0d",
-        "slug": "odisha-government-announces-1-108-pharmacy-officer-jobs-b-pharm-d-pharm-candidates-eligible",
-        "title": "Odisha Government Announces 1,108 Pharmacy Officer Jobs, B.Pharm, D.Pharm Candidates Eligible",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "Odisha Sub-Ordinate Staff Selection Commission (OSSSC)",
-        "state": "Odisha",
-        "short_summary": "The Odisha Sub-Ordinate Staff Selection Commission (OSSSC) has announced 1,108 vacancies for Pharmacy Officer posts under the Health & Family Welfare Department, Government of Odisha.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "2026-12-30",
-          "apply_start_date": "2027-01-22",
-          "last_date": "2027-02-15",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "1,108",
-        "post_classifications": [
-          "Pharmacy Officer"
-        ],
-        "eligibility": [
-          "+2 Science Examination",
-          "Diploma in Pharmacy",
-          "Bachelor of Pharmacy (B.Pharm)",
-          "Valid registration with the Odisha Pharmacy Council",
-          "Fulfill prescribed Odia language requirements"
-        ],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21",
-          "maximum_age": "42",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 60,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "portals_crawled": [
-            "freejobalert.com"
-          ],
-          "portals_blocked": [],
-          "cross_verified_fields_count": 0,
-          "field_verification_badges": {
-            "total_posts": "SINGLE_PORTAL_EXTRACTED"
-          },
-          "needs_manual_check": [
-            "category_wise_fees",
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 31,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 08:06:29 PM IST",
-          "verified_epoch_ms": 1798814189266,
-          "trace": [
-            "Hop0 crawled source (10589 chars, 0 official links)",
-            "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-            "Harvested freejobalert.com (16789 chars, 0 official links extracted)",
-            "Double-Verification consensus: 0/1 fields cross/official-verified",
-            "Verified 0 working official links + 0 official PDFs",
-            "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-          ],
-          "stage2_audited": true,
-          "stage2_score": 90,
-          "stage2_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF"
-          ],
-          "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "Odisha Government Announces 1,108 Pharmacy Officer Jobs, B.Pharm, D.Pharm Candidates Eligible",
-        "organization": "Odisha Sub-Ordinate Staff Selection Commission (OSSSC)",
-        "state": "Odisha",
-        "short_summary": "The Odisha Sub-Ordinate Staff Selection Commission (OSSSC) has announced 1,108 vacancies for Pharmacy Officer posts under the Health & Family Welfare Department, Government of Odisha.",
-        "qualification_summary": "+2 Science Examination, Diploma in Pharmacy, Bachelor of Pharmacy (B.Pharm), Valid registration with the Odisha Pharmacy Council, Fulfill prescribed Odia language requirements",
-        "total_posts": "1,108",
-        "post_classifications": [
-          "Pharmacy Officer"
-        ],
-        "eligibility": [
-          "+2 Science Examination",
-          "Diploma in Pharmacy",
-          "Bachelor of Pharmacy (B.Pharm)",
-          "Valid registration with the Odisha Pharmacy Council",
-          "Fulfill prescribed Odia language requirements"
-        ],
-        "important_dates": {
-          "notification_release_date": "2026-12-30",
-          "apply_start_date": "2027-01-22",
-          "last_date": "2027-02-15",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21",
-          "maximum_age": "42",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "category_wise_fees",
-          "official_links"
-        ],
-        "resolved_reasons": [
-          "category_wise_fees"
-        ],
-        "remaining_reasons": [
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: Odisha Government Announces 1,108 Pharmacy Officer Jobs, B.Pharm, D.Pharm Candidates Eligible\n\nEXISTING SUMMARY: The Odisha Sub-Ordinate Staff Selection Commission (OSSSC) has announced 1,108 vacancies for Pharmacy Officer posts under the Health & Family Welfare Department, Government of Odisha.\n\nEXISTING VERIFIED DATES:\nnotification_release_date: 2026-12-30\napply_start_date: 2027-01-22\nlast_date: 2027-02-15\n\nEXISTING VERIFIED AGE LIMIT:\nminimum_age: 21\nmaximum_age: 42\n\nEXISTING VERIFIED ELIGIBILITY:\n+2 Science Examination\nDiploma in Pharmacy\nBachelor of Pharmacy (B.Pharm)\nValid registration with the Odisha Pharmacy Council\nFulfill prescribed Odia language requirements\n\nPORTAL SOURCE [1]:\nUP Police SI Online Form 2027 (1668 Vacancies) | IBPS RRB XIV Reserve List 2026 | UPSRTC Conductor Online Form 2026 (4087 Vacancy)\nUP Police Constable Online Form 2026 (2954 Vacancy) | RRB 35600 Group D Online Form 2027 | SER Act Apprentice Online Form 2026 27 (3565 Vacancy)\nMP Anganwadi AWW, AWH Online Form 2026 (3125 Vacancy) | RRC Western Railway Apprentice Online Form 2026 (6473 Vacancy) | RRC ER Various Posts Online Form 2026 (3304 Vacancy)\nCUET PG Registration 2027 | CA Intermediate Admit Card January 2027 | AP LAWCET 2026 Spot Round Counselling\nAISSEE Application Correction Window 2027 | WB HS Semester 4 Routine 2027 | HPBOSE HP Board 10th, 12th Date Sheet 2027\nCLAT Answer Key 2027 Out | IAT Exam Date 2027 | NEET SS Admit Card 2026 Out Free Job Alert 2027: Latest Govt Jobs & | Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nState Govt Jobs:\nOdisha\nKarnataka\nPunjab\nAndhra Pradesh\nWest Bengal\nChhattisgarh\nHimachal Pradesh\nJharkhand\nRajasthan\nBihar\nTelangana\nDelhi\nAN\nAR\nAS\nCH\nDD\nDN\nGA\nGJ\nHR\nJK\nKL\nLD\nMH\nML\nMN\nMP\nMZ\nNL\nPY\nSK\nTN\nTR\nUK\nUP\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDear users always type .Com after .Beware of duplicate websites with name. is India's leading government job notification portal, trusted by over 1 crore monthly visitors since 2011. Get daily updates on vacancies from UPSC, SSC, Railway (RRB), Banking (IBPS, SBI), State PSC, Police, Defence, and Teaching recruitment boards across all Indian states.\nFree Job Alert 2027: Latest Government Jobs, , Results & Admit Cards\nDownload\nMobile APP\nJoin WhatsApp\n3 Lakhs+ members\nTap to Join\n→\nAdd Add Now\nPreferred Source\nClick Checkbox →\nAdd Add Now\nPreferred Source\nClick Checkbox\nJoin WhatsApp\n3 Lakhs+ members\nTap to Join Today on LIVE\n123\nNew jobs\n1,054 posts · last 24 hrs\n0\nAdmit cards, results & keys\nlast 24 hrs\n671\nClosing this week\n12,349 posts\n1,901\nOpen jobs now\n1,19,540 posts\nClosing Soon\n2 DAYS LEFT\nUP Police SI Online Form 2026 (1668 Vacancies)\n4 DAYS LEFT\nASRB ICAR Various Technical Assistant Posts Online Form 2026 (1393 Vacancy)\n4 DAYS LEFT\nTNPSC CTSE Non Interview Post II Notification 2026 (1166 Vacancy)\n6 DAYS LEFT\nUPSRTC Conductor Online Form 2026 (4087 Vacancy)\nNew Updates\nToday's latest government job notifications and recruitment updates across India\nSER Act Apprentice Online Form 2026-27 (3565 Vacancy)\nOSSSC Junior Assistant Online Form 2026 (1712 Vacancy)\nOSSSC Pharmacy Officer Online Form 2026 (1108 Vacancy)\nRRB 35600 Group D Online Form 2027\nDSSSB Advt 07/2026 Online Form 2026 (1994 Vacancy)\nPSPCL Clerk Online Form 2026 (450 Vacancy)\nUIIC 400 Assistant Online Form 2026\nIndian Navy SSC Officer Online Form 2027 (270 Vacancy)\nIIT Delhi Non Teaching Online Form 2026 (200 Vacancy)\nNational Seeds Corporation 177 Trainee Online Form 2027\nNABARD Grade A Assistant Manager Notification OUT 2026-27\nBARC OCES DGFS Scientific Officer Online Form 2027\nView All\nUpcoming Last Date Alerts\n(671 jobs closing this week)\nView All →\nUP Police SI Online Form 2027 (1668 Vacancies)\nIBPS RRB XIV Reserve List 2026\nUPSRTC Conductor Online Form 2026 (4087 Vacancy)\nUP Police Constable Online Form 2026 (2954 Vacancy)\nRRB 35600 Group D Online Form 2027\nSER Act Apprentice Online Form 2026\n27 (3565 Vacancy)\nMP Anganwadi AWW, AWH Online Form 2026 (3125 Vacancy)\nRRC Western Railway Apprentice Online Form 2026 (6473 Vacancy)\nRRC ER Various Posts Online Form 2026 (3304 Vacancy)\nJobs by Education\n10TH (61,494 posts)\n8TH (543 posts)\n12TH (31,809 posts)\nDiploma (16,861 posts)\nITI (20,958 posts)\nB.Tech/B.E (13,859 posts)\nB.com (2,896 posts)\nAny Graduate (15,409 posts)\nAny Post Graduate (4,127 posts)\nView All\n1\nGet Free\nJob Alerts\n&\nEducation Updates\nby your state, qualification & Interest\nCreate Free Account\n›\nLogin\nJob Notifications\nLatest central and state government recruitment notifications with apply online links\nBECIL Various Posts Online Form 2027 (46 Vacancy)\nWAPCOS Various Posts Online Form 2026 (33 Vacancy)\nR",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (16884 chars, 0 official links extracted)",
-          "Double-Verification consensus: 0/1 fields cross/official-verified",
-          "Stage1 OptionA succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 02:16:32 AM IST"
-      }
-    },
-    {
-      "id": "rev_4aa6df2ed6097df8",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_4aa6df2ed6097df8",
-        "trend_hash": "4aa6df2ed6097df8",
-        "slug": "ceed-uceed-admit-card-2027-released-check-download-link-and-exam-schedule",
-        "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
-        "category": "Admit Card",
-        "intent": "admit_card",
-        "primary_cta": "Download Admit Card / City Slip",
-        "organization": "Garden Reach Shipbuilders & Engineers Limited (GRSE)",
-        "state": "All India",
-        "short_summary": "Garden Reach Shipbuilders & Engineers Limited (GRSE) has released the admit card for Journeyman and Driver (Vehicle) recruitment examination 2027.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "4 January 2027",
-          "admit_card_date": "4 January 2027",
-          "prelims_exam_date": "10 January 2027",
-          "mains_exam_date": ""
-        },
-        "total_posts": "58",
-        "post_classifications": [
-          "Journeyman",
-          "Driver (Vehicle) - Skilled Grade-III"
-        ],
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "admit_card_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 60,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "portals_crawled": [
-            "freejobalert.com"
-          ],
-          "portals_blocked": [],
-          "cross_verified_fields_count": 0,
-          "field_verification_badges": {
-            "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:last_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:admit_card_date": "SINGLE_PORTAL_EXTRACTED",
-            "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
-            "total_posts": "SINGLE_PORTAL_EXTRACTED"
-          },
-          "needs_manual_check": [
-            "official_links"
-          ],
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "trend_score": 66,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 05:38:46 PM IST",
-          "verified_epoch_ms": 1798805326642,
-          "trace": [
-            "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-            "Harvested freejobalert.com (14189 chars, 0 official links extracted)",
-            "Double-Verification consensus: 0/6 fields cross/official-verified",
-            "Verified 0 working official links + 0 official PDFs",
-            "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-          ],
-          "stage2_audited": true,
-          "stage2_score": 70,
-          "stage2_blockers": [
-            "Missing Verified Official Working Link / PDF"
-          ],
-          "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "admit_card",
-        "db_category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "admit_cards",
-          "allowed_dates": [
-            "notification_release_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
-        "organization": "Garden Reach Shipbuilders & Engineers Limited (GRSE)",
-        "state": "All India",
-        "short_summary": "Garden Reach Shipbuilders & Engineers Limited (GRSE) has released the admit card for Journeyman and Driver (Vehicle) recruitment examination 2027.",
-        "qualification_summary": "As per notification",
-        "total_posts": "58",
-        "post_classifications": [
-          "Journeyman",
-          "Driver (Vehicle)"
-        ],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "4 January 2027",
-          "admit_card_date": "4 January 2027",
-          "prelims_exam_date": "10 January 2027",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [
-          "Written Test Admit Card",
-          "Valid ID Proof"
-        ],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
-        "original_reasons": [
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: CEED, UCEED Admit Card 2027 released: Check download link and exam schedule\n\nEXISTING SUMMARY: Garden Reach Shipbuilders & Engineers Limited (GRSE) has released the admit card for Journeyman and Driver (Vehicle) recruitment examination 2027.\n\nEXISTING VERIFIED DATES:\nnotification_release_date: 4 January 2027\nadmit_card_date: 4 January 2027\nprelims_exam_date: 10 January 2027\n\nPORTAL SOURCE [1]:\nParticulars | Details\nOrganisation Name | Garden Reach Shipbuilders & Engineers Limited (GRSE)\nEmployment Notification Number | 2026/05 (J&OP)\nPost Name | Journeyman and Driver (Vehicle) - Skilled Grade-III\nTotal Vacancies | 58\nJourneyman Vacancies | 55\nDriver (Vehicle) Vacancies | 3\nAdmit Card Release Date | 4 January 2027\nAdmit Card Status | To Be Released\nWritten Exam Date | 10 January 2027\nExam Mode | Offline - OMR-Based Written Test\nExam Duration | 2 Hours\nTotal Questions | 100\nMaximum Marks | 100\nExam Centres | Kolkata and Ranchi, subject to official allotment\nSelection Process | Written Test, Document Verification and Practical (Trade) Test\nOfficial Website | grse.in\nParticulars | Important Links\nGRSE Journeyman and Driver Admit Card 2026-27 | Download Admit Card (From 4 January 2027)\nGRSE Recruitment Portal | Click Here\nGRSE Journeyman Recruitment Notification PDF | Download PDF\nGRSE Journeyman Written Test Syllabus | Download PDF\nOfficial Exam Date and Recruitment Updates | Check Here\nEvent | Date\nOnline Application Start Date | 30 October 2026\nOnline Application Last Date | 28 November 2026\nWritten Exam Admit Card Release Date | 4 January 2027\nWritten Examination Date | 10 January 2027\nPost Name | Vacancies\nJourneyman (Various Trades) | 55\nDriver (Vehicle) - Skilled Grade-III | 3\nTotal | 58\nPart | Subject | Marks\nPart I | Trade-Specific Subject Knowledge | 80\nPart II | General Knowledge, General Aptitude, Reasoning, Mental Ability and Numerical Ability | 20\nTotal | 100\nCategory | Journeyman | Driver (Vehicle)\nGeneral Qualifying Standard | 50% | 40%\nSC/ST/OBC | 45% | 35% for OBC\nPwBD | 40% | 30% GRSE Journeyman Admit Card 2026-27 - Download Call Letter for January 10 Exam Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nGRSE Journeyman Admit Card 2026-27 - Download Call Letter for January 10 Exam\nUpdated\nDecember 31, 2026 03:33 PM\nby\nJ Divya\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nGRSE Journeyman Admit Card 2026-27 will be released on 4 January 2027 for the written exam on 10 January. Check the call letter download link at grse.in.\nGarden Reach Shipbuilders & Engineers Limited (GRSE) will release the GRSE Journeyman Admit Card 2026-27 on 4 January 2027 for recruitment to 58 Journeyman and Driver (Vehicle) vacancies under Employment Notification No. 2026/05 (J&OP). Candidates who applied for the recruitment can download their written examination admit cards through the official website, grse.in.\nThe GRSE Journeyman and Driver written examination is scheduled to be conducted on 10 January 2027 (Sunday). The examination will be conducted in pen-and-paper mode using OMR answer sheets. Candidates can check the admit card download link, examination schedule, qualifying marks and important instructions below.\nGRSE Journeyman Admit Card 2026 - Overview\nGRSE has officially announced the written examination date and admit card release schedule for the Journeyman and Driver recruitment examination.\nParticulars\nDetails\nOrganisation Name\nGarden Reach Shipbuilders & Engineers Limited (GRSE)\nEmployment Notification Number\n2026/05 (J&OP)\nPost Name\nJourneyman and Driver (Vehicle) - Skilled Grade-III\nTotal Vacancies\n58\nJourneyman Vacancies\n55\nDriver (Vehicle) Vacancies\n3\nAdmit Card Release Date\n4 January 2027\nAdmit Card Status\nTo Be Released\nWritten Exam Date\n10 January 2027\nExam Mode\nOffline - OMR-Based Written Test\nExam Duration\n2 Hours\nTotal Questions\n100\nMaximum Marks\n100\nExam Centres\nKolkata and Ranchi, subject to official allotment\nSelection Process\nWritten Test, Document Verification and Practical (Trade) Test\nOf",
-        "trace": [
-          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Technical_PSU",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (14190 chars, 0 official links extracted)",
-          "Double-Verification consensus: 0/6 fields cross/official-verified",
-          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 02:16:38 AM IST"
+        "repaired_at_ist": "02 Jan 2027, 04:06:01 AM IST"
       }
     }
   ]

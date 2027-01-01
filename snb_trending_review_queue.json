@@ -1,20 +1,107 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 02:17:37 AM IST",
-  "last_synced_epoch_ms": 1798835904539,
+  "last_synced_ist": "02 Jan 2027, 04:06:20 AM IST",
+  "last_synced_epoch_ms": 1798842962206,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 84,
-  "added_this_run": 12,
+  "total_pending_review": 85,
+  "added_this_run": 3,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
-    "total_trending_raw": 218,
+    "total_trending_raw": 226,
     "skipped_live": 12,
-    "skipped_in_review": 9,
+    "skipped_in_review": 8,
     "skipped_blog": 1,
-    "skipped_processed": 32
+    "skipped_processed": 44
   },
   "items": [
+    {
+      "id": "rev_637b090fb37c693b",
+      "trend_hash": "637b090fb37c693b",
+      "slug": "vbspu-recruitment-2027-walk-in-for-7-vacancies",
+      "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "VBSPU Recruitment 2027:",
+      "state": "All India",
+      "short_summary": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "7",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 60,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:05:54 AM IST",
+        "verified_epoch_ms": 1798842954677,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:06:20 AM IST"
+      }
+    },
     {
       "id": "rev_f5c9bad90c4fdf2c",
       "trend_hash": "f5c9bad90c4fdf2c",
@@ -6911,6 +6998,9 @@
     "8b82b11fa6f73608": 1798835885,
     "ba1df3b745d8af14": 1798835889,
     "9bd5387c6787be6f": 1798835898,
-    "1e02c40cb0c3f2ac": 1798835903
+    "1e02c40cb0c3f2ac": 1798835903,
+    "1483d0d6a6df22cd": 1798842949,
+    "637b090fb37c693b": 1798842954,
+    "d9d7de37a08e3436": 1798842961
   }
 }

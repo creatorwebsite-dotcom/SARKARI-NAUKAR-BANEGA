@@ -1,72 +1,53 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 02:17:37 AM IST",
+  "audited_at_ist": "02 Jan 2027, 04:06:20 AM IST",
   "dry_run": false,
-  "items_audited": 6,
+  "items_audited": 3,
   "summary": {
-    "auto_published_live_count": 1,
+    "auto_published_live_count": 2,
     "auto_published_ids": [
-      "rev_76cbb7ea26e6348c"
+      "rev_1483d0d6a6df22cd",
+      "rev_d9d7de37a08e3436"
     ],
-    "held_in_review_count": 5,
-    "total_live_portal_posts": 191,
+    "held_in_review_count": 1,
+    "total_live_portal_posts": 189,
     "part_counts": {
-      "part1_latest": 43,
-      "part2_results_admit": 112,
-      "part3_keys_syl_adm": 36
+      "part1_latest": 42,
+      "part2_results_admit": 114,
+      "part3_keys_syl_adm": 33
     }
   },
   "published_posts": [
     {
-      "id": "rev_76cbb7ea26e6348c",
-      "title": "Telangana Police Constable Answer Key 2027 Out at tgprb.in: Download PWT Key PDF & Raise Objections",
-      "category": "answer_keys",
-      "link": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-      "all_links_count": 2,
-      "pattern_rows": 0,
-      "syllabus_cards": 0,
-      "prep_cards": 0
+      "id": "rev_1483d0d6a6df22cd",
+      "title": "DSSSB Caretaker Result 2026",
+      "category": "results",
+      "link": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf",
+      "all_links_count": 3,
+      "pattern_rows": 1,
+      "syllabus_cards": 4,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_d9d7de37a08e3436",
+      "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Check Key Differences, Purpose, Uses & Details",
+      "category": "admit_cards",
+      "link": "https://jeemain.nta.nic.in/",
+      "all_links_count": 8,
+      "pattern_rows": 3,
+      "syllabus_cards": 3,
+      "prep_cards": 4
     }
   ],
   "held_posts": [
     {
-      "id": "rev_d2b5ee3a7a084e89",
-      "title": "JEE Main 2027 42 Percentile: What’s Next? Check Rank and College Options",
-      "score": 90,
+      "id": "rev_637b090fb37c693b",
+      "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+      "score": 70,
       "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
         "Missing Verified Age Limit & Relaxation"
-      ]
-    },
-    {
-      "id": "rev_b690475a7666be21",
-      "title": "Central University of Punjab Invites Applications for 50 PG Programmes through CUET (PG) 2027",
-      "score": 90,
-      "blockers": [
-        "Missing Verified Age Limit & Relaxation"
-      ]
-    },
-    {
-      "id": "rev_580c771e57913e45",
-      "title": "GGSGH Senior Resident Recruitment 2027",
-      "score": 90,
-      "blockers": [
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "rev_40dcb364a33e6f0d",
-      "title": "Odisha Government Announces 1,108 Pharmacy Officer Jobs, B.Pharm, D.Pharm Candidates Eligible",
-      "score": 90,
-      "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_4aa6df2ed6097df8",
-      "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
-      "score": 75,
-      "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF"
       ]
     }
   ]
