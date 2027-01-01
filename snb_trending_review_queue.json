@@ -1,20 +1,501 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 07:51:47 PM IST",
-  "last_synced_epoch_ms": 1798806951614,
+  "last_synced_ist": "01 Jan 2027, 08:08:22 PM IST",
+  "last_synced_epoch_ms": 1798814189898,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 87,
-  "added_this_run": 0,
+  "total_pending_review": 88,
+  "added_this_run": 6,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 19,
+    "skipped_live": 20,
     "skipped_in_review": 14,
     "skipped_blog": 4,
-    "skipped_processed": 61
+    "skipped_processed": 56
   },
   "items": [
+    {
+      "id": "rev_d2b5ee3a7a084e89",
+      "trend_hash": "d2b5ee3a7a084e89",
+      "slug": "jee-main-2027-42-percentile-what-s-next-check-rank-and-college-options",
+      "title": "JEE Main 2027 42 Percentile: What’s Next? Check Rank and College Options",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "National Testing Agency (NTA)",
+      "state": "All India",
+      "short_summary": "Details regarding JEE Main 2027 including exam dates, city intimation, and syllabus for Session 1 and Session 2.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 30, 2026",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "28 January 2027"
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": "Online (UPI / Debit Card / Credit Card / Net Banking)"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+          "official_website": "https://jeemain.nta.nic.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jeemain.nta.nic.in/",
+            "label": "jeemain.nta.nic.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+            "label": "JEE Main Information Bulletin 2027",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.nta.gov.in/",
+            "label": "NTA Official Website",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://nta.ac.in/",
+            "label": "National Testing Agency",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
+            "label": "Click to Download",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+            "label": "Syllabus",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+            "label": "Information Bulletin",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf",
+            "label": "FAQ",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 94,
+        "working_official_links_count": 4,
+        "verified_pdfs_count": 4,
+        "portals_crawled": [
+          "freejobalert.com",
+          "OFFICIAL:jeemain.nta.nic.in",
+          "OFFICIAL:nta.gov.in",
+          "OFFICIAL:nta.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 60,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:06:01 PM IST",
+        "verified_epoch_ms": 1798814161896,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 3 official hits (state=all)",
+          "Harvested freejobalert.com (18825 chars, 4 official links extracted)",
+          "Official portal verified & parsed (jeemain.nta.nic.in)",
+          "Official portal verified & parsed (nta.gov.in)",
+          "Official portal verified & parsed (nta.gov.in)",
+          "Double-Verification consensus: 0/3 fields cross/official-verified",
+          "Verified & parsed PDF (14000 chars)",
+          "Verified & parsed PDF (13723 chars)",
+          "Verified 4 working official links + 4 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
+      }
+    },
+    {
+      "id": "rev_b690475a7666be21",
+      "trend_hash": "b690475a7666be21",
+      "slug": "central-university-of-punjab-invites-applications-for-50-pg-programmes-through-cuet-pg-2027",
+      "title": "Central University of Punjab Invites Applications for 50 PG Programmes through CUET (PG) 2027",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "National Testing Agency (NTA)",
+      "state": "All India",
+      "short_summary": "National Testing Agency (NTA) has started CUET PG 2027 registration for admission to postgraduate programmes across participating universities.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "21 December 2026",
+        "apply_start_date": "21 December 2026",
+        "last_date": "11 January 2027",
+        "extended_date": "",
+        "admit_card_date": "23 February 2027",
+        "prelims_exam_date": "2 March 2027"
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": "Online (Credit Card / Debit Card / Net Banking / UPI)"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "https://nta.gov.in/exams/cuet-pg/",
+          "notification_pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+          "official_website": "https://nta.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://nta.gov.in/exams/cuet-pg/",
+            "label": "CUET PG Registration 2027 - Apply Online",
+            "role": "apply_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://nta.gov.in/",
+            "label": "NTA Official Website",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+            "label": "CUET PG 2027 Notification PDF - Download Here",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 100,
+        "working_official_links_count": 2,
+        "verified_pdfs_count": 2,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:admit_card_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:06:16 PM IST",
+        "verified_epoch_ms": 1798814176071,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=punjab)",
+          "Harvested freejobalert.com (19327 chars, 4 official links extracted)",
+          "Double-Verification consensus: 0/6 fields cross/official-verified",
+          "Verified & parsed PDF (5143 chars)",
+          "Verified 2 working official links + 2 official PDFs",
+          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
+      }
+    },
+    {
+      "id": "rev_580c771e57913e45",
+      "trend_hash": "580c771e57913e45",
+      "slug": "ggsgh-senior-resident-recruitment-2027",
+      "title": "GGSGH Senior Resident Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Office of the Medical Superintendent, Guru Gobind Singh Govt. Hospital (GGSGH)",
+      "state": "Delhi",
+      "short_summary": "Office of the Medical Superintendent, Guru Gobind Singh Govt. Hospital (GGSGH) has released the Recruitment 2027 notification for 4 Senior Resident posts. Interested candidates can appear for the walk-in interview on 6 January 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "1 January 2027",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "6 January 2027",
+        "mains_exam_date": ""
+      },
+      "total_posts": "4",
+      "post_classifications": [
+        "Senior Resident (Radiology)",
+        "Senior Resident (Eye)"
+      ],
+      "eligibility": [
+        "MBBS with P.G. Degree/Diploma/DNB/ or three year experience in concerned specialty from a recognized university/Institution",
+        "Valid registration with Delhi Medical Council"
+      ],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "45 years",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [
+        "Original certificates"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": [
+          {
+            "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_97.pdf",
+            "label": "Download GGSGH notification PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-3.5-flash-lite",
+        "double_verified": true,
+        "verification_score": 74,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 1,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "category_wise_fees"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 31,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:06:23 PM IST",
+        "verified_epoch_ms": 1798814183940,
+        "trace": [
+          "Hop0 crawled source (22021 chars, 2 official links)",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified & parsed PDF (1 chars)",
+          "Verified 0 working official links + 1 official PDFs",
+          "Option A failed (CUTOFF_KEY:gemini-flash-lite-latest HTTP 503 (transient))",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-3.5-flash-lite)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
+      }
+    },
+    {
+      "id": "rev_40dcb364a33e6f0d",
+      "trend_hash": "40dcb364a33e6f0d",
+      "slug": "odisha-government-announces-1-108-pharmacy-officer-jobs-b-pharm-d-pharm-candidates-eligible",
+      "title": "Odisha Government Announces 1,108 Pharmacy Officer Jobs, B.Pharm, D.Pharm Candidates Eligible",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Odisha Sub-Ordinate Staff Selection Commission (OSSSC)",
+      "state": "Odisha",
+      "short_summary": "The Odisha Sub-Ordinate Staff Selection Commission (OSSSC) has announced 1,108 vacancies for Pharmacy Officer posts under the Health & Family Welfare Department, Government of Odisha.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "2026-12-30",
+        "apply_start_date": "2027-01-22",
+        "last_date": "2027-02-15",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1,108",
+      "post_classifications": [
+        "Pharmacy Officer"
+      ],
+      "eligibility": [
+        "+2 Science Examination",
+        "Diploma in Pharmacy",
+        "Bachelor of Pharmacy (B.Pharm)",
+        "Valid registration with the Odisha Pharmacy Council",
+        "Fulfill prescribed Odia language requirements"
+      ],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "21",
+        "maximum_age": "42",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "category_wise_fees",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 31,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:06:29 PM IST",
+        "verified_epoch_ms": 1798814189266,
+        "trace": [
+          "Hop0 crawled source (10589 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (16789 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/1 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 08:08:22 PM IST"
+      }
+    },
     {
       "id": "rev_4aa6df2ed6097df8",
       "trend_hash": "4aa6df2ed6097df8",
@@ -6022,200 +6503,6 @@
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
         ]
       }
-    },
-    {
-      "id": "rev_af3c4c3750b37c45",
-      "trend_hash": "af3c4c3750b37c45",
-      "slug": "ap-district-court-notification-2027-out-for-2060-office-subordinate-typist-more-posts-apply-onli",
-      "title": "AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "AP District Court",
-      "state": "All India",
-      "short_summary": "AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 66,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:36:41 PM IST",
-        "verified_epoch_ms": 1798740401392,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_8d3c6a9def4b3030",
-      "trend_hash": "8d3c6a9def4b3030",
-      "slug": "neet-pa-2026-result-declared-956-candidates-clear-first-pre-ayurveda-entrance-exam-details-here",
-      "title": "NEET-PA 2026 result declared: 956 candidates clear first Pre-Ayurveda entrance exam; details here",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "NEET-PA 2026 result",
-      "state": "All India",
-      "short_summary": "NEET-PA 2026 result declared: 956 candidates clear first Pre-Ayurveda entrance exam; details here — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 66,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:12 PM IST",
-        "verified_epoch_ms": 1798740432951,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_835872344a7cb605",
-      "trend_hash": "835872344a7cb605",
-      "slug": "clat-2027-rank-inflation-what-will-a-revised-answer-key-actually-change",
-      "title": "CLAT 2027 Rank Inflation: What Will a Revised Answer Key Actually Change?",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "CLAT",
-      "state": "All India",
-      "short_summary": "Details regarding the CLAT 2027 revised answer key and its impact on rank inflation.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 60,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:37:18 PM IST",
-        "verified_epoch_ms": 1798740438786,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B Backup LLM succeeded (gemini-flash-latest)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6334,6 +6621,12 @@
     "2080dae2450dfc8e": 1798805370,
     "5e5f0b471680823c": 1798805375,
     "8ec997a76819931f": 1798805380,
-    "63f2047172265375": 1798805386
+    "63f2047172265375": 1798805386,
+    "d9e36b5ae0a2410b": 1798814149,
+    "d2b5ee3a7a084e89": 1798814161,
+    "fda03d3dc6aec7d9": 1798814171,
+    "b690475a7666be21": 1798814176,
+    "580c771e57913e45": 1798814183,
+    "40dcb364a33e6f0d": 1798814189
   }
 }
