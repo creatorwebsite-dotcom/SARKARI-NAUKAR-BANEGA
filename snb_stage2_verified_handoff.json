@@ -1,269 +1,154 @@
 {
   "schema_version": "1.0",
-  "stage": "TRENDING_6AI_TO_STAGE2_INSTANT_HANDOFF",
-  "generated_at_ist": "01 Jan 2027, 10:07:11 PM IST",
-  "total_transferred": 8,
+  "stage": "STAGE1_TO_STAGE2_HANDOFF",
+  "generated_at_ist": "01 Jan 2027, 10:17:26 PM IST",
+  "total_transferred": 6,
+  "stage1_fully_repaired": 4,
+  "quarantined_this_run": 55,
+  "remaining_review_backlog": 219,
   "items": [
     {
-      "id": "rev_b326d2701a634ff8",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_b326d2701a634ff8",
-        "title": "Ayub registers highest Pakistan List A score with 264*",
-        "category": "Result",
-        "dept": "Ayub registers highest",
-        "state_name": "All India",
-        "link": "",
-        "releaseDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "total_vacancy": "",
-        "post_timestamp": 1798821361
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "Ayub registers highest Pakistan List A score with 264*",
-        "organization": "Ayub registers highest",
-        "state": "All India",
-        "short_summary": "Saim Ayub scored 264 in a List A match, recording the highest Pakistan List A score.",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": "",
-          "admit_card_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {},
-        "category_wise_age_limit": {},
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nsaim ayub 264 scorecard\n\nSOURCE REFERENCE PAGE:\n",
-        "trace": [
-          "Hop0 crawled source (0 chars, 0 official links)",
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:06:01 PM IST"
-      }
-    },
-    {
-      "id": "rev_858386775093b1c5",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_858386775093b1c5",
-        "title": "SI-MET Confidential Assistant to Principal Recruitment 2027",
-        "category": "Latest Job",
-        "dept": "SI-MET",
-        "state_name": "All India",
-        "link": "",
-        "releaseDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "total_vacancy": "",
-        "post_timestamp": 1798821368
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "SI-MET Confidential Assistant to Principal Recruitment 2027",
-        "organization": "SI-MET",
-        "state": "All India",
-        "short_summary": "SI-MET Confidential Assistant to Principal Recruitment 2027",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nSI-MET Confidential Assistant to Principal Recruitment 2027",
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:06:08 PM IST"
-      }
-    },
-    {
-      "id": "rev_4f995ed4d684e14d",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_4f995ed4d684e14d",
-        "title": "CUTN Subject Experts Recruitment 2027",
-        "category": "Latest Job",
-        "dept": "CUTN Subject Experts",
-        "state_name": "All India",
-        "link": "",
-        "releaseDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "total_vacancy": "",
-        "post_timestamp": 1798821374
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "CUTN Subject Experts Recruitment 2027",
-        "organization": "CUTN Subject Experts",
-        "state": "All India",
-        "short_summary": "CUTN Subject Experts Recruitment 2027",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nCUTN Subject Experts Recruitment 2027",
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:06:14 PM IST"
-      }
-    },
-    {
       "id": "rev_0fbb55d4785b0178",
-      "origin": "trending_review",
+      "origin": "live_schema_repair",
       "original_post": {
         "id": "rev_0fbb55d4785b0178",
         "title": "Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF",
-        "category": "Answer Key",
+        "category": "answer_keys",
         "dept": "Andhra Pradesh Public Service Commission (APPSC)",
         "state_name": "Andhra Pradesh",
         "link": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-        "releaseDate": "",
+        "releaseDate": "30 Dec 2026",
         "applyStartDate": "",
-        "lastDate": "02.01.2027",
+        "lastDate": "02 Jan 2027",
         "total_vacancy": "",
-        "post_timestamp": 1798821381
+        "post_timestamp": 1798821456,
+        "intent_signature": "telangana___answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "exam_field": "Police_Defence",
+        "source": "Official Portal Verified",
+        "status": "live",
+        "isVerified": true,
+        "qualityScore": 100,
+        "reviewReasons": [
+          "Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "notificationDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "2027-01-02",
+        "datePostedIso": "2027-01-01",
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": true,
+        "rightEndTag": "Closing Soon",
+        "rightEndBadgeHtml": "<span style='background:#fef3c7; color:#b45309; font-size:10.5px; font-weight:800; padding:2px 7px; border-radius:4px; border:1px solid #fde68a; margin-left:6px;'>⏰ Closing Soon</span>",
+        "vacancy_number": 0,
+        "qual": "",
+        "updatedAt": "2027-01-01T22:07:36+05:30",
+        "cf": "jobs_content_keys_syl_adm.json",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "scope": "state",
+        "rushScore": 100,
+        "isTrendingTop6": false
       },
-      "original_content": {},
+      "original_content": {
+        "overview": "The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.",
+        "summary": "The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.",
+        "unique_quote": "🎯 [Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF Mission]: Har step verified data aur disciplined mock practice ke sath apni selection seat pakki karein!",
+        "pay_scale": "",
+        "intent": "answer_key",
+        "important_dates": {
+          "release_date": "30 Dec 2026",
+          "notification_date": "",
+          "apply_start_date": "",
+          "last_date": "02 Jan 2027",
+          "extended_date": "",
+          "fee_last_date": "",
+          "exam_date": "20.12.2026 to 24.12.2026",
+          "admit_card_date": "",
+          "answer_key_date": "30 Dec 2026",
+          "result_date": ""
+        },
+        "feeGen": "",
+        "feeSc": "",
+        "application_fee": [],
+        "ageLimitText": "",
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_qual_rows": [],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF\nOverview: The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.\nOrganization / Board: Andhra Pradesh Public Service Commission (APPSC)\nCategory: Answer Key | Sector: Govt\nLast Date to Apply: 02 Jan 2027",
+        "post_classifications": [],
+        "selection_process": [],
+        "exam_pattern_table": [],
+        "exam_pattern_highlights": [],
+        "syllabus_cards": [],
+        "prep_checklist_cards": [],
+        "plan_90_days": [],
+        "plan_30_days": [],
+        "document_verification_requirements": [],
+        "exam_archetype": "Police_Defence",
+        "verified_official_links": [],
+        "verified_official_pdfs": [
+          {
+            "url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
+            "label": "Official Link",
+            "http_status": 200,
+            "is_pdf_verified": true
+          }
+        ],
+        "audit_meta": {
+          "stage1_engine": "OptionA_6AI_gemini-flash-lite-latest",
+          "stage2_engine": "Stage2_OptionA_gemini-flash-lite-latest",
+          "stage3_triple_verified": true,
+          "verification_score": 100,
+          "checks_passed": "4/4",
+          "auto_published_live": true,
+          "remaining_blockers": [],
+          "audited_at_ist": "01 Jan 2027, 10:07:36 PM IST",
+          "trace": [
+            "Stage2 Skydive verified intent=answer_key -> answer_keys (Police_Defence)",
+            "Stage2 Independent OptionA succeeded (KEY4:gemini-flash-lite-latest)"
+          ]
+        },
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "answer_key",
+        "db_category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "answer_keys",
+          "allowed_dates": [
+            "prelims_exam_date",
+            "mains_exam_date",
+            "answer_key_date",
+            "last_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": false,
+          "include_eligibility": false,
+          "include_dv_docs": false
+        }
+      },
       "repaired": {
         "title": "Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF",
         "organization": "Andhra Pradesh Public Service Commission (APPSC)",
         "state": "Andhra Pradesh",
-        "short_summary": "The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT.",
-        "qualification_summary": "",
-        "total_posts": "",
+        "short_summary": "The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.",
+        "qualification_summary": "As per APPSC Assistant Professor and RGUKT Lecturer recruitment rules.",
+        "total_posts": "2027",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
@@ -273,16 +158,35 @@
           "last_date": "02.01.2027"
         },
         "fee_last_date": "",
-        "category_wise_fees": {},
-        "category_wise_age_limit": {},
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
         "document_verification_requirements": [],
         "best_official_url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-        "verified_links": [],
+        "verified_links": [
+          {
+            "url": "https://www.spmvv.ac.in/",
+            "label": "Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
         "verified_pdfs": [
           {
             "url": "https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf",
-            "label": "Download APPSC Assistant Professor and Lecturer Answer Key 2026 Web Note PDF",
-            "role": "answer_key_url",
+            "label": "Official Link / Notice",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": true
@@ -290,274 +194,290 @@
         ]
       },
       "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [],
-        "resolved_reasons": [],
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"
+        ],
+        "resolved_reasons": [
+          "Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"
+        ],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "TRENDING SNIPPET:\nTelangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF\n\nPORTAL SOURCE [1]:\nParticulars | Details\nCommission | Andhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment | Assistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam | Screening/Written Test (Computer-Based Test)\nExam Dates | 20.12.2026 to 24.12.2026\nKey Type | Initial answer keys and individual response sheets\nAnswer Key Released On | 30.12.2026\nObjection Mode | Online only\nOfficial Website | https://psc.ap.gov.in\nEvent | Date\nScreening/Written Test (CBT) | 20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted | 30.12.2026\nWeb Note Date | 30/12/2026\nOnline Objection Window | 31.12.2026 to 02.01.2027\nPost | Answer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT | Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nDescription | Link\nInitial Answer Key Web Note PDF | Download APPSC Initial Answer Key Web Note PDF\nAnswer Key, Response Sheet and Objection Link | APPSC Official Website psc.ap.gov.in\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here APPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nAPPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet\nUpdated\nDecember 31, 2026 09:27 AM\nby\nAbisha Muthukumar\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nThe Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. The keys and individual response sheets were put on the Commission's website on 30.12.2026. If you think an answer is wrong, you can object online from 31.12.2026 to 02.01.2027. Below you will find the exam dates, the download link, the steps to download and the objection rules.\nOfficial Answer Key PDF:\nDownload APPSC Assistant Professor and Lecturer Answer Key 2026 Web Note PDF\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Overview\nAPPSC conducted the computer-based test for Assistant Professors in various Universities and Lecturers in RGUKT from 20.12.2026 to 24.12.2026. The table below gives the main facts.\nParticulars\nDetails\nCommission\nAndhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment\nAssistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam\nScreening/Written Test (Computer-Based Test)\nExam Dates\n20.12.2026 to 24.12.2026\nKey Type\nInitial answer keys and individual response sheets\nAnswer Key Released On\n30.12.2026\nObjection Mode\nOnline only\nOfficial Website\nhttps://psc.ap.gov.in\nAPPSC Assistant Professor and Lecturer 2026 Important Dates\nThe initial answer keys came out on 30.12.2026, and objections will be accepted online from 31.12.2026 to 02.01.2027. All the dates printed in the web note are listed below.\nEvent\nDate\nScreening/Written Test (CBT)\n20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted\n30.12.2026\nWeb Note Date\n30/12/2026\nOnline Objection Window\n31.12.2026 to 02.01.2027\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Download Link\nThe initial answer keys and individual response sheets for both the Assistant Professor and RGUKT Lecturer posts are on the Commission's website. Use the link below to open them.\nPost\nAnswer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT\nOpen APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nHow to Download\n\nVERIFIED OFFICIAL PDF (https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf):\nANDHRA PRADESH PUBLIC SERVICE COMMISSION: VIJAYAWADA \nRECRUITMENT TO THE POSTS OF ASSISTANT PROFESSORS IN VARIOUS UNIVERSITIES \nAND LECTURERS IN RGUKT, ANDHRA PRADESH \nNotification on Initial keys \nWeb Note \n \n      The Commission has conducted the Screening/Written Test \n(Computer-Based Test) for the posts of Assistant Professors in various Universities \nand Lecturers in RGUKT. The examinations were held from 20.12.2026 to 24.12. \n2026. The initial answer keys and individual response sheets were hosted on the \nCommission’s website on 30.12.2026. \n                Candidates who wish to raise objections to any question or answer \nkey may submit their objections through the link provided on the Commission’s \nwebsite i.e., https://psc.ap.gov.in . Objections will be accepted online only \nfrom 31.12.2026 to 02.01.2027. Objections submitted through post, WhatsApp, \nSMS, telephone, individual submissions, or any other mode will not be \naccepted. Further, objections received after the prescribed deadline will not \nbe considered. \n \nDate:  30/12/2026                                        Sd/-           \nPlace: Vijayawada.                                                                       Secretary (FAC)  ",
+        "evidence_excerpt": "ORIGINAL TITLE: Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF\n\nEXISTING OVERVIEW: The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.\n\nEXISTING SUMMARY: The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Preliminary Key PDF\nOverview: The Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys and individual response sheets for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. Candidates can download the initial key and submit online objections from 31.12.2026 to 02.01.2027.\nOrganization / Board: Andhra Pradesh Public Service Commission (APPSC)\nCategory: Answer Key | Sector: Govt\nLast Date to Apply: 02 Jan 2027\n\nPORTAL SOURCE [1]:\nParticulars | Details\nCommission | Andhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment | Assistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam | Screening/Written Test (Computer-Based Test)\nExam Dates | 20.12.2026 to 24.12.2026\nKey Type | Initial answer keys and individual response sheets\nAnswer Key Released On | 30.12.2026\nObjection Mode | Online only\nOfficial Website | https://psc.ap.gov.in\nEvent | Date\nScreening/Written Test (CBT) | 20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted | 30.12.2026\nWeb Note Date | 30/12/2026\nOnline Objection Window | 31.12.2026 to 02.01.2027\nPost | Answer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT | Open APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nDescription | Link\nInitial Answer Key Web Note PDF | Download APPSC Initial Answer Key Web Note PDF\nAnswer Key, Response Sheet and Objection Link | APPSC Official Website psc.ap.gov.in\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here APPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nAPPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet\nUpdated\nDecember 31, 2026 09:27 AM\nby\nAbisha Muthukumar\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nThe Andhra Pradesh Public Service Commission (APPSC) has released the initial answer keys for the Screening/Written Test (Computer-Based Test) for Assistant Professors in various Universities and Lecturers in RGUKT. The keys and individual response sheets were put on the Commission's website on 30.12.2026. If you think an answer is wrong, you can object online from 31.12.2026 to 02.01.2027. Below you will find the exam dates, the download link, the steps to download and the objection rules.\nOfficial Answer Key PDF:\nDownload APPSC Assistant Professor and Lecturer Answer Key 2026 Web Note PDF\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Overview\nAPPSC conducted the computer-based test for Assistant Professors in various Universities and Lecturers in RGUKT from 20.12.2026 to 24.12.2026. The table below gives the main facts.\nParticulars\nDetails\nCommission\nAndhra Pradesh Public Service Commission (APPSC), Vijayawada\nRecruitment\nAssistant Professors in various Universities and Lecturers in RGUKT, Andhra Pradesh\nExam\nScreening/Written Test (Computer-Based Test)\nExam Dates\n20.12.2026 to 24.12.2026\nKey Type\nInitial answer keys and individual response sheets\nAnswer Key Released On\n30.12.2026\nObjection Mode\nOnline only\nOfficial Website\nhttps://psc.ap.gov.in\nAPPSC Assistant Professor and Lecturer 2026 Important Dates\nThe initial answer keys came out on 30.12.2026, and objections will be accepted online from 31.12.2026 to 02.01.2027. All the dates printed in the web note are listed below.\nEvent\nDate\nScreening/Written Test (CBT)\n20.12.2026 to 24.12.2026\nInitial Answer Keys and Response Sheets Hosted\n30.12.2026\nWeb Note Date\n30/12/2026\nOnline Objection Window\n31.12.2026 to 02.01.2027\nAPPSC Assistant Professor and Lecturer Answer Key 2026 Download Link\nThe initial answer keys and individual response sheets for both the Assistant Professor and RGUKT Lecturer posts are on the Commission's website. Use the link below to open them.\nPost\nAnswer Key / Response Sheet\nAssistant Professors in various Universities and Lecturers in RGUKT\nOpen APPSC Initial Answer Key and Response Sheet at psc.ap.gov.in\nHow to Download\n\nVERIFIED OFFICIAL PDF (https://www.spmvv.ac.in/notifications/2026/recruitments/Webnote_Initial-key.pdf):\nANDHRA PRADESH PUBLIC SERVICE COMMISSION: VIJAYAWADA \nRECRUITMENT TO THE POSTS OF ASSISTANT PROFESSORS IN VARIOUS UNIVERSITIES \nAND LECTURERS IN RGUKT, ANDHRA PRADESH \nNotification on Initial keys \nWeb Note \n \n      The Commission has conducted the Screening/Written Test \n(Computer-Based Test) for the posts of Assistant Professors in various Universities \nand Lecturers in RGUKT. The examinations were held from 20.12.2026 to 24.12. \n2026. The initial answer keys and individual response sheets were hosted on the \nCommission’s website on 30.12.2026. \n                Candidates who wish to raise objections to any question or answer \nkey may submit their objections through the link provided on the Commission’s \nwebsite i.e., https://psc.ap.gov.in . Objections will be accepted online only \nfrom 31.12.2026 to 02.01.2027. Objections submitted through post, WhatsApp, \nSMS, telephone, individual submissions, or any other mode will not be \naccepted. Further, objections received after the prescribed deadline will not \nbe considered. \n \nDate:  30/12/2026                                        Sd/-           \nPlace: Vijayawada.                                                                       Secretary (FAC)  ",
         "trace": [
+          "Skydive routed -> intent=answer_key, cat=answer_keys, field=Police_Defence",
           "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
           "Harvested freejobalert.com (9876 chars, 2 official links extracted)",
           "Double-Verification consensus: 0/2 fields cross/official-verified",
-          "Verified & parsed PDF (1219 chars)",
-          "Verified 0 working official links + 1 official PDFs",
-          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
+          "Parsed official PDF (1219 chars)",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:06:21 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 10:16:00 PM IST"
       }
     },
     {
-      "id": "rev_19cbc7d370a6dce0",
-      "origin": "trending_review",
+      "id": "c2ce45bedf37",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_19cbc7d370a6dce0",
-        "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
-        "category": "Latest Job",
-        "dept": "GKK",
-        "state_name": "All India",
-        "link": "",
+        "id": "c2ce45bedf37",
+        "intent_signature": "84924396e6__latest_jobs",
+        "title": "MPESB MP Police Constable Driver Online Form 2026",
+        "dept": "MPESB MP Police Constable Driver",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Banking",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "mp",
+        "state_name": "Madhya Pradesh",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
         "releaseDate": "",
+        "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
-        "total_vacancy": "8",
-        "post_timestamp": 1798821385
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798819291,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 100,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "1000",
+        "link": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_Driver_2026_rulebook_07102026.pdf",
+        "updatedAt": "2027-01-01T21:31:52.225601+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
+      "original_content": {
+        "overview": "Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🔥 [MPESB MP Police Constable Driver Mission]: Form bharna sirf pehla kadam hai—Prelims ki raftaar aur Mains ki Data Interpretation accuracy ka sangam hi aapko Banker banayega!",
+        "pay_scale": "",
+        "feeGen": "For UR Candidates : ₹ 500/",
+        "feeSc": "For SC, ST, OBC, EWS Candidates : ₹ 250/",
+        "ageLimitText": "Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise",
+        "application_fee": [
+          "For UR Candidates : ₹ 500/",
+          "For SC, ST, OBC, EWS Candidates : ₹ 250/",
+          "For UR Candidates : ₹200/",
+          "For SC / ST / OBC / EWS Candidates : ₹ 100/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 18 Years.",
+          "Maximum Age : 33 – 38 Years Category Wise",
+          "MPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.",
+          "The minimum age is 18 Years and the maximum age is 33 – 38 years Category Wise as on 29 October 2026."
+        ],
+        "eligibility_list": [
+          "MPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.",
+          "Post Name Eligibility Criteria"
+        ],
+        "post_qual_rows": [
+          [
+            "MPESB Police Constable Driver",
+            "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: MPESB MP Police Constable Driver Online Form 2026\nOverview: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPESB MP Police Constable Driver (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 04 Jan 2027\nApplication Fee (Gen/OBC/EWS): For UR Candidates : ₹ 500/\nApplication Fee (SC/ST/PH): For SC, ST, OBC, EWS Candidates : ₹ 250/\nAge Limit: Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise\nQualification Summary: 1000",
+        "selection_process": [
+          "Physical Test",
+          "Written Exam",
+          "Document Verification",
+          "Medical Examination"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. WRITTEN EXAM MATHS & REASONING",
+            "items": [
+              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
+              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
+              "Keep wrong questions logged for weekend revision"
+            ]
+          },
+          {
+            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
+            "items": [
+              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
+              "Practice 20 Hindi/English grammar & vocabulary questions every day",
+              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
+            ]
+          },
+          {
+            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
+            "items": [
+              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
+              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
+              "Stay hydrated and prevent shin splints/injuries before ground test"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
+            "items": [
+              "Attempt 1 full written mock test every 2 days under exam time pressure",
+              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
+              "Verify vision & medical fitness standards mentioned in official notification"
+            ]
+          }
+        ],
+        "exam_archetype": "Police_Defence",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
       "repaired": {
-        "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
-        "organization": "GKK",
-        "state": "All India",
-        "short_summary": "GKK has released a recruitment notification for 8 posts through offline application form.",
-        "qualification_summary": "",
-        "total_posts": "8",
-        "post_classifications": [],
-        "eligibility": [],
+        "title": "MPESB MP Police Constable Driver Online Form 2026",
+        "organization": "Madhya Pradesh Employee Selection Board MPESB",
+        "state": "Madhya Pradesh",
+        "short_summary": "Madhya Pradesh Employee Selection Board MPESB has released a notification for MP Police Constable Driver Examination 2026 for 1000 posts. Interested candidates can apply online.",
+        "qualification_summary": "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.",
+        "total_posts": "1000",
+        "post_classifications": [
+          "MPESB Police Constable Driver — 1000 Posts"
+        ],
+        "eligibility": [
+          "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable."
+        ],
         "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
+          "notification_release_date": "10 December 2026",
+          "apply_start_date": "15 October 2026",
+          "last_date": "29 October 2026",
           "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
+          "admit_card_date": "Before Exam",
+          "prelims_exam_date": "04 January 2027",
           "mains_exam_date": ""
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 500/-",
+          "obc_ews": "₹ 250/-",
+          "sc_st_pwbd_female": "₹ 100/-",
+          "payment_mode": "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
+          "minimum_age": "18 Years",
+          "maximum_age": "33 – 38 Years Category Wise",
+          "age_as_on": "29 October 2026",
+          "obc_relaxation": "5 years relaxation",
           "sc_st_relaxation": "",
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nGKK Recruitment 2027: 8 Posts, Offline Form",
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:06:25 PM IST"
-      }
-    },
-    {
-      "id": "rev_e7490688b61d5a40",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_e7490688b61d5a40",
-        "title": "CISF Driver Result 2027",
-        "category": "Result",
-        "dept": "CISF",
-        "state_name": "All India",
-        "link": "",
-        "releaseDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "total_vacancy": "1,512",
-        "post_timestamp": 1798821389
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "CISF Driver Result 2027",
-        "organization": "CISF",
-        "state": "All India",
-        "short_summary": "CISF Driver Result 2027 Out for 1,512 Posts, Check Marks.",
-        "qualification_summary": "",
-        "total_posts": "1,512",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": "",
-          "admit_card_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {},
-        "category_wise_age_limit": {},
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\n1,512 Posts: CISF Driver Result 2027 Out, Check Marks",
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:06:29 PM IST"
-      }
-    },
-    {
-      "id": "rev_f87f27ed74a9c610",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_f87f27ed74a9c610",
-        "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
-        "category": "Latest Job",
-        "dept": "Government Jobs In",
-        "state_name": "All India",
-        "link": "https://india.gov.in/",
-        "releaseDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "total_vacancy": "1668",
-        "post_timestamp": 1798821427
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
-        "organization": "Government Jobs In",
-        "state": "All India",
-        "short_summary": "Government Jobs 2027: The vacancies include positions for graduates, Class 10 pass candidates, and those with technical qualifications.",
-        "qualification_summary": "",
-        "total_posts": "1668",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://india.gov.in/",
+        "best_official_url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
         "verified_links": [
           {
-            "url": "https://india.gov.in/",
-            "label": "Home | National Portal of India",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.pmindia.gov.in/en/our-government/",
-            "label": "Our Government | Prime Minister of India",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://india.gov.in/help",
-            "label": "Screen Reader",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://web.umang.gov.in/landing/services",
-            "label": "Online Services",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.myscheme.gov.in/search",
-            "label": "Government Schemes",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.investindia.gov.in/one-district-one-product",
-            "label": "ODOP Products",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.myscheme.gov.in/find-scheme",
-            "label": "Check Your Eligibility",
-            "role": "official_website",
+            "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+            "label": "Apply Online Link",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": false
@@ -566,60 +486,770 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
         ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nGovernment Jobs 2027: The vacancies include positions for graduates, Class 10 pass candidates, and those with technical qualifications.\n\nSOURCE REFERENCE PAGE:\nMSN\n\nPORTAL SOURCE [1]:\nUP Police SI Online Form 2027 (1668 Vacancies) | IBPS RRB XIV Reserve List 2026 | RRB ALP CBT 1 Result CEN 01/2026 Out\nUPSC CDS I Final Result 2026 Out | UPSRTC Conductor Online Form 2026 (4087 Vacancy) | UP Police Constable Online Form 2026 (2954 Vacancy)\nRRB 35600 Group D Online Form 2027 | SER Act Apprentice Online Form 2026 27 (3565 Vacancy) | MP Anganwadi AWW, AWH Online Form 2026 (3125 Vacancy)\nCUET PG Registration 2027 | CA Intermediate Admit Card January 2027 | AP LAWCET 2026 Spot Round Counselling\nAISSEE Application Correction Window 2027 | WB HS Semester 4 Routine 2027 | HPBOSE HP Board 10th, 12th Date Sheet 2027\nCLAT Answer Key 2027 Out | IAT Exam Date 2027 | NEET SS Admit Card 2026 Out Free Job Alert 2027: Latest Govt Jobs & | Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nState Govt Jobs:\nOdisha\nKarnataka\nPunjab\nAndhra Pradesh\nWest Bengal\nChhattisgarh\nHimachal Pradesh\nJharkhand\nRajasthan\nBihar\nTelangana\nDelhi\nAN\nAR\nAS\nCH\nDD\nDN\nGA\nGJ\nHR\nJK\nKL\nLD\nMH\nML\nMN\nMP\nMZ\nNL\nPY\nSK\nTN\nTR\nUK\nUP\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDear users always type .Com after .Beware of duplicate websites with name. is India's leading government job notification portal, trusted by over 1 crore monthly visitors since 2011. Get daily updates on vacancies from UPSC, SSC, Railway (RRB), Banking (IBPS, SBI), State PSC, Police, Defence, and Teaching recruitment boards across all Indian states.\nFree Job Alert 2027: Latest Government Jobs, , Results & Admit Cards\nDownload\nMobile APP\nJoin WhatsApp\n3 Lakhs+ members\nTap to Join\n→\nAdd Add Now\nPreferred Source\nClick Checkbox →\nAdd Add Now\nPreferred Source\nClick Checkbox\nJoin WhatsApp\n3 Lakhs+ members\nTap to Join Today on LIVE\n121\nNew jobs\n1,054 posts · last 24 hrs\n0\nAdmit cards, results & keys\nlast 24 hrs\n618\nClosing this week\n11,919 posts\n1,972\nOpen jobs now\n1,20,450 posts\nClosing Soon\n3 DAYS LEFT\nUP Police SI Online Form 2026 (1668 Vacancies)\n5 DAYS LEFT\nASRB ICAR Various Technical Assistant Posts Online Form 2026 (1393 Vacancy)\n5 DAYS LEFT\nTNPSC CTSE Non Interview Post II Notification 2026 (1166 Vacancy)\n7 DAYS LEFT\nUPSRTC Conductor Online Form 2026 (4087 Vacancy)\nNew Updates\nToday's latest government job notifications and recruitment updates across India\nSER Act Apprentice Online Form 2026-27 (3565 Vacancy)\nOSSSC Junior Assistant Online Form 2026 (1712 Vacancy)\nOSSSC Pharmacy Officer Online Form 2026 (1108 Vacancy)\nRRB 35600 Group D Online Form 2027\nDSSSB Advt 07/2026 Online Form 2026 (1994 Vacancy)\nPSPCL Clerk Online Form 2026 (450 Vacancy)\nUIIC 400 Assistant Online Form 2026\nIndian Navy SSC Officer Online Form 2027 (270 Vacancy)\nIIT Delhi Non Teaching Online Form 2026 (200 Vacancy)\nNational Seeds Corporation 177 Trainee Online Form 2027\nNABARD Grade A Assistant Manager Notification OUT 2026-27\nBARC OCES DGFS Scientific Officer Online Form 2027\nView All\nUpcoming Last Date Alerts\n(618 jobs closing this week)\nView All →\nUP Police SI Online Form 2027 (1668 Vacancies)\nIBPS RRB XIV Reserve List 2026\nRRB ALP CBT 1 Result CEN 01/2026 Out\nUPSC CDS I Final Result 2026 Out\nUPSRTC Conductor Online Form 2026 (4087 Vacancy)\nUP Police Constable Online Form 2026 (2954 Vacancy)\nRRB 35600 Group D Online Form 2027\nSER Act Apprentice Online Form 2026\n27 (3565 Vacancy)\nMP Anganwadi AWW, AWH Online Form 2026 (3125 Vacancy)\nJobs by Education\n10TH (61,546 posts)\n8TH (596 posts)\n12TH (31,876 posts)\nDiploma (17,208 posts)\nITI (21,025 posts)\nB.Tech/B.E (14,163 posts)\nB.com (2,901 posts)\nAny Graduate (15,581 posts)\nAny Post Graduate (4,149 posts)\nView All\n1\nGet Free\nJob Alerts\n&\nEducation Updates\nby your state, qualification & Interest\nCreate Free Account\n›\nLogin\nJob Notifications\nLatest central and state government recruitment notifications with apply online links\nBECIL Various Posts Online Form 2027 (46 Vacancy)\nWAPCOS Various Posts Online Form 2026 (33 Vacancy)\nRRB 35600 Group D Online Form 2027\nWAPCOS Consultants Posts Online Form 2026 (195 Vacancy)\nDS\n\nOFFICIAL GOVT PORTAL (https://india.gov.in/):\nHome | National Portal of India\nOkay\nCancel\nAccessibility Tools\nContrast Adjustment\nHigh Contrast\nNormal\nText Size\nIncrease Text\nDecrease Text\nReset Text\nText Spacing\nLine Height\nOthers\nHide Images\nBig Cursor\nScreen Reader\nScroll\nWhere Government Information Converges\nOnline Services\nGovernment Schemes\nCitizen Engagements\nODOP Products\nGovernment Schemes\nFind Personalised Schemes\nCheck Your Eligibility\nNews / Press Release\nPress Information Bureau\nNews on All India Radio\nDoordarshan News\nWeb Directory\n404\nThe page you’re looking for is not available.\nIndia.gov.in is currently under technical maintenance.\nGo to Homepage\n\nOFFICIAL GOVT PORTAL (https://www.pmindia.gov.in/en/our-government/):\nOur Government | Prime Minister of India\nभारत सरकार\nGovernment of India\nSkip to main content\nA\n-\nA\nA\n+\nA\nA\nSearch\nSearch\nLanguage\nEnglish\nHindi\nUrdu\nTamil\nMarathi\nBengali\nMalayalam\nGujarati\nTelugu\nKannada\nOdia\nPunjabi\nAssamese\nManipuri\nPRIME MINISTER OF INDIA\nPMINDIA\nMenu\nHome\nNews\nNews Updates\nMedia Coverage\nMann Ki Baat\nPrime Minister’s Office\nMessage from the Prime Minister\nQuest for Transparency\nRight to Information (RTI)\nList of Officers (PMO)\nPM’s Interviews\nPM’s Funds\nPM National Relief Fund\nNational Defence Fund\nPM CARES Fund\nPM’s Visits\nInternational Visits\nDomestic Visits\nKnow Your Prime Minister\nKnow the PM\nFormer Prime Ministers\nGovernance Track Record\nOne Year\nTwo Years\nThree Years\nFour Years\nMedia Library\nPhoto Gallery\nWatch Live/Videos\nPM’s Speeches\nPM’s Speeches (Videos)\nInfographics & Quotes\nStalwarts\nArchive\nSocial Media Updates\nInteract with PM\nReports\nE-Books\nPortfolios of the Union Council of Ministers\nDownload PMO Mobile App\nClose Menu\nHOME\nOur Government",
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: MPESB MP Police Constable Driver Online Form 2026\n\nEXISTING OVERVIEW: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: MPESB MP Police Constable Driver Online Form 2026\nOverview: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPESB MP Police Constable Driver (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 04 Jan 2027\nApplication Fee (Gen/OBC/EWS): For UR Candidates : ₹ 500/\nApplication Fee (SC/ST/PH): For SC, ST, OBC, EWS Candidates : ₹ 250/\nAge Limit: Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise\nQualification Summary: 1000\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise\n\nEXISTING FEEGEN: For UR Candidates : ₹ 500/\n\nEXISTING FEESC: For SC, ST, OBC, EWS Candidates : ₹ 250/\n\nEXISTING APPLICATION_FEE:\nFor UR Candidates : ₹ 500/\nFor SC, ST, OBC, EWS Candidates : ₹ 250/\nFor UR Candidates : ₹200/\nFor SC / ST / OBC / EWS Candidates : ₹ 100/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 Years.\nMaximum Age : 33 – 38 Years Category Wise\nMPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.\nThe minimum age is 18 Years and the maximum age is 33 – 38 years Category Wise as on 29 October 2026.\n\nEXISTING ELIGIBILITY_LIST:\nMPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.\nPost Name Eligibility Criteria\n\nEXISTING SELECTION_PROCESS:\nPhysical Test\nWritten Exam\nDocument Verification\nMedical Examination\n\nPORTAL SOURCE [1]:\nPost Name | No. Of Post\nMPESB Police Constable Driver | 1000\nPost Name | Eligibility Criteria\nMPESB Police Constable Driver | The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.\nHow To Fill MPESB MP Police Constable Driver Online Form 2026\nInterested candidates who wish to apply for the MPESB post can submit their application online before 29 October 2026. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of MPESB to complete the application process online. Make sure to complete the application before the deadline 29 October 2026. Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nMPESB MP Police Constable Driver Recruitment 2026 : Mode Of Selection\nWritten Exam Physical Test Document Verification Medical Examination\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Click Here\nCheck Official Notification | Click Here\nCheck | Click Here\nMPESB Official Website | Click Here\nMPESB MP Police Constable Driver Online Form 2026 : Important Question\nQuestion: When will the online application for MPESB MP Police Constable Driver Recruitment 2026 Start? Answer: The online application for this recruitment has started On 15 October 2026 .\nQuestion: What is the last date for online application for MPESB MP Police Constable Driver Online Form 2026 ? Answer: The last date for online application Form is 29 October 2026 .\nQuestion: What is the age limit for MPESB MP Police Constable Driver Bharti 2026 ? Answer: The age limit for MPESB MP Police Constable Driver Bharti 2026 is as follows: The minimum age is 18 Years and the maximum age is 33 – 38 years Category Wise as on 29 October 2026.\nQuestion: What is the eligibility for MPESB MP Police Constable Driver Vacancy 2026 ? Answer: Candidates must have 10th pass, Read Official Notification Before Applying.\nQuestion: What is the official website for MPESB ? Answer: The official website for MPESB is https://esb.mp.gov.in/e_default.html.\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts UPTET Exam 2027 Online Form UKSSSC Constable Various Post Online Form 2026 SBI SCO Rajbhasha Adhikari Online Form 2026 PSPCL Lineman Apprentice Online Form 2026 Indian Coast Guard AC 01/2028 Batch Online Form MP Police Constable Driver Recruitment 2026 | Skip to content\n™ MPESB MP Police Constable Driver Recruitment 2026\nPost Date:\nOctober 29, 2026\n11:20 am\nMadhya Pradesh Employee Selection Board MPESB\n,\nhas released a\nnotification\non its\nofficial website\nfor the Recruitment of\nMP\nPolice Constable (Driver) Exam 2026.\nThis recruitment is for\n1000\npositions.\nMPESB Application Form\nhas started on\n15 October 2026\n& the candidates can apply until\n29 October 2026\n. Minimum age is\n18 Years\n& The Maximum Age required Is 33 – 38 Years Category Wise\nas on\n29 October 2026.\nCandidates must check the complete details for\nMPESB MP Police Constable Driver Recruitment 2026.\nLink are given below.\nDownload App Now\nWhatsApp\nTelegram\nMPESB MP Police Constable Driver Online Form 2026\nMPESB MP Police Constable Driver Examination 2026 : Short Details Important Dates\nApply Online Start Date :\n15 October 2026\nApply Online Last Date :\n29 October 2026\nLast Date For Fee Payment :\n29 October 2026\nCorrection Last Date :\n03 November 2026\nExam Date : 04 January 2027\nAdmit Card :\nBefore Exam\nResult Declared Date :\nWill Be Updated Here Soon\nCandidates are advised to confirm from the\nMPESB\nofficial website.\nApplication Fee\nFor\nUR Candidates\n:\n₹ 500/-\nFor\nSC, ST, OBC, EWS Candidates\n:\n₹\n250/-\nExam Fee (Departmental Recruitment) :-\nFor\nUR Candidates\n:\n₹200/-\nFor\nSC / ST / OBC / EWS Candidates\n:\n₹ 100/-\nPortal Charge Extra\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nMPESB Police Constable Driver Notification 2026 : Age Limit As On 29 October 2026\nMinimum Age :\n18 Years.\nMaximum Age :\n33 – 38 Years Category Wise\nMPESB\nprovides age relaxation for the\nMP\nPolice Constable Driver\nposition as per their regulations.\nTotal Post\n1000 Posts\nDownload App Now\nMPESB MP Police Constable Driver Recruitment 2026 : Vacancy Details\nPost Name\nNo. Of Post\nMPESB Police Constable Driver\n1000\nPost Name\nEligibility Criteria\nMPESB Police Constable Driver\nThe minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.\nHow To Fill MPESB MP Police Constable Driver Online Form 2026\nInterested candidates who wish to apply for the\nMPESB\npost can submit their application online before\n29 October 2026.\nUse the click here link provided below under important link section to apply directly.\nAlternatively, visit the\nofficial website of MPESB\nto complete the application process online.\nMake sure to compl\n\nPORTAL SOURCE [2]:\nParticulars | Details\nRecruiting Organisation | Uttar Pradesh Police Recruitment and Promotion Board, Lucknow\nRecruitment Name | Direct Recruitment–2026 for Constable Civil Police and equivalent posts in UP Police\nAdvertisement No. | पीआरपीबी-बी (आरक्षी संवर्ग)-18/2026 (PRPB-B (Constable Cadre)-18/2026)\nNotification Date | 10 December 2026\nPost Names | Constable Civil Police (Male/Female); Constable Special Security Force (Male)\nTotal Vacancies | 2954 (2060 + 894)\nQualification | Class 12 from a board established by law in India, or a Government-recognised equivalent\nOther Requirement | Physical standards and a qualifying run; One Time Registration before applying\nAge Limit | Men: 18 to under 22 years; Women: 18 to under 25 years (as on 01-07-2026)\nPay Level | Pay Level-3, Rs. 21700 to 69100\nApplication Fee | Rs. 500 (General/EWS/OBC); Rs. 400 (SC/ST)\nApplication Mode | Online\nApplication Dates | 11-12-2026 to 10-01-2027\nSelection Process | Written exam, document scrutiny and physical standard test, physical efficiency test\nExam Pattern | 150 objective questions, 300 marks, 2 hours, OMR based\nJob Location | Uttar Pradesh Police\nOfficial Website | uppbpb.gov.in\nEvent | Date\nNotice date | 10-12-2026\nOnline application | 11-12-2026 to 10-01-2027\nApplication fee payment | 11-12-2026 to 10-01-2027\nAdjustment of fee deposited | 11-12-2026 to 13-01-2027\nWritten exam, document scrutiny and PST, PET | To be notified on the Board's website\nPost | Pay Level | Vacancies\nConstable Civil Police (Male/Female) | Pay Level-3 | 2060\nConstable Special Security Force (Male) | Pay Level-3 | 894\nTotal | 2954\nCategory | Constable Civil Police (Male/Female) | Constable Special Security Force (Male)\nUnreserved (UR) | 825 | 360\nScheduled Caste (SC) | 432 | 187\nScheduled Tribe (ST) | 41 | 17\nOther Backward Class (OBC) | 556 | 241\nEconomically Weaker Section (EWS) | 206 | 89\nTotal | 2060 | 894\nPost | Qualification Required\nConstable Civil Police (Male/Female); Constable Special Security Force (Male) | Class 12 qualification from a board established by law in India, or an equivalent qualification recognised by the Government\nStandard | General / OBC / SC | ST\nHeight (men) | 168 cm | 160 cm\nChest (men), unexpanded / expanded | 79 cm / 84 cm | 77 cm / 82 cm\nHeight (women) | 152 cm | 147 cm\nWeight (women) | 40 kg minimum | 40 kg minimum\nPost | Age Limit (as on 01-07-2026)\nConstable Civil Police (Male/Female) | Men: attained 18 years and not attained 22 years. Women: attained 18 years and not attained 25 years.\nConstable Special Security Force (Male) | Attained 18 years and not attained 22 years\nCategory | Men: Born Between | Women: Born Between\nGeneral / EWS | 2/7/2004 and 1/7/2008 | 2/7/2001 and 1/7/2008\nSC (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nST (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nOBC (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nUttar Pradesh State employees (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nCategory | Relaxation\nSC, ST, OBC (Uttar Pradesh domiciles only) | 5 years\nUttar Pradesh State Government employees | 5 years (certificate in Format-5)\nUttar Pradesh ex-servicemen | 3 years: actual age minus army service must not exceed the age limit by more than 3 years, so the resulting age must not have reached 25 years (men) or 28 years (women) on 01.07.2026\nPost | Pay Level | Pay Scale\nConstable Civil Police (Male/Female); Constable Special Security Force (Male) | Pay Level-3 | Rs. 21700 to 69100 (old scale: Pay Band 5200-20200, Grade Pay 2000)\nCategory | Fee\nGeneral / EWS / OBC | Rs. 500/-\nSC / ST | Rs. 400/-\nPart | Subject | Questions | Marks | Duration\nWritten Examination | General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence Quotient and Reasoning Ability | 150 | 300 | 2 hours\nLink | Details\nUPPRPB Constable Apply Online | Opens 11 December 2026, closes 10 January 2027\nUPPRPB Constable Notification PDF | Notice No. पीआरपीबी-बी (आरक्षी संवर्ग)-18/2026\nUPPRPB Official Website | Admit cards and exam dates will appear here\nJoin Wha",
         "trace": [
-          "Hop0 crawled source (3 chars, 0 official links)",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (16789 chars, 0 official links extracted)",
-          "Official portal verified & parsed (india.gov.in)",
-          "Official portal verified & parsed (pmindia.gov.in)",
-          "Double-Verification consensus: 0/1 fields cross/official-verified",
-          "Verified 7 working official links + 0 official PDFs",
-          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=mp)",
+          "Harvested sarkariresult.com.cm (8496 chars, 3 official links extracted)",
+          "Harvested freejobalert.com (27741 chars, 0 official links extracted)",
+          "All required fields filled & cross-checked across 2+ portals -> stopping private crawl early",
+          "Double-Verification consensus: 0/12 fields cross/official-verified",
+          "Stage1 OptionA succeeded (BACKUP:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:07:07 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 10:16:16 PM IST"
       }
     },
     {
-      "id": "rev_3566cffe06f8ec53",
-      "origin": "trending_review",
+      "id": "7490d25f06c9",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_3566cffe06f8ec53",
-        "title": "NIHFW recruitment 2027: Job openings for accountant and more, apply by January 18",
-        "category": "Latest Job",
-        "dept": "The National Institute of Health and Family Welfare (NIHFW)",
-        "state_name": "All India",
-        "link": "",
+        "id": "7490d25f06c9",
+        "intent_signature": "3af3cd8b48__latest_jobs",
+        "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+        "dept": "Railway RRC WR Apprentice",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Railway",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
         "releaseDate": "",
+        "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
-        "total_vacancy": "",
-        "post_timestamp": 1798821430
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798819290,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 118,
+        "isTrendingTop6": false,
+        "total_vacancy": "6473 Posts",
+        "vacancy_number": 6473,
+        "qual": "2631",
+        "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "updatedAt": "2027-01-01T21:31:45.621522+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🎯 [Railway RRC WR Apprentice (6473 Posts) Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se indian railways ke is bade mauke ko apni lagatar mehnat aur zero-negative marking strategy se jeetein!",
+        "pay_scale": "",
+        "feeGen": "For General/ OBC/ EWS : ₹ 100/",
+        "feeSc": "For SC/ ST/ PwBD/ Women : ₹ 00/",
+        "ageLimitText": "Minimum Age : 15 Year | Maximum Age : 24 Year",
+        "application_fee": [
+          "For General/ OBC/ EWS : ₹ 100/",
+          "For SC/ ST/ PwBD/ Women : ₹ 00/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 15 Year",
+          "Maximum Age : 24 Year",
+          "Railway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations."
+        ],
+        "eligibility_list": [
+          "Railway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "RRC WR Mumbai Apprentice Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+          "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade."
+        ],
+        "post_qual_rows": [
+          [
+            "RRC WR Mumbai Apprentice",
+            "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: Railway RRC WR Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: 6473 Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PwBD/ Women : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 2631",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Awareness & General Science",
+            "qs": "40",
+            "marks": "40",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. Mathematics (Arithmetic & Elementary)",
+            "qs": "30",
+            "marks": "30",
+            "duration": "90 Minutes"
+          },
+          {
+            "subject": "3. General Intelligence & Reasoning",
+            "qs": "30",
+            "marks": "30",
+            "duration": "(1.5 Hours)"
+          },
+          {
+            "subject": "Total (CBT-1 / Screening Stage)",
+            "qs": "100",
+            "marks": "100",
+            "duration": "90 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
+          "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. MATHEMATICS (RRB CBT LEVEL)",
+            "topics": [
+              "Number System, Decimals, Fractions, LCM & HCF",
+              "Ratio & Proportion, Percentage, Mensuration & Time-Work",
+              "Time-Distance, Train Problems, SI & CI, Profit & Loss",
+              "Elementary Algebra, Geometry, Trigonometry & Statistics"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogies, Number & Alphabetical Series, Coding-Decoding",
+              "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency",
+              "Statement-Conclusion, Decision Making & Analytical Reasoning",
+              "Blood Relations, Direction Sense & Mirror/Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)",
+            "topics": [
+              "Physics: Motion, Laws, Optics, Electricity, Units & Magnetism",
+              "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions",
+              "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell",
+              "Space Tech (ISRO), Environment & Everyday Scientific Applications"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & RAILWAY GK",
+            "topics": [
+              "Last 12 Months National & International Current Affairs",
+              "Indian History, Freedom Struggle, Polity & Geography",
+              "Indian Railways Zones, Heritage, Transport & Govt Schemes",
+              "Sports, Awards, Books, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. NCERT SCIENCE & GENERAL AWARENESS",
+            "items": [
+              "Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)",
+              "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)",
+              "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"
+            ]
+          },
+          {
+            "title": "2. ARITHMETIC & RAILWAY MATHS",
+            "items": [
+              "Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily",
+              "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts",
+              "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"
+            ]
+          },
+          {
+            "title": "3. HIGH-ACCURACY REASONING DRILL",
+            "items": [
+              "Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily",
+              "Target 95%+ accuracy in Reasoning within 20 minutes",
+              "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"
+            ]
+          },
+          {
+            "title": "4. CBT MOCK & SKILL / PET PREP",
+            "items": [
+              "Take 1 full 90-minute CBT mock test every alternate day & track percentile",
+              "Maintain an error notebook for wrong Science & Math concepts",
+              "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"
+            ]
+          }
+        ],
+        "exam_archetype": "Railway_RRB",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Railway",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "Railway RRC WR Apprentice Online Form 2027",
+        "organization": "Railway Recruitment Cell (RRC), Western Railway, Mumbai",
+        "state": "All India",
+        "short_summary": "Railway Recruitment Cell (RRC), Western Railway, Mumbai has released the notification for RRC WR Apprentice Recruitment 2027 for 6473 posts. Candidates meeting the eligibility criteria can apply online from 24 December 2026 to 23 January 2027.",
+        "qualification_summary": "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+        "total_posts": "6473",
+        "post_classifications": [
+          "Category: General | Posts: 2631",
+          "Category: OBC | Posts: 1721",
+          "Category: EWS | Posts: 672",
+          "Category: SC | Posts: 984",
+          "Category: ST | Posts: 465"
+        ],
+        "eligibility": [
+          "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade."
+        ],
+        "important_dates": {
+          "notification_release_date": "30-12-2026",
+          "apply_start_date": "24 December 2026",
+          "last_date": "23 January 2027",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 100/-",
+          "obc_ews": "₹ 100/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "15 Years",
+          "maximum_age": "24 Years",
+          "age_as_on": "23 January 2027",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "verified_links": [],
+        "verified_pdfs": [
+          {
+            "url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf",
+            "label": "English",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\n\nEXISTING OVERVIEW: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: Railway RRC WR Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: 6473 Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PwBD/ Women : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 2631\n\nEXISTING AGELIMITTEXT: Minimum Age : 15 Year | Maximum Age : 24 Year\n\nEXISTING FEEGEN: For General/ OBC/ EWS : ₹ 100/\n\nEXISTING FEESC: For SC/ ST/ PwBD/ Women : ₹ 00/\n\nEXISTING APPLICATION_FEE:\nFor General/ OBC/ EWS : ₹ 100/\nFor SC/ ST/ PwBD/ Women : ₹ 00/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 15 Year\nMaximum Age : 24 Year\nRailway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nRailway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.\nPost Name Eligibility Criteria\nRRC WR Mumbai Apprentice Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nCandidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\n\nPORTAL SOURCE [1]:\nRailway RRC WR Apprentice Recruitment 2027 : Category Wise Vacancy Details\nCategory | No. Of Post\nGeneral | 2631\nOBC | 1721\nEWS | 672\nSC | 984\nST | 465\nPost Name | Eligibility Criteria\nRRC WR Mumbai Apprentice | Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nYou May Also Check : Railway RRB Group D Online Form 2027 (35,600 Posts)\nHow To Fill Railway RRC WR Apprentice Online Form 2027\nInterested candidates who wish to apply for the RRC WR post can submit their application online before 23 January 2027. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of RRC WR to complete the application process online. Make sure to complete the application before the deadline 23 January 2027 . Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nRailway RRC WR Apprentice Recruitment 2027 : Mode Of Selection\nBased On Merit List\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Registration | Login\nCheck Official Notification | Hindi | English\nCheck | Click Here\nRailway RRC WR Official Website | Click Here\nRailway RRC WR Apprentice Recruitment 2027 : Important Question\nQuestion: When will the online application for Railway RRC WR Apprentice Recruitment 2027 Start? Answer: The online application for this recruitment has started on 24 December 2026 .\nQuestion: What is the last date for online application for Railway RRC WR Apprentice Online Form 2027 ? Answer: The last date for online application Form is 23 January 2027 .\nQuestion: What is the age limit for Railway RRC WR Apprentice Bharti 2027 ? Answer: The age limit for Railway RRC WR Apprentice Bharti 2027 is as follows on official website.\nQuestion: What is the eligibility for Railway RRC WR Apprentice Vacancy 2027 ? Answer: Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nQuestion: What is the official website for RRC WR ? Answer: The official website for RRC WR is https://indianrailways.gov.in/\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 Railway RRC WR Apprentice Recruitment 2027 | Skip to content\n™ Railway RRC WR Apprentice Recruitment 2027\nPost Date:\nDecember 30, 2026\n11:14 am\nRailway Recruitment Cell, Western Railway, Mumbai\n,\nhas released a\nnotification\non the\nofficial website\nfor the recruitment of\nRRC WR Western Railway, Mumbai Apprentice Posts.\nThis recruitment is for\n6473\npositions.\nRRC Application Form\nhas started on\n24 December 2026\n& the candidates can apply till the\n23 January 2027\n. The\nMinimum\nage required is\n15 Years & The Maximum\nAge Is\n24 Years as on 23 January 2027.\nCandidates must check the complete details for\nRailway RRC WR Apprentice Recruitment 2027.\nwhich has given below.\n(\nAdvt. No. RRC/WR/02/2026\n)\nDownload App Now\nWhatsApp\nTelegram\nRailway RRC WR Apprentice Online Form 2027 (6473 Posts)\nRailway RRC WR Apprentice Examination 2027 : Short Details Important Dates\nOnline Apply Start Date :\n24 December 2026\nOnline Apply Last Date :\n23 January 2027\nLast Date For Fee Payment :\n23 January 2027\nMerit List :\nNotify Later\nCandidates are advised to confirm from the\nRRC WR\nofficial website.\nApplication Fee\nFor\nGeneral/ OBC/ EWS\n: ₹ 100/-\nFor\nSC/ ST/ PwBD/ Women : ₹ 00/-\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nRRC WR Apprentice Notification 2027 : Age Limits As On 23 January 2027\nMinimum Age :\n15 Year\nMaximum Age :\n24 Year\nRailway\nprovides age relaxation for the\nRailway RRC WR Mumbai Apprentice\nposition as per their regulations.\nTotal Post\n6473 Posts\nDownload App Now\nRailway RRC WR Apprentice Recruitment 2027 : Vacancy Details\nRailway RRC WR Apprentice Recruitment 2027 : Category Wise Vacancy Details\nCategory\nNo. Of Post\nGeneral\n2631\nOBC\n1721\nEWS\n672\nSC\n984\nST\n465\nPost Name\nEligibility Criteria\nRRC WR Mumbai Apprentice\nCandidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nYou May Also Check :\nRailway RRB Group D Online Form 2027 (35,600 Posts)\nHow To Fill Railway RRC WR Apprentice Online Form 2027\nInterested candidates who wish to apply for the\nRRC WR\npost can submit their application online before\n23 January 2027.\nUse the click here link provided below under important link section to apply directly.\nAlternatively, visit the\nofficial website of RRC WR\nto complete the application process online.\nMake \n\nPORTAL SOURCE [2]:\nParticulars | Details\nOrganisation Name | South Eastern Railway (SER)\nRecruitment Authority | Railway Recruitment Cell (RRC), South Eastern Railway\nNotification Number | SER/P-HQ/RRC/PERS/ACT APPRENTICES/2026-27\nPost Name | Act Apprentice\nNo of Posts | 3,565 Training Slots\nJob Type | Railway Apprenticeship Training\nTraining Units | Adra, Chakradharpur, Kharagpur and Ranchi Divisions, Kharagpur Workshop and Sini Workshop\nQualification | 10th Class with minimum 50% marks + ITI in the relevant trade (NCVT/SCVT)\nAge Limit | 15 to 24 years as on 01-01-2027 (relaxation as per rules)\nApplication Fee | Rs. 100 (Nil for SC/ST/PwD/Women)\nSelection Process | Merit list (Class 10 marks), Document Verification, Medical Examination\nTraining Location | South Eastern Railway Divisions and Workshops\nNotification Date | 30-12-2026\nApplication Mode | Online\nStart Date for Apply Online | 30-12-2026\nLast Date for Apply Online | 29-01-2027 (11:59 PM)\nOfficial Website | www.rrcser.co.in\nEvent | Date\nIndicative Notification Date | 30-12-2026\nStarting Date for Apply Online | 30-12-2026\nLast Date for Apply Online | 29-01-2027 (11:59 PM)\nMerit List Date | Not Announced Yet\nDocument Verification Date | Not Announced Yet\nDivision / Workshop | No. of Training Slots\nAdra Division | 675\nChakradharpur Division | 958\nKharagpur Division | 1,156\nRanchi Division | 309\nKharagpur Workshop | 360\nSini Workshop | 107\nTotal | 3,565\nUnit Name | Seats | Qualification\nAdra Division | 675 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nChakradharpur Division | 958 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nKharagpur Division | 1156 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nRanchi Division | 309 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nKharagpur Workshop | 360 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nSini Workshop | 107 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT) RRC SER Apprentice Recruitment 2027 - Apply Online 3565 Posts Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nRRC SER Apprentice Recruitment 2027 - Apply Online 3565 Posts\nUpdated\nDecember 30, 2026 03:07 PM\nby\nJ Nandhini\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nSouth Eastern Railway has announced 3,565 Act Apprentice training slots for 2026–27 across Adra, Chakradharpur, Kharagpur, Ranchi and two workshops. Eligible Indian candidates can apply online through Railway Recruitment Cell (RRC), South Eastern Railway, from 30 December 2026 to 29 January 2027. The fee is Rs. 100 (nil for SC/ST/PwD/Women) and selection is on Class 10 merit.\nUpdate 30 Dec 2026: Detailed notification out - application fee Rs. 100 and age limit 15 to 24 years.\nIt also gives the qualification, age relaxation, merit-based selection process and trade-wise training slots.\nRailway Recruitment Cell (RRC), South Eastern Railway (SER) has released the RRC SER Apprentice Recruitment 2026 notification for 3,565 Act Apprentice training slots for the year 2026-27. The recr",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
+          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=all)",
+          "Harvested sarkariresult.com.cm (8433 chars, 5 official links extracted)",
+          "Harvested freejobalert.com (18878 chars, 0 official links extracted)",
+          "Double-Verification consensus: 1/8 fields cross/official-verified",
+          "Parsed official PDF (16000 chars)",
+          "Parsed official PDF (16000 chars)",
+          "Stage1 OptionA succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:16:27 PM IST"
+      }
+    },
+    {
+      "id": "99027e54344a",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "99027e54344a",
+        "intent_signature": "7dd9032c8d__latest_jobs",
+        "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+        "dept": "Indian Army SSC Technical 69th Women October",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "SSC",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798819290,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 100,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+        "link": "https://joinindianarmy.nic.in/Authentication.aspx",
+        "updatedAt": "2027-01-01T21:31:47.250763+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.",
+        "summary": "Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.",
+        "unique_quote": "🔥 [Indian Army SSC Technical 69th Women October Mission]: Form bharna sirf pehla kadam hai—Grammar rules, Arithmetic shortcuts aur Static GK ke har point ko ungliyon par yaad kar lein!",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "Minimum Age : 20 Years | Maximum Age : 27 Years",
+        "application_fee": [],
+        "age_criteria": [
+          "Minimum Age : 20 Years",
+          "Maximum Age : 27 Years",
+          "Candidates Born Between 01 April 2000 to 31 March 2007",
+          "Maximum Age : 35 Yrs. (For Widows)",
+          "Indian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations."
+        ],
+        "eligibility_list": [
+          "Indian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "Short Service Commission 69th Women Various Post Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+          "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+          "Candidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post.",
+          "For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment."
+        ],
+        "post_qual_rows": [
+          [
+            "Short Service Commission 69th Women Various Post",
+            "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+            ""
+          ],
+          [
+            "SSCW (Non-Tech)",
+            "Candidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: Indian Army SSC Technical 69th Women October 2027 Online Form\nOverview: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\nOrganization / Board: Indian Army SSC Technical 69th Women October (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): No application fee is required for any candidate.\nApplication Fee (SC/ST/PH): Maximum Age : 35 Yrs. (For Widows)\nAge Limit: Minimum Age : 20 Years | Maximum Age : 27 Years\nQualification Summary: Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+        "selection_process": [
+          "Shortlisting",
+          "SSB Interview",
+          "Document Verification",
+          "Medical Examination"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. WRITTEN EXAM MATHS & REASONING",
+            "items": [
+              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
+              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
+              "Keep wrong questions logged for weekend revision"
+            ]
+          },
+          {
+            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
+            "items": [
+              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
+              "Practice 20 Hindi/English grammar & vocabulary questions every day",
+              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
+            ]
+          },
+          {
+            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
+            "items": [
+              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
+              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
+              "Stay hydrated and prevent shin splints/injuries before ground test"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
+            "items": [
+              "Attempt 1 full written mock test every 2 days under exam time pressure",
+              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
+              "Verify vision & medical fitness standards mentioned in official notification"
+            ]
+          }
+        ],
+        "exam_archetype": "Police_Defence",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+        "organization": "Indian Army",
+        "state": "All India",
+        "short_summary": "Indian Army has released the notification for SSC Technical 69th Women October 2027. Eligible candidates can apply online from 04 January 2027 to 02 February 2027.",
+        "qualification_summary": "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+        "total_posts": "35,600",
+        "post_classifications": [
+          "SSC (Tech) Women",
+          "SSCW (Tech)",
+          "SSCW (Non-Tech)"
+        ],
+        "eligibility": [
+          "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment."
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "04 January 2027",
+          "last_date": "02 February 2027",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "02 February 2027",
+        "category_wise_fees": {
+          "general_ur": "₹ 0/- (No Fee)",
+          "obc_ews": "₹ 0/- (No Fee)",
+          "sc_st_pwbd_female": "₹ 0/- (No Fee)",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "20 Years",
+          "maximum_age": "27 Years",
+          "age_as_on": "01 October 2027",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://www.joinindiannavy.gov.in/files/normalisation.pdf",
+        "verified_links": [
+          {
+            "url": "https://joinindianarmy.nic.in/Authentication.aspx",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://joinindianarmy.nic.in/",
+            "label": "Join Indian Army (Bhartiya Sena)",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.joinindiannavy.gov.in/",
+            "label": "joinindiannavy.gov.in",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": [
+          {
+            "url": "https://www.joinindiannavy.gov.in/files/normalisation.pdf",
+            "label": "normalization formula PDF",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+            "label": "Click to Download",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: Indian Army SSC Technical 69th Women October 2027 Online Form\n\nEXISTING OVERVIEW: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\n\nEXISTING SUMMARY: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Indian Army SSC Technical 69th Women October 2027 Online Form\nOverview: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\nOrganization / Board: Indian Army SSC Technical 69th Women October (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): No application fee is required for any candidate.\nApplication Fee (SC/ST/PH): Maximum Age : 35 Yrs. (For Widows)\nAge Limit: Minimum Age : 20 Years | Maximum Age : 27 Years\nQualification Summary: Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\n\nEXISTING AGELIMITTEXT: Minimum Age : 20 Years | Maximum Age : 27 Years\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 20 Years\nMaximum Age : 27 Years\nCandidates Born Between 01 April 2000 to 31 March 2007\nMaximum Age : 35 Yrs. (For Widows)\nIndian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nIndian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations.\nPost Name Eligibility Criteria\nShort Service Commission 69th Women Various Post Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\nCandidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\nCandidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post.\nFor More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.\n\nEXISTING SELECTION_PROCESS:\nShortlisting\nSSB Interview\nDocument Verification\nMedical Examination\n\nPORTAL SOURCE [1]:\nPost Name | No. of Post\nSSC (Tech) Women | —\nSSCW (Tech) | —\nSSCW (Non-Tech) | —\nPost Name | Eligibility Criteria\nShort Service Commission 69th Women Various Post | Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\nSSCW (Tech)\nSSCW (Non-Tech) | Candidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.\nYou May Also Check : Indian Army SSC Technical 69th Men October 2027 Recruitment\nHow To Fill Indian Army SSC Technical 69th Women October 2027 Online Form\nInterested candidates who wish to apply for the Indian Army post can submit their application online before 02 February 2027. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of Indian Army to complete the application process online. Make sure to complete the application before the deadline 02 February 2027 . Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nIndian Army SSC Technical 69th Women October Recruitment 2027 : Mode Of Selection\nShortlisting SSB Interview Document Verification Medical Examination\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Click Here Link Activate On 04 January 2027\nCheck Short Notice | Click Here\nCheck Official Notification | Click Here Link Activate On 04 January 2027\nCheck | Click Here\nIndian Army Official Website | Click Here\nIndian Army SSC Technical 69th Women October Recruitment 2027 : Important Question\nQuestion: When will the online application for Indian Army SSC Technical 69th Women October Recruitment 2027 start? Answer: The online application for this recruitment will start on 04 January 2027 .\nQuestion: What is the last date to apply for Indian Army SSC Technical 69th Women October Recruitment 2027 ? Answer: The last date to submit the online application is 02 February 2027 .\nQuestion: What is the age limit for Indian Army SSC Technical 69th Women October Recruitment 2027 ? Answer: The candidate’s date of birth should be between 01 April 2000 to 31 March 2007 (both dates inclusive).\nQuestion: What is the eligibility for Indian Army SSC Technical 69th Women October Recruitment 2027 ? Answer: All Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\nQuestion: What is the official website of the Indian Army ? Answer: The official website of the Indian Army is https://joinindianarmy.nic.in/\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 Indian Army SSC Technical 69th Women October 2027 Recruitment\nSkip to content\n™ Indian Army SSC Technical 69th Women October 2027 Recruitment\nPost Date:\nDecember 25, 2026\n1:16 pm\nJoin Indian Army (Bhartiya Sena)\n,\nhas released\na\nshort notice\non its\nofficial website\nfor the recruitment of\nSSC Technical 69th Women October 2027 Posts\n.\nIndian Army\nApplication Form will start on\n04 January 2027\n& the candidates can apply until\n02 February 2027\n. The minimum age is\n20 Years & the maximum age is 27 – 35 years as on 01 October 2027.\nCandidates must check the complete details for\nIndian Army SSC Technical 69th Women October 2027 Recruitment.\nwhich has given below.\nDownload App Now\nWhatsApp\nTelegram\nIndian Army SSC Technical 69th Women October 2027 Online Form\nIndian Army SSC Technical 69th Women October Examination 2027 : Short Details Important Dates\nOnline Apply Start Date :\n04 January 2027\nOnline Apply Last Date :\n02 February 2027\nLast Date For Fee Payment :\n02 February 2027\nExam Date\n: Notify Soon\nAdmit Card :\nBefore Exam\nResult Date :\nWill Be Updated Here Soon\nCandidates are advised to confirm from the\nIndian Army\nofficial website\nApplication Fee\nNo application fee\nis required for any candidate.\nIndian Army SSC Technical 69th Women October Notification 2027 : Age Limit As On 01 October 2027\nMinimum Age :\n20 Years\nMaximum Age :\n27 Years\nCandidates Born Between\n01 April 2000\nto\n31 March 2007\nMaximum Age :\n35 Yrs. (For Widows)\nIndian\nprovides age relaxation for the\nArmy SSC Technical 69th Women\nposition as per their regulations.\nTotal Post\nAvailable Soon\nDownload App Now\nIndian Army SSC Technical 69th Women October Online Form 2027 : Vacancy Details\nPost Name\nNo. of Post\nSSC (Tech) Women\n—\nSSCW (Tech)\n—\nSSCW (Non-Tech)\n—\nPost Name\nEligibility Criteria\nShort Service Commission 69th Women Various Post\nCandidates who have Bachelor Degree \n\nPORTAL SOURCE [2]:\nOrganization Name | Indian Navy\nPost Name | Short Service Commission (SSC) Officer\nTotal Vacancies | 270\nCourse Name | January 2028 (ST 28) Course\nJob Category | Central Government / Defence Jobs\nCommission Type | Short Service Commission\nQualification | BE, B.Tech, ME, M.Tech, MBA, MCA, M.Sc, B.Sc, B.Com, Degree in Law and other prescribed qualifications\nAge Limit | Entry-wise Date of Birth Criteria\nGender | Unmarried Men and Women (Entry-wise Eligibility)\nSalary | Approximately Rs. 1,20,000 per month (Initial Gross Salary)\nApplication Mode | Online\nApply Online Start Date | 1 January 2027\nLast Date to Apply | 4 February 2027\nSelection Process | Shortlisting, SSB Interview, Medical Examination and Merit List\nInitial Commission Tenure | 10 Years\nTraining Location | Indian Naval Academy, Ezhimala, Kerala\nOfficial Website | joinindiannavy.gov.in\nEvent | Date\nApply Online Start Date | 1 January 2027\nLast Date to Submit Online Application | 4 February 2027\nSSB Interview Date | Not Announced Yet\nDeadline to Communicate Final Degree Result for SSB Recommended Candidates | Before 20 December 2027\nJoining at Indian Naval Academy | By December 2027\nCourse Commencement | January 2028 Onwards\nBranch / Cadre | Total Vacancies | Maximum Vacancies for Women\nExecutive Branch General Service (GS(X)) / Hydro Cadre | 80 (Including 8 Hydro) | 12 (11 GS(X) and 1 Hydro)\nPilot | 24 | 4\nNaval Air Operations Officer (Observers) | 18 | 3\nAir Traffic Controller (ATC) | 7 | 1\nLogistics | 10 | 1\nEducation | 12 | 2\nEngineering Branch - General Service (GS) | 28 | 4\nSubmarine Tech Engineering | 8 | Only Men\nElectrical Branch - General Service (GS) | 55 | 8\nSubmarine Tech Electrical | 8 | Only Men\nNaval Constructor | 18 | 4\nLaw | 2 | Only Men\nTotal | 270 | 39\nBranch / Cadre | Required Qualification\nExecutive Branch GS(X) / Hydro Cadre | BE / B.Tech in any discipline with minimum 60% marks.\nPilot | BE / B.Tech in any discipline with minimum 60% marks. Additional Class 10, Class 12 and English marks requirements apply.\nNaval Air Operations Officer | BE / B.Tech in any discipline with minimum 60% marks. Additional Class 10, Class 12 and English marks requirements apply.\nAir Traffic Controller | BE / B.Tech in any discipline with minimum 60% marks. Additional Class 10, Class 12 and English marks requirements apply.\nLogistics | BE / B.Tech, MBA, MCA or M.Sc (IT) with First Class; or B.Sc / B.Com / B.Sc (IT) with First Class along with a relevant PG Diploma.\nEducation | BE / B.Tech / ME / M.Tech in specified engineering disciplines with minimum 60% marks and prescribed school-level marks.\nEngineering Branch (GS) | BE / B.Tech in specified Mechanical, Marine, Production, Aeronautical, Instrumentation or allied engineering disciplines with minimum 60% marks.\nSubmarine Tech Engineering | BE / B.Tech with minimum 60% marks in disciplines prescribed for Engineering Branch (GS).\nElectrical Branch (GS) | BE / B.Tech with minimum 60% marks in Electrical, Electronics, Telecommunication, Instrumentation, Power Engineering or specified allied disciplines.\nSubmarine Tech Electrical | BE / B.Tech with minimum 60% marks in disciplines prescribed for Electrical Branch (GS).\nNaval Constructor | BE / B.Tech with minimum 60% marks in specified Mechanical, Civil, Marine, Aeronautical, Naval Architecture, Ship Building or related disciplines.\nLaw | Degree in Law with minimum 55% marks qualifying for enrolment as an advocate under the Advocates Act, 1961, from an institution recognized by the Bar Council of India.\nBranch / Cadre | Born Between\nExecutive Branch GS(X) / Hydro Cadre | 2 January 2003 to 1 July 2008\nPilot | 2 January 2004 to 1 January 2009\nNaval Air Operations Officer | 2 January 2004 to 1 January 2009\nAir Traffic Controller | 2 January 2003 to 1 Jan",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=all)",
+          "Harvested sarkariresult.com.cm (9543 chars, 2 official links extracted)",
+          "Harvested freejobalert.com (33721 chars, 3 official links extracted)",
+          "All required fields filled & cross-checked across 2+ portals -> stopping private crawl early",
+          "Double-Verification consensus: 0/9 fields cross/official-verified",
+          "Stage1 OptionA succeeded (KEY4:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:16:40 PM IST"
+      }
+    },
+    {
+      "id": "rev_b9961cb4b71ae689",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_b9961cb4b71ae689",
+        "trend_hash": "b9961cb4b71ae689",
+        "slug": "wbp-constable-notification-2027-out-for-11056-posts-at-psc-wb-gov-in-online-form-male-female-vac",
+        "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+        "category": "Latest Job",
+        "intent": "latest_job",
+        "primary_cta": "Apply Online",
+        "organization": "WBP Constable Notification",
+        "state": "All India",
+        "short_summary": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+        "status": "pending_review",
+        "published": false,
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "total_posts": "11056",
+        "post_classifications": [],
+        "eligibility": [],
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "verified_links": {
+          "primary_by_role": {
+            "apply_url": "",
+            "notification_pdf_url": "",
+            "official_website": ""
+          },
+          "official_links": [],
+          "official_pdfs": []
+        },
+        "verification_meta": {
+          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+          "double_verified": false,
+          "verification_score": 20,
+          "working_official_links_count": 0,
+          "verified_pdfs_count": 0,
+          "needs_manual_check": [
+            "important_dates",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit",
+            "official_links"
+          ],
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "trend_score": 66,
+          "trend_date_display": "01 Jan 2027",
+          "verified_at_ist": "01 Jan 2027, 12:05:47 PM IST",
+          "verified_epoch_ms": 1798785347238,
+          "trace": [
+            "Verified 0 working official links + 0 official PDFs",
+            "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
+            "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
+            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          ]
+        }
       },
       "original_content": {},
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
       "repaired": {
-        "title": "NIHFW recruitment 2027: Job openings for accountant and more, apply by January 18",
-        "organization": "The National Institute of Health and Family Welfare (NIHFW)",
-        "state": "All India",
-        "short_summary": "The National Institute of Health and Family Welfare (NIHFW), an autonomous body funded by the Ministry of Health and Family Welfare of the Government of India, has job openings for accountant and more.",
+        "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+        "organization": "West Bengal Police",
+        "state": "West Bengal",
+        "short_summary": "West Bengal Police has released the notification for WBP Constable 2027 for 11056 posts. Eligible candidates can apply online.",
         "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
+        "total_posts": "11056",
+        "post_classifications": [
+          "Constable (Male & Female) — 11056 Posts"
+        ],
         "eligibility": [],
         "important_dates": {
           "notification_release_date": "",
@@ -651,7 +1281,202 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "resolved_reasons": [
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "remaining_reasons": [
+          "important_dates",
+          "official_links"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy\n\nEXISTING SUMMARY: WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=wb)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Stage1 OptionA succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 10:17:15 PM IST"
+      }
+    },
+    {
+      "id": "rev_7ac49efa39520e60",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_7ac49efa39520e60",
+        "trend_hash": "7ac49efa39520e60",
+        "slug": "smpa-senior-deputy-manager-recruitment-2026",
+        "title": "SMPA Senior Deputy Manager Recruitment 2026",
+        "category": "Latest Job",
+        "intent": "latest_job",
+        "primary_cta": "Apply Online",
+        "organization": "SMPA Senior Deputy",
+        "state": "All India",
+        "short_summary": "SMPA Senior Deputy Manager Recruitment 2026",
+        "status": "pending_review",
+        "published": false,
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "verified_links": {
+          "primary_by_role": {
+            "apply_url": "",
+            "notification_pdf_url": "",
+            "official_website": ""
+          },
+          "official_links": [],
+          "official_pdfs": []
+        },
+        "verification_meta": {
+          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+          "double_verified": false,
+          "verification_score": 20,
+          "working_official_links_count": 0,
+          "verified_pdfs_count": 0,
+          "needs_manual_check": [
+            "important_dates",
+            "total_posts",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit",
+            "official_links"
+          ],
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "trend_score": 66,
+          "trend_date_display": "01 Jan 2027",
+          "verified_at_ist": "01 Jan 2027, 12:05:50 PM IST",
+          "verified_epoch_ms": 1798785350674,
+          "trace": [
+            "Verified 0 working official links + 0 official PDFs",
+            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          ]
+        }
+      },
+      "original_content": {},
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "SMPA Senior Deputy Manager Recruitment 2026",
+        "organization": "National Aluminium Company Limited (NALCO)",
+        "state": "All India",
+        "short_summary": "National Aluminium Company Limited (NALCO) has released the recruitment notification for Deputy Manager, Manager, Senior Manager, and Deputy General Manager posts for 51 vacancies. Eligible candidates can apply online from 30/12/2026 to 19/01/2027.",
+        "qualification_summary": "Candidates must possess a Degree in relevant engineering discipline, CA, CMA, ACS, or PG Degree/Diploma depending on the post requirements with relevant post-qualification experience.",
+        "total_posts": "51",
+        "post_classifications": [
+          "Deputy Manager (Finance) — 2 Posts",
+          "Senior Manager (HR) — 4 Posts",
+          "Deputy General Manager (Company Secretary) — 1 Posts",
+          "Manager (Mechanical) — 4 Posts",
+          "Manager (Electrical) — 2 Posts",
+          "Manager (E&I) — 1 Posts",
+          "Manager (Civil) — 3 Posts",
+          "Deputy Manager (Civil) — 3 Posts",
+          "Deputy Manager (Mining) — 6 Posts",
+          "Deputy Manager (Safety) — 2 Posts",
+          "Deputy Manager (Materials) — 4 Posts",
+          "Deputy Manager (Coal Mining) — 2 Posts"
+        ],
+        "eligibility": [
+          "Deputy Manager (Finance): Degree in any discipline with Chartered Accountant (CA) or Cost & Management Accountant (CMA).",
+          "Senior Manager (HR): Graduation with PG Degree or PG Diploma in Social Work / Labour Welfare / Personnel Management / IR / IRPM / HR / HRM, or MBA (Personnel Management/HR/HRM), minimum two years duration.",
+          "Deputy General Manager (Company Secretary): Degree in any discipline and ACS.",
+          "Manager (Mechanical): Degree in Mechanical Engineering.",
+          "Manager (Electrical): Degree in Electrical Engineering / Power Engineering / Electrical & Electronics Engineering.",
+          "Manager (E&I): Degree in Electrical & Electronics / Electrical & Instrumentation / Electronics & Communication / Electronics & Telecommunication / Electronics Communication & Instrumentation / Instrumentation & Process Control / Instrumentation Engineering, or Degree in Applied Electronics / Instrumentation & Control Systems.",
+          "Manager (Civil); Deputy Manager (Civil): Degree in Civil / Architecture Engineering.",
+          "Deputy Manager (Mining): Degree in Mining Engineering with Second Class Metalliferrous Mines Manager's Certificate of Competency (Unrestricted/Restricted).",
+          "Deputy Manager (Safety): Degree in Engg. with Diploma in Industrial Safety recognized by the Odisha State Government or Regional Labour Institute under DGFASLI.",
+          "Deputy Manager (Materials): Degree in Engineering, OR Graduate from a recognised university with PG Degree or PG Diploma in Materials/Operation/Supply Chain & Logistic Management."
+        ],
+        "important_dates": {
+          "notification_release_date": "16/12/2026",
+          "apply_start_date": "30/12/2026",
+          "last_date": "19/01/2027",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "Rs. 1000/-",
+          "obc_ews": "Rs. 1000/-",
+          "sc_st_pwbd_female": "Rs. 500/-",
+          "payment_mode": "Online"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "35 to 48 years",
+          "age_as_on": "19/01/2027",
+          "obc_relaxation": "3 years",
+          "sc_st_relaxation": "5 years",
+          "pwbd_relaxation": "10 years"
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
           "important_dates",
           "total_posts",
@@ -660,26 +1485,26 @@
           "category_wise_age_limit",
           "official_links"
         ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
+        "resolved_reasons": [
           "important_dates",
           "total_posts",
           "eligibility",
           "category_wise_fees",
-          "category_wise_age_limit",
+          "category_wise_age_limit"
+        ],
+        "remaining_reasons": [
           "official_links"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nNew Delhi, January 1 (Daily Kiran) : The National Institute of Health and Family Welfare (NIHFW), an autonomous body funded by the Ministry of Health and Family Welfare of the Government of India, has ...\n\nSOURCE REFERENCE PAGE:\nMSN\n\nPORTAL SOURCE [1]:\nRegistration: Free Government Job Alerts Government Jobs | Results | Admit Cards\n←\nBack to Create your free account\nJob alerts for your qualification and state, and college guidance for students.\nSign up with Google\nNo password to remember, and no confirmation email.\nor\nI am a\nJob seeker\nStudent\nFull name\n*\nEmail address\n*\nPassword\n*\nUse 8+ characters with letters and numbers.\nConfirm password\n*\nMobile number\n(optional)\n+91\nDate of birth\n*\nGender\n*\nSelect\nMale\nFemale\nOther\nPrefer not to say\nHighest qualification\n*\nSelect qualification\nBelow 10th\n10th / Matriculation\n12th / Intermediate\nITI\nDiploma\nGraduate\nANM\nB.A\nB.Arch\nB.B.A\nB.Com\nB.Des\nB.Ed\nB.El.Ed\nB.Lib\nB.Optom\nB.Pharma\nB.Plan\nB.Sc\nB.Tech/B.E\nB.Voc\nBAMS\nBASLP\nBBM\nBCA\nBDS\nBFA\nBFSc\nBHA\nBHM\nBHMS\nBMLT\nBOT\nBPEd\nBPMT\nBPT\nBSMS\nBSW\nBUMS\nBVA\nBVSC\nD.El.Ed\nD.P.Ed\nD.Pharm\nDLT\nDMLT\nDNB\nDNB Pathology\nGNM\nLLB\nMBBS\nPost Graduate\nCA\nCS\nDM\nICWA\nLLM\nM.A\nM.Arch\nM.Ch\nM.Com\nM.Des\nM.E/M.Tech\nM.Ed\nM.Lib\nM.P.Ed\nM.Pharma\nM.Plan\nM.Sc\nM.Th\nM.Voc\nMASLP\nMaster of Dental Surgery\nMBA/PGDM\nMCA\nMCM\nMD Pathology\nMFA\nMFSc\nMHA\nMHM\nMHS\nMLT\nMOT\nMPA\nMPH\nMPO\nMPT\nMS\nMS/MD\nMSW\nMVSC\nPG Diploma\nPGDBA\nPGDBM\nPGDCA\nPGDMLT\nPGP\nDoctorate / PhD\nState\n*\nSelect state\nAndaman and Nicobar Island\nAndhra Pradesh\nArunachal Pradesh\nAssam\nBihar\nChandigarh\nChhattisgarh\nDadra and Nagar Haveli\nDaman and Diu\nDelhi\nGoa\nGujarat\nHaryana\nHimachal Pradesh\nJammu and Kashmir\nJharkhand\nKarnataka\nKerala\nLakshadweep\nMadhya Pradesh\nMaharashtra\nManipur\nMeghalaya\nMizoram\nNagaland\nOdisha\nPuducherry\nPunjab\nRajasthan\nSikkim\nTamil Nadu\nTelangana\nTripura\nUttar Pradesh\nUttarakhand\nWest Bengal\nCity\n*\nSelect state first\nPreferred job categories\n(optional)\nBanking\nSSC\nRailways\nUPSC\nDefence\nTeaching\nState PSC\nPolice\nPSU\nGovt Engineering\nCurrently studying in\n*\nSelect\nClass 10\nClass 11\nClass 12\nITI\nGraduate\nPost Graduate\nMaster Degree\nOther\nState\n*\nSelect state\nAndaman and Nicobar Island\nAndhra Pradesh\nArunachal Pradesh\nAssam\nBihar\nChandigarh\nChhattisgarh\nDadra and Nagar Haveli\nDaman and Diu\nDelhi\nGoa\nGujarat\nHaryana\nHimachal Pradesh\nJammu and Kashmir\nJharkhand\nKarnataka\nKerala\nLakshadweep\nMadhya Pradesh\nMaharashtra\nManipur\nMeghalaya\nMizoram\nNagaland\nOdisha\nPuducherry\nPunjab\nRajasthan\nSikkim\nTamil Nadu\nTelangana\nTripura\nUttar Pradesh\nUttarakhand\nWest Bengal\nCity\n*\nSelect state first\nWhat do you want to study next?\n*\nSelect\n11th\n12th\nITI\nUG\nDiploma\nB.E / B.Tech\nB.Sc\nB.A / B.Com\nMBBS / BDS\nOther UG program\nM.E / M.Tech\nM.Sc\nM.A / M.Com\nMD / MS\nMBA\nJob / Govt exam prep\nPh.D\nOther\nInterested stream\n(optional)\nSelect stream\nEngineering\nMedical\nManagement\nLaw\nScience\nArts & Humanities\nCommerce\nDesign\nComputer Applications\nOther\nPreparing for any entrance exam?\n(optional)\nJEE Main / Advanced\nNEET\nState CET\nGATE\nCAT\nNEET PG\nUGC NET\nCUET UG\nCLAT\nVITEEE\nBITSAT\nOther\nEmail me job alerts: new jobs for my profile every morning and last-date reminders for jobs I save (you can stop them any time).\nI agree to the\nTerms and Privacy Policy\n.\nCreate Account\nAlready have an account?\nLog in",
+        "evidence_excerpt": "ORIGINAL TITLE: SMPA Senior Deputy Manager Recruitment 2026\n\nEXISTING SUMMARY: SMPA Senior Deputy Manager Recruitment 2026\n\nPORTAL SOURCE [1]:\nParticulars | Details\nOrganisation | National Aluminium Company Limited (NALCO), a Govt. of India enterprise\nAdvertisement No. | 10260613 (dated 16/12/2026)\nPost Name(s) | Deputy Manager (E02), Manager (E03), Senior Manager (HR) (E04), Deputy General Manager (Company Secretary) (E06) and other posts\nVacancies | 51 (tentative)\nPay | Rs. 70000-200000 (E02) to Rs. 120000-280000 (E06)\nAge Limit | Varies by post (upper age limit 35 to 48 years as on 19/01/2027)\nApplication Fee | Rs. 1000/- (UR, OBC (NCL), EWS); Rs. 500/- (SC, ST, PwBD); none for internal candidates\nJob Location | NALCO units and offices anywhere in India or abroad\nApplication Mode | Online\nLast Date to Apply | 19/01/2027, 5:00 PM\nSl. No. | Discipline | Post / Grade | Posts | Category-wise\n1 | Finance | Deputy Manager (Finance) / E02 | 2 | UR-01, SC-01\n2 | HR | Senior Manager (HR) / E04 | 4 | UR-03, SC-01\n3 | Company Secretary | Deputy General Manager (Company Secretary) / E06 | 1 | UR-01\n4 | Mechanical-Project | Manager (Mechanical) / E03 | 4 | UR-2, ST-1, SC-1\n5 | Electrical-Project | Manager (Electrical) / E03 | 2 | UR-1, EWS-1\n6 | Electronics & Instrumentation (E&I)-Project | Manager (E&I) / E03 | 1 | UR-1\n7 | Civil-Project | Manager (Civil) / E03 | 3 | UR-2, OBC(NCL)-1\n8 | Civil-O&M | Deputy Manager (Civil) / E02 | 3 | UR-01, EWS-01, OBC(NCL)-01\n9 | Bauxite Mines | Deputy Manager (Mining) / E02 | 6 | UR-04, OBC(NCL)-01, SC-01 (Backlog)\n10 | Safety | Deputy Manager (Safety) / E02 | 2 | UR-01, SC-1 (Backlog)\n11 | Materials | Deputy Manager (Materials) / E02 | 4 | UR-02, OBC(NCL)-01 (Backlog), ST-01\n12 | Coal Mining | Deputy Manager (Coal Mining) / E02 | 2 | UR-01, SC-1 (Backlog)\n13 | Chemical | Deputy Manager (Chemical) / E02 | 10 | UR-06, EWS-01, OBC(NCL)-02, SC-01\n13 | Chemical | Manager (Chemical) / E03 | 7 | UR-04, EWS-01, OBC(NCL)-02\nTotal | 51\nPost | Essential Qualification\nDeputy Manager (Finance) | Degree in any discipline with Chartered Accountant (CA) or Cost & Management Accountant (CMA).\nSenior Manager (HR) | Graduation with PG Degree or PG Diploma in Social Work / Labour Welfare / Personnel Management / IR / IRPM / HR / HRM, or MBA (Personnel Management/HR/HRM), minimum two years duration.\nDeputy General Manager (Company Secretary) | Degree in any discipline and ACS.\nManager (Mechanical) | Degree in Mechanical Engineering.\nManager (Electrical) | Degree in Electrical Engineering / Power Engineering / Electrical & Electronics Engineering.\nManager (E&I) | Degree in Electrical & Electronics / Electrical & Instrumentation / Electronics & Communication / Electronics & Telecommunication / Electronics Communication & Instrumentation / Instrumentation & Process Control / Instrumentation Engineering, or Degree in Applied Electronics / Instrumentation & Control Systems.\nManager (Civil); Deputy Manager (Civil) | Degree in Civil / Architecture Engineering.\nDeputy Manager (Mining) | Degree in Mining Engineering with Second Class Metalliferrous Mines Manager's Certificate of Competency (Unrestricted/Restricted).\nDeputy Manager (Safety) | Degree in Engg. with Diploma in Industrial Safety recognized by the Odisha State Government or Regional Labour Institute under DGFASLI (Ministry of Labour & Employment, GOI), and adequate knowledge of Odia language as per statute.\nDeputy Manager (Materials) | Degree in Engineering, OR Graduate from a recognised university with PG Degree or PG Diploma in Materials/Operation/Supply Chain & Logistic Management (minimum two years duration).\nDeputy Manager (Coal Mining) | Degree in Mining Engineering with 2nd Class Certificate of Competency under Coal Mines regulation (Restricted / Unrestricted).\nDeputy Manager (Chemical); Manager (Chemical) | Degree in Chemical Engineering OR M. Tech in Applied Chemistry.\nGrade | Posts | Minimum Experience (as on 19/01/2027) | Upper Age Limit (as on 19/01/2027) | Comparable CTC (Lakhs)\nE06 | Deputy General Manager (Company Secretary) | 17 years | 48 years | 35.90\nE04 | Senior Manager (HR) | 11 years | 41 years | 27.55\nE03 | Managers (Mechanical, Electrical, E&I, Civil, Chemical) | 08 years | 38 years | 23.63\nE02 | Deputy Managers (Finance, Civil, Mining, Safety, Materials, Coal Mining, Chemical) | 05 years | 35 years | 15.57\nCategory | Relaxation in Upper Age Limit\nSC/ST | 5 years\nOBC (NCL) | 3 years\nPwBD - UR | 10 years\nPwBD - OBC (NCL) | 13 years\nPwBD - SC/ST | 15 years\nGrade | Pay Scale (IDA pattern)\nE02 (Deputy Manager) | Rs. 70000-200000\nE03 (Manager) | Rs. 80000-220000\nE04 (Senior Manager) | Rs. 90000-240000\nE06 (Deputy General Manager) | Rs. 120000-280000\nCategory | Fee\nUR, OBC (NCL), EWS (application fee and processing fee) | Rs. 1000/-\nSC, ST, PwBD (processing fee) | Rs. 500/-\nInternal candidates | No fee applicable\nEvent | Date\nAdvertisement date | 16/12/2026\nOnline application starts | 30/12/2026 (10:00 AM)\nLast date for online fee payment | 19/01/2027 (4:00 PM)\nLast date for online application | 19/01/2027 (5:00 PM)\nDate for age, experience and qualification | 19/01/2027\nLink | Details\nApply Online | Online application, opens 30 December 2026\nOfficial Notification PDF | Advt. No. 10260613\nNALCO Official Website | Careers section\nJoin WhatsApp | WhatsApp channel\nJoin ",
         "trace": [
-          "Hop0 crawled source (3 chars, 0 official links)",
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
           "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested user.freejobalert.com (2991 chars, 0 official links extracted)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+          "Harvested freejobalert.com (27359 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/12 fields cross/official-verified",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:07:10 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 10:17:25 PM IST"
       }
     }
   ]

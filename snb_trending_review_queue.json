@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 10:08:01 PM IST",
+  "last_synced_ist": "01 Jan 2027, 10:18:42 PM IST",
   "last_synced_epoch_ms": 1798821431406,
   "trigger_source": "cron-job.org",
   "total_pending_review": 89,
@@ -2276,7 +2276,14 @@
           "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
           "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:18:42 PM IST"
       }
     },
     {
@@ -2350,7 +2357,13 @@
         "trace": [
           "Verified 0 working official links + 0 official PDFs",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 10:18:42 PM IST"
       }
     },
     {
