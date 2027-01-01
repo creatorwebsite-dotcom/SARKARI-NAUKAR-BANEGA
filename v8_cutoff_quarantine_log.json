@@ -1,10 +1,10 @@
 {
-  "last_updated_ist": "01 Jan 2027, 04:47:02 AM IST",
+  "last_updated_ist": "01 Jan 2027, 05:46:50 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "01 Jan 2027, 04:47:02 AM IST",
+    "run_at_ist": "01 Jan 2027, 05:46:50 AM IST",
     "window": "2026-12-12 .. 2027-01-01",
     "bing_news_urls": 6,
-    "relevant_articles_fetched": 5,
+    "relevant_articles_fetched": 3,
     "articles_via_md_reader": 0,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
@@ -13,22 +13,19 @@
       "NICL AO Mains 2026",
       "IBPS Clerk Prelims 2026",
       "IBPS Clerk Mains 2026",
-      "IBPS RRB PO 2026",
-      "Kerala Cseb Junior Clerk 2026"
+      "IBPS RRB PO 2026"
     ],
-    "sample_titles": [
-      "Kerala Cseb Junior Clerk 2026 | Kerala CSEB Junior Clerk Exam Analysis: Marks Split and Topics"
-    ],
-    "gemini_calls_used": 6,
+    "sample_titles": [],
+    "gemini_calls_used": 5,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 6,
+    "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 7,
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 17,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 62.5
+    "elapsed_sec": 65.1
   },
   "quarantined": [
     {
@@ -781,6 +778,25 @@
     },
     {
       "timestamp_ist": "01 Jan 2027, 04:46:54 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "01 Jan 2027, 05:46:46 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
