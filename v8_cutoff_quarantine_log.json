@@ -1,8 +1,8 @@
 {
-  "last_updated_ist": "01 Jan 2027, 11:47:08 PM IST",
+  "last_updated_ist": "02 Jan 2027, 12:46:51 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "01 Jan 2027, 11:47:08 PM IST",
-    "window": "2026-12-12 .. 2027-01-01",
+    "run_at_ist": "02 Jan 2027, 12:46:51 AM IST",
+    "window": "2026-12-13 .. 2027-01-02",
     "bing_news_urls": 6,
     "relevant_articles_fetched": 6,
     "articles_via_md_reader": 0,
@@ -20,13 +20,13 @@
     "gemini_calls_used": 6,
     "active_model": "gemini-3.5-flash-lite",
     "newly_saved_or_upgraded_shifts": 0,
-    "purged_total": 0,
+    "purged_total": 10,
     "total_active_exams": 8,
-    "locked_cutoff_shifts": 10,
-    "analysis_live_shifts": 18,
+    "locked_cutoff_shifts": 9,
+    "analysis_live_shifts": 14,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 79.5
+    "elapsed_sec": 69.3
   },
   "quarantined": [
     {
@@ -1280,6 +1280,25 @@
         "source_url": "https://www.jagranjosh.com/articles/slat-2027-test-1-analysis-check-paper-difficulty-good-attempts-and-cut-off-1800020870-1",
         "shift_no": 1,
         "shift_timing": "09:00 AM to 10:00 AM",
+        "difficulty": "Easy to Moderate",
+        "good_attempts": "45–50",
+        "max_marks": "60",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "02 Jan 2027, 12:46:51 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
+        "exam_date": "2026-12-19",
+        "source_url": "https://www.jagranjosh.com/articles/slat-2027-test-1-analysis-check-paper-difficulty-good-attempts-and-cut-off-1800020870-1",
+        "shift_no": 1,
+        "shift_timing": "09:00 AM - 10:00 AM",
         "difficulty": "Easy to Moderate",
         "good_attempts": "45–50",
         "max_marks": "60",
