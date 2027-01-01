@@ -1,79 +1,82 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 12:08:43 AM IST",
+  "audited_at_ist": "02 Jan 2027, 12:18:06 AM IST",
   "dry_run": false,
   "items_audited": 6,
   "summary": {
-    "auto_published_live_count": 2,
+    "auto_published_live_count": 4,
     "auto_published_ids": [
-      "rev_6787a3f73a2c9ce9",
-      "rev_2a16e494b1676d71"
+      "c2ce45bedf37",
+      "7490d25f06c9",
+      "rev_a329a15bfb5af6f7",
+      "rev_7b62d1f13f151060"
     ],
-    "held_in_review_count": 4,
-    "total_live_portal_posts": 187,
+    "held_in_review_count": 2,
+    "total_live_portal_posts": 191,
     "part_counts": {
-      "part1_latest": 42,
+      "part1_latest": 46,
       "part2_results_admit": 112,
       "part3_keys_syl_adm": 33
     }
   },
   "published_posts": [
     {
-      "id": "rev_6787a3f73a2c9ce9",
-      "title": "OSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here",
+      "id": "c2ce45bedf37",
+      "title": "MPESB MP Police Constable Driver Online Form 2026",
       "category": "latest_jobs",
-      "link": "https://viteee.vit.ac.in/?utm_source=RE27QKE1&utm_campaign=viteee2027",
-      "all_links_count": 2,
-      "pattern_rows": 5,
-      "syllabus_cards": 4,
+      "link": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+      "all_links_count": 1,
+      "pattern_rows": 1,
+      "syllabus_cards": 2,
       "prep_cards": 4
     },
     {
-      "id": "rev_2a16e494b1676d71",
-      "title": "NAM Medical Officer Recruitment 2027",
+      "id": "7490d25f06c9",
+      "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
       "category": "latest_jobs",
-      "link": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
-      "all_links_count": 2,
-      "pattern_rows": 2,
+      "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+      "all_links_count": 3,
+      "pattern_rows": 1,
       "syllabus_cards": 2,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_a329a15bfb5af6f7",
+      "title": "DHS Goa Recruitment 2027: Walk-in for 72 Vacancies",
+      "category": "latest_jobs",
+      "link": "https://ayush.goa.gov.in/",
+      "all_links_count": 1,
+      "pattern_rows": 1,
+      "syllabus_cards": 3,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_7b62d1f13f151060",
+      "title": "NaBFID Recruitment 2026-27 Notification Out For 21 Analyst Posts",
+      "category": "latest_jobs",
+      "link": "https://nabfid.org/careers",
+      "all_links_count": 3,
+      "pattern_rows": 4,
+      "syllabus_cards": 4,
       "prep_cards": 4
     }
   ],
   "held_posts": [
     {
-      "id": "rev_8efca1d7a31307bd",
-      "title": "OKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline",
-      "score": 80,
-      "blockers": [
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Age Limit & Relaxation"
-      ]
-    },
-    {
-      "id": "rev_9395ada3ef43612c",
-      "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
-      "score": 80,
-      "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "rev_8ad43887403eea04",
-      "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
-      "score": 70,
-      "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Age Limit & Relaxation"
-      ]
-    },
-    {
-      "id": "rev_029d084b08d0750e",
-      "title": "NMC proposes ending post graduate diploma admissions after 2026-27, makes NEET-PG transition provision",
+      "id": "0bcabd28e6ac",
+      "title": "RCF Kapurthala Apprentice Online Form 2026",
       "score": 90,
       "blockers": [
-        "Missing Verified Age Limit & Relaxation"
+        "Missing Verified State-Matched Official Working Link / PDF"
+      ]
+    },
+    {
+      "id": "rev_d2d2caec2b08e8df",
+      "title": "Slat Test 1 Analysis Check Paper Difficulty 2027 Shift-Wise Expected Cut-Off & Analysis",
+      "score": 50,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Stage/Release Date"
       ]
     }
   ]

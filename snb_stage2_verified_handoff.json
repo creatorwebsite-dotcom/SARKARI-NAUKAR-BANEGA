@@ -1,180 +1,244 @@
 {
   "schema_version": "1.0",
-  "stage": "TRENDING_6AI_TO_STAGE2_INSTANT_HANDOFF",
-  "generated_at_ist": "02 Jan 2027, 12:07:48 AM IST",
+  "stage": "STAGE1_TO_STAGE2_HANDOFF",
+  "generated_at_ist": "02 Jan 2027, 12:17:12 AM IST",
   "total_transferred": 6,
+  "stage1_fully_repaired": 4,
+  "quarantined_this_run": 49,
+  "remaining_review_backlog": 227,
   "items": [
     {
-      "id": "rev_8efca1d7a31307bd",
-      "origin": "trending_review",
+      "id": "0bcabd28e6ac",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_8efca1d7a31307bd",
-        "title": "OKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline",
-        "category": "Latest Job",
-        "dept": "OKDISCD Field Investigator",
-        "state_name": "All India",
-        "link": "https://assamtourism.gov.in/Temple.php",
+        "id": "0bcabd28e6ac",
+        "intent_signature": "16c9761040__latest_jobs",
+        "title": "RCF Kapurthala Apprentice Online Form 2026",
+        "dept": "RCF Kapurthala Apprentice",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Technical_PSU",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
         "releaseDate": "",
+        "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
-        "total_vacancy": "4",
-        "post_timestamp": 1798828586
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798826488,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "180",
+        "link": "https://rcf.indianrailways.gov.in/uploads/files/act-app/not-act-app-2026.pdf",
+        "updatedAt": "2027-01-01T23:31:49.131100+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
-      "repaired": {
-        "title": "OKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline",
-        "organization": "OKDISCD Field Investigator",
-        "state": "All India",
-        "short_summary": "OKDISCD Field Investigator Recruitment 2027 announces 4 posts with offline application mode.",
-        "qualification_summary": "",
-        "total_posts": "4",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://assamtourism.gov.in/Temple.php",
-        "verified_links": [
+      "original_content": {
+        "overview": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PH / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PH / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "⚡ [RCF Kapurthala Apprentice Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—apne core technical trade aur aptitude ki mehnat se is psu mein apni seat pakki karein!",
+        "pay_scale": "",
+        "feeGen": "For General/ OBC/ EWS : ₹ 100/",
+        "feeSc": "For SC/ ST/ PH / Female : ₹ 00/",
+        "ageLimitText": "Minimum Age : 15 Year | Maximum Age : 24 Year",
+        "application_fee": [
+          "For General/ OBC/ EWS : ₹ 100/",
+          "For SC/ ST/ PH / Female : ₹ 00/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 15 Year",
+          "Maximum Age : 24 Year",
+          "RCF provides age relaxation for the Rail Coach Factory Kapurthala (RCF) Apprentice position as per their regulations."
+        ],
+        "eligibility_list": [
+          "RCF provides age relaxation for the Rail Coach Factory Kapurthala (RCF) Apprentice position as per their regulations.",
+          "RCF Kapurthala Apprentice All candidates who have passed Class 10th from any recognized board in India are eligible to apply for this recruitment. Candidates must also possess an ITI Certificate in the relevant trade/branch .",
+          "All candidates who have passed Class 10th from any recognized board in India are eligible to apply for this recruitment.",
+          "Candidates must also possess an ITI Certificate in the relevant trade/branch ."
+        ],
+        "post_qual_rows": [
+          [
+            "RCF Kapurthala Apprentice",
+            "All candidates who have passed Class 10th from any recognized board in India are eligible to apply for this recruitment. Candidates must also possess an ITI Certificate in the relevant trade/branch .",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: RCF Kapurthala Apprentice Online Form 2026\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PH / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: RCF Kapurthala Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PH / Female : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 180",
+        "exam_pattern_table": [
           {
-            "url": "https://assamtourism.gov.in/Temple.php",
-            "label": "Assam's Temples: Where History and Spirituality Meet",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
+            "subject": "1. Core Technical / Trade / Engineering Discipline",
+            "qs": "70–100",
+            "marks": "70–100",
+            "duration": "Combined"
           },
           {
-            "url": "https://assamtourism.gov.in/index.php",
-            "label": "Home",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
+            "subject": "2. General Aptitude, Reasoning & General Awareness",
+            "qs": "30–50",
+            "marks": "30–50",
+            "duration": "90–120 Mins"
           },
           {
-            "url": "https://assamtourism.gov.in/About-Us.php",
-            "label": "About Us",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://assamtourism.gov.in/yuvatourism.php",
-            "label": "Yuva Tourism",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://assamtourism.gov.in/Contact-Us.php",
-            "label": "Contact Us",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://assamtourism.gov.in/Download.php",
-            "label": "Download",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://assamtourism.gov.in/form.php",
-            "label": "Feedback",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
+            "subject": "Skill / Trade Test or Merit Screening",
+            "qs": "Practical",
+            "marks": "Qualifying / Merit",
+            "duration": "As Notified"
           }
         ],
-        "verified_pdfs": []
+        "exam_pattern_highlights": [
+          "Selection Mode: Online Technical CBT (or ITI/Diploma Merit + Trade Test for Apprentice posts) followed by DV & Medical.",
+          "Core Weightage: 65%–75% questions come directly from Engineering / Diploma / ITI Trade fundamentals."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. CORE TECHNICAL / ENGINEERING / TRADE",
+            "topics": [
+              "Core Trade / Branch Fundamentals (Electrical, Mech, Civil, ECE, CS)",
+              "Standard Formulas, Circuit/Machine/Structural Principles",
+              "Workshop Practice, Safety Standards, Instruments & Measurements",
+              "Industrial Codes, Maintenance & Troubleshooting Concepts"
+            ]
+          },
+          {
+            "title": "2. QUANTITATIVE APTITUDE & NUMERICALS",
+            "topics": [
+              "Ratio, Percentage, Average, Profit-Loss & Mensuration",
+              "Time-Work, Speed-Distance & Algebraic Simplification",
+              "Unit Conversions, Engineering Mathematics & Data Graphs",
+              "Fast Numerical Estimation without Calculator"
+            ]
+          },
+          {
+            "title": "3. LOGICAL & ANALYTICAL REASONING",
+            "topics": [
+              "Number & Letter Series, Coding-Decoding & Analogy",
+              "Syllogism, Blood Relations, Direction & Spatial Figures",
+              "Data Sufficiency, Seating & Non-Verbal Reasoning",
+              "Analytical Problem Solving under Time Pressure"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & PSU KNOWLEDGE",
+            "topics": [
+              "Current Affairs (Energy, Infrastructure, Tech & PSUs)",
+              "Indian Polity, Geography, Economy & General Science",
+              "Company/PSU Profile, Industrial Safety & Environment",
+              "Basic English Comprehension & Technical Vocabulary"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. CORE TRADE / BRANCH CONCEPT DRILL",
+            "items": [
+              "Revise 2 core technical chapters & formula sheets from your discipline daily",
+              "Solve 50 previous-year PSU / SSC JE / ITI Trade objective questions daily",
+              "Maintain a dedicated formula & standard-values pocket notebook"
+            ]
+          },
+          {
+            "title": "2. TECHNICAL NUMERICALS & DIAGRAMS",
+            "items": [
+              "Practice unit conversions, circuit/machine diagrams & quick numericals",
+              "Revise workshop tools, safety norms & measuring instruments",
+              "Focus on high-repeat concepts from past PSU / RRB JE papers"
+            ]
+          },
+          {
+            "title": "3. NON-TECH APTITUDE, REASONING & GK",
+            "items": [
+              "Solve 20 Aptitude + 20 Reasoning questions daily for quick non-tech marks",
+              "Revise last 6 months Science, Tech & Infrastructure Current Affairs",
+              "Practice basic English grammar & comprehension"
+            ]
+          },
+          {
+            "title": "4. TIMED CBT MOCK & TRADE TEST PREP",
+            "items": [
+              "Take 1 full Technical + Non-Tech mock test every 2 days",
+              "Review wrong technical concepts immediately from standard reference books",
+              "Keep ITI/Diploma/B.Tech & NAPS/NATS Apprentice portal registration updated"
+            ]
+          }
+        ],
+        "exam_archetype": "Technical_PSU_Apprentice",
+        "dossier_post_specific_v2": true
       },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nOKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline\n\nOFFICIAL GOVT PORTAL (https://assamtourism.gov.in/Temple.php):\nAssam's Temples: Where History and Spirituality Meet\nExplore a world unlike any other\n#AwesomeAssam\nExplore a world unlike any other\n#AwesomeAssam\nHome\n> Explore >\nTemple\nKamakhya Temple\nSignificant celebration of Kamakhya Temple which is the yearly menstrual cycle of Mother Earth, symbolised as Mother Goddess Kamakhya.\nKnow More\nHayagriva Madhava Temple\nHayagriva Madhava Temple, located 28 kilometres west of Guwahati, is a blend of both Hindu and Buddhist style of architecture. The temple sits atop Monikut hill.\nKnow More\nNavagraha Temple\nNavagraha temple or the temple of nine planets is situated atop the Chitrasal hills in the heart of Guwahati.\nKnow More\nSukreswar Temple\nThe Sukreswar Temple is located right at the banks of the mighty Brahmaputra. This temple is dedicated to Lord Shiva which was...\nKnow More\nUgratara Temple\nDedicated to Goddess Sati, Ugratara Temple is an important Shakti Peetha after Kamakhya Temple.\nKnow More\nUmananda Temple\nJust in the heart of Guwahati rests a tranquil retreat on the mighty Brahmaputra lies Umananda Island.\nKnow More\nDirgheswari Temple\nLocated in North Guwahati and easily accessible by road.\nKnow More\nDoul Govinda Temple\nDoul Govinda Temple, located in North Guwahati by the mighty Brahmaputra River.\nKnow More\nRudreswar Temple\nLocated in North Guwahati, Rudreswar Devalaya stands as a remarkable symbol of Assam’s\nKnow More\nLankeswar Temple\nLankeshwar Temple is an ancient temple dedicated to Shiva on top of a hill in the western part of the Guwahati.\nKnow More\nManikarneswar Temple\nLocated in North Guwahati, Manikarneswar Temple is situated at the top of Manikhalaya hill in Assam.\nKnow More\nKachakanti Mandir\nKachakanti Mandir in Silchar is a Hindu temple dedicated to the Dimasa Kachari Mother Goddess “Kachakanti\".\nKnow More\nBhubaneswar Temple\nLocated fifty kilometres from Silchar, Bhubaneshwar Temple is one of the revered Shiva shrines.\nKnow More\nAswaklanta Temple\nLocated in North Guwahati, the Aswaklanta Temple was built during the reign of Ahom King Swargadeo Siva Singha.\nKnow More\nSilghat Trishuldhari\nSilghat Trishuldhari temple in Nagaon is dedicated to Lord Shiva.\nKnow More\nSilghat Kamakhya Temple\nSituated near Kaliabor in Nagaon, Silghat Kamakhya Temple.\nKnow More\nSite Map\nContact Us\nTerms of Use\nPrivacy Policy\nDisclaimer\nSite Map\nContact Us\nTerms of Use\nPrivacy Policy\nDisclaimer\nCopyrights © 2026 All Rights Reserved by Assam Tourism Development Corporation.\nPowered By : Span Communications\nSite Map\nContact Us\nTerms of Use\nPrivacy Policy\nDisclaimer\nCopyrights © 2026 All Rights Reserved by Assam Tourism Development Corporation.\nPowered By : Span Communications",
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Official portal verified & parsed (assamtourism.gov.in)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 7 working official links + 0 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 12:06:26 AM IST"
-      }
-    },
-    {
-      "id": "rev_9395ada3ef43612c",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_9395ada3ef43612c",
-        "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
-        "category": "Latest Job",
-        "dept": "UPSSSC",
-        "state_name": "Uttar Pradesh",
-        "link": "",
-        "releaseDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "total_vacancy": "105",
-        "post_timestamp": 1798828593
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Railway",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
       },
-      "original_content": {},
       "repaired": {
-        "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
-        "organization": "UPSSSC",
-        "state": "Uttar Pradesh",
-        "short_summary": "UPSSSC has released the Assistant Deputy Controller Recruitment 2027 Notification for 105 Posts.",
-        "qualification_summary": "",
-        "total_posts": "105",
+        "title": "RCF Kapurthala Apprentice Online Form 2026",
+        "organization": "Rail Coach Factory Kapurthala",
+        "state": "All India",
+        "short_summary": "Rail Coach Factory (RCF) Kapurthala has released the notification for Apprentice Recruitment 2026 for 734 posts. Eligible candidates can apply online from 07 August 2026 to 05 September 2026.",
+        "qualification_summary": "Candidates must have passed Class 10th from a recognized board and possess an ITI Certificate in the relevant trade.",
+        "total_posts": "734",
         "post_classifications": [
-          "Assistant Deputy Controller"
+          "Fitter: 180",
+          "Welder (G&E): 220",
+          "Machinist: 60",
+          "Painter (G): 40",
+          "Carpenter: 40",
+          "Electrician: 110",
+          "AC & Ref Mechanic: 44",
+          "Electronic Mechanic: 20"
         ],
-        "eligibility": [],
+        "eligibility": [
+          "Passed Class 10th from any recognized board in India",
+          "Possess an ITI Certificate in the relevant trade/branch"
+        ],
         "important_dates": {
           "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
+          "apply_start_date": "07 August 2026",
+          "last_date": "05 September 2026",
           "extended_date": "",
           "admit_card_date": "",
           "prelims_exam_date": "",
@@ -182,15 +246,15 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 100/-",
+          "obc_ews": "₹ 100/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
+          "minimum_age": "15 Year",
+          "maximum_age": "24 Year",
+          "age_as_on": "05 September 2026",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
           "pwbd_relaxation": ""
@@ -201,288 +265,264 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
         ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nUPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=up)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 12:06:33 AM IST"
-      }
-    },
-    {
-      "id": "rev_6787a3f73a2c9ce9",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_6787a3f73a2c9ce9",
-        "title": "OSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here",
-        "category": "Latest Job",
-        "dept": "Odisha Subordinate Staff Selection Commission (OSSSC)",
-        "state_name": "Odisha",
-        "link": "https://viteee.vit.ac.in/?utm_source=RE27QKE1&utm_campaign=viteee2027",
-        "releaseDate": "30 December 2026",
-        "applyStartDate": "18 January 2027",
-        "lastDate": "18 February 2027",
-        "total_vacancy": "1712",
-        "post_timestamp": 1798828601
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "OSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here",
-        "organization": "Odisha Subordinate Staff Selection Commission (OSSSC)",
-        "state": "Odisha",
-        "short_summary": "The Odisha Sub-ordinate Staff Selection Commission (OSSSC) has released the Combined Recruitment Examination (CRE) 2026 notification for 1,712 district-cadre posts of Junior Assistant and Junior Assistant (Welfare).",
-        "qualification_summary": "Candidates must possess a Bachelor degree in any discipline from a recognised university or a +3 degree in Arts, Science or Commerce or an equivalent qualification.",
-        "total_posts": "1712",
-        "post_classifications": [
-          "Junior Assistant: Bachelor degree in any discipline from a recognised university / +3 degree in Arts, Science or Commerce or equivalent qualification, knowledge of computer skills, and ability to read, write and speak Odia.",
-          "Junior Assistant (Welfare): Bachelor degree in any discipline from a recognised university / +3 degree in Arts, Science or Commerce or equivalent qualification, knowledge of computer skills, and ability to read, write and speak Odia."
-        ],
-        "eligibility": [
-          "Candidates must possess a Bachelor degree in any discipline from a recognised university or a +3 degree in Arts, Science or Commerce or an equivalent qualification.",
-          "Applicants must have knowledge of computer skills.",
-          "Candidates must be able to read, write and speak Odia."
-        ],
-        "important_dates": {
-          "notification_release_date": "30 December 2026",
-          "apply_start_date": "18 January 2027",
-          "last_date": "18 February 2027",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "₹500",
-          "obc_ews": "₹500",
-          "sc_st_pwbd_female": "No fee",
-          "payment_mode": "Online"
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "21 years",
-          "maximum_age": "42 years",
-          "age_as_on": "January 1, 2026",
-          "obc_relaxation": "5 years for SEBC",
-          "sc_st_relaxation": "5 years",
-          "pwbd_relaxation": "10 years"
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://viteee.vit.ac.in/?utm_source=RE27QKE1&utm_campaign=viteee2027",
-        "verified_links": [
-          {
-            "url": "https://viteee.vit.ac.in/?utm_source=RE27QKE1&utm_campaign=viteee2027",
-            "label": "VIT",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-            "label": "OSSSC Junior Assistant Recruitment 2027 Official Notice PDF",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-            "label": "osssc.gov.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [],
-        "resolved_reasons": [],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "TRENDING SNIPPET:\nThe OSSSC has announced 1712 vacancies for Junior Assistant and Junior Assistant (Welfare) posts under CRE 2026. Eligible candidates can apply online from January 18 to February 18, 2027. Check the ...\n\nSOURCE REFERENCE PAGE:\nOSSSC Junior Assistant Recruitment 2027 Official Notice PDF | Click Here\nParticulars | Details\nConducting Body | Odisha Subordinate Staff Selection Commission (OSSSC)\nExamination Name | Combined Recruitment Examination (CRE) 2026\nPosts | Junior Assistant and Junior Assistant (Welfare)\nTotal Vacancies | 1,712\nJunior Assistant Vacancies | 1,409\nJunior Assistant (Welfare) Vacancies | 303\nApplication Mode | Online\nRegistration Start Date | January 18, 2027\nRegistration Last Date | February 11, 2027\nApplication Last Date | February 18, 2027\nSalary | Rs. 19,900 – Rs. 63,200\nJob Location | Odisha\nOfficial Website | osssc.gov.in\n\nOSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here\nCM Kamal Yojana LIVE\nINFOCUS\nVIT\nJIIT Admission\nBadhta UP\nसमृद्ध देवभूमि\nHome\narticles\nSarkari Naukri\nOSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here\nBy\nDeepanshu Upadhayaya\nLast Updated:\nDec 31, 2026, 13:14 IST\nThe OSSSC has announced 1712 vacancies for Junior Assistant and Junior Assistant (Welfare) posts under CRE 2026. Eligible candidates can apply online from January 18 to February 18, 2027. Check the notification, important dates, educational qualifications and age limit here.\nOSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here\nKey Points\nOSSSC released notification for 1,712 Junior Assistant posts under CRE 2026.\nOnline applications start January 18, 2027, and close on February 11, 2027.\nEligibility requires a Bachelor's degree; age 21-42 years as of January 1, 2026.\nOSSSC Junior Assistant Recruitment 2027:\nThe Odisha Subordinate Staff Selection Commission (OSSSC) has officially released the recruitment notification of Junior Assistant and Junior Assistant (Welfare) posts under the Combined Recruitment Examination (CRE) 2026. Through this recruitment drive a total of\n1712 vacancies\nhave been announced across various departments of the Odisha Government. The recruitment notification was issued on\nDecember 30, 2026.\nInterested and eligible candidates can submit their online forms from January 18, 2027 through the official website. Candidates can check this article for  notification PDF, important dates, vacancy details and eligibility requirements.\nOSSSC Junior Assistant Recruitment 2027 Notification PDF\nThe OSSSC has published the detailed recruitment advertisement under Advertisement No\nIIE-148/2026-4098.\nThe notification contains important details about the vacancies, educational qualifications, age limits, application dates, exam fees and the selection process. The recruitment includes Junior Assistant posts under the Revenue and Disaster Management Department and Health and Family Welfare Department, along with Junior Assistant (Welfare) posts under the ST & SC Development, Minorities and Backward Classes Welfare Department.\nCandidates must read the official notification once before submitting their applications to ensure they meet all the eligibility conditions as stated in the official notification. Check the direct link to download the notification below.\nOSSSC Junior Assistant Recruitment 2027 Official Notice PDF\nClick Here\nOSSSC Junior Assistant Recruitment 2027: Overview\nThe OSSSC recruitment drive provides an opportunity to candidates seeking government jobs in Odisha. There are a total of 1,712 vacancies that would be through the Combined Recruitment Examination (CRE) 2026. Check the important details in the table below.\nParticulars\nDetails\nConducting Body\nOdisha Subordinate Staff Selection Commission (OSSSC)\nExamination Name\nCombined Recruitment Examination (CRE) 2026\nPosts\nJunior Assistant and Junior Assistant (Welfare)\nTotal Vacancies\n1,712\nJunior Assistant Vacancies\n1,409\nJunior Assistant (Welfare) Vacancies\n303\nApplication Mode\nOnline\nRegistration Start Date\nJanuary 18, 2027\nRegistration Last Date\nFebruary 11, 2027\nApplication Last Date\nFebruary 18, 2027\nSalary\nRs. 19,900 – Rs. 63,200\nJob Location\nOdisha\nOfficial Website\nosssc.gov.in\nOSSSC Junior Assistant Recruitment 2027 Eligibility Criteria\nCandidates who want to apply for the OSSSC Junior Assistant Recruitment 2027 must fulfil the educational qualification, age limit and other eligibility requirements as mentioned in the notification. Check the other details below.\n1. Educational Qualification\nCandidates must possess a Bachelor degree in any discipline from a recognised university.\nCandidates with a +3 degree in Arts, Science or Commerce or an equivalent qualification are also eligible.\nApplicants must have knowledge of computer skills.\nCandidates must be able to read, write and speak Odia.\n2. Age Limit\n(As on January 1, 2026)\nThe minimum age to apply is 21 years.\nThe maximum age to apply is 42 years.\nAge relaxation will be provided to reserved categories as per government.\nSC/ST/SEBC and Women candidates:\n5 years.\nPersons with Disabilities (PwDs):\n10 years.\nEx-Servicemen:\nRelaxation as per the period of defence service rendered.\nDeepanshu Upadhayaya\nExecutive - Editorial\nDeepanshu Upadhayaya is an education journalist with expertise in covering recruitment examinations, government job notifications, and UPSC success stories. Over the course of his career, he has worked with leading media organizations such as Times Network Digital and is currently associated with Jagran New Media, where he covers competitive examinations, recruitment drives, admit cards, results, and exam preparation-related content. A graduate of Motilal Nehru College, University of Delhi, Deepanshu brings a strong understanding of the education sector, through his  accurate, timely, and reader-friendly approach. He also holds Master's degrees in Economics and Mass Communication. Apart from covering education news, Deepanshu enjoys singing, playing cricket, and reading books. He can be reached at deepanshu.upadhayaya@jagrannewmedia.com.\n... Read More\nFirst Published:\nDec 31, 2026, 13:14 IST\nLatest Stories\nTelangana Police Constable Answer Key 2027 Out at tgprb\n...\nSarkari Result\nSSC Stenographer Skill Test Date 2027 OUT: Check Grade\n...\nSarkari Naukri\nBank of Baroda LBO Result 2026 (OUT): Download Local Ba\n...\nSarkari Result\nUP Police SI Recruitment 2027: Last Date to Apply Onlin\n...\nSarkari Naukri\nCheck\nJagran Josh\nfor the latest updates on\neducation news\n, results and other information related to\nSchools\n,\nCollege Admissions\n,\nState Board Examination\n,\nEntrance Examinations\nand\nGovernment Jobs\nincluding\nSarkari Result\nand\nSarkari Naukri\n. Download the\nJagran Josh App\nfor regular updates on education, examinations, government jobs and career opportunities.\nTrending\nSSC CHSL Admit Card 2026\nUP PSC Merit List 2026\nCM Kamal Yojana Status Check Online\nJTET Answer Key 2026\nRSSB CET 12th Level Answer Key 2026\nKEA Admit Card 2026\nIBPS PO Mains Result 2026\nBSF Answer key 2026\nRajasthan CET Question Paper Download\nSuper TET Answer Key Download\nEducation News Live\n\n\nPORTAL SOURCE [1]:\nParticulars | Details\nRecruiting Organisation | Odisha Sub-ordinate Staff Selection Commission (OSSSC)\nExamination | Combined Recruitment Examination (CRE) 2026\nAdvertisement Number | IIE-148/2026-4048/OSSSC\nNotification Date | 30 December 2026\nPosts | Junior Assistant and Junior Assistant (Welfare)\nTotal Vacancies | 1,712\nJob Category | Odisha Government Jobs, District Cadre Group C\nApplication Mode | Online\nRegistration/Re-registration Dates | 18 January to 18 February 2027\nApplication Submission Dates | 18 January to 18 February 2027\nJob Location | Odisha\nPay Scale | ₹19,900–₹63,200, Pay Matrix Level 4, Cell 1\nOfficial Website | osssc.gov.in\nEvent | Date\nNotification Date | 30 December 2026\nOnline Registration/Re-registration Begins | 18 January 2027\nLast Date for Registration/Re-registration | 18 February 2027\nOnline Application Submission Begins | 18 January 2027\nLast Date to Submit Online Application | 18 February 2027\nWritten Examination Date | To be announced\nPractical Skill Test Date | To be announced\nPost | Department | Vacancies | Pay Scale\nJunior Assistant | Revenue & Disaster Management and Health & Family Welfare | 1,409 | ₹19,900–₹63,200\nJunior Assistant (Welfare) | ST & SC Development, Minorities & Backward Classes Welfare | 303 | ₹19,900–₹63,200\nTotal | — | 1,712 | —\nCategory | Age Relaxation\nMinimum age | 21 years\nMaximum age | 42 years\nSC, ST, SEBC and Women | 5 years\nPersons with Disabilities (PwD) | 10 years\nEx-Servicemen | Period of service rendered in Defence Services, subject to notification conditions\nPwD candidates under SC/ST/SEBC | Additional disability-related relaxation as specified in the notification\nCategory | Examination Fee\nSC/ST/PwD candidates | No fee\nAll other candidates | ₹500\nSubject | Marks\nEnglish Language | 40\nOdia Language | 35\nGeneral Knowledge | 35\nMathematics | 35\nBasic Computer Skills | 35\nTotal | 180\nLink | Details\nApply Online | OSSSC application portal (applications begin 18 January 2027)\nOfficial Notification PDF | Check the OSSSC Recruitment News section\nOfficial Website | osssc.gov.in\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here OSSSC CRE Recruitment 2026-27 Notification Out – Apply Online for 1712 Junior Assistant Posts Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nOSSSC CRE Recruitment 2026-27 Notification Out – Apply Online for 1712 Junior Assistant Posts\nUpdated\nDecember 31, 2026 12:17 PM\nby\nAditya\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nOdisha Sub-ordinate Staff Selection Commission (OSSSC) has published the Recruitment 2026 notification for 1,712 Junior Assistant posts. The online application process will be conducted from 18 January 2027 to 18 February 2027. Eligible candidates can apply through the official website, osssc.gov.in.\nThe Odisha Sub-ordinate Staff Selection Commission (OSSSC) has released the Combined Recruitment Examination (CRE) 2026 notification for 1,712 district-cadre posts of Junior Assistant and Junior Assistant (Welfare). Online registration and application submission begin on 18 January 2027. Eligible candidates can apply through the of",
+        "evidence_excerpt": "ORIGINAL TITLE: RCF Kapurthala Apprentice Online Form 2026\n\nEXISTING OVERVIEW: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PH / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PH / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: RCF Kapurthala Apprentice Online Form 2026\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PH / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: RCF Kapurthala Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PH / Female : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 180\n\nEXISTING AGELIMITTEXT: Minimum Age : 15 Year | Maximum Age : 24 Year\n\nEXISTING FEEGEN: For General/ OBC/ EWS : ₹ 100/\n\nEXISTING FEESC: For SC/ ST/ PH / Female : ₹ 00/\n\nEXISTING APPLICATION_FEE:\nFor General/ OBC/ EWS : ₹ 100/\nFor SC/ ST/ PH / Female : ₹ 00/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 15 Year\nMaximum Age : 24 Year\nRCF provides age relaxation for the Rail Coach Factory Kapurthala (RCF) Apprentice position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nRCF provides age relaxation for the Rail Coach Factory Kapurthala (RCF) Apprentice position as per their regulations.\nRCF Kapurthala Apprentice All candidates who have passed Class 10th from any recognized board in India are eligible to apply for this recruitment. Candidates must also possess an ITI Certificate in the relevant trade/branch .\nAll candidates who have passed Class 10th from any recognized board in India are eligible to apply for this recruitment.\nCandidates must also possess an ITI Certificate in the relevant trade/branch .\n\nPORTAL SOURCE [1]:\nTrade Name | No. Of Post\nFitter | 180\nWelder (G&E) | 220\nMachinist | 60\nPainter (G) | 40\nCarpenter | 40\nElectrician | 110\nAC & Ref Mechanic | 44\nMachinist | 20\nElectronic Mechanic | 20\nCategory Wise Vacancy Details\nPost Name | General | OBC | SC | ST\nRail Coach Factory Kapurthala Apprentice | 368 | 198 | 111 | 57\nRCF Kapurthala Apprentice Recruitment 2026 : Educational Qualification\nRCF Kapurthala Apprentice | All candidates who have passed Class 10th from any recognized board in India are eligible to apply for this recruitment. Candidates must also possess an ITI Certificate in the relevant trade/branch .\nYou May Also Check : IBPS Clerk (CSA) 16th Recruitment 2026\nHow To Fill RCF Kapurthala Apprentice Online Form 2026\nInterested candidates who wish to apply for the RCF Kapurthala Apprentice post can submit their application online before 05 September 2026. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of RCF Kapurthala Apprentice to complete the application process online. Make sure to complete the application before the deadline 05 September 2026. Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nRCF Kapurthala Apprentice Recruitment 2026 : Mode Of Selection\nBased On Merit List\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Click Here\nCheck Official Notification | Click Here\nCheck | Click Here\nRCF Official Website | Click Here\nRCF Kapurthala Apprentice Recruitment 2026 : Important Question\nQuestion: When will the online application for RCF Kapurthala Apprentice Recruitment 2026 Start? Answer: The online application for this recruitment has started on 07 August 2026 .\nQuestion: What is the last date for online application for RCF Kapurthala Apprentice Online Form 2026 ? Answer: The last date for online application Form is 05 September 2026 .\nQuestion: What is the age limit for RCF Kapurthala Apprentice Bharti 2026 ? Answer: The age limit for RCF Kapurthala Apprentice Bharti 2026 is as follows on official website.\nQuestion: What is the eligibility for RCF Kapurthala Apprentice Vacancy 2026 ? Answer: Candidates must have passed 10th class , or ITI , from a recognized board/institution.\nQuestion: What is the official website for RCF ? Answer: The official website for RCF is http://www.rcf.indianrailways.gov.in/\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts UPTET Exam 2027 Online Form UKSSSC Constable Various Post Online Form 2026 SBI SCO Rajbhasha Adhikari Online Form 2026 PSPCL Lineman Apprentice Online Form 2026 Indian Coast Guard AC 01/2028 Batch Online Form RCF Kapurthala Apprentice Recruitment 2026 Apply Online\nSkip to content\n™ RCF Kapurthala Apprentice Recruitment 2026\nPost Date:\nSeptember 5, 2026\n10:09 am\nRail Coach Factory Kapurthala\n,\nhas released a\nnotification\non its\nofficial website\nfor the recruitment of\nRCF Rail Coach Factory Kapurthala Apprentice Posts.\nThis recruitment is for\n734 positions.\nRCF Application Form\nhas started on\n07 August 2026\n& the candidates can apply untill\n05 September 2026\n. The\nMinimum age required is 15 Years & The Maximum Age Is 24 Years as on 05 September 2026.\nCandidates must check the complete details for\nRCF Kapurthala Apprentice Recruitment 2026\nwhich has given below.\n(Notice No. A-1/2026)\nDownload App Now\nWhatsApp\nTelegram\nRCF Kapurthala Apprentice Online Form 2026\nRCF Kapurthala Apprentice Examination 2026 : Short Details Important Dates\nOnline Apply Start Date :\n07 August\n2026\nOnline Apply Last Date :\n05 September 2026\nLast Date For Fee Payment :\n05 September 2026\nMerit List :\nNotify Later\nCandidates are advised to confirm from the\nRCF Kapurthala\nofficial website.\nApplication Fee\nFor\nGeneral/ OBC/ EWS\n: ₹ 100/-\nFor\nSC/ ST/ PH / Female : ₹ 00/-\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nRCF Kapurthala Apprentice Notification 2026 : Age Limits As On 05 September 2026\nMinimum Age :\n15 Year\nMaximum Age :\n24 Year\nRCF\nprovides age relaxation for the\nRail Coach Factory Kapurthala (RCF) Apprentice\nposition as per their regulations.\nTotal Post\n734 Posts\nDownload App Now\nRCF Kapurthala Apprentice Recruitment 2026 : Vacancy Details\nTrade Name\nNo. Of Post\nFitter\n180\nWelder (G&E)\n220\nMachinist\n60\nPainter (G)\n40\nCarpenter\n40\nElectrician\n110\nAC & Ref Mechanic\n44\nMachinist\n20\nElectronic Mechanic\n20\nCategory Wise Vacancy Details\nPost Name\nGeneral\nOBC\nSC\nST\nRail Coach Factory Kapurthala Apprentice\n368\n198\n111\n57\nRCF Kapurthala Apprentice Recruitment 2026 : Educational Qualification\nRCF Kapurthala Apprentice\nAll candidates who have passed\nClass 10th\nfrom any recognized board in India are eligible to apply for this recruitment.\nCandidates must also possess an\nITI Certificate in the re",
         "trace": [
-          "Hop0 crawled source (10405 chars, 2 official links)",
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
           "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (16097 chars, 1 official links extracted)",
-          "Double-Verification consensus: 0/8 fields cross/official-verified",
-          "Verified 3 working official links + 0 official PDFs",
-          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+          "Harvested sarkariresult.com.cm (8822 chars, 4 official links extracted)",
+          "Double-Verification consensus: 0/7 fields cross/official-verified",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "02 Jan 2027, 12:06:41 AM IST"
+        "repaired_at_ist": "02 Jan 2027, 12:16:17 AM IST"
       }
     },
     {
-      "id": "rev_8ad43887403eea04",
-      "origin": "trending_review",
+      "id": "c2ce45bedf37",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_8ad43887403eea04",
-        "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
-        "category": "Admission",
-        "dept": "Maharashtra Govt",
-        "state_name": "Maharashtra",
-        "link": "",
+        "id": "c2ce45bedf37",
+        "intent_signature": "84924396e6__latest_jobs",
+        "title": "MPESB MP Police Constable Driver Online Form 2026",
+        "dept": "MPESB MP Police Constable Driver",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Banking",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "mp",
+        "state_name": "Madhya Pradesh",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
         "releaseDate": "",
+        "notificationDate": "",
         "applyStartDate": "",
         "lastDate": "",
-        "total_vacancy": "",
-        "post_timestamp": 1798828609
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798822391,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 100,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "1000",
+        "link": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_Driver_2026_rulebook_07102026.pdf",
+        "updatedAt": "2027-01-01T22:23:34.118513+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
-      "repaired": {
-        "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
-        "organization": "Maharashtra Govt",
-        "state": "Maharashtra",
-        "short_summary": "Maharashtra Government tightens minority quota rules for colleges under MHT CET 2027 admission.",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "rs 942",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nMHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges\n\nPORTAL SOURCE [1]:\n— Latest Maharashtra Government Job Alerts & Skip to content\nम\nमहा\nSarkar\nMaharashtra Govt Job Alerts\nमहाराष्ट्र शासकीय नोकरीच्या ताज्या जाहिराती\nLatest Maharashtra Government Job Alerts\nनवीन सरकारी नोकरी, प्रवेशपत्र, परीक्षा तारखा व निकाल — दररोज अपडेट.\nGovernment Jobs\n4296\nPrivate Jobs\n1180\nCollege Jobs\n1121\nMumbai Vharti\n1000\nCurrent Affairs\n942\nLatest Pune Bharti Current and Upcoming Jobs Updates\n800\nQuestion Papers (प्रश्नपत्रिका)\n737\nNagpur Bharti\n588\nBank Jobs\n537\nVidyapeeth University Jobs\n464\nNashik Bharti\n357\nAhmednagar Bharti\n323\nResults (निकाल)\n291\nStudy Materials\n291\nKolhapur Bharti\n287\nSolapur Bharti\n281\nSyllabus\n258\nUniversity Jobs\n254\nChhatrapati Sambhaji Nagar (Aurangabad) Bharti\n252\nJalgaon Bharti\n235\nSangli Bharti\n201\nSatara Bharti\n189\nPractice Papers\n186\nInterview\n183\nMEGA BHARTI (मेगा भरती)\n145\nThane Bharti\n144\nLatur Bharti\n143\nAmravati Bharti\n135\nHALL TICKETS (प्रवेशपत्र)\n133\nBuldhana Bharti\n120\nAkola Bharti\n115\nDhule Bharti\n108\nExam Result\n107\nMPSC\n99\nWardha Bharti\n93\nRatnagiri Bharti\n91\nYavatmal Bharti\n85\nMarathi General News\n84\nChandrapur Bharti\n84\nBeed Bharti\n83\nAnswer Key\n80\nGadchiroli Bharti\n78\nParbhani Bharti\n76\nJalna Bharti\n76\nPalghar Bharti\n74\nLatest Raigad Bharti 2026 Current and Upcoming Jobs Updates\n74\nNanded Bharti\n74\nGondia Bharti\n73\nIT Jobs\n72\nJob Fair (रोजगार मेळावा)\n70\nDharashiv (Osmanabad) Bharti\n68\nSindhudurg bharti\n66\nMHT-CET Crash Course\n65\nBhandara Bharti\n61\nWashim Bharti\n60\nMaharashtra GK Current Affairs\n52\nNandurbar Bharti\n50\nPractice Paper\n42\nChandrapur Bharti\n42\nHingoli Bharti\n42\nMaths and Reasoning as per TCS/ IBPS pattern for 75,000 Mega Bharati/ Saralseva Bharti/ Talathi/ VanVibhag Bharti/ ZilhaParishad Bharti/ Nagar Parishad Bharti - 2023\n37\nBooks\n31\nNanded Vharti\n23\nExam Schedule\n23\nGovernment Schemes\n21\nPrevious Question Papers\n19\nArmy Bharti\n16\nExams\n15\nExam Time Table\n13\nCut-off\n12\nSchedule\n11\nSalary\n10\nPolice Practice Paper\n10\nTest Series\n9\nSSC\n8\nMaraṭhi Vyakaran\n7\nEnglish Language\n6\nMath\n6\nMPSC Salary\n5\nTraining List\n5\nCareer advice\n4\nAdmission Notice\n4\nCrash Course\n3\nRojgar Mahaswayam\n2\nMAHA Pariksha (महापरीक्षा)\n2\nMajhi Bharti News\n1\nProvincial Merit List\n1\nMaking Rules\n1\nDistricts\n1\nमुख्य बातम्या\nTop Stories\nGovernment Jobs\nनवीन\nNagpur Mahanagarpalika Bharti 2027: नागपूर महानगरपालिका मध्ये कंत्राटी स्वरूपाची विविध पदे भरण्याबाबतची जाहिरात २०२७.\n1 Jan 2027\nBank of Maharashtra Generalist Officer Bharti 2027: बँक ऑफ महाराष्ट्र येथे ‘जनरलिस्ट ऑफिसर’ पदांचा ५०० जागांसाठी भरती जाहीर; ऑनलाइन अर्ज करा\n8h ago\nTISS Mumbai Bharti 2027: टाटा इंस्टिट्यूट ऑफ सोशल सायन्सेस मुंबई मध्ये विविध रिक्त पदांची भरती २०२७.\n8h ago\nTata Memorial Hospital Mumbai Bharti 2027: टाटा मेमोरियल हॉस्पिटल, मुंबई मध्ये कंत्राटी स्वरूपाची पदे भरण्याबाबतची जाहिरात २०२७.\n8h ago\nDistrict Hospital Nagpur Bharti 2027: जिल्हा रुग्णालय, नागपूर मध्ये नवीन 05 जागांसाठी भरती जाहीर २०२७.\n9h ago\nताज्या नोकरी जाहिराती\nLatest Job Alerts\nनवीन\nBank Jobs\nIBPS Bharti 2027: बैंकिंग कार्मिक चयन संस्थान मध्ये विविध रिक्त पदांची भरती २०२७.\nIBPS Recruitment 2027 | IBPS Mumbai Bharti 2027 IBPS Mumbai Bharti 2027: Institute of Banking Personnel Selection (IBPS) announces new Recruitment to Fulfill the Vacancies For the posts “Professor, De\n1 Jan 2027\nनवीन\nGovernment Jobs\nRegional Mental Hospital Ratnagiri Bharti 2027: प्रादेशिक मनोरुग्णालय रत्नागिरी येथे विविध पदांच्या नियुक्तीकरीता जाहिरात २०२७.\nRegional Mental Hospital Ratnagiri Recruitment 2027 Regional Mental Hospital Ratnagiri Bharti 2027: Regional Mental Hospital Ratnagiri (Pradeshik Manorugnalay Ratnagiri) announces new Recruitment to f\n1 Jan 2027\nनवीन\nCollege Jobs\nGramin Technical and Management Campus – GTMC Nanded Bharti 2027: ग्रामीण तांत्रिक आणि व्यवस्थापन परिसर नांदेड मध्ये नवीन 26 जागांसाठी भरती जाहीर २०२७.\nGramin Technical and Management Campus Nanded Recruitment 2027 Gramin Technical and Management Campus – GTMC Nanded Bharti 2027: Gramin Technical and Management Campus Nanded (GTMC Nanded ) announces\n1 Jan 2027\nनवीन\nGovernment Jobs\nZilla Parishad – ZP Latur Bharti 2027: जिल्हा परिषद लातूर अंतर्गत “अंशकालीन स्त्री परिचर” पदभरती जाहिरात २०२७\nZP Latur Recruitment 2026 Zilla Parishad – ZP Latur Bharti 2026: Zilla Parishad Latur (ZP Latur) announces new Recruitment to Fulfill the Vacancies For the posts “Part Time Lady Attendant”. Eligible c\n1 Jan 2027\nनवीन\nGovernment Jobs\nMumbai Police Bharti 2027: मुंबई पोलीस येथे 37 “विधि अधिकारी” पदांच्या नियुक्तीकरीता जाहिरात २०२७.\nMumbai Police Recruitment 2027 Mumbai Police Bharti 2027: Mumbai Police Department (Director General of Police, Mumbai Police) announces new Recruitment to Fulfill the Vacancies For the posts “Law Off\n1 Jan 2027\nनवीन\nGovernment Jobs\nIIPS Mumbai Bharti 2027: आंतरराष्ट्रीय लोकसंख्या विज्ञान संस्था मुंबई अंतर्गत कंत्राटी स्वरूपाची पदे भरण्याबाबतची जाहिरात २०२७.\nIIPS Mumbai Recruitment 2027 IIPS Mumbai Bharti 2027: International Institute for Population Sciences Mumbai (IIPS Mumbai) announces new Recruitment to Fulfill the Vacancies For the posts “Field Inves\n31 Dec 2026\nनवीन\nCollege Jobs\nCollege of Agriculture Nagpur Bharti 2027: कृषी महाविद्यालय, नागपूर अंतर्गत कंत्राटी स्वरूपाची पदे भरण्याबाबतची जाहिरात २०२७.\nCollege of Agriculture Nagpur Recruitment 2027 College of Agriculture",
-        "trace": [
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=maharashtra)",
-          "Harvested mahasarkar.co.in (8309 chars, 0 official links extracted)",
-          "Double-Verification consensus: 0/1 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "02 Jan 2027, 12:06:49 AM IST"
-      }
-    },
-    {
-      "id": "rev_029d084b08d0750e",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_029d084b08d0750e",
-        "title": "NMC proposes ending post graduate diploma admissions after 2026-27, makes NEET-PG transition provision",
-        "category": "Admission",
-        "dept": "Avinashilingam Institute for Home Science and Higher Education for Women",
-        "state_name": "Tamil Nadu",
-        "link": "https://avinuty.ac.in/",
-        "releaseDate": "22 December 2026",
-        "applyStartDate": "",
-        "lastDate": "31 December 2026",
-        "total_vacancy": "",
-        "post_timestamp": 1798828632
-      },
-      "original_content": {},
-      "repaired": {
-        "title": "NMC proposes ending post graduate diploma admissions after 2026-27, makes NEET-PG transition provision",
-        "organization": "Avinashilingam Institute for Home Science and Higher Education for Women",
-        "state": "Tamil Nadu",
-        "short_summary": "Avinashilingam Institute for Home Science and Higher Education for Women released the November 2026 examination results for UG, PG, PG Diploma, and Ph.D. regular and arrear examinations on 22 December 2026.",
-        "qualification_summary": "Undergraduate (UG)",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [
-          "Undergraduate (UG)",
-          "Postgraduate (PG)",
-          "PG Diploma",
-          "Ph.D."
-        ],
-        "important_dates": {
-          "notification_release_date": "22 December 2026",
-          "apply_start_date": "",
-          "last_date": "31 December 2026",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "https://avinuty.ac.in/",
-        "verified_links": [
+      "original_content": {
+        "overview": "",
+        "summary": "",
+        "unique_quote": "",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "",
+        "application_fee": [],
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_qual_rows": [],
+        "category_vacancy_rows": [],
+        "plain_short_description": "",
+        "exam_pattern_table": [
           {
-            "url": "https://avinuty.ac.in/",
-            "label": "avinuty.ac.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
           },
           {
-            "url": "https://avinuty.ac.in/results",
-            "label": "Click Here",
-            "role": "official_website",
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. WRITTEN EXAM MATHS & REASONING",
+            "items": [
+              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
+              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
+              "Keep wrong questions logged for weekend revision"
+            ]
+          },
+          {
+            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
+            "items": [
+              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
+              "Practice 20 Hindi/English grammar & vocabulary questions every day",
+              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
+            ]
+          },
+          {
+            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
+            "items": [
+              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
+              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
+              "Stay hydrated and prevent shin splints/injuries before ground test"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
+            "items": [
+              "Attempt 1 full written mock test every 2 days under exam time pressure",
+              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
+              "Verify vision & medical fitness standards mentioned in official notification"
+            ]
+          }
+        ],
+        "exam_archetype": "Police_Defence",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "MPESB MP Police Constable Driver Online Form 2026",
+        "organization": "Madhya Pradesh Employee Selection Board MPESB",
+        "state": "Madhya Pradesh",
+        "short_summary": "Madhya Pradesh Employee Selection Board MPESB has released a notification for the Recruitment of MP Police Constable Driver Exam 2026 for 1000 posts. Interested candidates can apply online.",
+        "qualification_summary": "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.",
+        "total_posts": "1000",
+        "post_classifications": [
+          "MPESB Police Constable Driver: The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable."
+        ],
+        "eligibility": [
+          "10th pass, while for ST candidates 8th pass is acceptable."
+        ],
+        "important_dates": {
+          "notification_release_date": "10 December 2026",
+          "apply_start_date": "15 October 2026",
+          "last_date": "29 October 2026",
+          "extended_date": "",
+          "admit_card_date": "Before Exam",
+          "prelims_exam_date": "04 January 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 500/-",
+          "obc_ews": "₹ 250/-",
+          "sc_st_pwbd_female": "₹ 250/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Internet Banking / IMPS / Cash Card / Mobile Wallet)"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "18 Years",
+          "maximum_age": "33 – 38 Years Category Wise",
+          "age_as_on": "29 October 2026",
+          "obc_relaxation": "As per regulations",
+          "sc_st_relaxation": "As per regulations",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+        "verified_links": [
+          {
+            "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+            "label": "Apply Online Link",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": false
@@ -491,65 +531,245 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
-          "category_wise_fees",
-          "category_wise_age_limit"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "category_wise_fees",
-          "category_wise_age_limit"
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
         ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nNMC proposes ending post graduate diploma admissions after 2026-27, makes NEET-PG transition provision\n\nPORTAL SOURCE [1]:\nParticulars | Details\nUniversity Name | Avinashilingam Institute for Home Science and Higher Education for Women\nUniversity Location | Coimbatore, Tamil Nadu\nExamination Name | November 2026 Examinations\nCourses | UG, PG, PG Diploma and Ph.D.\nExamination Type | Regular and Arrear Examinations\nResult Release Date | 22 December 2026\nResult Status | Released\nResult Checking Mode | Online\nRequired Credential | Roll Number\nRevaluation, Retotalling and Transparency Last Date | 31 December 2026\nOfficial Website | avinuty.ac.in\nCourse | Examination Type | Result Link\nUndergraduate (UG) | Regular and Arrear | Check Result\nPostgraduate (PG) | Regular and Arrear | Check Result\nPG Diploma | Regular and Arrear | Check Result\nPh.D. | Regular and Arrear | Check Result\nFacility | Last Date to Apply\nTransparency | 31 December 2026\nRetotalling | 31 December 2026\nRevaluation | 31 December 2026\nParticulars | Link\nNovember 2026 UG, PG, PG Diploma and Ph.D. Results | Click Here to Check\nRegular and Arrear Results | Click Here\nRevaluation and Retotalling Updates | Click Here\nOfficial Results Page | Click Here\nOfficial Website | Click Here\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here Avinashilingam University Result 2026 Out for UG, PG, PG Diploma and PhD Courses Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nAvinashilingam University Result 2026 Out for UG, PG, PG Diploma and PhD Courses\nUpdated\nDecember 23, 2026 05:26 PM\nby\nMahalakshmi Karunakaran\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nAvinashilingam University Result 2026 released on 22 December 2026 for UG, PG, PG Diploma and PhD November regular and arrear exams. Check results at avinuty.ac.in.\nThe\nAvinashilingam Institute for Home Science and Higher Education for Women has released the Avinashilingam University Result 2026 on December 22, 2026\n. The results have been published for UG, PG, PG Diploma and Ph.D. regular and arrear examinations conducted in November 2026. Students can check their semester examination results online through the official website at\navinuty.ac.in\n.\nStudents who appeared for the November 2026 examinations can access their results by entering their roll number on the official university result portal. The last date to apply for transparency, retotalling and revaluation is\nDecember 31, 2026\n.\nAvinashilingam University Result 2026 - Overview\nAvinashilingam University has published the November 2026 examination results for undergraduate, postgraduate, PG Diploma and doctoral programmes. Check the important result details below.\nParticulars\nDetails\nUniversity Name\nAvinashilingam Institute for Home Science and Higher Education for Women\nUniversity Location\nCoimbatore, Tamil Nadu\nExamination Name\nNovember 2026 Examinations\nCourses\nUG, PG, PG Diploma and Ph.D.\nExamination Type\nRegular and Arrear Examinations\nResult Release Date\n22 December 2026\nResult Status\nReleased\nResult Checking Mode\nOnline\nRequired Credential\nRoll Number\nRevaluation, Retotalling and Transparency Last Date\n31 December 2026\nOfficial Website\navinuty.ac.in\nAvinashilingam University Result 2026 Direct Link\nThe direct link to check the Avinashilingam University November 2026 examination results is available on the official eCampus result portal. Students can enter their university roll number to access their individual examination results.\nAvinashilingam University Result 2026:\nClick Here to Check Result\nAvinashilingam University November 2026 Results - Course Wise\nThe university has announced the results for both regular and arrear examinations conducted in",
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: MPESB MP Police Constable Driver Online Form 2026\n\nPORTAL SOURCE [1]:\nPost Name | No. Of Post\nMPESB Police Constable Driver | 1000\nPost Name | Eligibility Criteria\nMPESB Police Constable Driver | The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.\nHow To Fill MPESB MP Police Constable Driver Online Form 2026\nInterested candidates who wish to apply for the MPESB post can submit their application online before 29 October 2026. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of MPESB to complete the application process online. Make sure to complete the application before the deadline 29 October 2026. Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nMPESB MP Police Constable Driver Recruitment 2026 : Mode Of Selection\nWritten Exam Physical Test Document Verification Medical Examination\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Click Here\nCheck Official Notification | Click Here\nCheck | Click Here\nMPESB Official Website | Click Here\nMPESB MP Police Constable Driver Online Form 2026 : Important Question\nQuestion: When will the online application for MPESB MP Police Constable Driver Recruitment 2026 Start? Answer: The online application for this recruitment has started On 15 October 2026 .\nQuestion: What is the last date for online application for MPESB MP Police Constable Driver Online Form 2026 ? Answer: The last date for online application Form is 29 October 2026 .\nQuestion: What is the age limit for MPESB MP Police Constable Driver Bharti 2026 ? Answer: The age limit for MPESB MP Police Constable Driver Bharti 2026 is as follows: The minimum age is 18 Years and the maximum age is 33 – 38 years Category Wise as on 29 October 2026.\nQuestion: What is the eligibility for MPESB MP Police Constable Driver Vacancy 2026 ? Answer: Candidates must have 10th pass, Read Official Notification Before Applying.\nQuestion: What is the official website for MPESB ? Answer: The official website for MPESB is https://esb.mp.gov.in/e_default.html.\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts UPTET Exam 2027 Online Form UKSSSC Constable Various Post Online Form 2026 SBI SCO Rajbhasha Adhikari Online Form 2026 PSPCL Lineman Apprentice Online Form 2026 Indian Coast Guard AC 01/2028 Batch Online Form MP Police Constable Driver Recruitment 2026 | Skip to content\n™ MPESB MP Police Constable Driver Recruitment 2026\nPost Date:\nOctober 29, 2026\n11:20 am\nMadhya Pradesh Employee Selection Board MPESB\n,\nhas released a\nnotification\non its\nofficial website\nfor the Recruitment of\nMP\nPolice Constable (Driver) Exam 2026.\nThis recruitment is for\n1000\npositions.\nMPESB Application Form\nhas started on\n15 October 2026\n& the candidates can apply until\n29 October 2026\n. Minimum age is\n18 Years\n& The Maximum Age required Is 33 – 38 Years Category Wise\nas on\n29 October 2026.\nCandidates must check the complete details for\nMPESB MP Police Constable Driver Recruitment 2026.\nLink are given below.\nDownload App Now\nWhatsApp\nTelegram\nMPESB MP Police Constable Driver Online Form 2026\nMPESB MP Police Constable Driver Examination 2026 : Short Details Important Dates\nApply Online Start Date :\n15 October 2026\nApply Online Last Date :\n29 October 2026\nLast Date For Fee Payment :\n29 October 2026\nCorrection Last Date :\n03 November 2026\nExam Date : 04 January 2027\nAdmit Card :\nBefore Exam\nResult Declared Date :\nWill Be Updated Here Soon\nCandidates are advised to confirm from the\nMPESB\nofficial website.\nApplication Fee\nFor\nUR Candidates\n:\n₹ 500/-\nFor\nSC, ST, OBC, EWS Candidates\n:\n₹\n250/-\nExam Fee (Departmental Recruitment) :-\nFor\nUR Candidates\n:\n₹200/-\nFor\nSC / ST / OBC / EWS Candidates\n:\n₹ 100/-\nPortal Charge Extra\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nMPESB Police Constable Driver Notification 2026 : Age Limit As On 29 October 2026\nMinimum Age :\n18 Years.\nMaximum Age :\n33 – 38 Years Category Wise\nMPESB\nprovides age relaxation for the\nMP\nPolice Constable Driver\nposition as per their regulations.\nTotal Post\n1000 Posts\nDownload App Now\nMPESB MP Police Constable Driver Recruitment 2026 : Vacancy Details\nPost Name\nNo. Of Post\nMPESB Police Constable Driver\n1000\nPost Name\nEligibility Criteria\nMPESB Police Constable Driver\nThe minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.\nHow To Fill MPESB MP Police Constable Driver Online Form 2026\nInterested candidates who wish to apply for the\nMPESB\npost can submit their application online before\n29 October 2026.\nUse the click here link provided below under important link section to apply directly.\nAlternatively, visit the\nofficial website of MPESB\nto complete the application process online.\nMake sure to compl\n\nPORTAL SOURCE [2]:\nParticulars | Details\nRecruiting Organisation | Uttar Pradesh Police Recruitment and Promotion Board, Lucknow\nRecruitment Name | Direct Recruitment–2026 for Constable Civil Police and equivalent posts in UP Police\nAdvertisement No. | पीआरपीबी-बी (आरक्षी संवर्ग)-18/2026 (PRPB-B (Constable Cadre)-18/2026)\nNotification Date | 10 December 2026\nPost Names | Constable Civil Police (Male/Female); Constable Special Security Force (Male)\nTotal Vacancies | 2954 (2060 + 894)\nQualification | Class 12 from a board established by law in India, or a Government-recognised equivalent\nOther Requirement | Physical standards and a qualifying run; One Time Registration before applying\nAge Limit | Men: 18 to under 22 years; Women: 18 to under 25 years (as on 01-07-2026)\nPay Level | Pay Level-3, Rs. 21700 to 69100\nApplication Fee | Rs. 500 (General/EWS/OBC); Rs. 400 (SC/ST)\nApplication Mode | Online\nApplication Dates | 11-12-2026 to 10-01-2027\nSelection Process | Written exam, document scrutiny and physical standard test, physical efficiency test\nExam Pattern | 150 objective questions, 300 marks, 2 hours, OMR based\nJob Location | Uttar Pradesh Police\nOfficial Website | uppbpb.gov.in\nEvent | Date\nNotice date | 10-12-2026\nOnline application | 11-12-2026 to 10-01-2027\nApplication fee payment | 11-12-2026 to 10-01-2027\nAdjustment of fee deposited | 11-12-2026 to 13-01-2027\nWritten exam, document scrutiny and PST, PET | To be notified on the Board's website\nPost | Pay Level | Vacancies\nConstable Civil Police (Male/Female) | Pay Level-3 | 2060\nConstable Special Security Force (Male) | Pay Level-3 | 894\nTotal | 2954\nCategory | Constable Civil Police (Male/Female) | Constable Special Security Force (Male)\nUnreserved (UR) | 825 | 360\nScheduled Caste (SC) | 432 | 187\nScheduled Tribe (ST) | 41 | 17\nOther Backward Class (OBC) | 556 | 241\nEconomically Weaker Section (EWS) | 206 | 89\nTotal | 2060 | 894\nPost | Qualification Required\nConstable Civil Police (Male/Female); Constable Special Security Force (Male) | Class 12 qualification from a board established by law in India, or an equivalent qualification recognised by the Government\nStandard | General / OBC / SC | ST\nHeight (men) | 168 cm | 160 cm\nChest (men), unexpanded / expanded | 79 cm / 84 cm | 77 cm / 82 cm\nHeight (women) | 152 cm | 147 cm\nWeight (women) | 40 kg minimum | 40 kg minimum\nPost | Age Limit (as on 01-07-2026)\nConstable Civil Police (Male/Female) | Men: attained 18 years and not attained 22 years. Women: attained 18 years and not attained 25 years.\nConstable Special Security Force (Male) | Attained 18 years and not attained 22 years\nCategory | Men: Born Between | Women: Born Between\nGeneral / EWS | 2/7/2004 and 1/7/2008 | 2/7/2001 and 1/7/2008\nSC (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nST (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nOBC (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nUttar Pradesh State employees (5 years relaxation) | 2/7/1999 and 1/7/2008 | 2/7/1996 and 1/7/2008\nCategory | Relaxation\nSC, ST, OBC (Uttar Pradesh domiciles only) | 5 years\nUttar Pradesh State Government employees | 5 years (certificate in Format-5)\nUttar Pradesh ex-servicemen | 3 years: actual age minus army service must not exceed the age limit by more than 3 years, so the resulting age must not have reached 25 years (men) or 28 years (women) on 01.07.2026\nPost | Pay Level | Pay Scale\nConstable Civil Police (Male/Female); Constable Special Security Force (Male) | Pay Level-3 | Rs. 21700 to 69100 (old scale: Pay Band 5200-20200, Grade Pay 2000)\nCategory | Fee\nGeneral / EWS / OBC | Rs. 500/-\nSC / ST | Rs. 400/-\nPart | Subject | Questions | Marks | Duration\nWritten Examination | General Knowledge; General Hindi; Numerical and Mental Ability; Mental Aptitude, Intelligence Quotient and Reasoning Ability | 150 | 300 | 2 hours\nLink | Details\nUPPRPB Constable Apply Online | Opens 11 December 2026, closes 10 January 2027\nUPPRPB Constable Notification PDF | Notice No. पीआरपीबी-बी (आरक्षी संवर्ग)-18/2026\nUPPRPB Official Website | Admit cards and exam dates will appear here\nJoin WhatsApp | WhatsApp channel\nJoin Telegram | Telegram channel\nDownload App | Android app UP Police Constable Recruitment 2026 Notification Out – Apply Online for 2954 Posts Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\n",
         "trace": [
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (10947 chars, 3 official links extracted)",
-          "Double-Verification consensus: 0/2 fields cross/official-verified",
-          "Verified 2 working official links + 0 official PDFs",
-          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=mp)",
+          "Harvested sarkariresult.com.cm (8496 chars, 3 official links extracted)",
+          "Harvested freejobalert.com (27663 chars, 0 official links extracted)",
+          "All required fields filled & cross-checked across 2+ portals -> stopping private crawl early",
+          "Double-Verification consensus: 0/12 fields cross/official-verified",
+          "Stage1 OptionA succeeded (BACKUP:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "02 Jan 2027, 12:07:12 AM IST"
+        "repaired_at_ist": "02 Jan 2027, 12:16:30 AM IST"
       }
     },
     {
-      "id": "rev_2a16e494b1676d71",
-      "origin": "trending_review",
+      "id": "7490d25f06c9",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_2a16e494b1676d71",
-        "title": "NAM Medical Officer Recruitment 2027",
-        "category": "Latest Job",
-        "dept": "Office of the National AYUSH Mission, Kerala",
-        "state_name": "Kerala",
-        "link": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
-        "releaseDate": "3 December 2026",
+        "id": "7490d25f06c9",
+        "intent_signature": "3af3cd8b48__latest_jobs",
+        "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+        "dept": "Railway RRC WR Apprentice",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Railway",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
         "applyStartDate": "",
-        "lastDate": "15 January 2027",
-        "total_vacancy": "871",
-        "post_timestamp": 1798828667
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798822390,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 118,
+        "isTrendingTop6": false,
+        "total_vacancy": "6473 Posts",
+        "vacancy_number": 6473,
+        "qual": "2631",
+        "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "updatedAt": "2027-01-01T22:23:27.763685+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
+      "original_content": {
+        "overview": "",
+        "summary": "",
+        "unique_quote": "",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "",
+        "application_fee": [],
+        "age_criteria": [],
+        "eligibility_list": [],
+        "post_qual_rows": [],
+        "category_vacancy_rows": [],
+        "plain_short_description": "",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Awareness & General Science",
+            "qs": "40",
+            "marks": "40",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. Mathematics (Arithmetic & Elementary)",
+            "qs": "30",
+            "marks": "30",
+            "duration": "90 Minutes"
+          },
+          {
+            "subject": "3. General Intelligence & Reasoning",
+            "qs": "30",
+            "marks": "30",
+            "duration": "(1.5 Hours)"
+          },
+          {
+            "subject": "Total (CBT-1 / Screening Stage)",
+            "qs": "100",
+            "marks": "100",
+            "duration": "90 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
+          "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. MATHEMATICS (RRB CBT LEVEL)",
+            "topics": [
+              "Number System, Decimals, Fractions, LCM & HCF",
+              "Ratio & Proportion, Percentage, Mensuration & Time-Work",
+              "Time-Distance, Train Problems, SI & CI, Profit & Loss",
+              "Elementary Algebra, Geometry, Trigonometry & Statistics"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogies, Number & Alphabetical Series, Coding-Decoding",
+              "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency",
+              "Statement-Conclusion, Decision Making & Analytical Reasoning",
+              "Blood Relations, Direction Sense & Mirror/Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)",
+            "topics": [
+              "Physics: Motion, Laws, Optics, Electricity, Units & Magnetism",
+              "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions",
+              "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell",
+              "Space Tech (ISRO), Environment & Everyday Scientific Applications"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & RAILWAY GK",
+            "topics": [
+              "Last 12 Months National & International Current Affairs",
+              "Indian History, Freedom Struggle, Polity & Geography",
+              "Indian Railways Zones, Heritage, Transport & Govt Schemes",
+              "Sports, Awards, Books, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. NCERT SCIENCE & GENERAL AWARENESS",
+            "items": [
+              "Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)",
+              "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)",
+              "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"
+            ]
+          },
+          {
+            "title": "2. ARITHMETIC & RAILWAY MATHS",
+            "items": [
+              "Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily",
+              "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts",
+              "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"
+            ]
+          },
+          {
+            "title": "3. HIGH-ACCURACY REASONING DRILL",
+            "items": [
+              "Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily",
+              "Target 95%+ accuracy in Reasoning within 20 minutes",
+              "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"
+            ]
+          },
+          {
+            "title": "4. CBT MOCK & SKILL / PET PREP",
+            "items": [
+              "Take 1 full 90-minute CBT mock test every alternate day & track percentile",
+              "Maintain an error notebook for wrong Science & Math concepts",
+              "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"
+            ]
+          }
+        ],
+        "exam_archetype": "Railway_RRB",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Railway",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
       "repaired": {
-        "title": "NAM Medical Officer Recruitment 2027",
-        "organization": "Office of the National AYUSH Mission, Kerala",
-        "state": "Kerala",
-        "short_summary": "Office of the National AYUSH Mission, Kerala (NAM) has released the Recruitment 2027 notification for the post of Medical Officer (Unani) on a contract basis. Online applications will be accepted till 15 January 2027.",
-        "qualification_summary": "BUMS",
-        "total_posts": "871",
+        "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+        "organization": "Railway Recruitment Cell, Western Railway, Mumbai",
+        "state": "All India",
+        "short_summary": "Railway Recruitment Cell (RRC), Western Railway, Mumbai has released a notification for the recruitment of RRC WR Western Railway, Mumbai Apprentice Posts for 6473 positions under the Apprentices Act, 1961 for the year 2026-27.",
+        "qualification_summary": "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+        "total_posts": "6473",
         "post_classifications": [
-          "Medical Officer (Unani)",
-          "Insurance Medical Officer Grade-II"
+          "Category: General | Posts: 2631",
+          "Category: OBC | Posts: 1721",
+          "Category: EWS | Posts: 672",
+          "Category: SC | Posts: 984",
+          "Category: ST | Posts: 465"
         ],
         "eligibility": [
-          "BUMS",
-          "TCMC/Kerala State Medical Council Registration",
-          "Recognised MBBS degree and compulsory rotating internship"
+          "Candidates must have passed Class 10th (High School) with at least 50% marks",
+          "Hold an ITI certificate in the relevant trade"
         ],
         "important_dates": {
-          "notification_release_date": "3 December 2026",
-          "apply_start_date": "",
-          "last_date": "15 January 2027",
+          "notification_release_date": "23/12/2026",
+          "apply_start_date": "24 December 2026",
+          "last_date": "23 January 2027",
           "extended_date": "",
           "admit_card_date": "",
           "prelims_exam_date": "",
@@ -557,38 +777,33 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 100/-",
+          "obc_ews": "₹ 100/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "40 years",
-          "age_as_on": "01-12-2026",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
+          "minimum_age": "15 Years",
+          "maximum_age": "24 Years",
+          "age_as_on": "23 January 2027",
+          "obc_relaxation": "03 Years",
+          "sc_st_relaxation": "05 Years",
+          "pwbd_relaxation": "10 Years"
         },
-        "document_verification_requirements": [
-          "Original documents, to be produced at the time of Interview"
-        ],
-        "best_official_url": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
-        "verified_links": [
-          {
-            "url": "https://careers.nam.kerala.gov.in/",
-            "label": "https://careers.nam.kerala.gov.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
+        "document_verification_requirements": [],
+        "best_official_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "verified_links": [],
         "verified_pdfs": [
           {
-            "url": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
-            "label": "Official Notification PDF – NAM/1277/2026-A1",
-            "role": "notification_pdf_url",
+            "url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf",
+            "label": "English",
             "http_status": 200,
             "is_official": true,
             "is_pdf_verified": true
@@ -596,26 +811,553 @@
         ]
       },
       "stage1_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
-          "category_wise_fees"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [],
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\n\nPORTAL SOURCE [1]:\nRailway RRC WR Apprentice Recruitment 2027 : Category Wise Vacancy Details\nCategory | No. Of Post\nGeneral | 2631\nOBC | 1721\nEWS | 672\nSC | 984\nST | 465\nPost Name | Eligibility Criteria\nRRC WR Mumbai Apprentice | Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nYou May Also Check : Railway RRB Group D Online Form 2027 (35,600 Posts)\nHow To Fill Railway RRC WR Apprentice Online Form 2027\nInterested candidates who wish to apply for the RRC WR post can submit their application online before 23 January 2027. Use the click here link provided below under important link section to apply directly. Alternatively, visit the official website of RRC WR to complete the application process online. Make sure to complete the application before the deadline 23 January 2027 . Note – छात्रो से ये अनुरोध किया जाता है की वो अपना फॉर्म भरने से पहले Official Notification को ध्यान से जरूर पढे उसके बाद ही अपना फॉर्म भरे । ( Last Date, Age Limit, & Education Qualification )\nRailway RRC WR Apprentice Recruitment 2027 : Mode Of Selection\nBased On Merit List\nJoin Our WhatsApp Channel | Follow Now\nJoin Our Telegram Channel | Follow Now\nApply Online Link | Registration | Login\nCheck Official Notification | Hindi | English\nCheck | Click Here\nRailway RRC WR Official Website | Click Here\nRailway RRC WR Apprentice Recruitment 2027 : Important Question\nQuestion: When will the online application for Railway RRC WR Apprentice Recruitment 2027 Start? Answer: The online application for this recruitment has started on 24 December 2026 .\nQuestion: What is the last date for online application for Railway RRC WR Apprentice Online Form 2027 ? Answer: The last date for online application Form is 23 January 2027 .\nQuestion: What is the age limit for Railway RRC WR Apprentice Bharti 2027 ? Answer: The age limit for Railway RRC WR Apprentice Bharti 2027 is as follows on official website.\nQuestion: What is the eligibility for Railway RRC WR Apprentice Vacancy 2027 ? Answer: Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nQuestion: What is the official website for RRC WR ? Answer: The official website for RRC WR is https://indianrailways.gov.in/\nLatest Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 | Related Posts CM Kamal Yojana UP 2026 Railway RRB Group D Online Form 2027 (35,600 Posts) UPSRTC Bus Conductor Online Form 2027 (4087 Posts) UP Police Constable Online Form 2026 (2954 Posts) UP Police SI Confidential ASI Clerk, Accounts Online Form 2026 Railway RRC WR Apprentice Recruitment 2027 | Skip to content\n™ Railway RRC WR Apprentice Recruitment 2027\nPost Date:\nDecember 30, 2026\n11:14 am\nRailway Recruitment Cell, Western Railway, Mumbai\n,\nhas released a\nnotification\non the\nofficial website\nfor the recruitment of\nRRC WR Western Railway, Mumbai Apprentice Posts.\nThis recruitment is for\n6473\npositions.\nRRC Application Form\nhas started on\n24 December 2026\n& the candidates can apply till the\n23 January 2027\n. The\nMinimum\nage required is\n15 Years & The Maximum\nAge Is\n24 Years as on 23 January 2027.\nCandidates must check the complete details for\nRailway RRC WR Apprentice Recruitment 2027.\nwhich has given below.\n(\nAdvt. No. RRC/WR/02/2026\n)\nDownload App Now\nWhatsApp\nTelegram\nRailway RRC WR Apprentice Online Form 2027 (6473 Posts)\nRailway RRC WR Apprentice Examination 2027 : Short Details Important Dates\nOnline Apply Start Date :\n24 December 2026\nOnline Apply Last Date :\n23 January 2027\nLast Date For Fee Payment :\n23 January 2027\nMerit List :\nNotify Later\nCandidates are advised to confirm from the\nRRC WR\nofficial website.\nApplication Fee\nFor\nGeneral/ OBC/ EWS\n: ₹ 100/-\nFor\nSC/ ST/ PwBD/ Women : ₹ 00/-\nPayment Mode (Online):\nYou can make the payment using the following methods:\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet\nRRC WR Apprentice Notification 2027 : Age Limits As On 23 January 2027\nMinimum Age :\n15 Year\nMaximum Age :\n24 Year\nRailway\nprovides age relaxation for the\nRailway RRC WR Mumbai Apprentice\nposition as per their regulations.\nTotal Post\n6473 Posts\nDownload App Now\nRailway RRC WR Apprentice Recruitment 2027 : Vacancy Details\nRailway RRC WR Apprentice Recruitment 2027 : Category Wise Vacancy Details\nCategory\nNo. Of Post\nGeneral\n2631\nOBC\n1721\nEWS\n672\nSC\n984\nST\n465\nPost Name\nEligibility Criteria\nRRC WR Mumbai Apprentice\nCandidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nYou May Also Check :\nRailway RRB Group D Online Form 2027 (35,600 Posts)\nHow To Fill Railway RRC WR Apprentice Online Form 2027\nInterested candidates who wish to apply for the\nRRC WR\npost can submit their application online before\n23 January 2027.\nUse the click here link provided below under important link section to apply directly.\nAlternatively, visit the\nofficial website of RRC WR\nto complete the application process online.\nMake \n\nPORTAL SOURCE [2]:\nParticulars | Details\nOrganisation Name | South Eastern Railway (SER)\nRecruitment Authority | Railway Recruitment Cell (RRC), South Eastern Railway\nNotification Number | SER/P-HQ/RRC/PERS/ACT APPRENTICES/2026-27\nPost Name | Act Apprentice\nNo of Posts | 3,565 Training Slots\nJob Type | Railway Apprenticeship Training\nTraining Units | Adra, Chakradharpur, Kharagpur and Ranchi Divisions, Kharagpur Workshop and Sini Workshop\nQualification | 10th Class with minimum 50% marks + ITI in the relevant trade (NCVT/SCVT)\nAge Limit | 15 to 24 years as on 01-01-2027 (relaxation as per rules)\nApplication Fee | Rs. 100 (Nil for SC/ST/PwD/Women)\nSelection Process | Merit list (Class 10 marks), Document Verification, Medical Examination\nTraining Location | South Eastern Railway Divisions and Workshops\nNotification Date | 30-12-2026\nApplication Mode | Online\nStart Date for Apply Online | 30-12-2026\nLast Date for Apply Online | 29-01-2027 (11:59 PM)\nOfficial Website | www.rrcser.co.in\nEvent | Date\nIndicative Notification Date | 30-12-2026\nStarting Date for Apply Online | 30-12-2026\nLast Date for Apply Online | 29-01-2027 (11:59 PM)\nMerit List Date | Not Announced Yet\nDocument Verification Date | Not Announced Yet\nDivision / Workshop | No. of Training Slots\nAdra Division | 675\nChakradharpur Division | 958\nKharagpur Division | 1,156\nRanchi Division | 309\nKharagpur Workshop | 360\nSini Workshop | 107\nTotal | 3,565\nUnit Name | Seats | Qualification\nAdra Division | 675 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nChakradharpur Division | 958 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nKharagpur Division | 1156 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nRanchi Division | 309 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nKharagpur Workshop | 360 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT)\nSini Workshop | 107 | 10th pass with 50% marks + ITI in the trade (NCVT/SCVT) RRC SER Apprentice Recruitment 2027 - Apply Online 3565 Posts Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nRRC SER Apprentice Recruitment 2027 - Apply Online 3565 Posts\nUpdated\nDecember 30, 2026 03:07 PM\nby\nJ Nandhini\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nSouth Eastern Railway has announced 3,565 Act Apprentice training slots for 2026–27 across Adra, Chakradharpur, Kharagpur, Ranchi and two workshops. Eligible Indian candidates can apply online through Railway Recruitment Cell (RRC), South Eastern Railway, from 30 December 2026 to 29 January 2027. The fee is Rs. 100 (nil for SC/ST/PwD/Women) and selection is on Class 10 merit.\nUpdate 30 Dec 2026: Detailed notification out - application fee Rs. 100 and age limit 15 to 24 years.\nIt also gives the qualification, age relaxation, merit-based selection process and trade-wise training slots.\nRailway Recruitment Cell (RRC), South Eastern Railway (SER) has released the RRC SER Apprentice Recruitment 2026 notification for 3,565 Act Apprentice training slots for the year 2026-27. The recruitment covers Adra, Chakradharpur, Kharagpur and Ranchi Divisions, along with Kharagpur and Sini Workshops. Eligible Indian nationals can apply for apprenticeship training under the Apprentices Act, 1961 and Apprenticeship Rules, 1992, as amended.\nThe online application process starts on 30 December 2026, and candidates can apply through the official RRC South Eastern Railway website at rrcser.co.in until 29 January 2027 at 11:59 PM. Candidates need Class 10 with at least 50% marks and an ITI certificate in the trade from NCVT/SCVT, and must be 15 to 24 years old as on 01-01-2027. T\n\nVERIFIED OFFICIAL PDF (https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf):\n \n GOVERNMENT OF INDIA \nMINISTRY OF RAILWAY \nWESTERN RAILWAY \nRAILWAY RECRUITMENT CELL \nPARCEL DEPOT, ALIBHAI PREMJI ROAD, GRANT \nROAD (EAST), MUMBAI – 400 007. \nWebsite : https://www.rrc-wr.com \n \nĤͧश¢ुओं कȧ ǓनयुिÈत \nअͬधसूचना संÉया : RRC/WR/02/2026 Apprentice Ǒदनांक : 23/12/2026 \nऑनलाइन आवेदन Ĥारंभ होने कȧ Ǔतͬथ एवं समय  24/12/2026 @ 11.00 hrs. \nऑनलाइन आवेदन समाÜत होने कȧ Ǔतͬथ एवं समय 23/01/2027 @ 17.00 hrs. \n मह×वपूण[:- \n कृपया इस अͬधसूचना मɅ Ǒदए गए सभी Ǔनदȶशɉ को Úयानपूव[क पढ़Ʌ तथा ऑनलाइन आवेदन पğ भरने से पूव[ यह \nसुǓनिæचत कर लɅ ͩक आप सभी पाğता शतɟ को पूरा करते हɇ। ऑनलाइन आवेदन Ĥèतुत करने हेतु ͪवèतृत Ǒदशा-Ǔनदȶश \nRRC-WR कȧ वेबसाइट www.rrc-wr.com पर उपलÞध हɇ। \n अßयͬथ[यɉ को ͸ढ़तापूव[क सलाह दȣ जाती है ͩक वे अंǓतम Ǔतͬथ कȧ Ĥती¢ा न करते हुए अपना ऑनलाइन आवेदन \nसमय रहते Ĥèतुत करɅ ताͩक वेबसाइट पर अͬधक लोड के कारण होने वालȣ संभाͪवत समèयाओं से बचा जा सके। \n यǑद ͩकसी अßयथȸ के पास वैध åयिÈतगत ई-मेल आईडी नहȣं है, तो आवेदन करने से पूव[ वह एक ई-मेल आईडी बना \nले। यह ई-मेल आईडी संपूण[ भतȸ/Ǔनयोजन ĤͩĐया के दौरान सͩĐय रहनी चाǑहए। \n यह पिæचम रेलवे ɮवारा अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ ǓनयुिÈत \nहेतु एक कɅ ġȣकृत अͬधसूचना है। ऑनलाइन आवेदन ĤाÜत करने हेतु रेलवे भतȸ Ĥकोçठ, पिæचम रेलवे को नोडल एजɅसी \nनाͧमत ͩकया गया है। \n आवेदन केवल ऑनलाइन माÚयम से RRC-WR कȧ वेबसाइट www.rrc-wr.com के माÚयम से हȣ èवीकार ͩकए जाएंगे। \n अßयथȸ कȧ उàमीदवारȣ केवल ऑनलाइन आवे",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
+          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=all)",
+          "Harvested sarkariresult.com.cm (8433 chars, 5 official links extracted)",
+          "Harvested freejobalert.com (18772 chars, 0 official links extracted)",
+          "Double-Verification consensus: 1/8 fields cross/official-verified",
+          "Parsed official PDF (16000 chars)",
+          "Parsed official PDF (16000 chars)",
+          "Stage1 OptionA succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "02 Jan 2027, 12:16:51 AM IST"
+      }
+    },
+    {
+      "id": "rev_d2d2caec2b08e8df",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_d2d2caec2b08e8df",
+        "trend_hash": "d2d2caec2b08e8df",
+        "slug": "slat-test-1-analysis-check-paper-difficulty-2027-shift-wise-expected-cut-off-analysis",
+        "title": "Slat Test 1 Analysis Check Paper Difficulty 2027 Shift-Wise Expected Cut-Off & Analysis",
+        "category": "Cut-Off",
+        "intent": "cutoff",
+        "primary_cta": "Check Official Cut-Off",
+        "organization": "Slat Test 1",
+        "state": "All India",
+        "short_summary": "Verified shift-wise cut-off & good attempts for Slat Test 1 Analysis Check Paper Difficulty 2027.",
+        "status": "pending_review",
+        "published": false,
+        "important_dates": {
+          "prelims_exam_date": "",
+          "prelims_result_date": "",
+          "mains_exam_date": "",
+          "mains_result_date": ""
+        },
+        "total_posts": "",
+        "post_classifications": [],
+        "verified_links": {
+          "primary_by_role": {
+            "result_url": "",
+            "result_pdf_url": "",
+            "official_website": ""
+          },
+          "official_links": [],
+          "official_pdfs": []
+        },
+        "verification_meta": {
+          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+          "double_verified": false,
+          "verification_score": 20,
+          "working_official_links_count": 0,
+          "verified_pdfs_count": 0,
+          "needs_manual_check": [
+            "important_dates",
+            "total_posts",
+            "official_links"
+          ],
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "trend_score": 66,
+          "trend_date_display": "01 Jan 2027",
+          "verified_at_ist": "01 Jan 2027, 12:05:53 PM IST",
+          "verified_epoch_ms": 1798785353954,
+          "trace": [
+            "Verified 0 working official links + 0 official PDFs",
+            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          ]
+        }
+      },
+      "original_content": {},
+      "skydive": {
+        "intent": "cutoff",
+        "db_category": "results",
+        "category_label": "Result",
+        "primary_intent": "INTENT_RESULT",
+        "live_cf": "jobs_content_results_admit.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "results",
+          "allowed_dates": [
+            "prelims_exam_date",
+            "prelims_result_date",
+            "mains_exam_date",
+            "mains_result_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": true,
+          "include_eligibility": false,
+          "include_dv_docs": false
+        }
+      },
+      "repaired": {
+        "title": "Slat Test 1 Analysis Check Paper Difficulty 2027 Shift-Wise Expected Cut-Off & Analysis",
+        "organization": "Slat Test 1 Analysis",
+        "state": "All India",
+        "short_summary": "Verified shift-wise cut-off & good attempts for Slat Test 1 Analysis Check Paper Difficulty 2027.",
+        "qualification_summary": "",
+        "total_posts": "",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "prelims_exam_date": "",
+          "prelims_result_date": "",
+          "mains_exam_date": "",
+          "mains_result_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "resolved_reasons": [
+          "important_dates (Not Applicable for cutoff)",
+          "total_posts"
+        ],
         "remaining_reasons": [
-          "category_wise_fees"
+          "official_links"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "TRENDING SNIPPET:\nThe Office of the National AYUSH Mission, Kerala (NAM) has released the Recruitment 2027 notification for the post of Medical Officer (Unani). Online applications will be accepted till 15 January 2027 ...\n\nSOURCE REFERENCE PAGE:\nParticulars | Details\nOrganisation | Office of the National AYUSH Mission, Thiruvananthapuram\nAdvertisement No. | NAM/1277/2026-A1\nPosts | Medical Officer (Unani)\nTotal Vacancies | 1 (the notice does not print a number)\nPay | Consolidated pay: 35,700/- (Rupees Thirty Five Thousand Seven hundred only)\nContract Term | Contract basis\nApplication Mode | Online\nLast Date to Apply | 15-01-2027\nPost | Vacancies\nMedical Officer (Unani) | 1 (the notice does not print a number)\nPost | Qualification\nMedical Officer (Unani) | I. BUMS; II. TCMC/Kerala State Medical Council Registration\nLink | Details\nApply Online – NAM Medical Officer (Unani) application form | Online application, last date 15-01-2027\nOfficial Notification PDF – NAM/1277/2026-A1 | Notice dated 01-01-2027\nNAM Kerala Official Website | Updates, notices and announcements\nJoin WhatsApp | FreeJobAlert WhatsApp channel\nJoin Telegram | FreeJobAlert Telegram channel\nDownload App | FreeJobAlert Android app\n\nNAM Medical Officer (Unani) Recruitment 2027: Apply Online\nFreeJobAlert.Com\nGovernment Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates\nFreeJobAlert\nLatest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks\nSarkari Result\nEligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam\nSarkari Naukri\nSarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nNAM Medical Officer Recruitment 2027 – Apply Online\nUpdated\nJanuary 01, 2027 09:50 PM\nby\nSneha\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nOffice of the National AYUSH Mission, Kerala (NAM) has published the Recruitment 2027 notification for the post of Medical Officer (Unani). Online applications will be accepted till 15 January 2027. Eligible candidates can apply through the official website, namkerala.gov.in.\nThe Office of the National AYUSH Mission (NAM), Thiruvananthapuram, is recruiting a Medical Officer (Unani) on contract basis at a consolidated pay of 35,700/-. Applicants need a BUMS degree and TCMC/Kerala State Medical Council registration, and must be at most 40 years old as on 01-12-2026. Applications are to be submitted online at\nhttps://careers.nam.kerala.gov.in\nby 15 January 2027 (Advertisement No. NAM/1277/2026-A1, dated 01-01-2027).\nNAM Medical Officer (Unani) Overview\nParticulars\nDetails\nOrganisation\nOffice of the National AYUSH Mission, Thiruvananthapuram\nAdvertisement No.\nNAM/1277/2026-A1\nPosts\nMedical Officer (Unani)\nTotal Vacancies\n1 (the notice does not print a number)\nPay\nConsolidated pay: 35,700/- (Rupees Thirty Five Thousand Seven hundred only)\nContract Term\nContract basis\nApplication Mode\nOnline\nLast Date to Apply\n15-01-2027\nThe official notification does not specify the application fee.\nDepartment-wise Vacancies\nNAM Kerala advertises one post, Medical Officer (Unani), and the notice prints no count, so one vacancy is counted; the notice calls the number of vacancies only indicative.\nPost\nVacancies\nMedical Officer (Unani)\n1 (the notice does not print a number)\nThe notice states that the number of vacancies is only indicative and not guaranteed, and that NAM reserves the right to engage or not to engage persons as advertised.\nQualification and Experience\nThe Medical Officer (Unani) post requires a BUMS degree together with TCMC/Kerala State Medical Council registration, and the maximum age is 40 years as on 01-12-2026.\nPost\nQualification\nMedical Officer (Unani)\nI. BUMS; II. TCMC/Kerala State Medical Council Registration\nAge Limit\nThe age limit for the Medical Officer (Unani) post is maximum 40 years as on 01-12-2026. The notice lists no age relaxation. Candidates should check the official notification for the discipline-specific eligibility of the post.\nPay and Terms\nPay: Consolidated pay of 35,700/-; the notice names no allowances.\nNature of engagement: contract basis, as stated in the title of the notice.\nThe number of vacancies is only indicative and not guaranteed.\nHow to Apply for NAM Medical Officer (Unani)\nEligible applicants must submit the application form online at\nhttps://careers.nam.kerala.gov.in\non or before 15-01-2027; incomplete applications will be summarily rejected.\nMeet the eligibility criteria given above (BUMS, TCMC/Kerala State Medical Council registration, maximum age 40 years as on 01-12-2026).\nSubmit the application form online at\nhttps://careers.nam.kerala.gov.in\n.\nMention the details clearly in the application.\nComplete the online submission by 15-01-2027.\nKeep the personal E-mail ID and Mobile Number given in the application active till the recruitment process is complete.\nThe selection procedure includes a Written Test and Interview, as the case may be. National AYUSH Mission will send intimation about the interview, written examination and other matters related to the recruitment. The notice gives no date or venue for the test or interview.\nDocuments named in the notice\nOriginal documents, to be produced at the time of Interview. The particulars in the application form must tally with them, otherwise the candidature will be rejected.\nImportant Instructions\nIncomplete applications will be summarily rejected.\nIf the particulars in the application form do not tally with the original documents produced at the Interview, the candidature will be rejected.\nIf any discrepancy is detected during scrutiny, the candidate will be rejected even if he/she has reached the final stage of the recruitment process.\nApplicants should have a personal E-mail ID and Mobile Number, kept active till the completion of the recruitment process.\nCanvassing in any form will lead to automatic disqualification.\nCandidates are advised to check\n\n\nPORTAL SOURCE [1]:\nOrganisation | Employees' State Insurance Corporation (ESIC), New Delhi, Delhi\nPost Name | Insurance Medical Officer Grade-II\nNo of Posts | 871\nJob Type | Full Time\nPay | Level-10 (Rs. 56,100 - 1,77,500) plus NPA; DA, HRA and Transport Allowance as per rules\nPlace of Posting | ESIC Hospitals/Dispensaries, Anywhere in India\nQualification | Recognised MBBS degree and compulsory rotating internship (may be completed before appointment). Name must appear in CMSE-2025 candidate details on UPSC's Pratibha Setu Portal as on 01.02.2027.\nAge Limit | Maximum 35 years (as on 1 August 2025)\nApply Mode | Offline\nLast Date | 1 February 2027\nSend Application To | The Joint Director (Recruitment), ESI Corporation, Panchdeep Bhawan, CIG Marg, New Delhi-110002\nEvent | Date\nDate of Notification | 3 December 2026\nEligibility Cut-off Date | 11 March 2025\nAge Reckoning Date | 1 August 2025\nLast Date for Receipt of Applications | 1 February 2027\nLast Date for Applicants from North-East and other specified remote areas | 1 February 2027\nLink Description | Link\nOfficial Notification PDF | Download ESIC notification PDF\nApplication Form | Application form for ESIC Recruitment 2027\nOfficial Website | Visit ESIC official website\nJoin WhatsApp | Click Here\nJoin Telegram | Click Here\nDownload App | Click Here ESIC Insurance Medical Officer Grade II Recruitment 2027 Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Jobs\nTeaching Jobs\nEngineering Jobs\nRailway Jobs\nPolice/Defence Jobs\nAP\nAS\nBR\nCG\nDL\nGJ\nHP\nHR\nJH\nKA\nKL\nMH\nMP\nOD\nPB\nRJ\nTN\nTS\nUK\nUP\nWB\nLatest Jobs\nDaily Quiz\nMock Test\nAdmit Card\nResults\nAnswer Key\nSyllabus\nStates Latest Jobs\nSearch\nMenu\nSearch\nLogin\nRegister free\nFree practice\nMock Test\nDaily Quiz\nSunday Test\nPractice\nCurrent Affairs\nFree job alerts\nJoin WhatsApp Channel\nJoin Telegram\nGet job alerts by email\nExams\nAdmit Card\nResults\nAnswer Key\nSyllabus\nExam Dates\nLast Date Reminder\nMore exam info\nCutoff Marks Eligibility\nPrevious Papers\nExam Pattern\nSelection Process\nWritten Marks\nInterview Results\nJobs\nLatest Notifications\nAll India Govt Jobs\nState Govt Jobs\nRailway Jobs\nBank Jobs\nPolice / Defence Jobs\nMore job types\nTeaching Jobs\nEngineering Jobs\nPSU Jobs\nState PSC Jobs\nEmployment News\nJobs by Qualification\nAnganwadi Jobs\nGovt Jobs without Exam Sarkari Job\nForest Jobs\nLaw Jobs\nFemale Govt Jobs\nDeputation Jobs\nStates\nAndhra Pradesh\nAssam\nBihar\nChhattisgarh\nDelhi\nGujarat\nHimachal Pradesh\nHaryana\nJharkhand\nKarnataka\nKerala\nMaharashtra\nMadhya Pradesh\nOdisha\nPunjab\nRajasthan\nTamil Nadu\nTelangana\nUttarakhand\nUttar Pradesh\nWest Bengal\nMore\nAll Tools\nRank Predictor\nImage Resizer\nImage Converter\nPDF to Word\nImage to PDF\nWord to PDF\nAI Interview Tool\nEducation\nDownload App\nDownload\nMobile APP\nTrending\nLatest Jobs\nGet free job alerts by email every morning\nFree job alerts by email daily\nSign up ›\nESIC Insurance Medical Officer Grade II Recruitment 2027 – Apply Offline for 871 Posts\nUpdated\nDecember 08, 2026 01:13 PM\nby\nDeepika B\nFollow\nFollow\nFJA\non\nWhatsApp\nInstagram\nTelegram\nShare\nCopy link\nWhatsApp\nFacebook\nX (Twitter)\nTelegram\nEmail\nReddit\nAdd Us\nAdd\nFJA\non Google\nPreferred Source\nGoogle News\nEmployees' State Insurance Corporation (ESIC) has released the notification for 871 Insurance Medical Officer Grade-II posts. Eligible candidates can submit their offline applications till 01 February 2027. Further details are available at esic.gov.in.\nESIC Quick Summary\n2026 · 871 Posts\nCOMPANY NAME\nEmployees' State Insurance Corporation\nPOST NAME\nInsurance Medical Officer Grade-II\nQUALIFICATION\nMBBS\nVACANCY\n871 Posts\nAGE LIMIT\n35 Years (Max)\nLAST DATE\n01-02-2027\nQuick answer:\nEmployees' State Insurance Corporation (ESIC) has announced 871 vacancies for Insurance Medical Officer Grade-II. Send the application form offline so that it reaches by 1 February 2027. Qualification: MBBS, maximum age 35 years. Job location: Delhi. The notification PDF, application form, fee, salary and selection process are given below.\nEmployees' State Insurance Corporation (ESIC), New Delhi, Delhi, has invited applications for 871 posts of Insurance Medical Officer Grade-II. Applications are to be sent offline and must reach the organisation by 1 February 2027.\nThe posts are for ESIC Hospitals/Dispensaries, Anywhere in India. Qualification required: Recognised MBBS degree and compulsory rotating internship (may be completed before appointment). Name must appear in CMSE-2025 candidate details on UPSC's Pratibha Setu Portal as on 01.02.2027. The pay is Level-10 (Rs. 56,100 - 1,77,500) plus NPA; DA, HRA and Transport Allowance as per rules. Selection is by application with consent to share CMSE-2025 marks and merit list based",
+        "evidence_excerpt": "ORIGINAL TITLE: Slat Test 1 Analysis Check Paper Difficulty 2027 Shift-Wise Expected Cut-Off & Analysis\n\nEXISTING SUMMARY: Verified shift-wise cut-off & good attempts for Slat Test 1 Analysis Check Paper Difficulty 2027.",
         "trace": [
-          "Hop0 crawled source (17785 chars, 3 official links)",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (14133 chars, 2 official links extracted)",
-          "Double-Verification consensus: 0/5 fields cross/official-verified",
-          "Verified & parsed PDF (2150 chars)",
-          "Verified 1 working official links + 1 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+          "Skydive routed -> intent=cutoff, cat=results, field=Technical_PSU",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Stage1 OptionA succeeded (KEY4:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "02 Jan 2027, 12:07:47 AM IST"
+        "repaired_at_ist": "02 Jan 2027, 12:17:00 AM IST"
+      }
+    },
+    {
+      "id": "rev_a329a15bfb5af6f7",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_a329a15bfb5af6f7",
+        "trend_hash": "a329a15bfb5af6f7",
+        "slug": "dhs-goa-recruitment-2027-walk-in-for-68-vacancies",
+        "title": "DHS Goa Recruitment 2027: Walk-in for 68 Vacancies",
+        "category": "Latest Job",
+        "intent": "latest_job",
+        "primary_cta": "Apply Online",
+        "organization": "DHS Goa Recruitment",
+        "state": "All India",
+        "short_summary": "DHS Goa Recruitment 2027: Walk-in for 68 Vacancies official update.",
+        "status": "pending_review",
+        "published": false,
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "total_posts": "68",
+        "post_classifications": [],
+        "eligibility": [],
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "verified_links": {
+          "primary_by_role": {
+            "apply_url": "",
+            "notification_pdf_url": "",
+            "official_website": ""
+          },
+          "official_links": [],
+          "official_pdfs": []
+        },
+        "verification_meta": {
+          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+          "double_verified": false,
+          "verification_score": 20,
+          "working_official_links_count": 0,
+          "verified_pdfs_count": 0,
+          "needs_manual_check": [
+            "important_dates",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit",
+            "official_links"
+          ],
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "trend_score": 60,
+          "trend_date_display": "01 Jan 2027",
+          "verified_at_ist": "01 Jan 2027, 12:05:57 PM IST",
+          "verified_epoch_ms": 1798785357688,
+          "trace": [
+            "Verified 0 working official links + 0 official PDFs",
+            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          ]
+        }
+      },
+      "original_content": {},
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Technical_PSU",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "DHS Goa Recruitment 2027: Walk-in for 68 Vacancies",
+        "organization": "Government of Goa, Department of Ayush",
+        "state": "Goa",
+        "short_summary": "Government of Goa, Department of Ayush has announced walk-in interviews for various consultant, medical officer, and other posts.",
+        "qualification_summary": "Master's degree, Graduate, MD/MS, B.Sc, B.Com, BA, depending on the post.",
+        "total_posts": "72",
+        "post_classifications": [],
+        "eligibility": [
+          "Master's degree, Graduate, MD/MS, B.Sc, B.Com, BA depending on the post."
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "45 years",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://ayush.goa.gov.in/",
+        "verified_links": [
+          {
+            "url": "https://ayush.goa.gov.in/",
+            "label": "Walk-in details for Department of Ayush, Goa Recruitment 2027",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "resolved_reasons": [
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "remaining_reasons": [
+          "important_dates"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: DHS Goa Recruitment 2027: Walk-in for 68 Vacancies\n\nEXISTING SUMMARY: DHS Goa Recruitment 2027: Walk-in for 68 Vacancies official update.\n\nPORTAL SOURCE [1]:\nWalk-in Dates | 4 January 2027, 5 January 2027, 6 January 2027\nOrganisation | Government of Goa, Department of Ayush (Department of Ayush, Goa), Panaji\nPost Name | Senior Ayurvedic Consultant-Kayachikitsa, Senior Ayurvedic Consultant-Shalya Tantra, Senior Ayurvedic Consultant-Panchakarma and 12 more\nNo of Posts | 72\nJob Type | Contract\nPay | Rs. 25,700 to Rs. 80,370, depending on the post\nPlace of Posting | Goa\nQualification | Master's degree, Graduate, MD/MS, B.Sc, B.Com, BA, depending on the post\nAge Limit | Maximum 45 years\nApply Mode | Walk-in\nWalk-in Date | 5 January 2027\nPost | Posts | Age Limit | Pay | Experience\nSenior Ayurvedic Consultant-Kayachikitsa | 2 | Maximum 45 years | 80,370 | Not specified\nSenior Ayurvedic Consultant-Shalya Tantra | 2 | Maximum 45 years | 80,370 | Not specified\nSenior Ayurvedic Consultant-Panchakarma | 2 | Maximum 45 years | 80,370 | Not specified\nSenior Ayurvedic Consultant-Kaumarabhritya | 2 | Maximum 45 years | 80,370 | Not specified\nSenior Homoeopathic Medicine Consultant | 2 | Maximum 45 years | 80,370 | Not specified\nSenior Homoeopathic Paediatric Consultant | 2 | Maximum 45 years | 80,370 | Not specified\nSenior Homoeopathic Psychiatric Consultant | 2 | Maximum 45 years | 80,370 | Not specified\nMedical Superintendent | 2 | Maximum 45 years | 76,000 | Three years of professional experience in any Government or Private Hospital\nMedical Officer- Ayurveda | 21 | Maximum 45 years | 65,000 | Not specified\nMedical Officer- Homoeopathic | 21 | Maximum 45 years | 65,000 | Not specified\nMedical Officer- Yoga & Naturopathy | 2 | Maximum 45 years | 65,000 | Not specified\nAssistant Matron | 2 | Maximum 45 years | 50,000 | 3 years of experience in the relevant field\nAccountant | 2 | Maximum 45 years | 48,800 | Experience in Accounts/Audit for a period of 03 years\nPanchakarma Therapist (Male) | 4 | Maximum 45 years | 25,700 | Not specified\nPanchakarma Therapist (Female) | 4 | Maximum 45 years | 25,700 | Not specified\nTotal | 72\nPost | Qualification | Experience\nSenior Ayurvedic Consultant-Kayachikitsa | Degree in Ayurveda recognized under Schedule II of CCIM Act, 1970/ NCISM Act 2020; Master Degree in Kayachikitsa in a subject concerned from a recognized University under CCIM/NCISM; Registered with State or Centre Medical Council/ Board of Ayurveda | Not specified\nSenior Ayurvedic Consultant-Shalya Tantra | Degree in Ayurveda recognized under Schedule II of CCIM Act, 1970/ NCISM Act 2020; Master Degree in ShalyaTantra recognized under CCIM/NCISM; Registered with State or Centre Medical Council | Not specified\nSenior Ayurvedic Consultant-Panchakarma | Degree in Ayurveda recognized under Schedule II of CCIM Act, 1970/ NCISM Act 2020; Master Degree in Panchkarma in a subject concerned from a recognized University under CCIM/NCISM; Registered with State or Centre Medical Council | Not specified\nSenior Ayurvedic Consultant-Kaumarabhritya | Bachelors Degree in Ayurveda recognized under Schedule II of IMCC Act, 1970/ NCISM Act 2020; Master Degree in Kaumarabhritya in a subject concerned from a recognized University under CCIM/NCISM; Registered with State or Centre Medical Council | Not specified\nSenior Homoeopathic Medicine Consultant | Bachelors Degree in Homoeopathy included in the Homoeopathic Central Council Act, 1973; M.D. (Homoeopathy) Practice of Medicine included in the II schedule of the HCC Act of 1973 or National Commission Homoeopathy Act, 2020; Registered with State Medical Council/ Board of Homoeopathy | Not specified\nSenior Homoeopathic Paediatric Consultant | Bachelors Degree in Homoeopathy included in the Homoeopathic Central Council Act, 1973; Post Graduate degree in the concerned speciality included in the II schedule of the HCC Act of 1973 or National Commission Homoeopathy Act, 2020; Registered with State Medical Council/ Board of Homoeopathy | Not specified\nSenior Homoeopathic Psychiatric Consultant | Bachelors Degree in Homoeopathy included in the Homoeopathic Central Council Act, 1973; Post Graduate degree in concerned speciality included in the II schedule of the HCC Act of 1973 or National Commission Homoeopathy Act, 2020; Registered with State or Centre Medical Council/ Board of Homoeopathy | Not specified\nMedical Superintendent | Degree in Ayurveda/ Homoeopathy recognized under Schedule II of IMCC Act, 1970; Master in Hospital Administration (fulltime basis) from a recognized institute University; three years of professional experience in any Government or Private Hospital | Three years of professional experience in any Government or Private Hospital\nMedical Officer- Ayurveda | Recognized Medical degree qualifications included in the second, third and fourth schedules of Indian Medicine Central Council Act, 1970; Enrolment on the Central or State Register of Indian Medicine | Not specified\nMedical Officer- Homoeopathic | A degree of not less than 4 years duration included in the Homoeopathic Central Council Act, 1973; Enrolment on a State Registrar or the Central Registrar of Homoeopathy | Not specified\nMedical Officer- Yoga & Naturopathy | Bachelor of Naturopathy & Yogic Sciences degree from a UGC recognized University; Enrolment on the Central or State Re",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (23438 chars, 2 official links extracted)",
+          "Double-Verification consensus: 0/3 fields cross/official-verified",
+          "Stage1 OptionA succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "02 Jan 2027, 12:17:05 AM IST"
+      }
+    },
+    {
+      "id": "rev_7b62d1f13f151060",
+      "origin": "trending_review",
+      "original_post": {
+        "id": "rev_7b62d1f13f151060",
+        "trend_hash": "7b62d1f13f151060",
+        "slug": "nabfid-recruitment-2026-27-notification-out-for-50-analyst-and-senior-analyst-posts",
+        "title": "NaBFID Recruitment 2026-27 Notification Out For 50 Analyst and Senior Analyst Posts",
+        "category": "Latest Job",
+        "intent": "latest_job",
+        "primary_cta": "Apply Online",
+        "organization": "NaBFID",
+        "state": "All India",
+        "short_summary": "NaBFID Recruitment 2026-27 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF",
+        "status": "pending_review",
+        "published": false,
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "total_posts": "50",
+        "post_classifications": [
+          "Analyst",
+          "Senior Analyst"
+        ],
+        "eligibility": [],
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "verified_links": {
+          "primary_by_role": {
+            "apply_url": "",
+            "notification_pdf_url": "",
+            "official_website": ""
+          },
+          "official_links": [],
+          "official_pdfs": []
+        },
+        "verification_meta": {
+          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+          "double_verified": false,
+          "verification_score": 20,
+          "working_official_links_count": 0,
+          "verified_pdfs_count": 0,
+          "needs_manual_check": [
+            "important_dates",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit",
+            "official_links"
+          ],
+          "trend_heat": "📈 Active 24h",
+          "trend_score": 56,
+          "trend_date_display": "31 Dec 2026",
+          "verified_at_ist": "01 Jan 2027, 12:06:01 PM IST",
+          "verified_epoch_ms": 1798785361200,
+          "trace": [
+            "Verified 0 working official links + 0 official PDFs",
+            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          ]
+        }
+      },
+      "original_content": {},
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Banking",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "NaBFID Recruitment 2026-27 Notification Out For 50 Analyst and Senior Analyst Posts",
+        "organization": "National Bank for Financing Infrastructure and Development (NaBFID)",
+        "state": "All India",
+        "short_summary": "National Bank for Financing Infrastructure and Development (NaBFID) has released the notification for Analyst Grade posts in various streams under Advertisement No. NaBFID/REC/ANA/2026-27/01.",
+        "qualification_summary": "CA, CFA, CMA, MBA, Post-Graduate Degree/Diploma, MCA, B.E/B.Tech/M.Tech/M.Sc, or LLB depending on the respective stream.",
+        "total_posts": "21",
+        "post_classifications": [
+          "Analyst Grade (Lending Operations, Human Resources, Accounts, Investment & Treasury, Information Technology, Risk Management, Internal Audit, Legal): CA/CFA/CMA/MBA/Post-Graduate Degree/Diploma/MCA/B.E/B.Tech/M.Tech/M.Sc/LLB"
+        ],
+        "eligibility": [
+          "Lending Operations: CA/CFA/CMA OR Post-Graduate Degree / Diploma in Management with Specialization in Finance / Banking & Finance OR MBA (Finance/Banking & Finance)",
+          "Human Resources: MBA in HR/Industrial Relation/Personnel Management OR Post-Graduation Degree/ Diploma in Management with Specialization in HR/IR/Personnel Management",
+          "Accounts: CA/CMA OR Post-Graduate Degree in Commerce / Finance / Accounting OR MBA in Finance/Banking & Finance",
+          "Investment & Treasury: MBA (Finance/Banking & Finance/International Business) OR CMA / CA / CFA OR Post Graduate Degree / Diploma",
+          "Information Technology: MCA OR B.E/ B.Tech/ M.Tech/ M.Sc degree with specialisation in Computer Science/IT/AI & ML/Software Engineering/Electronics/Cyber Security/Data Science",
+          "Risk Management: CA/CFA OR Post Graduate Degree/Diploma in Management with specialisation in Finance/Banking & Finance OR MBA",
+          "Internal Audit: CA/CMA OR MBA/Post Graduate Degree/ Diploma in Management with Specialisation in Finance/ Banking & Finance",
+          "Legal: LLB from a recognized University/Institution in India"
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "31.12.2026",
+          "last_date": "21.01.2027",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "February/March 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 800/- plus applicable taxes",
+          "obc_ews": "₹ 800/- plus applicable taxes",
+          "sc_st_pwbd_female": "₹ 100/- (Only Intimation Charges) plus applicable taxes",
+          "payment_mode": "Online only"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "21 years",
+          "maximum_age": "32 years",
+          "age_as_on": "30.11.2026",
+          "obc_relaxation": "3 years",
+          "sc_st_relaxation": "5 years",
+          "pwbd_relaxation": "10 years (GEN/EWS), 13 years (OBC), 15 years (SC/ST)"
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://nabfid.org/careers",
+        "verified_links": [
+          {
+            "url": "https://nabfid.org/careers",
+            "label": "https://www.nabfid.org/careers",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://nabfid.org/page/PAcces/GAkzHAQHAUoSNgcACkI4OwURIhwEGCYYET8YFTMnABEfSDA6CFdPQDc-MSMqNkgmGihIOCM4ckFTTkBSWW9aSwkJHw",
+            "label": "NaBFID Analyst Recruitment 2026 Notification PDF",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://nabfid.org/",
+            "label": "Official Website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "resolved_reasons": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: NaBFID Recruitment 2026-27 Notification Out For 50 Analyst and Senior Analyst Posts\n\nEXISTING SUMMARY: NaBFID Recruitment 2026-27 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF\n\nPORTAL SOURCE [1]:\nParticulars | Details\nOrganisation | National Bank for Financing Infrastructure and Development (NaBFID)\nAdvertisement No. | NaBFID/REC/ANA/2026-27/01\nPost Name(s) | Officers (Analyst Grade) in Lending Operations (Lending & Project Finance), Human Resources, Accounts, Investment & Treasury, Information Technology and other streams\nVacancies | 21 (provisional)\nPay | Rs 16.76 lakh (approximately) annual fixed compensation, plus variable pay of up to 20%\nAge Limit | 21 to 32 years as on 30.11.2026\nApplication Fee | ₹ 800/- plus taxes (General/ EWS/ OBC); ₹ 100/- plus taxes (SC / ST / PwBD)\nJob Location | Mumbai/New Delhi/ Anywhere in India\nApplication Mode | Online only\nLast Date to Apply | 21.01.2027 (application and fee payment)\nSr. | Stream | SC | ST | OBC | EWS | UR | Total\n1 | Lending Operations (Lending & Project Finance) | 1 | 2 | - | 2 | 1 | 6\n2 | Human Resources | - | - | - | - | 1 | 1\n3 | Accounts | 1 | - | - | - | 2 | 3\n4 | Investment & Treasury | - | - | - | - | 1 | 1\n5 | Information Technology | 1 | - | 1 | - | 3 | 5\n6 | Risk Management | - | - | 1 | - | 2 | 3\n7 | Internal Audit | - | - | - | - | 1 | 1\n8 | Legal | - | - | - | - | 1 | 1\nTotal | 3 | 2 | 2 | 2 | 12 | 21\nPost | Essential Qualification | Desirable / Preferred\nLending Operations (Lending & Project Finance) | CA/CFA/CMA OR Post-Graduate Degree / Diploma in Management with Specialization in Finance / Banking & Finance OR MBA (Finance/Banking & Finance) from a recognized University / Institution | -\nHuman Resources | MBA in Human Resource/Industrial Relation/Personnel Management OR Post-Graduation Degree/ Diploma in Management with Specialization in Human Resources / Industrial Relations/Personnel Management from a recognised University/ Institution | -\nAccounts | CA/CMA OR Post-Graduate Degree in Commerce / Finance / Accounting OR Post Graduate Degree/Diploma in Management with Specialization in Finance / Banking & Finance / Accounting OR MBA in Finance/Banking & Finance from a recognized University / Institution | -\nInvestment & Treasury | MBA (Finance/Banking & Finance/International Business) OR CMA / CA / CFA OR Post Graduate Degree / Diploma in Management with Specialization in Finance /Banking & Finance/ Forex/International Business | Preferred: Certification in Treasury/Forex\nInformation Technology | MCA OR B.E/ B.Tech/ M.Tech/ M.Sc degree with specialisation in Computer Science/Computer Engineering/Information Technology/AI & ML/Software Engineering/ Electronics & Telecom/Electronics & Communication/Cyber Security/Data Science from a recognized University/Institution | Knowledge of software development methodologies, databases, cloud computing, networking, cybersecurity, emerging technologies and IT service management\nRisk Management | CA/CFA OR Post Graduate Degree/Diploma in Management with specialisation in Finance/Banking & Finance OR MBA in Finance/Banking & Finance | Desirable: FRM or equivalent Risk Management Certification\nInternal Audit | CA/CMA OR MBA/Post Graduate Degree/ Diploma in Management with Specialisation in Finance/ Banking & Finance | Preferred: CIA, Certified Accounting & Audit Professional from IIBF\nLegal | LLB from a recognized University/Institution in India | Desirable: Masters in law from a recognized University / Institution in India\nCategory | Relaxation in Upper Age Limit\nScheduled Caste/ Scheduled Tribe | 5 years\nOther Backward Classes (Non-Creamy Layer) | 3 years\nPwBD (SC/ST) | 15 years\nPwBD (OBC) | 13 years\nPwBD (GEN/EWS) | 10 years\nEx Servicemen, Commissioned officers including ECOs/SSCOs with 5 years military service | 5 years, subject to ceiling as per Government guidelines\nPost | Pay\nAll eight Analyst Grade streams | Rs 16.76 lakh (approximately) annual fixed compensation\nCategory | Fee\nGeneral/ EWS/ OBC | ₹ 800/- plus applicable taxes\nSC / ST / PwBD | ₹ 100/- (Only Intimation Charges) plus applicable taxes\nPart | Subject | Questions | Marks | Duration\nSection (A) | Reasoning and Quantitative Aptitude | 15 | 15 | 30 Mins. (Section A)\nSection (A) | English Language | 10 | 10\nSection (A) | Data Analysis and Interpretation | 15 | 15\nSection (B) | Professional Knowledge | 40 | 60 | 30 Mins.\nTotal (A) & (B) | 80 | 100 | 60 Mins.\nEvent | Date\nCut-off date for eligibility (age, qualification) | 30.11.2026\nOnline registration start | 31.12.2026\nLast date for applying and fee payment | 21.01.2027\nDownload of exam call letters | 10 days before the examination\nOnline examination (tentative) | February/March 2027 (exact date through call letter and the Bank's website)\nLink | Details\nNaBFID Analyst Apply Online | Online application, open from 31.12.2026 to 21.01.2027\nNaBFID Analyst Recruitment 2026 Notification PDF | Advertisement No. NaBFID/REC/ANA/2026-27/01\nNaBFID Official Website (Careers) | Call letters, updates and corrigenda\nOfficial Website | Official website of National Bank for Financing Infrastructure and Development\nJoin WhatsApp | WhatsApp channel\nJoin Telegram | Telegram channel\nDownload App | Android app NaBFID Recruitment 2026: 21 Vacancies, Apply Online Government Jobs | Results | Admit Cards\nSearch\nLogin\nRegister free\nSearch\nJobs by category:\nAll India Govt Jobs\nState Govt Jobs\nBank Job",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Banking",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (31939 chars, 3 official links extracted)",
+          "Double-Verification consensus: 0/9 fields cross/official-verified",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "02 Jan 2027, 12:17:12 AM IST"
       }
     }
   ]
