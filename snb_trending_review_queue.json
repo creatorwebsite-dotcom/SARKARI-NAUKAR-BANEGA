@@ -1,20 +1,395 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 02:18:03 PM IST",
-  "last_synced_epoch_ms": 1798792597888,
+  "last_synced_ist": "01 Jan 2027, 04:06:17 PM IST",
+  "last_synced_epoch_ms": 1798799777924,
   "trigger_source": "cron-job.org",
   "total_pending_review": 90,
-  "added_this_run": 6,
+  "added_this_run": 5,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 20,
-    "skipped_in_review": 10,
+    "skipped_live": 19,
+    "skipped_in_review": 15,
     "skipped_blog": 2,
-    "skipped_processed": 61
+    "skipped_processed": 58
   },
   "items": [
+    {
+      "id": "rev_733e3e7830f8a453",
+      "trend_hash": "733e3e7830f8a453",
+      "slug": "gmsh-16-house-surgeon-recruitment-2026",
+      "title": "GMSH-16 House Surgeon Recruitment 2026",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "GMSH-16 House Surgeon",
+      "state": "All India",
+      "short_summary": "GMSH-16 House Surgeon Recruitment 2026",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "37",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 04:06:02 PM IST",
+        "verified_epoch_ms": 1798799762905,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
+          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_e6373ae989cca11c",
+      "trend_hash": "e6373ae989cca11c",
+      "slug": "iim-jap-2027-portal-live-register-for-pi-shortlist-by-january-10",
+      "title": "IIM JAP 2027 Portal Live; Register for PI Shortlist by January 10",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "IIM",
+      "state": "All India",
+      "short_summary": "IIM JAP 2027 portal is live, and registration for the PI shortlist is open until January 10.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 60,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 04:06:06 PM IST",
+        "verified_epoch_ms": 1798799766234,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_04b2ef3f6e6c515f",
+      "trend_hash": "04b2ef3f6e6c515f",
+      "slug": "jee-main-2027-schedule-out-starts-jan-20",
+      "title": "JEE Main 2027 Schedule Out, Starts Jan 20",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "JEE Main 2027",
+      "state": "All India",
+      "short_summary": "JEE Main 2027 schedule is out, featuring 6 days and 2 shifts, starting from Jan 20.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 04:06:09 PM IST",
+        "verified_epoch_ms": 1798799769893,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_6fc2842264cc194e",
+      "trend_hash": "6fc2842264cc194e",
+      "slug": "tamil-nadu-government-changes-hiring-rules-check-which-local-body-jobs-will-come-under-tnpsc",
+      "title": "Tamil Nadu government changes hiring rules: Check which local body jobs will come under TNPSC",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Tamil Nadu Government",
+      "state": "Tamil Nadu",
+      "short_summary": "The Tamil Nadu state government has changed the recruitment process for several corporation, municipality, and town panchayat posts including junior assistants and tax collectors.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [
+        "Junior Assistant",
+        "Tax Collector"
+      ],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 04:06:13 PM IST",
+        "verified_epoch_ms": 1798799773431,
+        "trace": [
+          "Hop0 crawled source (3 chars, 0 official links)",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_c311a565468bd11d",
+      "trend_hash": "c311a565468bd11d",
+      "slug": "mggau-recruitment-2027-apply-online-for-9-professor-reader-and-more-posts",
+      "title": "MGGAU Recruitment 2027 – Apply Online for 9 Professor, Reader and More Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Mahayogi Guru Gorakhnath Ayush University, Gorakhpur (MGGAU)",
+      "state": "Uttar Pradesh",
+      "short_summary": "Mahayogi Guru Gorakhnath Ayush University, Gorakhpur (MGGAU) has announced Recruitment 2027 notification for 9 vacancies including Lecturer, Reader, and Professor posts. Eligible candidates can apply online until 16 January 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "1 January 2027",
+        "apply_start_date": "",
+        "last_date": "16 January 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "9",
+      "post_classifications": [
+        "Lecturer (Agad Tantra and Vidhi Vaidyak)",
+        "Reader (Agad Tantra and Vidhi Vaidyak)",
+        "Reader (Rasa Shastra)",
+        "Reader (Dravyaguna)",
+        "Professor (Kriya Sharir)",
+        "Professor (Prasuti Tantra and Stri Roga)",
+        "Professor (Rachana Sharir)",
+        "Professor (Shalakya)",
+        "Professor (Samhita and Siddhant)"
+      ],
+      "eligibility": [
+        "Postgraduate degree (M.D. (Ayu.)/M.S. (Ayu.)) in the concerned subject with Teacher Code",
+        "Experience as per NCISM standards"
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs. 1",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "Varies by post (Lecturer: Maximum 45 years, Reader: Maximum 50 years, Professor: Maximum 65 years)",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "https://mggaugkp.ac.in/",
+          "notification_pdf_url": "https://mggaugkp.ac.in/AYUSH_ADMIN/Notice/notice_01012027.pdf",
+          "official_website": "https://mggaugkp.ac.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://mggaugkp.ac.in/",
+            "label": "Apply online for MGGAU Recruitment 2027",
+            "role": "apply_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://mggaugkp.ac.in/AYUSH_ADMIN/Notice/notice_01012027.pdf",
+            "label": "Download MGGAU notification PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 84,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 1,
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 04:06:17 PM IST",
+        "verified_epoch_ms": 1798799777291,
+        "trace": [
+          "Hop0 crawled source (26150 chars, 2 official links)",
+          "Verified 1 working official links + 1 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
     {
       "id": "rev_fdf2dbb0331f9e2e",
       "trend_hash": "fdf2dbb0331f9e2e",
@@ -5946,357 +6321,6 @@
           "Option B Backup LLM succeeded (gemini-flash-latest)"
         ]
       }
-    },
-    {
-      "id": "rev_081d3cceb43af49a",
-      "trend_hash": "081d3cceb43af49a",
-      "slug": "cuet-du-first-cut-off-2026",
-      "title": "CUET DU First Cut Off 2026",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "Delhi University",
-      "state": "All India",
-      "short_summary": "Delhi University has released the CUET DU First Cut Off 2026 college-wise scores for undergraduate admissions.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:38:02 PM IST",
-        "verified_epoch_ms": 1798740482023,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B Backup LLM succeeded (gemini-flash-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_24b8ea84d8aaf79c",
-      "trend_hash": "24b8ea84d8aaf79c",
-      "slug": "punjab-lecturer-answer-key-2026-out-download-subject-wise-response-sheet-pdf-at-erd-punjab-gov-i",
-      "title": "Punjab Lecturer Answer Key 2026 (OUT): Download Subject-Wise Response Sheet PDF at erd.punjab.gov.in",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "Punjab Lecturer Answer",
-      "state": "All India",
-      "short_summary": "Punjab Lecturer Answer Key 2026 (OUT): Download Subject-Wise Response Sheet PDF at erd.punjab.gov.in — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:38:13 PM IST",
-        "verified_epoch_ms": 1798740493851,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_c4266df84cfacdae",
-      "trend_hash": "c4266df84cfacdae",
-      "slug": "kssm-recruitment-2026-apply-offline-for-2-state-programme-manager-confidential-assistant-posts",
-      "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "KSSM Recruitment 2026",
-      "state": "All India",
-      "short_summary": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:38:15 PM IST",
-        "verified_epoch_ms": 1798740495414,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_6f162582a857c5d0",
-      "trend_hash": "6f162582a857c5d0",
-      "slug": "osssc-recruitment-2026-apply-online-for-1712-junior-assistant-posts",
-      "title": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "OSSSC Recruitment 2026",
-      "state": "All India",
-      "short_summary": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "30 December 2026",
-        "apply_start_date": "18 January 2027",
-        "last_date": "18 February 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "2026",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "21 years",
-        "maximum_age": "42 years",
-        "age_as_on": "1 January 2026",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": "10 years"
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://img2.freejobalert.com/news/2026/12/741258-6b35d0fbda18645937909.pdf",
-          "official_website": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx"
-        },
-        "official_links": [
-          {
-            "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-            "label": "osssc.gov.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://img2.freejobalert.com/news/2026/12/741258-6b35d0fbda18645937909.pdf",
-            "label": "Check the OSSSC Recruitment News section",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": false,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": true,
-        "verification_score": 90,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_fees"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 78,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:30:11 PM IST",
-        "verified_epoch_ms": 1798740011934,
-        "trace": [
-          "Hop0 crawled source (22196 chars, 2 official links)",
-          "Verified 1 working official links + 1 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a210c02467d67944",
-      "trend_hash": "a210c02467d67944",
-      "slug": "wbsetcl-admit-card-2026-out-check-je-hall-ticket-link-here",
-      "title": "WBSETCL Admit Card 2026 Out, Check JE Hall Ticket Link Here",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "primary_cta": "Download Admit Card / City Slip",
-      "organization": "WBSETCL Admit Card",
-      "state": "All India",
-      "short_summary": "WBSETCL Admit Card 2026 Out, Check JE Hall Ticket Link Here — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "admit_card_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:30:23 PM IST",
-        "verified_epoch_ms": 1798740023993,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6405,6 +6429,11 @@
     "b6433281c1125540": 1798792582,
     "491068c811cd985d": 1798792594,
     "f6072fdf0b7901b8": 1798792596,
-    "8e74e0f3a7d1013c": 1798792597
+    "8e74e0f3a7d1013c": 1798792597,
+    "733e3e7830f8a453": 1798799762,
+    "e6373ae989cca11c": 1798799766,
+    "04b2ef3f6e6c515f": 1798799769,
+    "6fc2842264cc194e": 1798799773,
+    "c311a565468bd11d": 1798799777
   }
 }
