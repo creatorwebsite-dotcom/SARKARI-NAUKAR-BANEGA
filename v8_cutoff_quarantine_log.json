@@ -1,10 +1,10 @@
 {
-  "last_updated_ist": "01 Jan 2027, 09:47:50 PM IST",
+  "last_updated_ist": "01 Jan 2027, 10:47:05 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "01 Jan 2027, 09:47:50 PM IST",
+    "run_at_ist": "01 Jan 2027, 10:47:05 PM IST",
     "window": "2026-12-12 .. 2027-01-01",
     "bing_news_urls": 6,
-    "relevant_articles_fetched": 7,
+    "relevant_articles_fetched": 6,
     "articles_via_md_reader": 0,
     "articles_fetch_failed": 0,
     "grouped_exams_found": [
@@ -14,22 +14,19 @@
       "IBPS Clerk Prelims 2026",
       "IBPS Clerk Mains 2026",
       "IBPS RRB PO 2026",
-      "Slat Test 1 Analysis Check Paper Difficulty 2027",
-      "Kerala Psc Instrumentation Assistant Selection Process Exam 2027"
+      "Slat Test 1 Analysis Check Paper Difficulty 2027"
     ],
-    "sample_titles": [
-      "Kerala Psc Instrumentation Assistant Selection Process Exam 2027 | Kerala PSC Instrumentation Assistant Selection Process 2027: Exam"
-    ],
-    "gemini_calls_used": 7,
+    "sample_titles": [],
+    "gemini_calls_used": 6,
     "active_model": "gemini-3.5-flash-lite",
-    "newly_saved_or_upgraded_shifts": 11,
+    "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
     "total_active_exams": 8,
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 18,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 84.6
+    "elapsed_sec": 72.6
   },
   "quarantined": [
     {
@@ -1219,6 +1216,25 @@
     },
     {
       "timestamp_ist": "01 Jan 2027, 09:47:47 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
+        "exam_date": "2026-12-19",
+        "source_url": "https://www.jagranjosh.com/articles/slat-2027-test-1-analysis-check-paper-difficulty-good-attempts-and-cut-off-1800020870-1",
+        "shift_no": 1,
+        "shift_timing": "9 AM to 10 AM",
+        "difficulty": "Easy to Moderate",
+        "good_attempts": "45–50",
+        "max_marks": "60",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "01 Jan 2027, 10:47:05 PM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
