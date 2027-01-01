@@ -1,48 +1,37 @@
 {
   "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 04:17:54 PM IST",
+  "audited_at_ist": "01 Jan 2027, 05:12:24 PM IST",
   "dry_run": false,
   "items_audited": 8,
   "summary": {
-    "auto_published_live_count": 1,
+    "auto_published_live_count": 2,
     "auto_published_ids": [
-      "7490d25f06c9"
+      "2731304aa3cb",
+      "5fcf905b389e"
     ],
-    "held_in_review_count": 7,
-    "total_live_portal_posts": 179,
+    "held_in_review_count": 6,
+    "total_live_portal_posts": 181,
     "part_counts": {
-      "part1_latest": 40,
-      "part2_results_admit": 107,
+      "part1_latest": 41,
+      "part2_results_admit": 108,
       "part3_keys_syl_adm": 32
     }
   },
   "published_posts": [
     {
-      "id": "7490d25f06c9",
-      "title": "Railway RRC WR Apprentice Online Form 2027",
+      "id": "2731304aa3cb",
+      "title": "OICL Administrative Officer Online Form 2027",
       "category": "latest_jobs",
-      "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
+      "link": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf"
+    },
+    {
+      "id": "5fcf905b389e",
+      "title": "Haryana Police Male Constable PMT Result 2026 Out",
+      "category": "results",
+      "link": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice"
     }
   ],
   "held_posts": [
-    {
-      "id": "c2ce45bedf37",
-      "title": "MPESB MP Police Constable Driver Online Form 2026",
-      "score": 40,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "80d3e6c6d2ba",
-      "title": "CRPF Paramedical Staff Online Form 2027",
-      "score": 40,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
     {
       "id": "99027e54344a",
       "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
@@ -52,8 +41,24 @@
       ]
     },
     {
-      "id": "cb0f6e89fef3",
-      "title": "UKPSC Junior Engineer Online Form 2027",
+      "id": "f612b52cf0a8",
+      "title": "RRB Group D syllabus 2027 | Topic-wise Questions & Weightage | By Ashish Sir",
+      "score": 70,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF"
+      ]
+    },
+    {
+      "id": "rev_733e3e7830f8a453",
+      "title": "GMSH-16 House Surgeon Recruitment 2026",
+      "score": 70,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF"
+      ]
+    },
+    {
+      "id": "rev_e6373ae989cca11c",
+      "title": "IIM JAP 2027 Portal Live; Register for PI Shortlist by January 10",
       "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
@@ -61,29 +66,21 @@
       ]
     },
     {
-      "id": "83cf5a98f45c",
-      "title": "CGPSC State Service Exam SSE Online Form 2027",
-      "score": 40,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "1df89d642d7a",
-      "title": "MPPSC Pre 2027 Online Form",
-      "score": 40,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "2731304aa3cb",
-      "title": "OICL Administrative Officer Online Form 2027",
+      "id": "rev_04b2ef3f6e6c515f",
+      "title": "JEE Main 2027 Schedule Out, Starts Jan 20",
       "score": 70,
       "blockers": [
         "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "rev_6fc2842264cc194e",
+      "title": "Tamil Nadu government changes hiring rules: Check which local body jobs will come under TNPSC",
+      "score": 20,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Insufficient Verified Official Details"
       ]
     }
   ]
