@@ -1,20 +1,224 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 06:17:58 AM IST",
-  "last_synced_epoch_ms": 1798763736642,
+  "last_synced_ist": "01 Jan 2027, 08:05:48 AM IST",
+  "last_synced_epoch_ms": 1798770948606,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 75,
-  "added_this_run": 0,
+  "total_pending_review": 77,
+  "added_this_run": 3,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 20,
-    "skipped_in_review": 19,
+    "skipped_live": 21,
+    "skipped_in_review": 18,
     "skipped_blog": 1,
-    "skipped_processed": 53
+    "skipped_processed": 50
   },
   "items": [
+    {
+      "id": "rev_60cf48b34f65f31a",
+      "trend_hash": "60cf48b34f65f31a",
+      "slug": "lucknow-sets-100-rte-admission-target-for-2027-28-after-8-000-seats-remain-vacant",
+      "title": "Lucknow sets 100% RTE admission target for 2027-28 after 8,000 seats remain vacant",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Lucknow sets 100%",
+      "state": "All India",
+      "short_summary": "Lucknow district administration has set a 100% RTE admission target for 2027-28 after around 8,000 seats remained vacant in the previous academic session.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "2027-01-01",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [
+        "Children aged three to seven from economically weaker families with an annual income of up to Rs 1 lakh can apply for pre-primary and Class I admissions.",
+        "Schools must fall within the child's ward limits."
+      ],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "3",
+        "maximum_age": "7",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://img.etb2bimg.com/files/retail_files/file_17815012461132_Whitepaper_6_.pdf?utm_source=main_menu2&utm_medium=school_education",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": [
+          {
+            "url": "https://img.etb2bimg.com/files/retail_files/file_17815012461132_Whitepaper_6_.pdf?utm_source=main_menu2&utm_medium=school_education",
+            "label": "India’s Education: 25 Years On, The Road to 2035",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": false,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 62,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 1,
+        "needs_manual_check": [
+          "category_wise_fees"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 80,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:05:34 AM IST",
+        "verified_epoch_ms": 1798770934281,
+        "trace": [
+          "Hop0 crawled source (2990 chars, 1 official links)",
+          "Verified & parsed PDF (14000 chars)",
+          "Verified 0 working official links + 1 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0739f2944233f2b0",
+      "trend_hash": "0739f2944233f2b0",
+      "slug": "ibps-recruitment-2027-2-vacancies-apply-online",
+      "title": "IBPS Recruitment 2027: 2 Vacancies, Apply Online",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "IBPS",
+      "state": "All India",
+      "short_summary": "IBPS has announced recruitment for 2 vacancies. Eligible candidates can apply online.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "2",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:05:44 AM IST",
+        "verified_epoch_ms": 1798770944651,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
+          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0dfa465373ca6f03",
+      "trend_hash": "0dfa465373ca6f03",
+      "slug": "ap-dsc-answer-key-2026-download-pdf-and-raise-objection",
+      "title": "AP DSC Answer Key 2026, Download PDF and Raise Objection",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "AP DSC Answer",
+      "state": "All India",
+      "short_summary": "AP DSC Answer Key 2026, Download PDF and Raise Objection",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "",
+        "mains_exam_date": "",
+        "answer_key_date": "",
+        "last_date": ""
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 08:05:47 AM IST",
+        "verified_epoch_ms": 1798770947969,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
     {
       "id": "rev_f45041d97decd2a0",
       "trend_hash": "f45041d97decd2a0",
@@ -4019,66 +4223,6 @@
       }
     },
     {
-      "id": "rev_50b8128a615d8e0a",
-      "trend_hash": "50b8128a615d8e0a",
-      "slug": "upsc-epfo-apfc-2026-shift-wise-expected-cut-off-analysis",
-      "title": "UPSC EPFO APFC 2026 Shift-Wise Expected Cut-Off & Analysis",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "UPSC EPFO APFC",
-      "state": "All India",
-      "short_summary": "UPSC EPFO APFC 2026 Shift-Wise Expected Cut-Off & Analysis — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:30:33 PM IST",
-        "verified_epoch_ms": 1798740033624,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
       "id": "rev_b45a8d9c09b48d5e",
       "trend_hash": "b45a8d9c09b48d5e",
       "slug": "ibps-rrb-clerk-2026-shift-wise-expected-cut-off-analysis",
@@ -5251,6 +5395,9 @@
     "89bad5d1da7a41b6": 1798756572,
     "a5f32dc4e8c32b6d": 1798756573,
     "d6a6a5c1a9b383b0": 1798756579,
-    "a14720d4c544d017": 1798756580
+    "a14720d4c544d017": 1798756580,
+    "60cf48b34f65f31a": 1798770934,
+    "0739f2944233f2b0": 1798770944,
+    "0dfa465373ca6f03": 1798770947
   }
 }
