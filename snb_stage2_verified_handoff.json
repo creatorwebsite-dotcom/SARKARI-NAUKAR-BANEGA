@@ -1,12 +1,616 @@
 {
   "schema_version": "1.0",
   "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "01 Jan 2027, 02:17:41 PM IST",
+  "generated_at_ist": "01 Jan 2027, 04:17:29 PM IST",
   "total_transferred": 8,
-  "stage1_fully_repaired": 1,
-  "quarantined_this_run": 34,
-  "remaining_review_backlog": 157,
+  "stage1_fully_repaired": 2,
+  "quarantined_this_run": 43,
+  "remaining_review_backlog": 182,
   "items": [
+    {
+      "id": "c2ce45bedf37",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "c2ce45bedf37",
+        "intent_signature": "84924396e6__latest_jobs",
+        "title": "MPESB MP Police Constable Driver Online Form 2026",
+        "dept": "MPESB MP Police Constable Driver",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Banking",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "mp",
+        "state_name": "Madhya Pradesh",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798797723,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 100,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "1000",
+        "link": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_Driver_2026_rulebook_07102026.pdf",
+        "updatedAt": "2027-01-01T15:32:25.425144+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🚀 [MPESB MP Police Constable Driver Selection Blueprint]: Aaj hi apna form samay se pehle submit karein aur 90-Day Roadmap ke sath prelims ki raftaar aur mains ki data interpretation accuracy ka sangam hi aapko banker banayega!",
+        "pay_scale": "",
+        "feeGen": "For UR Candidates : ₹ 500/",
+        "feeSc": "For SC, ST, OBC, EWS Candidates : ₹ 250/",
+        "ageLimitText": "Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise",
+        "application_fee": [
+          "For UR Candidates : ₹ 500/",
+          "For SC, ST, OBC, EWS Candidates : ₹ 250/",
+          "For UR Candidates : ₹200/",
+          "For SC / ST / OBC / EWS Candidates : ₹ 100/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 18 Years.",
+          "Maximum Age : 33 – 38 Years Category Wise",
+          "MPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.",
+          "The minimum age is 18 Years and the maximum age is 33 – 38 years Category Wise as on 29 October 2026."
+        ],
+        "eligibility_list": [
+          "MPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.",
+          "Post Name Eligibility Criteria"
+        ],
+        "post_qual_rows": [
+          [
+            "MPESB Police Constable Driver",
+            "The minimum educational qualification is 10th pass, while for ST candidates 8th pass is acceptable.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: MPESB MP Police Constable Driver Online Form 2026\nOverview: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPESB MP Police Constable Driver (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 04 Jan 2027\nApplication Fee (Gen/OBC/EWS): For UR Candidates : ₹ 500/\nApplication Fee (SC/ST/PH): For SC, ST, OBC, EWS Candidates : ₹ 250/\nAge Limit: Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise\nQualification Summary: 1000",
+        "selection_process": [
+          "Physical Test",
+          "Written Exam",
+          "Document Verification",
+          "Medical Examination"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. WRITTEN EXAM MATHS & REASONING",
+            "items": [
+              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
+              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
+              "Keep wrong questions logged for weekend revision"
+            ]
+          },
+          {
+            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
+            "items": [
+              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
+              "Practice 20 Hindi/English grammar & vocabulary questions every day",
+              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
+            ]
+          },
+          {
+            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
+            "items": [
+              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
+              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
+              "Stay hydrated and prevent shin splints/injuries before ground test"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
+            "items": [
+              "Attempt 1 full written mock test every 2 days under exam time pressure",
+              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
+              "Verify vision & medical fitness standards mentioned in official notification"
+            ]
+          }
+        ],
+        "exam_archetype": "Police_Defence",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "MPESB MP Police Constable Driver Online Form 2026",
+        "organization": "MPESB",
+        "state": "Madhya Pradesh",
+        "short_summary": "MPESB has released the notification for MP Police Constable Driver Online Form 2026. Eligible candidates can check details and apply online.",
+        "qualification_summary": "10th / 12th / Driving License details as per official notification",
+        "total_posts": "Various Posts",
+        "post_classifications": [
+          "{'post_name': 'MP Police Constable Driver', 'vacancies': '', 'eligibility': '10th / 12th with Valid Driving License'}"
+        ],
+        "eligibility": [
+          "Minimum Age: 18 Years",
+          "Maximum Age: 33 – 38 Years Category Wise"
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "04 Jan 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 500/-",
+          "obc_ews": "₹ 250/-",
+          "sc_st_pwbd_female": "₹ 100/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "18 Years",
+          "maximum_age": "33 – 38 Years",
+          "age_as_on": "29 October 2026",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: MPESB MP Police Constable Driver Online Form 2026\n\nEXISTING OVERVIEW: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: MPESB MP Police Constable Driver Online Form 2026\nOverview: Application Fee For UR Candidates : ₹ 500/- For SC, ST, OBC, EWS Candidates : ₹ 250/- Exam Fee (Departmental Recruitment) :- For UR Candidates : ₹200/- For SC / ST / OBC / EWS Candidates : ₹ 100/- Portal Charge Extra Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPESB MP Police Constable Driver (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 04 Jan 2027\nApplication Fee (Gen/OBC/EWS): For UR Candidates : ₹ 500/\nApplication Fee (SC/ST/PH): For SC, ST, OBC, EWS Candidates : ₹ 250/\nAge Limit: Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise\nQualification Summary: 1000\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 Years. | Maximum Age : 33 – 38 Years Category Wise\n\nEXISTING FEEGEN: For UR Candidates : ₹ 500/\n\nEXISTING FEESC: For SC, ST, OBC, EWS Candidates : ₹ 250/\n\nEXISTING APPLICATION_FEE:\nFor UR Candidates : ₹ 500/\nFor SC, ST, OBC, EWS Candidates : ₹ 250/\nFor UR Candidates : ₹200/\nFor SC / ST / OBC / EWS Candidates : ₹ 100/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 Years.\nMaximum Age : 33 – 38 Years Category Wise\nMPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.\nThe minimum age is 18 Years and the maximum age is 33 – 38 years Category Wise as on 29 October 2026.\n\nEXISTING ELIGIBILITY_LIST:\nMPESB provides age relaxation for the MP Police Constable Driver position as per their regulations.\nPost Name Eligibility Criteria\n\nEXISTING SELECTION_PROCESS:\nPhysical Test\nWritten Exam\nDocument Verification\nMedical Examination",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 04:16:15 PM IST"
+      }
+    },
+    {
+      "id": "80d3e6c6d2ba",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "80d3e6c6d2ba",
+        "intent_signature": "78e3d6dca8__latest_jobs",
+        "title": "CRPF Paramedical Staff Online Form 2027",
+        "dept": "CRPF Paramedical Staff",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Railway",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798797723,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "02",
+        "link": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+        "updatedAt": "2027-01-01T15:32:23.753508+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "⚡ [CRPF Paramedical Staff Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—ncert science, maths aur reasoning ke har ek topic ko apna sabse bada hathiyar banayein!",
+        "pay_scale": "",
+        "feeGen": "For UR/ EWS/ OBC : ₹ 200/- Group-B",
+        "feeSc": "For UR/ EWS/ OBC : ₹ 100/- Group-C",
+        "ageLimitText": "Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)",
+        "application_fee": [
+          "For UR/ EWS/ OBC : ₹ 200/- Group-B",
+          "For UR/ EWS/ OBC : ₹ 100/- Group-C",
+          "For SC / ST / Female : ₹ 00/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 18 – 20 Years (Post Wise)",
+          "Maximum Age : 23 – 30 Years (Post Wise)",
+          "For Age Relaxation Read the Official Notification.",
+          "CRPF provides age relaxation for the Paramedical Staff position as per their regulations."
+        ],
+        "eligibility_list": [
+          "CRPF provides age relaxation for the Paramedical Staff position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "B.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.",
+          "Sub-Inspector (Staff Nurse) 12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+          "12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+          "ASI (Physiotherapist) 10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+          "10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+          "ASI (Operation Theatre Technician) Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training."
+        ],
+        "post_qual_rows": [
+          [
+            "Inspector (Dietician)",
+            "B.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.",
+            ""
+          ],
+          [
+            "Sub-Inspector (Staff Nurse)",
+            "12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.",
+            ""
+          ],
+          [
+            "ASI (Physiotherapist)",
+            "10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India",
+            ""
+          ],
+          [
+            "ASI (Operation Theatre Technician)",
+            "Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training.",
+            ""
+          ],
+          [
+            "ASI (Laboratory Technician)",
+            "Matriculation with Science as a subject or equivalent & Diploma or certificate in Medical Laboratory Technology granted by an institution of the Central Govt. or State Govt.",
+            ""
+          ],
+          [
+            "Head Constable (Radiographer) (Vet)",
+            "10+2 with science (Physics, Chemistry, Biology) or equivalent & Degrees or Diploma certificates programmes in Veterinary radiography from a recognized Institution. 1 Year experience in the field of Radiographer.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: CRPF Paramedical Staff Online Form 2027\nOverview: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CRPF Paramedical Staff (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For UR/ EWS/ OBC : ₹ 200/- Group-B\nApplication Fee (SC/ST/PH): For UR/ EWS/ OBC : ₹ 100/- Group-C\nAge Limit: Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)\nQualification Summary: 02",
+        "selection_process": [
+          "CRPF Paramedical Staff Recruitment 2027 : Physical Standard Test PST Details",
+          "Written Exam / CBT Physical Standard Test (PST) Physical Efficiency Test (PET) Document Verification Merit List",
+          "Written Exam / CBT",
+          "Physical Standard Test (PST)",
+          "Physical Efficiency Test (PET)",
+          "Document Verification"
+        ],
+        "exam_pattern_highlights": [
+          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
+          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Knowledge & Current Affairs",
+            "qs": "25",
+            "marks": "25",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "3. Elementary Mathematics",
+            "qs": "25",
+            "marks": "25",
+            "duration": "(Written CBT/OMR)"
+          },
+          {
+            "subject": "4. English / Hindi Language (+ PET / PST)",
+            "qs": "25",
+            "marks": "25",
+            "duration": "Qualifying Ground"
+          }
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. ELEMENTARY MATHEMATICS",
+            "topics": [
+              "Number System, Average, Percentage, Ratio & Proportion",
+              "Profit & Loss, Discount, Simple & Compound Interest",
+              "Time & Work, Time-Speed-Distance & Mensuration",
+              "LCM-HCF, Simplification & Basic Data Tables"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogy, Classification, Number & Letter Series",
+              "Coding-Decoding, Blood Relations & Direction Sense",
+              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
+              "Non-Verbal Pattern Completion & Syllogism"
+            ]
+          },
+          {
+            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
+            "topics": [
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology Basics)",
+              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
+              "Last 12 Months Current Affairs, Sports & Awards"
+            ]
+          },
+          {
+            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
+            "topics": [
+              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
+              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
+              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
+              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. WRITTEN EXAM MATHS & REASONING",
+            "items": [
+              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
+              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
+              "Keep wrong questions logged for weekend revision"
+            ]
+          },
+          {
+            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
+            "items": [
+              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
+              "Practice 20 Hindi/English grammar & vocabulary questions every day",
+              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
+            ]
+          },
+          {
+            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
+            "items": [
+              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
+              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
+              "Stay hydrated and prevent shin splints/injuries before ground test"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
+            "items": [
+              "Attempt 1 full written mock test every 2 days under exam time pressure",
+              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
+              "Verify vision & medical fitness standards mentioned in official notification"
+            ]
+          }
+        ],
+        "exam_archetype": "Police_Defence",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "Police_Defence",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "CRPF Paramedical Staff Online Form 2027",
+        "organization": "CRPF",
+        "state": "All India",
+        "short_summary": "Central Reserve Police Force (CRPF) has released the notification for Paramedical Staff Recruitment 2027. Eligible candidates can apply online.",
+        "qualification_summary": "10th / 12th / Diploma / Degree in relevant stream (Post Wise)",
+        "total_posts": "Various Posts",
+        "post_classifications": [
+          "Sub-Inspector",
+          "Assistant Sub-Inspector",
+          "Head Constable",
+          "Constable"
+        ],
+        "eligibility": [
+          "B.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics",
+          "12th Class pass & 3 years 6 month course in diploma in General Nursing and Midwifery",
+          "10+2 with Science & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy",
+          "Matriculation with science & Certificate of Operation Theatre Assistant Course"
+        ],
+        "important_dates": {
+          "notification_release_date": "",
+          "apply_start_date": "",
+          "last_date": "",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 200/-",
+          "obc_ews": "₹ 200/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Internet Banking / IMPS / Cash Card / Mobile Wallet)"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "18 Years",
+          "maximum_age": "30 Years",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [
+          "Educational Certificates",
+          "Diploma / Degree Certificates",
+          "Identity Proof",
+          "Category Certificate"
+        ],
+        "best_official_url": "",
+        "verified_links": [],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [],
+        "remaining_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage1_ready_for_stage2": false,
+        "evidence_excerpt": "ORIGINAL TITLE: CRPF Paramedical Staff Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: CRPF Paramedical Staff Online Form 2027\nOverview: Application Fee For UR/ EWS/ OBC : ₹ 200/- Group-B For UR/ EWS/ OBC : ₹ 100/- Group-C For SC / ST / Female : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CRPF Paramedical Staff (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For UR/ EWS/ OBC : ₹ 200/- Group-B\nApplication Fee (SC/ST/PH): For UR/ EWS/ OBC : ₹ 100/- Group-C\nAge Limit: Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)\nQualification Summary: 02\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 20 Years (Post Wise) | Maximum Age : 23 – 30 Years (Post Wise)\n\nEXISTING FEEGEN: For UR/ EWS/ OBC : ₹ 200/- Group-B\n\nEXISTING FEESC: For UR/ EWS/ OBC : ₹ 100/- Group-C\n\nEXISTING APPLICATION_FEE:\nFor UR/ EWS/ OBC : ₹ 200/- Group-B\nFor UR/ EWS/ OBC : ₹ 100/- Group-C\nFor SC / ST / Female : ₹ 00/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 20 Years (Post Wise)\nMaximum Age : 23 – 30 Years (Post Wise)\nFor Age Relaxation Read the Official Notification.\nCRPF provides age relaxation for the Paramedical Staff position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nCRPF provides age relaxation for the Paramedical Staff position as per their regulations.\nPost Name Eligibility Criteria\nB.Sc. (Home Science/ Home Economics) with nutrition / Diploma in Dietetics, or Master Degree in Home Science (Food & Nutrition) as subject or equivalent from recognized University of Central / State Government.\nSub-Inspector (Staff Nurse) 12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.\n12th Class pass & (3 years 6 month) course in diploma in General Nursing and Midwifery from a recognized Board or council.\nASI (Physiotherapist) 10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India\n10+2 with Science as a subject or equivalent & Bachelor in Physiotherapy or 3 years Diploma in Physiotherapy from an institution recognized by All India\nASI (Operation Theatre Technician) Matriculation with science as a subject or equivalent & Certificate of Operation Theatre Assistant Course or Operation Theatre Assistance-cum-Central Sterile supply assistant training.\n\nEXISTING SELECTION_PROCESS:\nCRPF Paramedical Staff Recruitment 2027 : Physical Standard Test PST Details\nWritten Exam / CBT Physical Standard Test (PST) Physical Efficiency Test (PET) Document Verification Merit List\nWritten Exam / CBT\nPhysical Standard Test (PST)\nPhysical Efficiency Test (PET)\nDocument Verification",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 04:16:25 PM IST"
+      }
+    },
     {
       "id": "7490d25f06c9",
       "origin": "jobs_database",
@@ -41,7 +645,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
+        "post_timestamp": 1798797722,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -54,23 +658,41 @@
         "vacancy_number": 6473,
         "qual": "2631",
         "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
-        "updatedAt": "2027-01-01T12:59:28.874878+05:30",
+        "updatedAt": "2027-01-01T15:32:23.345784+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🚀 [Railway RRC WR Apprentice (6473 Posts) Selection Blueprint]: Aaj hi apna form samay se pehle submit karein aur 90-Day Roadmap ke sath multi-shift normalization mein 85+ raw score lane ke liye aaj se roz timed cbt practice karein!",
         "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [],
+        "feeGen": "For General/ OBC/ EWS : ₹ 100/",
+        "feeSc": "For SC/ ST/ PwBD/ Women : ₹ 00/",
+        "ageLimitText": "Minimum Age : 15 Year | Maximum Age : 24 Year",
+        "application_fee": [
+          "For General/ OBC/ EWS : ₹ 100/",
+          "For SC/ ST/ PwBD/ Women : ₹ 00/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 15 Year",
+          "Maximum Age : 24 Year",
+          "Railway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations."
+        ],
+        "eligibility_list": [
+          "Railway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "RRC WR Mumbai Apprentice Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+          "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade."
+        ],
+        "post_qual_rows": [
+          [
+            "RRC WR Mumbai Apprentice",
+            "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+            ""
+          ]
+        ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: Railway RRC WR Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: 6473 Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PwBD/ Women : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 2631",
         "exam_pattern_table": [
           {
             "subject": "1. General Awareness & General Science",
@@ -204,18 +826,28 @@
       },
       "repaired": {
         "title": "Railway RRC WR Apprentice Online Form 2027",
-        "organization": "Western Railway, Railway Recruitment Cell (RRC-WR)",
+        "organization": "Western Railway (Railway Recruitment Cell)",
         "state": "All India",
-        "short_summary": "Railway Recruitment Cell (RRC), Western Railway has invited online applications for engagement of Act Apprentices under the Apprentices Act 1961 for the year 2026-27 across various divisions and units for 6473 posts.",
-        "qualification_summary": "Matriculation (Class 10th) examination passed with minimum 50% marks from a recognized board along with ITI certificate in the relevant trade from NCVT/SCVT.",
+        "short_summary": "Railway Recruitment Cell (RRC), Western Railway has invited online applications for the recruitment of Act Apprentices for 6473 posts under the Apprentices Act, 1961 for the year 2026-27.",
+        "qualification_summary": "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade from a recognized board/institution.",
         "total_posts": "6473",
         "post_classifications": [
-          "{'post_name': 'Act Apprentice', 'total_posts': '6473', 'qualification': 'Class 10th with minimum 50% marks and ITI in relevant trade.'}"
+          "Fitter",
+          "Welder",
+          "Turner",
+          "Machinist",
+          "Carpenter",
+          "Painter (General)",
+          "Diesel Mechanic",
+          "Mechanic (Motor Vehicle)",
+          "Computer Operator and Programming Assistant (COPA)",
+          "Electrician",
+          "Electronics Mechanic",
+          "Wireman"
         ],
         "eligibility": [
-          "Candidate must have passed Class 10th with at least 50% marks.",
-          "Candidate must possess ITI certificate in the notified trade from NCVT/SCVT.",
-          "Engineering graduates and diploma holders are not eligible."
+          "Candidate must have passed Class 10th examination or its equivalent under 10+2 system with minimum 50% marks in aggregate.",
+          "Candidate must possess ITI certificate in relevant trade from NCVT/SCVT."
         ],
         "important_dates": {
           "notification_release_date": "23/12/2026",
@@ -228,25 +860,27 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 100/-",
+          "obc_ews": "₹ 100/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "15",
-          "maximum_age": "24",
+          "minimum_age": "15 Years",
+          "maximum_age": "24 Years",
           "age_as_on": "23/01/2027",
-          "obc_relaxation": "3 Years",
-          "sc_st_relaxation": "5 Years",
+          "obc_relaxation": "03 Years",
+          "sc_st_relaxation": "05 Years",
           "pwbd_relaxation": "10 Years"
         },
         "document_verification_requirements": [
-          "SSC / Class 10th Marksheet and Certificate",
-          "ITI Certificate (NCVT/SCVT)",
-          "Caste Certificate in Central Government format (for SC/ST/OBC-NCL)",
-          "Income and Asset Certificate for EWS",
-          "Discharge Certificate / Service Certificate for Ex-Servicemen and wards of armed forces personnel"
+          "Class 10th Marksheet and Certificate",
+          "ITI Certificate and Marksheets",
+          "Caste Certificate (SC/ST/OBC in prescribed format)",
+          "Income and Asset Certificate for EWS candidates",
+          "Non-Creamy Layer Certificate and Self-Declaration for OBC candidates",
+          "Discharge Certificate / Service Certificate for Ex-Servicemen and wards of defence personnel, where applicable",
+          "PwBD Certificate, where applicable"
         ],
         "best_official_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
         "verified_links": [],
@@ -270,13 +904,13 @@
         ],
         "remaining_reasons": [],
         "stage1_ready_for_stage2": true,
-        "evidence_excerpt": "ORIGINAL TITLE: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\n\nVERIFIED OFFICIAL PDF (https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf):\n \n GOVERNMENT OF INDIA \nMINISTRY OF RAILWAY \nWESTERN RAILWAY \nRAILWAY RECRUITMENT CELL \nPARCEL DEPOT, ALIBHAI PREMJI ROAD, GRANT \nROAD (EAST), MUMBAI – 400 007. \nWebsite : https://www.rrc-wr.com \n \nĤͧश¢ुओं कȧ ǓनयुिÈत \nअͬधसूचना संÉया : RRC/WR/02/2026 Apprentice Ǒदनांक : 23/12/2026 \nऑनलाइन आवेदन Ĥारंभ होने कȧ Ǔतͬथ एवं समय  24/12/2026 @ 11.00 hrs. \nऑनलाइन आवेदन समाÜत होने कȧ Ǔतͬथ एवं समय 23/01/2027 @ 17.00 hrs. \n मह×वपूण[:- \n कृपया इस अͬधसूचना मɅ Ǒदए गए सभी Ǔनदȶशɉ को Úयानपूव[क पढ़Ʌ तथा ऑनलाइन आवेदन पğ भरने से पूव[ यह \nसुǓनिæचत कर लɅ ͩक आप सभी पाğता शतɟ को पूरा करते हɇ। ऑनलाइन आवेदन Ĥèतुत करने हेतु ͪवèतृत Ǒदशा-Ǔनदȶश \nRRC-WR कȧ वेबसाइट www.rrc-wr.com पर उपलÞध हɇ। \n अßयͬथ[यɉ को ͸ढ़तापूव[क सलाह दȣ जाती है ͩक वे अंǓतम Ǔतͬथ कȧ Ĥती¢ा न करते हुए अपना ऑनलाइन आवेदन \nसमय रहते Ĥèतुत करɅ ताͩक वेबसाइट पर अͬधक लोड के कारण होने वालȣ संभाͪवत समèयाओं से बचा जा सके। \n यǑद ͩकसी अßयथȸ के पास वैध åयिÈतगत ई-मेल आईडी नहȣं है, तो आवेदन करने से पूव[ वह एक ई-मेल आईडी बना \nले। यह ई-मेल आईडी संपूण[ भतȸ/Ǔनयोजन ĤͩĐया के दौरान सͩĐय रहनी चाǑहए। \n यह पिæचम रेलवे ɮवारा अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ ǓनयुिÈत \nहेतु एक कɅ ġȣकृत अͬधसूचना है। ऑनलाइन आवेदन ĤाÜत करने हेतु रेलवे भतȸ Ĥकोçठ, पिæचम रेलवे को नोडल एजɅसी \nनाͧमत ͩकया गया है। \n आवेदन केवल ऑनलाइन माÚयम से RRC-WR कȧ वेबसाइट www.rrc-wr.com के माÚयम से हȣ èवीकार ͩकए जाएंगे। \n अßयथȸ कȧ उàमीदवारȣ केवल ऑनलाइन आवेदन पğ मɅ दȣ गई जानकारȣ के आधार पर ͪवचाराथ[ लȣ जाएगी। दèतावेज \nस×यापन संबंͬधत मंडलɉ एवं कारखानɉ ɮवारा ͩकया जाएगा। \n ओपन माकȶट लेवल-1 पदɉ के (वेतनमान ₹18,000 – ₹56,900) पर Ĥ×य¢ भतȸ के मामले मɅ, रेलवे ĤǓतçठानɉ मɅ \nअĤɅǑटस Ĥͧश¢ण (CCAA) पूण[ कर चुके तथा राçĚȣय अĤɅǑटस Ĥमाणपğ (NAC) धारक अßयͬथ[यɉ को RRB/RRC ɮवारा \nǓनधा[ǐरत पाğता शतɟ के अधीन कुल ǐरिÈतयɉ के 20% तक Ĥाथͧमकता Ĥदान कȧ जाएगी। \n पिæचम रेलवे, अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त वष[ 2026-27 हेतु अपने ͪवͧभÛन मंडलɉ एवं कारखानɉ मɅ अͬधसूͬचत \n6,473 ǐरिÈतयɉ के ͪवǽɮध ǓनǑद[çट Ěेडो (Trades) मɅ Ĥͧश¢ण हेतु अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ \nǓनयुिÈत के ͧलए इÍछु क अßयͬथ[यɉ से ऑनलाइन आवेदन आमंǒğत करता है। \n \n \n \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n1\n \n1. पाğता शतɏ:- \nA. आयु सीमा (Ǒदनांक 23/01/2027 अथा[त आवेदन कȧ अंǓतम Ǔतͬथ के अनुसार):- \nI. अßयथȸ कȧ आयु 23/01/2027 को Ûयूनतम 15 वष[ तथा अͬधकतम 24 वष[ से कम होनी चाǑहए। \nII. अनुसूͬचत जाǓत (SC) एवं अनुसूͬचत जनजाǓत (ST) के अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 05 वष[ कȧ छू ट Ĥदान \nकȧ जाएगी। \nIII. अÛय ͪपछड़ा वग[ (OBC) के अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 03 वष[ कȧ छू ट Ĥदान कȧ जाएगी। \nIV. Ǒदåयांगजन (PWD) अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 10 वष[ कȧ छू ट Ĥदान कȧ जाएगी। \nV. भूतपूव[ सैǓनकɉ (Ex-Servicemen) के ͧलए ऊपरȣ आयु सीमा मɅ र¢ा सेवा मɅ Ĥदान कȧ गई वाèतͪवक सेवा अवͬध \nके अǓतǐरÈत अͬधकतम 10 वष[ तथा अǓतǐरÈत 03 वष[ कȧ छू ट Ĥदान कȧ जाएगी, बशतȶ ͩक उÛहɉने सशèğ बलɉ मɅ \nÛयूनतम 06 माह कȧ सतत सेवा पूण[ कȧ हो। \nयह आयु छू ट उन भूतपूव[ सैǓनकɉ पर लागू नहȣं होगी िजÛहɉने भूतपूव[ सैǓनक का लाभ ĤाÜत करने के पæचात \nͩकसी सरकारȣ नागǐरक पद पर ǓनयुिÈत ĤाÜत कर लȣ हो। \na) आरͯ¢त कोटे के अंतग[त चयǓनत भूतपूव[ सैǓनक को उसकȧ मूल Įेणी (UR/SC/ST/OBC) मɅ समायोिजत \nͩकया जाएगा। \nb) भूतपूव[ सैǓनक, उनके बÍचे तथा सशèğ बलɉ के काͧम[कɉ के बÍचे Ǔनàनͧलͨखत Įेͨणयɉ के अंतग[त अĤɅǑटस \nǓनयुिÈत हेतु पाğ हɉगे : \nb.i Ǒदवंगत अथवा ͪवकलांग भूतपूव[ सैǓनकɉ के बÍचे, िजनमɅ शांǓतकाल मɅ मृत अथवा ͪवकलांग हुए सैǓनकɉ के \nबÍचे भी सिàमͧलत हɇ। \nb.ii भूतपूव[ सैǓनकɉ के बÍचे। \nb.iii  काय[रत जवानɉ के बÍचे। \nb.iv  काय[रत अͬधकाǐरयɉ के बÍचे। \nb.v  भूतपूव[ सैǓनक। \nVI. उपयु[Èत Ĥावधानɉ के अनुसार ͪवͧभÛन Įेͨणयɉ हेतु जÛमǓतͬथ कȧ पाğता Ǔनàनानुसार होगी : \nसमुदाय / Įेणी \nआवेदकɉ का जÛम Ǔनàनͧलͨखत Ǔतͬथयɉ के बीच होना चाǑहए \nसे तक \nअनारͯ¢त (UR) / आͬथ[क \nǾप से कमजोर वग[ (EWS) \n24/01/2003 23/01/2012 \nअनुसूͬचत जाǓत )SC) 24/01/1998 23/01/2012 \nअनुसूͬचत जनजाǓत )ST) 24/01/1998 23/01/2012 \nअÛय ͪपछड़ा वग[ )OBC) 24/01/2000 23/01/2012 \nPWD-UR / EWS 24/01/1993 23/01/2012 \nPWD-SC/ST 24/01/1988 23/01/2012 \nPWD-OBC 24/01/1990 23/01/2012 \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n2\n \nभूतपूव[ सैǓनक-UR \n24 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nभूतपूव[ सैǓनक-SC/ST \n29 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nभूतपूव[ सैǓनक-OBC \n27 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nB. आवæयक शै¢ͨणक योÊयता:- \nअßयͬथ[यɉ ɮवारा इस अͬधसूचना के जारȣ होने कȧ Ǔतͬथ अथा[त 23/12/2026 तक Ǔनधा[ǐरत शै¢ͨणक योÊयता ĤाÜत कर \nलȣ होनी चाǑहए। \nI. शै¢ͨणक योÊयता:- \nअßयथȸ को ͩकसी माÛयता ĤाÜत बोड[ से 10+2 परȣ¢ा Ĥणालȣ के अंतग[त मैǑĚकुलेशन (10वीं क¢ा) Ûयूनतम 50% \nसमĒ अंकɉ के साथ उƣीण[ होना चाǑहए। \nII. तकनीकȧ योÊयता:- \nआवेदकɉ के पास संबंͬधत Ěेड मɅ NCVT/SCVT से संबɮध आईटȣआई (ITI) Ĥमाणपğ होना चाǑहए, जैसा ͩक नीचे \nͪवèतृत Ǿप मɅ Ǒदया गया है: \nĐ.सं. नाͧमत Ěेड ITI Ěेड Đ.सं. नाͧमत Ěेड ITI Ěेड \n1 ͩफटर ͩफटर 11 इलेÈĚॉǓनÈस मैकेǓनक इलेÈĚॉǓनÈस मैकेǓनक \n2 वेãडर वेãडर 12 वायरमैन 1. वायरमैन 2. इलेÈĚȣͧशयन \n3 टन[र टन[र 13 \nमैकेǓनक रेͩĥजरेशन एवं \nए .सी.  \nमैकेǓनक रेͩĥजरेशन एवं ए .सी.  \n4 मशीǓनèट मशीǓनèट 14 पाइप ͩफटर 1. Üलàबर 2. पाइप ͩफटर \n5 कारपɅटर कारपɅटर 15 Üलàबर Üलàबर \n6 पɅटर )जनरल(  पɅटर )जनरल(  16 ĜाÝɪसमैन )ͧसͪवल(  ĜाÝɪसमैन )ͧसͪवल(  \n7 डीजल मैकेǓनक डीजल मैकेǓनक 17 èटेनोĒाफर èटेनोĒाफȧ )अंĒेजी(  \n8 \nमैकेǓनक (मोटर \nåहȣकल) \nमैकेǓनक (मोटर \nåहȣकल) \n18 फॉज[र एवं हȣट Ěȣटर फॉज[र एवं हȣट Ěȣटर \n9 \nĤोĒाͧमंग एवं \nͧसèटम \nएडͧमǓनèĚेशन \nअͧसèटɅट \nकं Üयूटर ऑपरेटर एवं \nĤोĒाͧमंग अͧसèटɅट  \n(COPA) \n19 मशीǓनèट )Ēाइंडर(  \n1. टन[र \n2. मशीǓनèट \n3. मशीǓनèट )Ēाइंडर(  \n10 इलेÈĚȣͧशयन इलेÈĚȣͧशयन 20 मैकेǓनक ऑटो इलेिÈĚकल \nएंड इलेÈĚॉǓनÈस \nमैकेǓनक ऑटो इलेिÈĚकल एंड \nइलेÈĚॉǓनÈस \n \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n3\n \nनोट:- \nI. िजन अßयͬथ[यɉ का SSC अथवा ITI का पǐरणाम इस अͬधसूचना कȧ Ǔतͬथ तक घोͪषत नहȣं हुआ है, वे आवेदन \nकरने के पाğ नहȣं हɇ। \nII. ITI मɅ अनुƣीण[ अßयथȸ आवेदन न करɅ। यǑद कोई ऐसा अßयथȸ अनजाने मɅ ǓनयुÈत हो जाता है, तो उसकȧ \nअĤɅǑटसͧशप ǒबना ͩकसी अǓतǐरÈत सूचना के त×काल समाÜत कर दȣ जाएगी। \nIII. इंजीǓनयǐरंग èनातक एवं ͫडÜलोमा धारक इस अͬधसूचना के अंतग[त आवेदन करने के पाğ नहȣं हɇ, Èयɉͩक उनके \nͧलए पृथक अĤɅǑटसͧशप योजना लागू है। \n2. Ěेड-वाइज अĤɅǑटसͧशप èलॉट:- \nअͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) के Ǿप मɅ Ĥͧश¢ण हेतु चयǓनत ͩकए जाने वाले अßयͬथ[यɉ का Ěेड-वाइज \nͪववरण तथा SC/ST/OBC/EWS Įेणीवार आर¢ण एवं PwBD/भूतपूव[ सैǓनकɉ हेतु Ĥावधान Annexure-A मɅ Ǒदया गया \nहै।  \nनोट:- \n2.1 इस अͬधसूचना मɅ दशा[ए गए Ĥͧश¢ण èलॉट अèथायी (Provisional) हɇ तथा चयन को अंǓतम Ǿप Ǒदए जाने के \nसमय ĤशासǓनक आवæयकता के अनुसार इनमɅ वृɮͬध अथवा कमी कȧ जा सकती है। \n2.2 बɅचमाक[ Ǒदåयांग åयिÈतयɉ (PwBD) हेतु 4% तथा भूतपूव[ सैǓनकɉ हेतु 3% आर¢ण उपलÞध होगा। ये आरͯ¢त \nèलॉट अͬधसूͬचत कुल èलॉटɉ मɅ शाͧमल हɇ तथा इÛहɅ अǓतǐरÈत èलॉट नहȣं माना जाएगा। \n2.3 वे अßयथȸ जो भूतपूव[ सैǓनक अथवा सशèğ बल काͧम[क Įेणी (िजसमɅ भूतपूव[ सैǓनकɉ के बÍचे तथा सशèğ बल \nकͧम[यɉ के बÍचे शाͧमल हɇ) के अंतग[त आर¢ण का लाभ ĤाÜत करना चाहते हɇ, उÛहɅ ऑनलाइन आवेदन के समय \nअपने माता/ͪपता का उपयुÈत ͫडèचाज[ Ĥमाणपğ अथवा सेवा Ĥमाणपğ अपलोड करना अǓनवाय[ होगा। \n2.4 यǑद अनुसूͬचत जाǓत (SC) हेतु आरͯ¢त èलॉटɉ को भरने के ͧलए पया[Üत SC अßयथȸ उपलÞध नहȣं होते हɇ, तो \nऐसे èलॉट अनुसूͬचत जनजाǓत (ST) अßयͬथ[यɉ ɮवारा भरे जाएंगे। इसी Ĥकार ST हेतु आरͯ¢त èलॉटɉ के ͧलए \nउपयुÈत ST अßयथȸ उपलÞध न होने पर उÛहɅ SC अßयͬथ[यɉ ɮवारा भरा जाएगा। यǑद SC/ST Įेͨणयɉ के èलॉट \nइस परèपर ͪवǓनमय के पæचात भी ǐरÈत रह जाते हɇ, तो उÛहɅ अनारͯ¢त (UR) Įेणी के अßयͬथ[यɉ से भरा \nजाएगा। इसी Ĥकार OBC अथवा EWS Įेणी के ǐरÈत èलॉट भी अनारͯ¢त (UR) Įेणी से भरे जाएंगे। \n2.5 जो अßयथȸ अनुसूͬचत जाǓत (SC) / अनुसूͬचत जनजाǓत (ST) Įेणी के अंतग[त आर¢ण का लाभ ĤाÜत करना \nचाहते हɇ, उÛहɅ ऑनलाइन आवेदन के समय स¢म Ĥाͬधकारȣ ɮवारा जारȣ भारत सरकार के Ǔनधा[ǐरत ĤाǾप मɅ जाǓत \nĤमाणपğ, जैसा ͩक Annexure-B मɅ Ǔनधा[ǐरत है, अपलोड करना अǓनवाय[ होगा। \n2.6 अÛय ͪपछड़ा वग[ (OBC) Įेणी के अßयͬथ[यɉ को स¢म Ĥाͬधकारȣ ɮवारा 01/04/2026 अथवा उसके पæचात जारȣ \nभारत सरकार के Ǔनधा[ǐरत ĤाǾप (Annexure-C के अनुसार) मɅ OBC जाǓत Ĥमाणपğ तथा वष[ 2026–2027 हेतु \nवैध नॉन-Đȧमी लेयर (Non-Creamy Layer) Ĥमाणपğ अपलोड करना अǓनवाय[ होगा। Ĥमाणपğ मɅ जाǓत का नाम, \nǓनग[मन Ǔतͬथ तथा जारȣ करने वाले Ĥाͬधकारȣ कȧ आͬधकाǐरक मुहर èपçट Ǿप से अंͩकत होनी चाǑहए। इसके  \nअǓतǐरÈत",
+        "evidence_excerpt": "ORIGINAL TITLE: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\n\nEXISTING OVERVIEW: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: Railway RRC WR Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: 6473 Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PwBD/ Women : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 2631\n\nEXISTING AGELIMITTEXT: Minimum Age : 15 Year | Maximum Age : 24 Year\n\nEXISTING FEEGEN: For General/ OBC/ EWS : ₹ 100/\n\nEXISTING FEESC: For SC/ ST/ PwBD/ Women : ₹ 00/\n\nEXISTING APPLICATION_FEE:\nFor General/ OBC/ EWS : ₹ 100/\nFor SC/ ST/ PwBD/ Women : ₹ 00/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 15 Year\nMaximum Age : 24 Year\nRailway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nRailway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.\nPost Name Eligibility Criteria\nRRC WR Mumbai Apprentice Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nCandidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\n\nVERIFIED OFFICIAL PDF (https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf):\n \n GOVERNMENT OF INDIA \nMINISTRY OF RAILWAY \nWESTERN RAILWAY \nRAILWAY RECRUITMENT CELL \nPARCEL DEPOT, ALIBHAI PREMJI ROAD, GRANT \nROAD (EAST), MUMBAI – 400 007. \nWebsite : https://www.rrc-wr.com \n \nĤͧश¢ुओं कȧ ǓनयुिÈत \nअͬधसूचना संÉया : RRC/WR/02/2026 Apprentice Ǒदनांक : 23/12/2026 \nऑनलाइन आवेदन Ĥारंभ होने कȧ Ǔतͬथ एवं समय  24/12/2026 @ 11.00 hrs. \nऑनलाइन आवेदन समाÜत होने कȧ Ǔतͬथ एवं समय 23/01/2027 @ 17.00 hrs. \n मह×वपूण[:- \n कृपया इस अͬधसूचना मɅ Ǒदए गए सभी Ǔनदȶशɉ को Úयानपूव[क पढ़Ʌ तथा ऑनलाइन आवेदन पğ भरने से पूव[ यह \nसुǓनिæचत कर लɅ ͩक आप सभी पाğता शतɟ को पूरा करते हɇ। ऑनलाइन आवेदन Ĥèतुत करने हेतु ͪवèतृत Ǒदशा-Ǔनदȶश \nRRC-WR कȧ वेबसाइट www.rrc-wr.com पर उपलÞध हɇ। \n अßयͬथ[यɉ को ͸ढ़तापूव[क सलाह दȣ जाती है ͩक वे अंǓतम Ǔतͬथ कȧ Ĥती¢ा न करते हुए अपना ऑनलाइन आवेदन \nसमय रहते Ĥèतुत करɅ ताͩक वेबसाइट पर अͬधक लोड के कारण होने वालȣ संभाͪवत समèयाओं से बचा जा सके। \n यǑद ͩकसी अßयथȸ के पास वैध åयिÈतगत ई-मेल आईडी नहȣं है, तो आवेदन करने से पूव[ वह एक ई-मेल आईडी बना \nले। यह ई-मेल आईडी संपूण[ भतȸ/Ǔनयोजन ĤͩĐया के दौरान सͩĐय रहनी चाǑहए। \n यह पिæचम रेलवे ɮवारा अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ ǓनयुिÈत \nहेतु एक कɅ ġȣकृत अͬधसूचना है। ऑनलाइन आवेदन ĤाÜत करने हेतु रेलवे भतȸ Ĥकोçठ, पिæचम रेलवे को नोडल एजɅसी \nनाͧमत ͩकया गया है। \n आवेदन केवल ऑनलाइन माÚयम से RRC-WR कȧ वेबसाइट www.rrc-wr.com के माÚयम से हȣ èवीकार ͩकए जाएंगे। \n अßयथȸ कȧ उàमीदवारȣ केवल ऑनलाइन आवेदन पğ मɅ दȣ गई जानकारȣ के आधार पर ͪवचाराथ[ लȣ जाएगी। दèतावेज \nस×यापन संबंͬधत मंडलɉ एवं कारखानɉ ɮवारा ͩकया जाएगा। \n ओपन माकȶट लेवल-1 पदɉ के (वेतनमान ₹18,000 – ₹56,900) पर Ĥ×य¢ भतȸ के मामले मɅ, रेलवे ĤǓतçठानɉ मɅ \nअĤɅǑटस Ĥͧश¢ण (CCAA) पूण[ कर चुके तथा राçĚȣय अĤɅǑटस Ĥमाणपğ (NAC) धारक अßयͬथ[यɉ को RRB/RRC ɮवारा \nǓनधा[ǐरत पाğता शतɟ के अधीन कुल ǐरिÈतयɉ के 20% तक Ĥाथͧमकता Ĥदान कȧ जाएगी। \n पिæचम रेलवे, अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त वष[ 2026-27 हेतु अपने ͪवͧभÛन मंडलɉ एवं कारखानɉ मɅ अͬधसूͬचत \n6,473 ǐरिÈतयɉ के ͪवǽɮध ǓनǑद[çट Ěेडो (Trades) मɅ Ĥͧश¢ण हेतु अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ \nǓनयुिÈत के ͧलए इÍछु क अßयͬथ[यɉ से ऑनलाइन आवेदन आमंǒğत करता है। \n \n \n \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n1\n \n1. पाğता शतɏ:- \nA. आयु सीमा (Ǒदनांक 23/01/2027 अथा[त आवेदन कȧ अंǓतम Ǔतͬथ के अनुसार):- \nI. अßयथȸ कȧ आयु 23/01/2027 को Ûयूनतम 15 वष[ तथा अͬधकतम 24 वष[ से कम होनी चाǑहए। \nII. अनुसूͬचत जाǓत (SC) एवं अनुसूͬचत जनजाǓत (ST) के अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 05 वष[ कȧ छू ट Ĥदान \nकȧ जाएगी। \nIII. अÛय ͪपछड़ा वग[ (OBC) के अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 03 वष[ कȧ छू ट Ĥदान कȧ जाएगी। \nIV. Ǒदåयांगजन (PWD) अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 10 वष[ कȧ छू ट Ĥदान कȧ जाएगी। \nV. भूतपूव[ सैǓनकɉ (Ex-Servicemen) के ͧलए ऊपरȣ आयु सीमा मɅ र¢ा सेवा मɅ Ĥदान कȧ गई वाèतͪवक सेवा अवͬध \nके अǓतǐरÈत अͬधकतम 10 वष[ तथा अǓतǐरÈत 03 वष[ कȧ छू ट Ĥदान कȧ जाएगी, बशतȶ ͩक उÛहɉने सशèğ बलɉ मɅ \nÛयूनतम 06 माह कȧ सतत सेवा पूण[ कȧ हो। \nयह आयु छू ट उन भूतपूव[ सैǓनकɉ पर लागू नहȣं होगी िजÛहɉने भूतपूव[ सैǓनक का लाभ ĤाÜत करने के पæचात \nͩकसी सरकारȣ नागǐरक पद पर ǓनयुिÈत ĤाÜत कर लȣ हो। \na) आरͯ¢त कोटे के अंतग[त चयǓनत भूतपूव[ सैǓनक को उसकȧ मूल Įेणी (UR/SC/ST/OBC) मɅ समायोिजत \nͩकया जाएगा। \nb) भूतपूव[ सैǓनक, उनके बÍचे तथा सशèğ बलɉ के काͧम[कɉ के बÍचे Ǔनàनͧलͨखत Įेͨणयɉ के अंतग[त अĤɅǑटस \nǓनयुिÈत हेतु पाğ हɉगे : \nb.i Ǒदवंगत अथवा ͪवकलांग भूतपूव[ सैǓनकɉ के बÍचे, िजनमɅ शांǓतकाल मɅ मृत अथवा ͪवकलांग हुए सैǓनकɉ के \nबÍचे भी सिàमͧलत हɇ। \nb.ii भूतपूव[ सैǓनकɉ के बÍचे। \nb.iii  काय[रत जवानɉ के बÍचे। \nb.iv  काय[रत अͬधकाǐरयɉ के बÍचे। \nb.v  भूतपूव[ सैǓनक। \nVI. उपयु[Èत Ĥावधानɉ के अनुसार ͪवͧभÛन Įेͨणयɉ हेतु जÛमǓतͬथ कȧ पाğता Ǔनàनानुसार होगी : \nसमुदाय / Įेणी \nआवेदकɉ का जÛम Ǔनàनͧलͨखत Ǔतͬथयɉ के बीच होना चाǑहए \nसे तक \nअनारͯ¢त (UR) / आͬथ[क \nǾप से कमजोर वग[ (EWS) \n24/01/2003 23/01/2012 \nअनुसूͬचत जाǓत )SC) 24/01/1998 23/01/2012 \nअनुसूͬचत जनजाǓत )ST) 24/01/1998 23/01/2012 \nअÛय ͪपछड़ा वग[ )OBC) 24/01/2000 23/01/2012 \nPWD-UR / EWS 24/01/1993 23/01/2012 \nPWD-SC/ST 24/01/1988 23/01/2012 \nPWD-OBC 24/01/1990 23/01/2012 \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n2\n \nभूतपूव[ सैǓनक-UR \n24 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nभूतपूव[ सैǓनक-SC/ST \n29 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nभूतपूव[ सैǓनक-OBC \n27 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nB. आवæयक शै¢ͨणक योÊयता:- \nअßयͬथ[यɉ ɮवारा इस अͬधसूचना के जारȣ होने कȧ Ǔतͬथ अथा[त 23/12/2026 तक Ǔनधा[ǐरत शै¢ͨणक योÊयता ĤाÜत कर \nलȣ होनी चाǑहए। \nI. शै¢ͨणक योÊयता:- \nअßयथȸ को ͩकसी माÛयता ĤाÜत बोड[ से 10+2 परȣ¢ा Ĥणालȣ के अंतग[त मैǑĚकुलेशन (10वीं क¢ा) Ûयूनतम 50% \nसमĒ अंकɉ के साथ उƣीण[ होना चाǑहए। \nII. तकनीकȧ योÊयता:- \nआवेदकɉ के पास संबंͬधत Ěेड मɅ NCVT/SCVT से संबɮध आईटȣआई (ITI) Ĥमाणपğ होना चाǑहए, जैसा ͩक नीचे \nͪवèतृत Ǿप मɅ Ǒदया गया है: \nĐ.सं. नाͧमत Ěेड ITI Ěेड Đ.सं. नाͧमत Ěेड ITI Ěेड \n1 ͩफटर ͩफटर 11 इलेÈĚॉǓनÈस मैकेǓनक इलेÈĚॉǓनÈस मैकेǓनक \n2 वेãडर वेãडर 12 वायरमैन 1. वायरमैन 2. इलेÈĚȣͧशयन \n3 टन[र टन[र 13 \nमैकेǓनक रेͩĥजरेशन एवं \nए .सी.  \nमैकेǓनक रेͩĥजरेशन एवं ए .सी.  \n4 मशीǓनèट मशीǓनèट 14 पाइप ͩफटर 1. Üलàबर 2. पाइप ͩफटर \n5 कारपɅटर कारपɅटर 15 Üलàबर Üलàबर \n6 पɅटर )जनरल(  पɅटर )जनरल(  16 ĜाÝɪसमैन )ͧसͪवल(  ĜाÝɪसमैन )ͧसͪवल(  \n7 डीजल मैकेǓनक डीजल मैकेǓनक 17 èटेनोĒाफर èटेनोĒाफȧ )अंĒेजी(  \n8 \nमैकेǓनक (मोटर \nåहȣकल) \nमैकेǓनक (मोटर \nåहȣकल) \n18 फॉज[र एवं हȣट Ěȣटर फॉज[र एवं हȣट Ěȣटर \n9 \nĤोĒाͧमंग एवं \nͧसèटम \nएडͧमǓनèĚेशन \nअͧसèटɅट \nकं Üयूटर ऑपरेटर एवं \nĤोĒाͧमंग अͧसèटɅट  \n(COPA) \n19 मशीǓनèट )Ēाइंडर(  \n1. टन[र \n2. मशीǓनèट \n3. मशीǓनèट )Ēाइंडर(  \n10 इलेÈĚȣͧशयन इलेÈĚȣͧशयन 20 मैकेǓनक ऑटो इलेिÈĚकल \nएंड इलेÈĚॉǓनÈस \nमैकेǓनक ऑटो इलेिÈĚकल एंड \nइलेÈĚॉǓनÈस \n \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n3\n \nनोट:- \nI. िजन अßयͬथ[यɉ का SSC अथवा ITI का पǐरणाम इस अͬधसूचना कȧ Ǔतͬथ तक घोͪषत नहȣं हुआ है, वे आवेदन \nकरने के पाğ नहȣं हɇ। \nII. ITI मɅ अनुƣीण[ अßयथȸ आवेदन न करɅ। यǑद कोई ऐसा अßयथȸ अनजाने मɅ ǓनयुÈत हो जाता है, तो उसकȧ \nअĤɅǑटसͧशप ǒबना ͩकसी अǓतǐरÈत सूचना के त×काल समाÜत कर दȣ जाएगी। \nIII. इं",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
           "Parsed official PDF (16000 chars)",
           "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:29 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:34 PM IST"
       }
     },
     {
@@ -313,7 +947,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
+        "post_timestamp": 1798797722,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -326,29 +960,53 @@
         "vacancy_number": 0,
         "qual": "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
         "link": "https://joinindianarmy.nic.in/Authentication.aspx",
-        "updatedAt": "2027-01-01T12:59:31.979901+05:30",
+        "updatedAt": "2027-01-01T15:32:23.641615+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.",
+        "summary": "Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.",
+        "unique_quote": "🔥 [Indian Army SSC Technical 69th Women October Mission]: Form bharna sirf pehla kadam hai—PYQs, Calculation Speed aur 100% Conceptual Accuracy se Merit List mein top karein!",
         "pay_scale": "",
         "feeGen": "",
         "feeSc": "",
-        "ageLimitText": "",
+        "ageLimitText": "Minimum Age : 20 Years | Maximum Age : 27 Years",
         "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
+        "age_criteria": [
+          "Minimum Age : 20 Years",
+          "Maximum Age : 27 Years",
+          "Candidates Born Between 01 April 2000 to 31 March 2007",
+          "Maximum Age : 35 Yrs. (For Widows)",
+          "Indian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations."
+        ],
+        "eligibility_list": [
+          "Indian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "Short Service Commission 69th Women Various Post Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+          "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+          "Candidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post.",
+          "For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment."
+        ],
         "post_qual_rows": [
           [
-            "Indian Army SSC Technical 69th Women October 2027 Online Form",
+            "Short Service Commission 69th Women Various Post",
             "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+            ""
+          ],
+          [
+            "SSCW (Non-Tech)",
+            "Candidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: Indian Army SSC Technical 69th Women October 2027 Online Form\nOverview: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\nOrganization / Board: Indian Army SSC Technical 69th Women October (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): No application fee is required for any candidate.\nApplication Fee (SC/ST/PH): Maximum Age : 35 Yrs. (For Widows)\nAge Limit: Minimum Age : 20 Years | Maximum Age : 27 Years\nQualification Summary: Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
+        "selection_process": [
+          "Shortlisting",
+          "SSB Interview",
+          "Document Verification",
+          "Medical Examination"
+        ],
         "exam_pattern_table": [
           {
             "subject": "1. General Intelligence & Reasoning",
@@ -484,30 +1142,34 @@
         "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
         "organization": "Indian Army",
         "state": "All India",
-        "short_summary": "Indian Army has released the notification for Short Service Commission SSC Technical 69th Batch Women starting in October 2027.",
+        "short_summary": "Indian Army has released the notification for Short Service Commission (SSC) Technical 69th Women October 2027. Eligible female candidates can apply online from 04 January 2027 to 02 February 2027.",
         "qualification_summary": "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.",
         "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
+        "post_classifications": [
+          "{'post_name': 'Short Service Commission 69th Women', 'total_vacancies': ''}"
+        ],
+        "eligibility": [
+          "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment."
+        ],
         "important_dates": {
           "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
+          "apply_start_date": "04 January 2027",
+          "last_date": "02 February 2027",
           "extended_date": "",
           "admit_card_date": "",
           "prelims_exam_date": "",
           "mains_exam_date": ""
         },
-        "fee_last_date": "",
+        "fee_last_date": "02 February 2027",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
+          "general_ur": "₹ 0/-",
+          "obc_ews": "₹ 0/-",
+          "sc_st_pwbd_female": "₹ 0/-",
           "payment_mode": ""
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "20 Years",
+          "maximum_age": "27 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -519,280 +1181,21 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
           "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
+        "resolved_reasons": [
           "Missing Verified Apply/Last Date"
         ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: Indian Army SSC Technical 69th Women October 2027 Online Form",
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: Indian Army SSC Technical 69th Women October 2027 Online Form\n\nEXISTING OVERVIEW: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\n\nEXISTING SUMMARY: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Indian Army SSC Technical 69th Women October 2027 Online Form\nOverview: Important Dates Online Apply Start Date : 04 January 2027 Online Apply Last Date : 02 February 2027 Last Date For Fee Payment : 02 February 2027 Exam Date : Notify Soon Admit Card : Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to confirm from the Indian Army official website Application Fee No application fee is required for any candidate.\nOrganization / Board: Indian Army SSC Technical 69th Women October (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): No application fee is required for any candidate.\nApplication Fee (SC/ST/PH): Maximum Age : 35 Yrs. (For Widows)\nAge Limit: Minimum Age : 20 Years | Maximum Age : 27 Years\nQualification Summary: Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\n\nEXISTING AGELIMITTEXT: Minimum Age : 20 Years | Maximum Age : 27 Years\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 20 Years\nMaximum Age : 27 Years\nCandidates Born Between 01 April 2000 to 31 March 2007\nMaximum Age : 35 Yrs. (For Widows)\nIndian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nIndian provides age relaxation for the Army SSC Technical 69th Women position as per their regulations.\nPost Name Eligibility Criteria\nShort Service Commission 69th Women Various Post Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\nCandidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment.\nCandidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post.\nFor More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.\n\nEXISTING SELECTION_PROCESS:\nShortlisting\nSSB Interview\nDocument Verification\nMedical Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
-          "Stage1 OptionA failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Stage1 OptionA failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:48 PM IST"
-      }
-    },
-    {
-      "id": "de370a3477e3",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "de370a3477e3",
-        "intent_signature": "c232f52ce8__latest_jobs",
-        "title": "Indian Army SSC Technical 69th Men October 2027 Online Form",
-        "dept": "Indian Army SSC Technical 69th Men October",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "SSC",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 100,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "Candidates who have Bachelor Degree in Engineering from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.",
-        "link": "https://joinindianarmy.nic.in/Authentication.aspx",
-        "updatedAt": "2027-01-01T12:59:32.313998+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [
-          [
-            "Indian Army SSC Technical 69th Men October 2027 Online Form",
-            "Candidates who have Bachelor Degree in Engineering from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.",
-            ""
-          ]
-        ],
-        "category_vacancy_rows": [],
-        "plain_short_description": "",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Knowledge & Current Affairs",
-            "qs": "25",
-            "marks": "25",
-            "duration": "90–120 Mins"
-          },
-          {
-            "subject": "3. Elementary Mathematics",
-            "qs": "25",
-            "marks": "25",
-            "duration": "(Written CBT/OMR)"
-          },
-          {
-            "subject": "4. English / Hindi Language (+ PET / PST)",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Qualifying Ground"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
-          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. ELEMENTARY MATHEMATICS",
-            "topics": [
-              "Number System, Average, Percentage, Ratio & Proportion",
-              "Profit & Loss, Discount, Simple & Compound Interest",
-              "Time & Work, Time-Speed-Distance & Mensuration",
-              "LCM-HCF, Simplification & Basic Data Tables"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Analogy, Classification, Number & Letter Series",
-              "Coding-Decoding, Blood Relations & Direction Sense",
-              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
-              "Non-Verbal Pattern Completion & Syllogism"
-            ]
-          },
-          {
-            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
-            "topics": [
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology Basics)",
-              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
-              "Last 12 Months Current Affairs, Sports & Awards"
-            ]
-          },
-          {
-            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
-            "topics": [
-              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
-              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
-              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
-              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. WRITTEN EXAM MATHS & REASONING",
-            "items": [
-              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
-              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
-              "Keep wrong questions logged for weekend revision"
-            ]
-          },
-          {
-            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
-            "items": [
-              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
-              "Practice 20 Hindi/English grammar & vocabulary questions every day",
-              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
-            ]
-          },
-          {
-            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
-            "items": [
-              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
-              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
-              "Stay hydrated and prevent shin splints/injuries before ground test"
-            ]
-          },
-          {
-            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
-            "items": [
-              "Attempt 1 full written mock test every 2 days under exam time pressure",
-              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
-              "Verify vision & medical fitness standards mentioned in official notification"
-            ]
-          }
-        ],
-        "exam_archetype": "Police_Defence",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "Indian Army SSC Technical 69th Men October 2027 Online Form",
-        "organization": "Indian Army",
-        "state": "All India",
-        "short_summary": "Indian Army has released the notification for Short Service Commission SSC Technical 69th Men Course starting in October 2027.",
-        "qualification_summary": "Candidates who have Bachelor Degree in Engineering from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment.",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: Indian Army SSC Technical 69th Men October 2027 Online Form",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
-          "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 02:16:59 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:49 PM IST"
       }
     },
     {
@@ -829,7 +1232,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
+        "post_timestamp": 1798797722,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -842,23 +1245,46 @@
         "vacancy_number": 0,
         "qual": "08",
         "link": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
-        "updatedAt": "2027-01-01T12:59:27.635782+05:30",
+        "updatedAt": "2027-01-01T15:32:17.802051+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "⚡ [UKPSC Junior Engineer Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—apne core technical trade aur aptitude ki mehnat se is psu mein apni seat pakki karein!",
         "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [],
+        "feeGen": "For General / OBC (Uttarakhand) : ₹ 316.36/",
+        "feeSc": "For SC / ST : ₹ 166.36 /",
+        "ageLimitText": "Minimum Age : 18 – 21 Years | Maximum Age : 42 Years",
+        "application_fee": [
+          "For General / OBC (Uttarakhand) : ₹ 316.36/",
+          "For SC / ST : ₹ 166.36 /",
+          "For PH Candidates : ₹ 166.36/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 18 – 21 Years",
+          "Maximum Age : 42 Years",
+          "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
+        ],
+        "eligibility_list": [
+          "Post Name Eligibility Criteria",
+          "UKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
+          "Candidates must haves a Diploma in Related Engineering Stream ."
+        ],
+        "post_qual_rows": [
+          [
+            "UKPSC Junior Engineer",
+            "Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
+            ""
+          ]
+        ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08",
+        "selection_process": [
+          "Written Exam",
+          "Document Verification",
+          "Medical Examination"
+        ],
         "exam_pattern_table": [
           {
             "subject": "1. Core Technical / Trade / Engineering Discipline",
@@ -988,11 +1414,15 @@
         "title": "UKPSC Junior Engineer Online Form 2027",
         "organization": "UKPSC",
         "state": "Uttarakhand",
-        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has released the notification for Junior Engineer Online Form 2027.",
-        "qualification_summary": "",
+        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has released the notification for Junior Engineer Recruitment 2027. Eligible candidates can apply online.",
+        "qualification_summary": "Diploma in Related Engineering Stream",
         "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
+        "post_classifications": [
+          "Junior Engineer"
+        ],
+        "eligibility": [
+          "Candidates must have a Diploma in Related Engineering Stream."
+        ],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
@@ -1004,14 +1434,14 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 316.36/-",
+          "obc_ews": "₹ 316.36/-",
+          "sc_st_pwbd_female": "₹ 166.36 /-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "18 – 21 Years",
+          "maximum_age": "42 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -1023,7 +1453,7 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
           "Missing Verified Apply/Last Date"
         ],
@@ -1032,12 +1462,12 @@
           "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Junior Engineer Online Form 2027",
+        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Junior Engineer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\n\nEXISTING FEEGEN: For General / OBC (Uttarakhand) : ₹ 316.36/\n\nEXISTING FEESC: For SC / ST : ₹ 166.36 /\n\nEXISTING APPLICATION_FEE:\nFor General / OBC (Uttarakhand) : ₹ 316.36/\nFor SC / ST : ₹ 166.36 /\nFor PH Candidates : ₹ 166.36/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 21 Years\nMaximum Age : 42 Years\nUKPSC provides age relaxation for the Junior Engineer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nUKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.\nCandidates must haves a Diploma in Related Engineering Stream .\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:17:03 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:16:53 PM IST"
       }
     },
     {
@@ -1074,7 +1504,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
+        "post_timestamp": 1798797722,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -1087,29 +1517,47 @@
         "vacancy_number": 0,
         "qual": "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
         "link": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
-        "updatedAt": "2027-01-01T12:59:31.115516+05:30",
+        "updatedAt": "2027-01-01T15:32:20.707941+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🎯 [CGPSC State Service Exam SSE [Chhattisgarh] Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
         "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
+        "feeGen": "For General / Other State : ₹ 400/",
+        "feeSc": "For Domicile (Chhattisgarh) : ₹ 300/",
+        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)",
+        "application_fee": [
+          "For General / Other State : ₹ 400/",
+          "For Domicile (Chhattisgarh) : ₹ 300/",
+          "For Correction Charge : ₹ 500/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 21 Years",
+          "Maximum Age : 28 – 40 Years (Post Wise)",
+          "CGPSC provides age relaxation for the State Service Exam SSE as per their regulations."
+        ],
+        "eligibility_list": [
+          "Post Name Eligibility Criteria",
+          "State Service Exam SSE Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
+          "Candidate must have a Graduate Degree in any stream from a recognized university.",
+          "Check Official Notification For Post Wise Eligibility Details."
+        ],
         "post_qual_rows": [
           [
-            "CGPSC State Service Exam SSE Online Form 2027",
+            "State Service Exam SSE",
             "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: CGPSC State Service Exam SSE Online Form 2027\nOverview: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CGPSC State Service Exam SSE (Chhattisgarh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 25 Apr 2027\nApplication Fee (Gen/OBC/EWS): For General / Other State : ₹ 400/\nApplication Fee (SC/ST/PH): For Domicile (Chhattisgarh) : ₹ 300/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\nQualification Summary: Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
+        "selection_process": [
+          "Mains Exam Date : 03 – 06 August 2027",
+          "Pre Exam Mains Exam Interview PET / PST Medical Examination",
+          "Medical Examination"
+        ],
         "exam_pattern_table": [
           {
             "subject": "1. General Intelligence & Reasoning",
@@ -1249,32 +1697,34 @@
       },
       "repaired": {
         "title": "CGPSC State Service Exam SSE Online Form 2027",
-        "organization": "CGPSC State Service Exam",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.",
+        "organization": "Chhattisgarh Public Service Commission",
+        "state": "Chhattisgarh",
+        "short_summary": "Chhattisgarh Public Service Commission (CGPSC) has released the notification for State Service Exam SSE Online Form 2027. Eligible candidates can apply online.",
+        "qualification_summary": "Candidate must have a Graduate Degree in any stream from a recognized university.",
         "total_posts": "Various Posts",
         "post_classifications": [],
-        "eligibility": [],
+        "eligibility": [
+          "Candidate must have a Graduate Degree in any stream from a recognized university."
+        ],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
           "last_date": "",
           "extended_date": "",
           "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
+          "prelims_exam_date": "25 Apr 2027",
+          "mains_exam_date": "06 August 2027"
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 400/-",
+          "obc_ews": "₹ 400",
+          "sc_st_pwbd_female": "₹ 300",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "21 Years",
+          "maximum_age": "28 – 40 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -1286,7 +1736,7 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
           "Missing Verified Apply/Last Date"
         ],
@@ -1295,12 +1745,12 @@
           "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: CGPSC State Service Exam SSE Online Form 2027",
+        "evidence_excerpt": "ORIGINAL TITLE: CGPSC State Service Exam SSE Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: CGPSC State Service Exam SSE Online Form 2027\nOverview: Application Fee For General / Other State : ₹ 400/- For Domicile (Chhattisgarh) : ₹ 300/- For Correction Charge : ₹ 500/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: CGPSC State Service Exam SSE (Chhattisgarh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 25 Apr 2027\nApplication Fee (Gen/OBC/EWS): For General / Other State : ₹ 400/\nApplication Fee (SC/ST/PH): For Domicile (Chhattisgarh) : ₹ 300/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\nQualification Summary: Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 28 – 40 Years (Post Wise)\n\nEXISTING FEEGEN: For General / Other State : ₹ 400/\n\nEXISTING FEESC: For Domicile (Chhattisgarh) : ₹ 300/\n\nEXISTING APPLICATION_FEE:\nFor General / Other State : ₹ 400/\nFor Domicile (Chhattisgarh) : ₹ 300/\nFor Correction Charge : ₹ 500/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 28 – 40 Years (Post Wise)\nCGPSC provides age relaxation for the State Service Exam SSE as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nState Service Exam SSE Candidate must have a Graduate Degree in any stream from a recognized university. Check Official Notification For Post Wise Eligibility Details.\nCandidate must have a Graduate Degree in any stream from a recognized university.\nCheck Official Notification For Post Wise Eligibility Details.\n\nEXISTING SELECTION_PROCESS:\nMains Exam Date : 03 – 06 August 2027\nPre Exam Mains Exam Interview PET / PST Medical Examination\nMedical Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:17:18 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:17:10 PM IST"
       }
     },
     {
@@ -1337,7 +1787,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
+        "post_timestamp": 1798797722,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -1350,23 +1800,54 @@
         "vacancy_number": 0,
         "qual": "No. Of Post",
         "link": "https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
-        "updatedAt": "2027-01-01T12:59:28.594858+05:30",
+        "updatedAt": "2027-01-01T15:32:20.750736+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🎯 [MPPSC Pre [Madhya Pradesh] Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se apne core technical trade aur aptitude ki mehnat se is psu mein apni seat pakki karein!",
         "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [],
+        "feeGen": "For General, Other State : ₹ 500/",
+        "feeSc": "For MP Reserve Category : ₹ 250/",
+        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 33 Years",
+        "application_fee": [
+          "For General, Other State : ₹ 500/",
+          "For MP Reserve Category : ₹ 250/",
+          "For Correction Charge : ₹ 50/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 21 Years",
+          "Maximum Age : 33 Years",
+          "Maximum Age : 40 Years",
+          "MPPSC provides age relaxation for the Pre Examination position as per their regulations."
+        ],
+        "eligibility_list": [
+          "MPPSC provides age relaxation for the Pre Examination position as per their regulations.",
+          "Exam Name Eligibility Criteria",
+          "State Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+          "Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+          "State Forest Services Examination SFSE Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.",
+          "Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university."
+        ],
+        "post_qual_rows": [
+          [
+            "State Services Examination SSE",
+            "Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+            ""
+          ],
+          [
+            "State Forest Services Examination SFSE",
+            "Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.",
+            ""
+          ]
+        ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: MPPSC Pre 2027 Online Form\nOverview: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPPSC Pre (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General, Other State : ₹ 500/\nApplication Fee (SC/ST/PH): For MP Reserve Category : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 33 Years\nQualification Summary: No. Of Post",
+        "selection_process": [
+          "Pre Examination Interview",
+          "Mains Examination"
+        ],
         "exam_pattern_table": [
           {
             "subject": "1. General Studies Paper-I (Prelims Screening)",
@@ -1497,7 +1978,7 @@
         "organization": "MPPSC Pre 2027 Online",
         "state": "All India",
         "short_summary": "",
-        "qualification_summary": "",
+        "qualification_summary": "State Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
         "total_posts": "Various Posts",
         "post_classifications": [],
         "eligibility": [],
@@ -1507,19 +1988,19 @@
           "last_date": "",
           "extended_date": "",
           "admit_card_date": "",
-          "prelims_exam_date": "",
+          "prelims_exam_date": "07 Feb 2027",
           "mains_exam_date": ""
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 500/-",
+          "obc_ews": "₹ 500",
+          "sc_st_pwbd_female": "₹ 250",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "21 Years",
+          "maximum_age": "33 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -1540,12 +2021,13 @@
           "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: MPPSC Pre 2027 Online Form",
+        "evidence_excerpt": "ORIGINAL TITLE: MPPSC Pre 2027 Online Form\n\nEXISTING OVERVIEW: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: MPPSC Pre 2027 Online Form\nOverview: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPPSC Pre (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General, Other State : ₹ 500/\nApplication Fee (SC/ST/PH): For MP Reserve Category : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 33 Years\nQualification Summary: No. Of Post\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 33 Years\n\nEXISTING FEEGEN: For General, Other State : ₹ 500/\n\nEXISTING FEESC: For MP Reserve Category : ₹ 250/\n\nEXISTING APPLICATION_FEE:\nFor General, Other State : ₹ 500/\nFor MP Reserve Category : ₹ 250/\nFor Correction Charge : ₹ 50/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 33 Years\nMaximum Age : 40 Years\nMPPSC provides age relaxation for the Pre Examination position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nMPPSC provides age relaxation for the Pre Examination position as per their regulations.\nExam Name Eligibility Criteria\nState Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.\nCandidates must hold a Bachelor’s degree in any stream from a recognized university.\nState Forest Services Examination SFSE Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\nCandidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\n\nEXISTING SELECTION_PROCESS:\nPre Examination Interview\nMains Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:17:33 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:17:25 PM IST"
       }
     },
     {
@@ -1582,7 +2064,7 @@
         "feeLastDate": "",
         "last_date_iso": "",
         "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
+        "post_timestamp": 1798797722,
         "isExpired": false,
         "isExtended": false,
         "isTodayLastDate": false,
@@ -1595,29 +2077,54 @@
         "vacancy_number": 0,
         "qual": "Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
         "link": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
-        "updatedAt": "2027-01-01T12:59:28.330189+05:30",
+        "updatedAt": "2027-01-01T15:32:23.221980+05:30",
         "cf": "jobs_content_review.json"
       },
       "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
+        "overview": "Application Fee For General / OBC / EWS : ₹ 1000/- For SC / ST/ PH : ₹ 250/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General / OBC / EWS : ₹ 1000/- For SC / ST/ PH : ₹ 250/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🎯 [OICL Administrative Officer Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
         "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
+        "feeGen": "For General / OBC / EWS : ₹ 1000/",
+        "feeSc": "For SC / ST/ PH : ₹ 250/",
+        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 30 Years",
+        "application_fee": [
+          "For General / OBC / EWS : ₹ 1000/",
+          "For SC / ST/ PH : ₹ 250/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 21 Years",
+          "Maximum Age : 30 Years",
+          "OICL provides age relaxation for the Administrative Officer as per their regulations."
+        ],
+        "eligibility_list": [
+          "Post Name Eligibility Criteria",
+          "Administrative Officer (Generalist) Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
+          "Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
+          "Administrative Officer (Specialist) Candidate must have a Graduate/Post Graduate in a related subject from a recognized university.",
+          "Candidate must have a Graduate/Post Graduate in a related subject from a recognized university."
+        ],
         "post_qual_rows": [
           [
-            "OICL Administrative Officer Online Form 2027",
+            "Administrative Officer (Generalist)",
             "Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
+            ""
+          ],
+          [
+            "Administrative Officer (Specialist)",
+            "Candidate must have a Graduate/Post Graduate in a related subject from a recognized university.",
             ""
           ]
         ],
         "category_vacancy_rows": [],
-        "plain_short_description": "",
+        "plain_short_description": "Post Title: OICL Administrative Officer Online Form 2027\nOverview: Application Fee For General / OBC / EWS : ₹ 1000/- For SC / ST/ PH : ₹ 250/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: OICL Administrative Officer (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC / EWS : ₹ 1000/\nApplication Fee (SC/ST/PH): For SC / ST/ PH : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 30 Years\nQualification Summary: Candidate must have a Graduate/Post Graduate in any stream from a recognized university.",
+        "selection_process": [
+          "Tier-I Written Exam",
+          "Tier-II Written Exam",
+          "Personal Interview",
+          "Document Verification",
+          "Medical Examination"
+        ],
         "exam_pattern_table": [
           {
             "subject": "1. General Intelligence & Reasoning",
@@ -1775,14 +2282,14 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 1000/-",
+          "obc_ews": "₹ 1000/-",
+          "sc_st_pwbd_female": "₹ 250/-",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "21 Years",
+          "maximum_age": "30 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -1811,264 +2318,14 @@
           "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: OICL Administrative Officer Online Form 2027\n\nVERIFIED OFFICIAL PDF (https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf):\n \n \n \nOICL/RECRT/DR-AO 2026                                                                                                                    1   \n \n \n \n                   THE ORIENTAL INSURANCE COMPANY LTD. \n                                           (A Govt. Of India Undertaking) \n          Corporate Office, Block-4, Plate-A, NBCC Office Complex,  \n                   Kidwai Nagar East, New Delhi - 110023 \n \n \nCIN : U66010DL1947GOI007158                                                              Website : www.orientalinsurance.org.in \n \nREF NO: OICL/RECRT/DR-AO 2026                                                                                           Date: 29.12.2026 \n \n \nRECRUITMENT OF 596 ADMINISTRATIVE OFFICERS (SCALE-I) IN \nTHE ORIENTAL INSURANCE COMPANY LIMITED \nThe Oriental Insurance Company Limited., a leading Public Sector General Insurance Company, invites \napplications for recruitment of 596 Officers (200 Generalist and 396 specialist) in Scale I cadre from open market. \nPlease note the Important Dates (Tentative): \nOn line Registration commences from 29.12.2026 \nLast Date for Online Registration 12.01.2027 \nPayment of Application fees 29th December, 2026, 6.30 PM onwards to \nmidnight of 12th January, 2027 (both days \ninclusive) \nTentative date of online Examination – \nPreliminary (Tier I) (Both for Generalist & \nSpecialist Officers) \n25th January, 2027 \nDownloading of call letters for examination \ncommences from \nTo be notified later \nTentative date of online Examination – \nMains(Tier II) (Both for Generalist & Specialist \nOfficers) \n7th March, 2027 \n \nCandidates should apply through On-Line mode only. No other means/mode of application will be \naccepted. \nVacancies: \nSl.No. STREAM TOTAL SC ST OBC EWS UR OUT OF WHICH PwBD  \n                a b c d & e \n1 GENERALIST 200 30 16 56 20 78 2 4 3 3 \n2 INSURANCE SPECIALIST 100 15 7 28 10 40 1 2 1 1 \n3 LEGAL SPECIALIST 55 9 4 15 6 21 0 0 1 0 \n4 MEDICAL SPECIALIST 30 5 2 8 3 12 0 0 0 0 \n5 DATA ANALYST 30 5 2 9 3 11 0 1 0 1 \n \n \n \nOICL/RECRT/DR-AO 2026                                                                                                                    2   \n6 ACCOUNTS SPECIALIST 10 2 1 3 1 3 0 0 0 0 \n7 I.T. SPECIALIST 22 4 1 6 2 9 0 1 1 0 \n8 ACTUARIAL SPECIALIST 15 2 1 4 2 6 0 0 0 0 \n9 AGRICULTURE SPECIALIST 10 1 1 3 1 4 0 0 0 0 \n10 \nRISK \nMANAGEMENT \n& FRAUD \nINVESTIGATION \nSPECIALIST \n15 2 1 4 1 7 0 0 0 1 \n11 \nFORENSIC \nSCIENCE \nSPECIALIST \n7 1 0 2 0 4 0 0 0 0 \n12 AUTOMOBILE ENGINEER 85 13 6 23 9 34 2 1 1 1 \n13 \nMARINE & \nAVIATION \nENGINEER \n7 0 0 1 0 6 0 0 0 0 \n14 \nRISK \nASSESSMENT \nENGINEER \n10 1 1 3 1 4 0 0 0 0 \n  TOTAL 596 90 43 165 59 239 5 9 7 7 \n \nIncluding Backlog Vacancies- PwBD(b-3, c-1, and d & e -1) and SC-01  \n \nAbbreviations stand for: UR: Un-reserved; OBC: Other Backward Classes; SC: Scheduled Caste; ST: Scheduled \nTribe; EWS: Economically Weaker Section; PwBD: Persons with Benchmark Disabilities; a: Blindness and Low \nVision; b: Deaf and Hard of Hearing; c: Locomotor Disability including Cerebral Palsy, Leprosy Cured, Dwarfism, \nAcid Attack Victims and Muscular Dystrophy; d: Autism, Intellectual Disability, Specific Learning Disability and \nMental Illness; e: Multiple Disabilities from amongst persons under clauses (a) to (d) including deaf-blindness; \nThe above vacancies are provisional and the Company reserves the right to vary the same according to the actual \nrequirements of the Company at the material time. \ni) Candidates belonging to OBC category but coming in the “CREAMY LAYER” are not entitled to OBC \nreservation and age relaxation. They should indicate their category as GENERAL. \nii) The reservation under various categories will be as per prevailing Government Guidelines at the time of \nfinalization of result. \niii)  Reservation for Economically Weaker Section (EWS) in recruitment is governed by Office Memorandum no. \n36039/1/2019-Estt (Res) dated 31.01.2019 of Department of Personnel & Training, Ministry of Personnel, \nPublic Grievance & Pensions, Government of India. \n \nDisclaimer: “EWS vacancies are tentative and subject to further directives of Government of India and outcome \nof any litigation. The appointment is provisional and is subject to the Income & Asset certificate being verified \nthrough the proper channels.” \n \nNote: Candidate should apply for any ONE discipline only. In case of multiple Applications (within the same \ndiscipline or across the disciplines) only the latest valid (completed) application will be retained and the \napplication fee / Intimation charges paid for the other motile registration(s) will stand forfeited. \n \nNationality \nA candidate applying for recruitment in the Company must be either- \n \n \n \nOICL/RECRT/DR-AO 2026                                                                                                                    3   \n(a) a citizen of India, or \n(b) a subject of Nepal, or \n(c) a subject of Bhutan, or \n(d) a Tibetan refugee who came over to India before 1st January, 1962 with the intention of permanently settling \nin India, or \n(e) a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka, East African countries of Kenya, \nUganda, the United Republic of Tanzania, Zambia, Malawi, Zaire, Ethiopia and Vietnam with the intention of \npermanently settling in India. \nProvided that a candidate belonging to categories (b), (c), (d) and (e) shall be a person in whose favour a \ncertificate of eligibility has been issued by the Government of India. \n \n \n1. Service Conditions \nThe service conditions will be applicable as per the prevalent rules of the Company from time to time. Selected \ncandidates on appointment may be posted or transferred to any place in India as may be decided by the Company \nas per requirement. \nThe minimum stay at the initial place of posting will be 3 years. Candidates selected under Specialist \nStream may be required to continue in the same specialization for a minimum period of 5 years or any \nfurther time as decided as per discretion of the Company. They will, however, continue to be eligible for \npromotions as per Company norms. \n \nPlease Note - candidates selected as Medical Specialist will not be entitled to any Non-Practicing \nAllowance (NPA). \n2. Probation \nA candidate appointed in the Officers’ cadre on regular pay rolls of the Company shall be on probation for a period \nof one year from the date of joining the duty. The probation period may be extended twice by a further period of six \nmonths at a time, stretching up to one year. \nDuring the probation period the Officers (except AO - Insurance Specialist) would be required to pass the non-life \n“Licentiate Examination” conducted by Insurance Institute of India. Only after passing the said examination the \nOfficer will be eligible for confirmation of his/her services in the Company. Failure to pass the said Examination \nwithin the extended probation period will render the officer liable to be terminated from service on expiry of the \nperiod so specified.   \nThe Company reserves the right to terminate the services of the candidate if found unsuitable at any time during \nthe probation period or the extended probation period without any notice or assigning any reason thereof. \n3. Guarantee Bond \nBefore joining as probationer, the selected candidates will be required to give an undertaking to serve the Company \nfor a minimum period of four years including the probation period. In the event of their resigning from the \nCompany before the expiry of the bond period, they will be liable to pay liquidated damages equivalent to one \nyear’s gross salary paid to them during the year of probation which could be proportionately reduced depending \non the length of service rendered. Besides, he/she will have to submit a st",
+        "evidence_excerpt": "ORIGINAL TITLE: OICL Administrative Officer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC / EWS : ₹ 1000/- For SC / ST/ PH : ₹ 250/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC / EWS : ₹ 1000/- For SC / ST/ PH : ₹ 250/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: OICL Administrative Officer Online Form 2027\nOverview: Application Fee For General / OBC / EWS : ₹ 1000/- For SC / ST/ PH : ₹ 250/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: OICL Administrative Officer (All India / Central)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC / EWS : ₹ 1000/\nApplication Fee (SC/ST/PH): For SC / ST/ PH : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 30 Years\nQualification Summary: Candidate must have a Graduate/Post Graduate in any stream from a recognized university.\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 30 Years\n\nEXISTING FEEGEN: For General / OBC / EWS : ₹ 1000/\n\nEXISTING FEESC: For SC / ST/ PH : ₹ 250/\n\nEXISTING APPLICATION_FEE:\nFor General / OBC / EWS : ₹ 1000/\nFor SC / ST/ PH : ₹ 250/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 30 Years\nOICL provides age relaxation for the Administrative Officer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nAdministrative Officer (Generalist) Candidate must have a Graduate/Post Graduate in any stream from a recognized university.\nCandidate must have a Graduate/Post Graduate in any stream from a recognized university.\nAdministrative Officer (Specialist) Candidate must have a Graduate/Post Graduate in a related subject from a recognized university.\nCandidate must have a Graduate/Post Graduate in a related subject from a recognized university.\n\nEXISTING SELECTION_PROCESS:\nTier-I Written Exam\nTier-II Written Exam\nPersonal Interview\nDocument Verification\nMedical Examination\n\nVERIFIED OFFICIAL PDF (https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf):\n \n \n \nOICL/RECRT/DR-AO 2026                                                                                                                    1   \n \n \n \n                   THE ORIENTAL INSURANCE COMPANY LTD. \n                                           (A Govt. Of India Undertaking) \n          Corporate Office, Block-4, Plate-A, NBCC Office Complex,  \n                   Kidwai Nagar East, New Delhi - 110023 \n \n \nCIN : U66010DL1947GOI007158                                                              Website : www.orientalinsurance.org.in \n \nREF NO: OICL/RECRT/DR-AO 2026                                                                                           Date: 29.12.2026 \n \n \nRECRUITMENT OF 596 ADMINISTRATIVE OFFICERS (SCALE-I) IN \nTHE ORIENTAL INSURANCE COMPANY LIMITED \nThe Oriental Insurance Company Limited., a leading Public Sector General Insurance Company, invites \napplications for recruitment of 596 Officers (200 Generalist and 396 specialist) in Scale I cadre from open market. \nPlease note the Important Dates (Tentative): \nOn line Registration commences from 29.12.2026 \nLast Date for Online Registration 12.01.2027 \nPayment of Application fees 29th December, 2026, 6.30 PM onwards to \nmidnight of 12th January, 2027 (both days \ninclusive) \nTentative date of online Examination – \nPreliminary (Tier I) (Both for Generalist & \nSpecialist Officers) \n25th January, 2027 \nDownloading of call letters for examination \ncommences from \nTo be notified later \nTentative date of online Examination – \nMains(Tier II) (Both for Generalist & Specialist \nOfficers) \n7th March, 2027 \n \nCandidates should apply through On-Line mode only. No other means/mode of application will be \naccepted. \nVacancies: \nSl.No. STREAM TOTAL SC ST OBC EWS UR OUT OF WHICH PwBD  \n                a b c d & e \n1 GENERALIST 200 30 16 56 20 78 2 4 3 3 \n2 INSURANCE SPECIALIST 100 15 7 28 10 40 1 2 1 1 \n3 LEGAL SPECIALIST 55 9 4 15 6 21 0 0 1 0 \n4 MEDICAL SPECIALIST 30 5 2 8 3 12 0 0 0 0 \n5 DATA ANALYST 30 5 2 9 3 11 0 1 0 1 \n \n \n \nOICL/RECRT/DR-AO 2026                                                                                                                    2   \n6 ACCOUNTS SPECIALIST 10 2 1 3 1 3 0 0 0 0 \n7 I.T. SPECIALIST 22 4 1 6 2 9 0 1 1 0 \n8 ACTUARIAL SPECIALIST 15 2 1 4 2 6 0 0 0 0 \n9 AGRICULTURE SPECIALIST 10 1 1 3 1 4 0 0 0 0 \n10 \nRISK \nMANAGEMENT \n& FRAUD \nINVESTIGATION \nSPECIALIST \n15 2 1 4 1 7 0 0 0 1 \n11 \nFORENSIC \nSCIENCE \nSPECIALIST \n7 1 0 2 0 4 0 0 0 0 \n12 AUTOMOBILE ENGINEER 85 13 6 23 9 34 2 1 1 1 \n13 \nMARINE & \nAVIATION \nENGINEER \n7 0 0 1 0 6 0 0 0 0 \n14 \nRISK \nASSESSMENT \nENGINEER \n10 1 1 3 1 4 0 0 0 0 \n  TOTAL 596 90 43 165 59 239 5 9 7 7 \n \nIncluding Backlog Vacancies- PwBD(b-3, c-1, and d & e -1) and SC-01  \n \nAbbreviations stand for: UR: Un-reserved; OBC: Other Backward Classes; SC: Scheduled Caste; ST: Scheduled \nTribe; EWS: Economically Weaker Section; PwBD: Persons with Benchmark Disabilities; a: Blindness and Low \nVision; b: Deaf and Hard of Hearing; c: Locomotor Disability including Cerebral Palsy, Leprosy Cured, Dwarfism, \nAcid Attack Victims and Muscular Dystrophy; d: Autism, Intellectual Disability, Specific Learning Disability and \nMental Illness; e: Multiple Disabilities from amongst persons under clauses (a) to (d) including deaf-blindness; \nThe above vacancies are provisional and the Company reserves the right to vary the same according to the actual \nrequirements of the Company at the material time. \ni) Candidates belonging to OBC category but coming in the “CREAMY LAYER” are not entitled to OBC \nreservation and age relaxation. They should indicate their category as GENERAL. \nii) The reservation under various categories will be as per prevailing Government Guidelines at the time of \nfinalization of result. \niii)  Reservation for Economically Weaker Section (EWS) in recruitment is governed by Office Memorandum no. \n36039/1/2019-Estt (Res) dated 31.01.2019 of Department of Personnel & Training, Ministry of Personnel, \nPublic Grievance & Pensions, Government of India. \n \nDisclaimer: “EWS vacancies are tentative and subject to further directives of Government of India and outcome \nof any litigation. The appointment is provisional and is subject to the Income & Asset certificate being verified \nthrough the proper channels.” \n \nNote: Candidate should apply for any ONE discipline only. In case of multiple Applications (within the same \ndiscipline or across the disciplines) only the latest valid (completed) application will be retained and the \napplication fee / Intimation charges paid for the other motile registration(s) will stand forfeited. \n \nNationality \nA candidate applying for recruitment in the Company must be either- \n \n \n \nOICL/RECRT/DR-AO 2026                                                                                                                    3   \n(a) a citizen of India, or \n(b) a subject of Nepal, or \n(c) a subject of Bhutan, or \n(d) a Tibetan refugee who came over to India before 1st January, 1962 with the intention of permanently settling \nin India, or \n(e) a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka, East African countries of Kenya, \nUganda, the United Republic of Tanzania, Zambia, Malawi, Zaire, Ethiopia and Vietnam with the intention of \npermanently settling in India. \nProvided that a candidate belonging to categories (b), (c), (d) and (e) shall be a person in whose favour a \ncertificate of eligibility has been issued by the Government of India. \n",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Banking",
           "Parsed official PDF (16000 chars)",
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "01 Jan 2027, 02:17:36 PM IST"
-      }
-    },
-    {
-      "id": "80d3e6c6d2ba",
-      "origin": "jobs_database",
-      "original_post": {
-        "id": "80d3e6c6d2ba",
-        "intent_signature": "78e3d6dca8__latest_jobs",
-        "title": "CRPF Paramedical Staff Online Form 2027",
-        "dept": "CRPF Paramedical Staff",
-        "category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "exam_field": "Railway",
-        "job_type": "Govt",
-        "sector": "govt_only",
-        "state": "all",
-        "state_name": "All India / Central",
-        "scope": "central",
-        "source": "SarkariResultMirror",
-        "status": "review",
-        "isVerified": false,
-        "qualityScore": 75,
-        "reviewReasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "needsOfficialLinkReview": false,
-        "isAutoPublished": true,
-        "adminSeen": false,
-        "releaseDate": "",
-        "notificationDate": "",
-        "applyStartDate": "",
-        "lastDate": "",
-        "feeLastDate": "",
-        "last_date_iso": "",
-        "datePostedIso": "2027-01-01",
-        "post_timestamp": 1798788551,
-        "isExpired": false,
-        "isExtended": false,
-        "isTodayLastDate": false,
-        "isClosingNear7Days": false,
-        "rightEndTag": "",
-        "rightEndBadgeHtml": "",
-        "rushScore": 80,
-        "isTrendingTop6": false,
-        "total_vacancy": "Various Posts",
-        "vacancy_number": 0,
-        "qual": "02",
-        "link": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
-        "updatedAt": "2027-01-01T12:59:31.740830+05:30",
-        "cf": "jobs_content_review.json"
-      },
-      "original_content": {
-        "overview": "",
-        "summary": "",
-        "unique_quote": "",
-        "pay_scale": "",
-        "feeGen": "",
-        "feeSc": "",
-        "ageLimitText": "",
-        "application_fee": [],
-        "age_criteria": [],
-        "eligibility_list": [],
-        "post_qual_rows": [],
-        "category_vacancy_rows": [],
-        "plain_short_description": "",
-        "exam_pattern_table": [
-          {
-            "subject": "1. General Intelligence & Reasoning",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Combined"
-          },
-          {
-            "subject": "2. General Knowledge & Current Affairs",
-            "qs": "25",
-            "marks": "25",
-            "duration": "90–120 Mins"
-          },
-          {
-            "subject": "3. Elementary Mathematics",
-            "qs": "25",
-            "marks": "25",
-            "duration": "(Written CBT/OMR)"
-          },
-          {
-            "subject": "4. English / Hindi Language (+ PET / PST)",
-            "qs": "25",
-            "marks": "25",
-            "duration": "Qualifying Ground"
-          }
-        ],
-        "exam_pattern_highlights": [
-          "Selection Architecture: Written Exam (CBT/OMR) + Physical Standard Test (PST) + Physical Efficiency Test (PET) + Medical & DV.",
-          "Physical & Medical Standards: Height, Chest, Running timing & Vision criteria strictly verified as per force rules."
-        ],
-        "syllabus_cards": [
-          {
-            "title": "1. ELEMENTARY MATHEMATICS",
-            "topics": [
-              "Number System, Average, Percentage, Ratio & Proportion",
-              "Profit & Loss, Discount, Simple & Compound Interest",
-              "Time & Work, Time-Speed-Distance & Mensuration",
-              "LCM-HCF, Simplification & Basic Data Tables"
-            ]
-          },
-          {
-            "title": "2. GENERAL INTELLIGENCE & REASONING",
-            "topics": [
-              "Analogy, Classification, Number & Letter Series",
-              "Coding-Decoding, Blood Relations & Direction Sense",
-              "Venn Diagrams, Dice, Mirror/Water Image & Paper Folding",
-              "Non-Verbal Pattern Completion & Syllogism"
-            ]
-          },
-          {
-            "title": "3. GENERAL KNOWLEDGE & DEFENCE AWARENESS",
-            "topics": [
-              "Indian Polity, Constitution, History & Geography",
-              "General Science (Physics, Chemistry, Biology Basics)",
-              "Defence Exercises, Ranks, Paramilitary Forces & National Security",
-              "Last 12 Months Current Affairs, Sports & Awards"
-            ]
-          },
-          {
-            "title": "4. LANGUAGE (HINDI / ENGLISH) & PHYSICAL PREP",
-            "topics": [
-              "Hindi/English Grammar: Sandhi, Samas, Muhavare / Error Spotting",
-              "Comprehension Passage, Synonyms, Antonyms & Vocabulary",
-              "PET: 1.6 km / 5 km Running, Long Jump, High Jump Standards",
-              "PST & Medical: Height, Chest Expansion, Eye-Sight & Flat-Foot Check"
-            ]
-          }
-        ],
-        "prep_checklist_cards": [
-          {
-            "title": "1. WRITTEN EXAM MATHS & REASONING",
-            "items": [
-              "Solve 25 Elementary Math + 25 Reasoning PYQ questions daily with timer",
-              "Master high-scoring Non-Verbal Reasoning & Number Series for near-100% score",
-              "Keep wrong questions logged for weekend revision"
-            ]
-          },
-          {
-            "title": "2. GK, DEFENCE & LANGUAGE MASTERY",
-            "items": [
-              "Revise Indian Polity, Modern History, Geography & Everyday Science daily",
-              "Practice 20 Hindi/English grammar & vocabulary questions every day",
-              "Cover Defence exercises, sports winners & last 12 months Current Affairs"
-            ]
-          },
-          {
-            "title": "3. DAILY MORNING PHYSICAL (PET / PST) ROUTINE",
-            "items": [
-              "Run timed 1.6 km / 5 km sessions 5 days a week to beat official cutoff time",
-              "Practice warm-up, breathing rhythm, push-ups, long jump & stamina drills",
-              "Stay hydrated and prevent shin splints/injuries before ground test"
-            ]
-          },
-          {
-            "title": "4. FULL MOCK & MEDICAL / DOC READINESS",
-            "items": [
-              "Attempt 1 full written mock test every 2 days under exam time pressure",
-              "Keep Domicile, Caste, NCC, EWS & 10th/12th original certificates ready",
-              "Verify vision & medical fitness standards mentioned in official notification"
-            ]
-          }
-        ],
-        "exam_archetype": "Police_Defence",
-        "dossier_post_specific_v2": true
-      },
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "CRPF Paramedical Staff Online Form 2027",
-        "organization": "CRPF Paramedical Staff Online",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "Various Posts",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "resolved_reasons": [],
-        "remaining_reasons": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: CRPF Paramedical Staff Online Form 2027",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 02:17:41 PM IST"
+        "repaired_at_ist": "01 Jan 2027, 04:17:28 PM IST"
       }
     }
   ]

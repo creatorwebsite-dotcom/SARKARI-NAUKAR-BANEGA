@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 02:18:03 PM IST",
+  "audited_at_ist": "01 Jan 2027, 04:17:54 PM IST",
   "dry_run": false,
   "items_audited": 8,
   "summary": {
@@ -9,9 +9,9 @@
       "7490d25f06c9"
     ],
     "held_in_review_count": 7,
-    "total_live_portal_posts": 178,
+    "total_live_portal_posts": 179,
     "part_counts": {
-      "part1_latest": 39,
+      "part1_latest": 40,
       "part2_results_admit": 107,
       "part3_keys_syl_adm": 32
     }
@@ -26,8 +26,8 @@
   ],
   "held_posts": [
     {
-      "id": "99027e54344a",
-      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "id": "c2ce45bedf37",
+      "title": "MPESB MP Police Constable Driver Online Form 2026",
       "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
@@ -35,12 +35,20 @@
       ]
     },
     {
-      "id": "de370a3477e3",
-      "title": "Indian Army SSC Technical 69th Men October 2027 Online Form",
+      "id": "80d3e6c6d2ba",
+      "title": "CRPF Paramedical Staff Online Form 2027",
       "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
         "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "99027e54344a",
+      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "score": 70,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF"
       ]
     },
     {
@@ -64,11 +72,10 @@
     {
       "id": "1df89d642d7a",
       "title": "MPPSC Pre 2027 Online Form",
-      "score": 20,
+      "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Insufficient Verified Official Details"
+        "Missing Verified Apply/Last Date"
       ]
     },
     {
@@ -77,16 +84,6 @@
       "score": 70,
       "blockers": [
         "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "80d3e6c6d2ba",
-      "title": "CRPF Paramedical Staff Online Form 2027",
-      "score": 20,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Insufficient Verified Official Details"
       ]
     }
   ]
