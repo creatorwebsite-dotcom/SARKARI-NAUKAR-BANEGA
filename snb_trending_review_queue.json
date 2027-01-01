@@ -1,20 +1,448 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 10:18:42 PM IST",
-  "last_synced_epoch_ms": 1798821431406,
+  "last_synced_ist": "02 Jan 2027, 12:08:43 AM IST",
+  "last_synced_epoch_ms": 1798828668335,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 89,
-  "added_this_run": 8,
+  "total_pending_review": 88,
+  "added_this_run": 6,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
     "skipped_live": 19,
-    "skipped_in_review": 19,
-    "skipped_blog": 2,
-    "skipped_processed": 56
+    "skipped_in_review": 17,
+    "skipped_blog": 3,
+    "skipped_processed": 61
   },
   "items": [
+    {
+      "id": "rev_8efca1d7a31307bd",
+      "trend_hash": "8efca1d7a31307bd",
+      "slug": "okdiscd-field-investigator-recruitment-2027-4-posts-apply-offline",
+      "title": "OKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "OKDISCD Field Investigator",
+      "state": "All India",
+      "short_summary": "OKDISCD Field Investigator Recruitment 2027 announces 4 posts with offline application mode.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "4",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://assamtourism.gov.in/Temple.php"
+        },
+        "official_links": [
+          {
+            "url": "https://assamtourism.gov.in/Temple.php",
+            "label": "Assam's Temples: Where History and Spirituality Meet",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://assamtourism.gov.in/index.php",
+            "label": "Home",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://assamtourism.gov.in/About-Us.php",
+            "label": "About Us",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://assamtourism.gov.in/yuvatourism.php",
+            "label": "Yuva Tourism",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://assamtourism.gov.in/Contact-Us.php",
+            "label": "Contact Us",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://assamtourism.gov.in/Download.php",
+            "label": "Download",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://assamtourism.gov.in/form.php",
+            "label": "Feedback",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 50,
+        "working_official_links_count": 7,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "OFFICIAL:assamtourism.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 12:06:26 AM IST",
+        "verified_epoch_ms": 1798828586847,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Official portal verified & parsed (assamtourism.gov.in)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 7 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+      }
+    },
+    {
+      "id": "rev_9395ada3ef43612c",
+      "trend_hash": "9395ada3ef43612c",
+      "slug": "upsssc-assistant-deputy-controller-recruitment-2027-notification-out-for-105-posts",
+      "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "UPSSSC",
+      "state": "Uttar Pradesh",
+      "short_summary": "UPSSSC has released the Assistant Deputy Controller Recruitment 2027 Notification for 105 Posts.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "105",
+      "post_classifications": [
+        "Assistant Deputy Controller"
+      ],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 12:06:33 AM IST",
+        "verified_epoch_ms": 1798828593277,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=up)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+      }
+    },
+    {
+      "id": "rev_8ad43887403eea04",
+      "trend_hash": "8ad43887403eea04",
+      "slug": "mht-cet-2027-admission-maharashtra-govt-tightens-minority-quota-rules-for-colleges",
+      "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Maharashtra Govt",
+      "state": "Maharashtra",
+      "short_summary": "Maharashtra Government tightens minority quota rules for colleges under MHT CET 2027 admission.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "rs 942",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "mahasarkar.co.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "fee:general_ur": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 60,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 12:06:49 AM IST",
+        "verified_epoch_ms": 1798828609219,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=maharashtra)",
+          "Harvested mahasarkar.co.in (8309 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/1 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+      }
+    },
+    {
+      "id": "rev_029d084b08d0750e",
+      "trend_hash": "029d084b08d0750e",
+      "slug": "nmc-proposes-ending-post-graduate-diploma-admissions-after-2026-27-makes-neet-pg-transition-prov",
+      "title": "NMC proposes ending post graduate diploma admissions after 2026-27, makes NEET-PG transition provision",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Avinashilingam Institute for Home Science and Higher Education for Women",
+      "state": "Tamil Nadu",
+      "short_summary": "Avinashilingam Institute for Home Science and Higher Education for Women released the November 2026 examination results for UG, PG, PG Diploma, and Ph.D. regular and arrear examinations on 22 December 2026.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "22 December 2026",
+        "apply_start_date": "",
+        "last_date": "31 December 2026",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [
+        "Undergraduate (UG)",
+        "Postgraduate (PG)",
+        "PG Diploma",
+        "Ph.D."
+      ],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://avinuty.ac.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://avinuty.ac.in/",
+            "label": "avinuty.ac.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://avinuty.ac.in/results",
+            "label": "Click Here",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 74,
+        "working_official_links_count": 2,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 60,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 12:07:12 AM IST",
+        "verified_epoch_ms": 1798828632966,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (10947 chars, 3 official links extracted)",
+          "Double-Verification consensus: 0/2 fields cross/official-verified",
+          "Verified 2 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+      }
+    },
     {
       "id": "rev_b326d2701a634ff8",
       "trend_hash": "b326d2701a634ff8",
@@ -6377,340 +6805,6 @@
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
         ]
       }
-    },
-    {
-      "id": "rev_151c687cdb1761e5",
-      "trend_hash": "151c687cdb1761e5",
-      "slug": "nits-cutoff-2026-for-b-tech-cse-computer-science-and-engineering",
-      "title": "NITs Cutoff 2026 for B.Tech CSE (Computer Science and Engineering)",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "NITs Cutoff 2026",
-      "state": "All India",
-      "short_summary": "NITs Cutoff 2026 for B.Tech CSE (Computer Science and Engineering) — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 50,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:16 AM IST",
-        "verified_epoch_ms": 1798742176526,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_fcf83ff55d40063d",
-      "trend_hash": "fcf83ff55d40063d",
-      "slug": "jee-main-exam-pattern-2027-out-for-paper-1-2-total-marks-no-of-questions",
-      "title": "JEE Main Exam Pattern 2027 Out for Paper 1 & 2 - Total Marks, No. of Questions",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "JEE Main Exam",
-      "state": "All India",
-      "short_summary": "JEE Main Exam Pattern 2027 Out for Paper 1 & 2 - Total Marks, No. of Questions — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:17 AM IST",
-        "verified_epoch_ms": 1798742177179,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_8d12db8d070bf1af",
-      "trend_hash": "8d12db8d070bf1af",
-      "slug": "iim-visakhapatnam-admission-policy-2027-29-out-check-cat-2026-cutoff-and-selection-criteria",
-      "title": "IIM Visakhapatnam Admission Policy 2027-29 OUT: Check CAT 2026 Cutoff and Selection Criteria",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "IIM Visakhapatnam Admission",
-      "state": "All India",
-      "short_summary": "IIM Visakhapatnam Admission Policy 2027-29 OUT: Check CAT 2026 Cutoff and Selection Criteria — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:17 AM IST",
-        "verified_epoch_ms": 1798742177827,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_ee69292c8fc9cd80",
-      "trend_hash": "ee69292c8fc9cd80",
-      "slug": "dsssb-nursing-officer-recruitment-2027-notification-out-for-1355-posts-apply-online",
-      "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "DSSSB",
-      "state": "All India",
-      "short_summary": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1355",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:47:08 PM IST",
-        "verified_epoch_ms": 1798741028896,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_8ed75bc3efe03f65",
-      "trend_hash": "8ed75bc3efe03f65",
-      "slug": "dsssb-recruitment-2027-notification-released-for-1-994-group-b-and-c-vacancies",
-      "title": "DSSSB Recruitment 2027: Notification released for 1,994 Group B and C vacancies",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Delhi Subordinate Services Selection Board",
-      "state": "All India",
-      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced 1,994 vacancies for various Group B and Group C posts under its 2027 recruitment drive vide Advertisement No. 07/2026.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "December 30, 2026",
-        "apply_start_date": "January 7, 2027",
-        "last_date": "February 5, 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1,994",
-      "post_classifications": [
-        "Group B",
-        "Group C"
-      ],
-      "eligibility": [
-        "Assistant Teacher (Nursery): Class 12 with at least 45% marks, along with a two-year Nursery Teacher Education Diploma/Certificate or B.Ed. (Nursery). Hindi at secondary level is also required.",
-        "PGT Computer Science: Relevant engineering, postgraduate or computer science qualification, with teaching experience wherever prescribed.",
-        "Music Teacher: Bachelor's degree with Music as a subject or an equivalent recognised music qualification.",
-        "Librarian: Relevant degree and qualification in Library Science, with additional requirements as specified in the notification.",
-        "Drawing Teacher: Prescribed diploma or degree in Drawing, Painting, Sculpture, Graphic Art or Fine Arts.",
-        "Nursing Officer: B.Sc Nursing, Post Basic B.Sc Nursing or GNM, subject to the prescribed registration and experience conditions.",
-        "Statistical Assistant: Relevant degree and subject-specific qualifications as mentioned in the recruitment rules."
-      ],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 50,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:47:19 PM IST",
-        "verified_epoch_ms": 1798741039479,
-        "trace": [
-          "Hop0 crawled source (11089 chars, 0 official links)",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B failed (BACKUP:gemini-flash-lite-latest HTTP 503)",
-          "Option B failed (BACKUP:gemini-2.5-flash-lite HTTP 404)",
-          "Option B Backup LLM succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6843,6 +6937,12 @@
     "19cbc7d370a6dce0": 1798821385,
     "e7490688b61d5a40": 1798821389,
     "f87f27ed74a9c610": 1798821427,
-    "3566cffe06f8ec53": 1798821430
+    "3566cffe06f8ec53": 1798821430,
+    "8efca1d7a31307bd": 1798828586,
+    "9395ada3ef43612c": 1798828593,
+    "6787a3f73a2c9ce9": 1798828601,
+    "8ad43887403eea04": 1798828609,
+    "029d084b08d0750e": 1798828632,
+    "2a16e494b1676d71": 1798828667
   }
 }
