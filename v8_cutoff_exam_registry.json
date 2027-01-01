@@ -3,7 +3,7 @@
   "retention_days": 20,
   "window_start_iso": "2026-12-12",
   "window_end_iso": "2027-01-01",
-  "last_synced_ist": "01 Jan 2027, 04:47:02 AM IST",
+  "last_synced_ist": "01 Jan 2027, 09:46:45 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -455,6 +455,31 @@
               "ur_cutoff": null,
               "locked": false,
               "updated_at_ist": "01 Jan 2027, 04:46:59 AM IST"
+            }
+          }
+        }
+      }
+    },
+    "slat_test_1_analysis_check_paper_difficulty_2027": {
+      "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
+      "exam_name": "Slat Test 1 Analysis Check Paper Difficulty 2027",
+      "exam_year": 2027,
+      "has_sectional_cutoff": null,
+      "dates": {
+        "2026-12-19": {
+          "display_date": "19 Dec 2026",
+          "expires_at_ist": "2027-01-08T23:59:59+05:30",
+          "shifts": {
+            "shift_1": {
+              "shift_no": 1,
+              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
+              "has_cutoffs": false,
+              "good_attempts": "45–50",
+              "sections_count": 5,
+              "sectional_cutoffs_count": 0,
+              "ur_cutoff": null,
+              "locked": false,
+              "updated_at_ist": "01 Jan 2027, 09:46:42 AM IST"
             }
           }
         }
