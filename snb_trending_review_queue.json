@@ -1,20 +1,596 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 12:18:06 AM IST",
-  "last_synced_epoch_ms": 1798828668335,
+  "last_synced_ist": "02 Jan 2027, 02:11:02 AM IST",
+  "last_synced_epoch_ms": 1798835904539,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 86,
-  "added_this_run": 6,
+  "total_pending_review": 84,
+  "added_this_run": 12,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
-    "total_trending_raw": 240,
-    "skipped_live": 19,
-    "skipped_in_review": 17,
-    "skipped_blog": 3,
-    "skipped_processed": 61
+    "total_trending_raw": 218,
+    "skipped_live": 12,
+    "skipped_in_review": 9,
+    "skipped_blog": 1,
+    "skipped_processed": 32
   },
   "items": [
+    {
+      "id": "rev_f5c9bad90c4fdf2c",
+      "trend_hash": "f5c9bad90c4fdf2c",
+      "slug": "wb-police-recruitment-2027-notification-out-for-11-056-constable-lady-constable-posts-check-vaca",
+      "title": "WB Police recruitment 2027: Notification out for 11,056 constable & lady constable posts; check vacancy & other details",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Uttar Pradesh Police Recruitment and Promotion Board, Lucknow",
+      "state": "Uttar Pradesh",
+      "short_summary": "Uttar Pradesh Police Recruitment and Promotion Board, Lucknow has announced Direct Recruitment–2026 for 2954 Constable Civil Police and Constable Special Security Force posts.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "10 December 2026",
+        "apply_start_date": "11-12-2026",
+        "last_date": "10 January 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "2954",
+      "post_classifications": [
+        "Constable Civil Police (Male/Female)",
+        "Constable Special Security Force (Male)"
+      ],
+      "eligibility": [
+        "Class 12 from a board established by law in India, or a Government-recognised equivalent"
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs. 500",
+        "obc_ews": "Rs. 500",
+        "sc_st_pwbd_female": "Rs. 400",
+        "payment_mode": "Online"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18 years",
+        "maximum_age": "Men: under 22 years; Women: under 25 years",
+        "age_as_on": "01-07-2026",
+        "obc_relaxation": "5 years",
+        "sc_st_relaxation": "5 years",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [
+        "document scrutiny"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED",
+          "fee:general_ur": "SINGLE_PORTAL_EXTRACTED",
+          "fee:obc_ews": "SINGLE_PORTAL_EXTRACTED",
+          "fee:sc_st_pwbd_female": "SINGLE_PORTAL_EXTRACTED",
+          "age:age_as_on": "SINGLE_PORTAL_EXTRACTED",
+          "age:obc_relaxation": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 58,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 02:06:09 AM IST",
+        "verified_epoch_ms": 1798835769339,
+        "trace": [
+          "Hop0 crawled source (3 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=wb)",
+          "Harvested freejobalert.com (27663 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/8 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
+      }
+    },
+    {
+      "id": "rev_791dc01a93bd3bdd",
+      "trend_hash": "791dc01a93bd3bdd",
+      "slug": "jkbose-12th-result-2026",
+      "title": "JKBOSE 12th Result 2026",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "JKBOSE",
+      "state": "All India",
+      "short_summary": "JKBOSE 12th Result 2026 on January 2; Education Minister Confirms Date, Check Steps by Roll Number",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "2026-01-02",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 42,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 02:06:16 AM IST",
+        "verified_epoch_ms": 1798835776240,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 75,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
+      }
+    },
+    {
+      "id": "rev_46e000e769a80487",
+      "trend_hash": "46e000e769a80487",
+      "slug": "bric-nabi-recruitment-2027-apply-online-for-5-scientist-d-scientist-c-posts",
+      "title": "BRIC-NABI Recruitment 2027 – Apply Online for 5 Scientist-D, Scientist-C Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "BRIC-NABI",
+      "state": "All India",
+      "short_summary": "BRIC-NABI has announced recruitment for 5 Scientist-D and Scientist-C posts in 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "5",
+      "post_classifications": [
+        "Scientist-D",
+        "Scientist-C"
+      ],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 02:06:26 AM IST",
+        "verified_epoch_ms": 1798835786998,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
+      }
+    },
+    {
+      "id": "rev_8e356641160a20d7",
+      "trend_hash": "8e356641160a20d7",
+      "slug": "mp-assistant-professor-recruitment-2027-notification-out-for-889-posts-check-subject-wise-vacanc",
+      "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "MP Assistant Professor",
+      "state": "All India",
+      "short_summary": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details official update.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "889",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://jntua.ac.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jntua.ac.in/notifications/6b067867ff0105a5a6189755",
+            "label": "Download JNTUA Assistant Professor Hall Ticket 2026 Notice",
+            "role": "admit_card_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jntua.ac.in/",
+            "label": "jntua.ac.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jntua.ac.in/category/Latest-News",
+            "label": "View JNTUA Latest News",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.mponline.gov.in/portal/",
+            "label": "MPOnline Portal | Official Citizen Services Portal - Govt of MP",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2027/SS27/Declaration.aspx",
+            "label": "Official Portal",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 50,
+        "working_official_links_count": 5,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com",
+          "OFFICIAL:mponline.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 02:07:58 AM IST",
+        "verified_epoch_ms": 1798835878331,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=mp)",
+          "Harvested freejobalert.com (7903 chars, 3 official links extracted)",
+          "Official portal verified & parsed (mponline.gov.in)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 5 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
+      }
+    },
+    {
+      "id": "rev_ba1df3b745d8af14",
+      "trend_hash": "ba1df3b745d8af14",
+      "slug": "neet-pg-2026-round-3-schedule-register-by-january-6",
+      "title": "NEET PG 2026 Round 3 Schedule: Register by January 6",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "NEET PG 2026",
+      "state": "All India",
+      "short_summary": "NEET PG 2026 Round 3 Schedule: Register by January 6.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "January 6",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 42,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "user.freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 02:08:09 AM IST",
+        "verified_epoch_ms": 1798835889580,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested user.freejobalert.com (2991 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
+      }
+    },
+    {
+      "id": "rev_9bd5387c6787be6f",
+      "trend_hash": "9bd5387c6787be6f",
+      "slug": "hssc-recruitment-2027-notification-out-for-11-317-vacancies-check-si-patwari-tgt-conductor-posts",
+      "title": "HSSC Recruitment 2027: Notification out for 11,317 vacancies, check SI, Patwari, TGT, conductor posts and application dates",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Haryana Staff Selection Commission (HSSC)",
+      "state": "All India",
+      "short_summary": "Haryana Staff Selection Commission (HSSC) has released the recruitment notification for 11,317 posts in different government departments of the state, covering Group C, teaching, healthcare, technical and other departmental posts.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "January 1, 2027",
+        "apply_start_date": "January 11, 2027",
+        "last_date": "January 23, 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "11,317",
+      "post_classifications": [
+        "TGT Teachers",
+        "Coaches and Accountants",
+        "Pharmacists, Ayurvedic Dispensers and others",
+        "Roadways Conductors",
+        "ITI Instructors",
+        "Auction Recorders",
+        "Canal Patwari",
+        "Haryana Police Sub-Inspector",
+        "Food and Supplies Department SI",
+        "Women Supervisors",
+        "Other posts"
+      ],
+      "eligibility": [
+        "Candidates must possess the degree, diploma or other qualification prescribed for their selected post.",
+        "Applicants must meet the prescribed age criteria.",
+        "Several Group C vacancies are linked to the Haryana CET Group C examination."
+      ],
+      "category_wise_fees": {
+        "general_ur": "rs 877",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://hssc.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://hssc.gov.in/",
+            "label": "hssc.gov.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 80,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 02:08:18 AM IST",
+        "verified_epoch_ms": 1798835898244,
+        "trace": [
+          "Hop0 crawled source (6819 chars, 1 official links)",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=haryana)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 1 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
+      }
+    },
     {
       "id": "rev_8efca1d7a31307bd",
       "trend_hash": "8efca1d7a31307bd",
@@ -6185,484 +6761,6 @@
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
         ]
       }
-    },
-    {
-      "id": "rev_0e62872c7d43cd11",
-      "trend_hash": "0e62872c7d43cd11",
-      "slug": "du-cuet-cut-off-2026-for-b-sc-courses-out-check-category-wise-cut-off-marks-for-du-colleges",
-      "title": "DU CUET Cut Off 2026 for B.Sc Courses (OUT): Check Category-Wise Cut Off Marks for DU Colleges",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "DU",
-      "state": "All India",
-      "short_summary": "DU CUET Cut Off 2026 for B.Sc Courses is out, featuring category-wise cut off marks for DU colleges.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:07 AM IST",
-        "verified_epoch_ms": 1798742167347,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_4a0da0acd03e4762",
-      "trend_hash": "4a0da0acd03e4762",
-      "slug": "jee-main-admit-card-2027",
-      "title": "JEE Main Admit Card 2027",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "primary_cta": "Download Admit Card / City Slip",
-      "organization": "National Testing Agency (NTA)",
-      "state": "All India",
-      "short_summary": "JEE Main Admit Card 2027 hall ticket release date is January 13, with a direct link available at jeemain.nta.nic.in.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "admit_card_date": "Jan 13",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "admit_card_url": "",
-          "notification_pdf_url": "",
-          "official_website": "https://jeemain.nta.nic.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://jeemain.nta.nic.in/",
-            "label": "Official Portal (jeemain.nta.nic.in)",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 52,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "total_posts"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:11 AM IST",
-        "verified_epoch_ms": 1798742171964,
-        "trace": [
-          "Verified 1 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_3f4cb352ec72d011",
-      "trend_hash": "3f4cb352ec72d011",
-      "slug": "cuet-du-second-cut-off-2026-out-check-college-wise-scores-for-ug-courses",
-      "title": "CUET DU Second Cut Off 2026 (OUT): Check College-Wise Scores for UG Courses",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "CUET DU Second",
-      "state": "All India",
-      "short_summary": "CUET DU Second Cut Off 2026 (OUT): Check College-Wise Scores for UG Courses — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:12 AM IST",
-        "verified_epoch_ms": 1798742172618,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_622926aeb63f8ca6",
-      "trend_hash": "622926aeb63f8ca6",
-      "slug": "up-sainik-school-admission-process-2027-28-how-to-apply-at-upsainikschool-org",
-      "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "UP Sainik School",
-      "state": "All India",
-      "short_summary": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:13 AM IST",
-        "verified_epoch_ms": 1798742173273,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_82dd8693da0ace4a",
-      "trend_hash": "82dd8693da0ace4a",
-      "slug": "bihar-deled-answer-key-2026-out-bsebdeled-com-steps-to-download-official-pdf",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "Bihar DElEd Answer",
-      "state": "All India",
-      "short_summary": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:13 AM IST",
-        "verified_epoch_ms": 1798742173924,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0c52409bc93d91b2",
-      "trend_hash": "0c52409bc93d91b2",
-      "slug": "total-registration-in-jee-main-2027-till-now-check-how-many-people-registered-for-jee",
-      "title": "Total Registration in JEE Main 2027 Till Now - Check How Many People Registered for JEE",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "Total Registration in",
-      "state": "All India",
-      "short_summary": "Total Registration in JEE Main 2027 Till Now - Check How Many People Registered for JEE — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 50,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:14 AM IST",
-        "verified_epoch_ms": 1798742174573,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_ba4765a586b9205c",
-      "trend_hash": "ba4765a586b9205c",
-      "slug": "nits-cutoff-2027-for-b-tech-cse-computer-science-and-engineering",
-      "title": "NITs Cutoff 2027 for B. Tech CSE (Computer Science and Engineering)",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "NITs Cutoff 2027",
-      "state": "All India",
-      "short_summary": "NITs Cutoff 2027 for B. Tech CSE (Computer Science and Engineering) — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 50,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:15 AM IST",
-        "verified_epoch_ms": 1798742175227,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_47b8738a27aada42",
-      "trend_hash": "47b8738a27aada42",
-      "slug": "icar-technical-assistant-recruitment-2026-1393-posts-last-date-extended",
-      "title": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "ICAR Technical Assistant",
-      "state": "All India",
-      "short_summary": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1393",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 50,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:15 AM IST",
-        "verified_epoch_ms": 1798742175875,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6801,6 +6899,18 @@
     "6787a3f73a2c9ce9": 1798828601,
     "8ad43887403eea04": 1798828609,
     "029d084b08d0750e": 1798828632,
-    "2a16e494b1676d71": 1798828667
+    "2a16e494b1676d71": 1798828667,
+    "c719c0e063bf31bb": 1798835745,
+    "f5c9bad90c4fdf2c": 1798835769,
+    "791dc01a93bd3bdd": 1798835776,
+    "76cbb7ea26e6348c": 1798835783,
+    "46e000e769a80487": 1798835786,
+    "7ad2d0766c1606e9": 1798835791,
+    "aea8f2c38e604944": 1798835799,
+    "8e356641160a20d7": 1798835878,
+    "8b82b11fa6f73608": 1798835885,
+    "ba1df3b745d8af14": 1798835889,
+    "9bd5387c6787be6f": 1798835898,
+    "1e02c40cb0c3f2ac": 1798835903
   }
 }
