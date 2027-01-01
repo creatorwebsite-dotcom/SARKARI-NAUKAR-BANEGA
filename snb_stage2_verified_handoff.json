@@ -1,114 +1,248 @@
 {
   "schema_version": "1.0",
   "stage": "STAGE1_TO_STAGE2_HANDOFF",
-  "generated_at_ist": "01 Jan 2027, 10:16:07 AM IST",
+  "generated_at_ist": "01 Jan 2027, 12:16:45 PM IST",
   "total_transferred": 8,
-  "stage1_fully_repaired": 0,
-  "quarantined_this_run": 0,
-  "remaining_review_backlog": 82,
+  "stage1_fully_repaired": 5,
+  "quarantined_this_run": 10,
+  "remaining_review_backlog": 111,
   "items": [
     {
-      "id": "rev_5f6daad16ab7e47d",
-      "origin": "trending_review",
+      "id": "e99398be16b4",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_5f6daad16ab7e47d",
-        "trend_hash": "5f6daad16ab7e47d",
-        "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket-pdf-date-wise",
-        "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
-        "category": "Admit Card",
-        "intent": "admit_card",
-        "primary_cta": "Download Admit Card / City Slip",
-        "organization": "RRB",
-        "state": "All India",
-        "short_summary": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "",
-        "post_classifications": [],
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "admit_card_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "total_posts",
-            "official_links"
-          ],
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "trend_score": 66,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 10:05:36 AM IST",
-          "verified_epoch_ms": 1798778136740,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-            "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-          ]
-        }
+        "id": "e99398be16b4",
+        "intent_signature": "abb3050457__answer_keys",
+        "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
+        "dept": "Jharkhand Teacher Eligibility Test JHTET",
+        "category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "exam_field": "Teaching",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "jharkhand",
+        "state_name": "Jharkhand",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783295,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Candidates must have 10+2 Intermediate / Senior Secondary (or equivalent) with at least 50% marks and must have passed or be appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) , or 10+2 with at least 45% marks with a 2-year Diploma in Elementary Education (as per NCTE 2002 norms) . Alternatively, candidates may have 10+2 with at least 50% marks and be appearing in the final year of a 4-year Bachelor of Elementary Education (B.El.Ed.) , or 10+2 with at least 50% marks and a 2-year Diploma in Education (Special Education) . Candidates with a Bachelor’s Degree (or equivalent) and passed or appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) are also eligible.",
+        "link": "https://jacexamportal.in/",
+        "updatedAt": "2027-01-01T11:31:35.145803+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
+      "original_content": {
+        "overview": "Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.",
+        "summary": "Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.",
+        "unique_quote": "🔍 [Jharkhand Teacher Eligibility Test JHTET Answe Response Sheet Audit]: Har ek sawal ka post-mortem karein, apna raw score janchein aur agle charan ke liye pedagogy, nep 2020 aur subject mastery se aane wali peedhi ke nirmata banein!",
+        "pay_scale": "",
+        "feeGen": "For General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)",
+        "feeSc": "For SC/ ST/ : ₹ 700/",
+        "ageLimitText": "As per Official Recruitment Rules",
+        "application_fee": [
+          "For General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)",
+          "For SC/ ST/ : ₹ 700/",
+          "For General/ BC/ EWS Candidates : ₹ 1500/- (For Both Paper)",
+          "For SC/ ST/ : ₹ 800/"
+        ],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Post Name Eligibility Criteria",
+          "How To Check & Download Jharkhand Teacher Eligibility Test JHTET Answer Key 2026",
+          "Find the notification or link related to Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 .",
+          "Look for the Jharkhand Teacher Eligibility Test JHTET Answer Key link in the answer key section.",
+          "Jharkhand Teacher Eligibility Test Online Form 2026 : Mode Of Selection",
+          "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 : Important Question"
+        ],
+        "post_qual_rows": [
+          [
+            "Primary Level Class 1-5",
+            "Candidates must have 10+2 Intermediate / Senior Secondary (or equivalent) with at least 50% marks and must have passed or be appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) , or 10+2 with at least 45% marks with a 2-year Diploma in Elementary Education (as per NCTE 2002 norms) . Alternatively, candidates may have 10+2 with at least 50% marks and be appearing in the final year of a 4-year Bachelor of Elementary Education (B.El.Ed.) , or 10+2 with at least 50% marks and a 2-year Diploma in Education (Special Education) . Candidates with a Bachelor’s Degree (or equivalent) and passed or appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) are also eligible.",
+            ""
+          ],
+          [
+            "Junior Level Class 6-8",
+            "Candidates must have a Bachelor’s Degree (or equivalent) and must have passed or be appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) , or a Bachelor’s Degree with at least 50% marks and passed or appearing in the final year of B.Ed. / L.T. / Shiksha Shastri (Regular) . Candidates with a Bachelor’s Degree with at least 45% marks and B.Ed. (as per NCTE norms) are also eligible. Alternatively, candidates who have 10+2 Intermediate / Senior Secondary (or equivalent) with at least 50% marks and are appearing in the final year of a 4-year Bachelor of Elementary Education (B.El.Ed.) , or a 4-year B.A./B.Sc.Ed or B.A.Ed/B.Sc.Ed program are eligible. Candidates with a Bachelor’s Degree with at least 50% marks and B.Ed. (Special Education) , or those having a Master’s Degree with at least 55% marks along with a 3-year integrated B.Ed.-M.Ed. course , are also eligible. For more details, candidates are advised to read the official notification carefully .",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out\nOverview: Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.\nOrganization / Board: Jharkhand Teacher Eligibility Test JHTET (Jharkhand)\nCategory: Answer Key | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 01 Nov 2026\nApplication Fee (Gen/OBC/EWS): For General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)\nApplication Fee (SC/ST/PH): For SC/ ST/ : ₹ 700/\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Candidates must have 10+2 Intermediate / Senior Secondary (or equivalent) with at least 50% marks and must have passed or be appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) , or 10+2 with at least 45% marks with a 2-year Diploma in Elementary Education (as per NCTE 2002 norms) . Alternatively, candidates may have 10+2 with at least 50% marks and be appearing in the final year of a 4-year Bachelor of Elementary Education (B.El.Ed.) , or 10+2 with at least 50% marks and a 2-year Diploma in Education (Special Education) . Candidates with a Bachelor’s Degree (or equivalent) and passed or appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) are also eligible.",
+        "selection_process": [
+          "Merit List Final Selection",
+          "Written Exam",
+          "Document Verification"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. Core Teaching Subject / Domain Specialization",
+            "qs": "80–100",
+            "marks": "80–100",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. Child Development, Pedagogy & NEP 2020",
+            "qs": "20–40",
+            "marks": "20–40",
+            "duration": "150–180 Mins"
+          },
+          {
+            "subject": "3. General Hindi / English, Reasoning & GK",
+            "qs": "40–60",
+            "marks": "40–60",
+            "duration": "(CBT / OMR)"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Objective Written Exam (CBT/OMR) followed by Demo Teaching / Interview (for KVS/NVS/Lecturer posts).",
+          "Focus Weightage: Subject Mastery + Pedagogy & NEP 2020 carry maximum selection weightage."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. CHILD DEVELOPMENT & PEDAGOGY",
+            "topics": [
+              "Growth & Development Theories (Piaget, Vygotsky, Kohlberg)",
+              "Inclusive Education, CWSN & Classroom Assessment (CCE)",
+              "NEP 2020, NCF 2023, RTE Act 2009 & Teaching Methodologies",
+              "Learning Disabilities, Motivation & School Leadership"
+            ]
+          },
+          {
+            "title": "2. CONCERNED SUBJECT SPECIALIZATION",
+            "topics": [
+              "NCERT Class 6–12 Core Subject Mastery (PRT/TGT/PGT Level)",
+              "Graduation / Post-Graduation Core Concepts (for PGT/Lecturer)",
+              "Subject Pedagogy, Lesson Planning & Practical Applications",
+              "Previous-Year KVS / NVS / DSSSB / State TET Subject Papers"
+            ]
+          },
+          {
+            "title": "3. LANGUAGE PROFICIENCY (ENGLISH & HINDI)",
+            "topics": [
+              "Reading Comprehension, Grammar & Sentence Correction",
+              "Synonyms, Antonyms, Idioms, Sandhi, Samas & Muhavare",
+              "Language Pedagogy & Classroom Communication Skills",
+              "Error Detection & Vocabulary Building"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS, REASONING & ICT",
+            "topics": [
+              "Education Sector Current Affairs, Awards & Schemes",
+              "Indian Polity, History, Geography & Environment",
+              "Basic Reasoning, Data Interpretation & Numerical Ability",
+              "ICT in Education, Smart Classrooms & Digital Tools"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. NCERT & SUBJECT MASTERY",
+            "items": [
+              "Revise 2 NCERT chapters daily of your concerned teaching subject",
+              "Solve 40 previous-year TGT/PGT/PRT subject-specific MCQs daily",
+              "Prepare concise concept sheets for numerical & theoretical topics"
+            ]
+          },
+          {
+            "title": "2. PEDAGOGY, NEP 2020 & RTE ACT",
+            "items": [
+              "Practice 25 Child Development & Pedagogy scenario questions daily",
+              "Memorize key provisions of NEP 2020, NCF & RTE Act 2009",
+              "Revise educational theorists and inclusive classroom strategies"
+            ]
+          },
+          {
+            "title": "3. LANGUAGES, REASONING & ICT",
+            "items": [
+              "Practice 15 Hindi + 15 English grammar/comprehension questions daily",
+              "Cover ICT digital education portals (DIKSHA, SWAYAM, PM e-VIDYA)",
+              "Revise Reasoning & Education Current Affairs"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & DEMO TEACHING PREP",
+            "items": [
+              "Attempt 1 full timed mock test every 2 days & analyze weak chapters",
+              "Practice 2 short 10-minute whiteboard demo lessons if Interview applies",
+              "Keep B.Ed./D.El.Ed., CTET/STET & Degree certificates ready"
+            ]
+          }
+        ],
+        "exam_archetype": "Teaching_Academic",
+        "dossier_post_specific_v2": true
+      },
       "skydive": {
-        "intent": "admit_card",
-        "db_category": "admit_cards",
-        "category_label": "Admit Card",
-        "primary_intent": "INTENT_ADMIT_CARD",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Railway",
+        "intent": "answer_key",
+        "db_category": "answer_keys",
+        "category_label": "Answer Key",
+        "primary_intent": "INTENT_ANSWER_KEY",
+        "live_cf": "jobs_content_keys_syl_adm.json",
+        "exam_field": "Teaching",
         "blueprint": {
-          "db_category": "admit_cards",
+          "db_category": "answer_keys",
           "allowed_dates": [
-            "notification_release_date",
-            "admit_card_date",
             "prelims_exam_date",
-            "mains_exam_date"
+            "mains_exam_date",
+            "answer_key_date",
+            "last_date"
           ],
           "need_apply_or_last_date": false,
           "include_fees": false,
           "include_age": false,
-          "include_vacancies": true,
+          "include_vacancies": false,
           "include_eligibility": false,
-          "include_dv_docs": true
+          "include_dv_docs": false
         }
       },
       "repaired": {
-        "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
-        "organization": "Railway Recruitment Board",
-        "state": "All India",
-        "short_summary": "Railway Recruitment Board has released the admit card for RRB NTPC UG 2027 exams.",
-        "qualification_summary": "",
-        "total_posts": "",
+        "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
+        "organization": "Jharkhand Academic Council",
+        "state": "Jharkhand",
+        "short_summary": "Jharkhand Academic Council has released the Answer Key for the Jharkhand Teacher Eligibility Test (JHTET) 2026.",
+        "qualification_summary": "Candidates must have 10+2 Intermediate / Senior Secondary or equivalent with required marks and Diploma in Elementary Education or equivalent as per rules.",
+        "total_posts": "Various Posts",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
-          "notification_release_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
+          "prelims_exam_date": "01 Nov 2026",
+          "mains_exam_date": "",
+          "answer_key_date": "",
+          "last_date": "20 July 2026"
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
+          "general_ur": "₹ 1300/-",
+          "obc_ews": "₹ 1300/-",
+          "sc_st_pwbd_female": "₹ 700",
           "payment_mode": ""
         },
         "category_wise_age_limit": {
@@ -120,287 +254,222 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
+        "best_official_url": "https://jacexamportal.in/",
+        "verified_links": [
+          {
+            "url": "https://jacexamportal.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
-          "important_dates",
-          "total_posts",
-          "official_links"
+          "Unverified Non-Official Domain"
         ],
         "resolved_reasons": [
-          "important_dates (Not Applicable for admit_card)",
-          "total_posts"
+          "Unverified Non-Official Domain"
         ],
-        "remaining_reasons": [
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out\n\nEXISTING OVERVIEW: Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.\n\nEXISTING SUMMARY: Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out\nOverview: Jharkhand Academic Council, Ranchi has released the Answer Key on its official website for the Jharkhand Teacher Eligibility Test (JHTET) 2026 . The exam was conducted on 01 November 2026. and the last date to submit the application form was 20 July 2026. Candidates can also check their Answer Key by using their Enrollment Number, Registration Number, or Date of Birth by logging into the portal. The direct link is provided below.\nOrganization / Board: Jharkhand Teacher Eligibility Test JHTET (Jharkhand)\nCategory: Answer Key | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 01 Nov 2026\nApplication Fee (Gen/OBC/EWS): For General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)\nApplication Fee (SC/ST/PH): For SC/ ST/ : ₹ 700/\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Candidates must have 10+2 Intermediate / Senior Secondary (or equivalent) with at least 50% marks and must have passed or be appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) , or 10+2 with at least 45% marks with a 2-year Diploma in Elementary Education (as per NCTE 2002 norms) . Alternatively, candidates may have 10+2 with at least 50% marks and be appearing in the final year of a 4-year Bachelor of Elementary Education (B.El.Ed.) , or 10+2 with at least 50% marks and a 2-year Diploma in Education (Special Education) . Candidates with a Bachelor’s Degree (or equivalent) and passed or appearing in the final year of a 2-year Diploma in Elementary Education (B.T.C. / D.El.Ed.) are also eligible.\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules\n\nEXISTING FEEGEN: For General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)\n\nEXISTING FEESC: For SC/ ST/ : ₹ 700/\n\nEXISTING APPLICATION_FEE:\nFor General/ BC/ EWS Candidates : ₹ 1300/- (For Paper I or Paper II Only)\nFor SC/ ST/ : ₹ 700/\nFor General/ BC/ EWS Candidates : ₹ 1500/- (For Both Paper)\nFor SC/ ST/ : ₹ 800/\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nHow To Check & Download Jharkhand Teacher Eligibility Test JHTET Answer Key 2026\nFind the notification or link related to Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 .\nLook for the Jharkhand Teacher Eligibility Test JHTET Answer Key link in the answer key section.\nJharkhand Teacher Eligibility Test Online Form 2026 : Mode Of Selection\nJharkhand Teacher Eligibility Test JHTET Answer Key 2026 : Important Question\n\nEXISTING SELECTION_PROCESS:\nMerit List Final Selection\nWritten Exam\nDocument Verification",
         "trace": [
-          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Railway",
-          "Stage1 OptionA failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Stage1 OptionA failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          "Skydive routed -> intent=answer_key, cat=answer_keys, field=Teaching",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:15:53 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 12:16:00 PM IST"
       }
     },
     {
-      "id": "rev_ff5cbe51577b7f91",
-      "origin": "trending_review",
+      "id": "cb0f6e89fef3",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_ff5cbe51577b7f91",
-        "trend_hash": "ff5cbe51577b7f91",
-        "slug": "iit-kharagpur-junior-research-fellow-recruitment-2027",
-        "title": "IIT Kharagpur Junior Research Fellow Recruitment 2027",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "IIT Kharagpur",
-        "state": "All India",
-        "short_summary": "IIT Kharagpur has released the notification for Junior Research Fellow Recruitment 2027.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "total_posts",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "trend_score": 66,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 10:05:41 AM IST",
-          "verified_epoch_ms": 1798778141443,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-          ]
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
+        "id": "cb0f6e89fef3",
+        "intent_signature": "3836b5bfc9__latest_jobs",
+        "title": "UKPSC Junior Engineer Online Form 2027",
+        "dept": "UKPSC Junior Engineer",
+        "category": "latest_jobs",
         "category_label": "Latest Jobs",
         "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
         "exam_field": "Technical_PSU",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783294,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "08",
+        "link": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
+        "updatedAt": "2027-01-01T11:31:52.346541+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "repaired": {
-        "title": "IIT Kharagpur Junior Research Fellow Recruitment 2027",
-        "organization": "IIT Kharagpur",
-        "state": "All India",
-        "short_summary": "IIT Kharagpur has released the notification for Junior Research Fellow Recruitment 2027.",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
-        "original_reasons": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
+      "original_content": {
+        "overview": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🚀 [UKPSC Junior Engineer Selection Blueprint]: Aaj hi apna form samay se pehle submit karein aur 90-Day Roadmap ke sath domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
+        "pay_scale": "",
+        "feeGen": "For General / OBC (Uttarakhand) : ₹ 316.36/",
+        "feeSc": "For SC / ST : ₹ 166.36 /",
+        "ageLimitText": "Minimum Age : 18 – 21 Years | Maximum Age : 42 Years",
+        "application_fee": [
+          "For General / OBC (Uttarakhand) : ₹ 316.36/",
+          "For SC / ST : ₹ 166.36 /",
+          "For PH Candidates : ₹ 166.36/"
         ],
-        "resolved_reasons": [
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
+        "age_criteria": [
+          "Minimum Age : 18 – 21 Years",
+          "Maximum Age : 42 Years",
+          "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
         ],
-        "remaining_reasons": [
-          "important_dates",
-          "official_links"
+        "eligibility_list": [
+          "Post Name Eligibility Criteria",
+          "UKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
+          "Candidates must haves a Diploma in Related Engineering Stream ."
         ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: IIT Kharagpur Junior Research Fellow Recruitment 2027",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Technical_PSU",
-          "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:15:57 AM IST"
-      }
-    },
-    {
-      "id": "rev_b02f0902332089e1",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_b02f0902332089e1",
-        "trend_hash": "b02f0902332089e1",
-        "slug": "ukpsc-recruitment-2027-563-je-ae-ro-aro-posts",
-        "title": "UKPSC Recruitment 2027: 563 JE, AE, RO ARO Posts",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "UKPSC",
-        "state": "All India",
-        "short_summary": "UKPSC Recruitment 2027 for 563 JE, AE, RO ARO Posts",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "563",
-        "post_classifications": [
-          "JE",
-          "AE",
-          "RO ARO"
-        ],
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "trend_score": 60,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 10:05:44 AM IST",
-          "verified_epoch_ms": 1798778144896,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        "post_qual_rows": [
+          [
+            "UKPSC Junior Engineer",
+            "Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.",
+            ""
           ]
-        }
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08",
+        "selection_process": [
+          "Written Exam",
+          "Document Verification",
+          "Medical Examination"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. Core Technical / Trade / Engineering Discipline",
+            "qs": "70–100",
+            "marks": "70–100",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Aptitude, Reasoning & General Awareness",
+            "qs": "30–50",
+            "marks": "30–50",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "Skill / Trade Test or Merit Screening",
+            "qs": "Practical",
+            "marks": "Qualifying / Merit",
+            "duration": "As Notified"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Selection Mode: Online Technical CBT (or ITI/Diploma Merit + Trade Test for Apprentice posts) followed by DV & Medical.",
+          "Core Weightage: 65%–75% questions come directly from Engineering / Diploma / ITI Trade fundamentals."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. CORE TECHNICAL / ENGINEERING / TRADE",
+            "topics": [
+              "Core Trade / Branch Fundamentals (Electrical, Mech, Civil, ECE, CS)",
+              "Standard Formulas, Circuit/Machine/Structural Principles",
+              "Workshop Practice, Safety Standards, Instruments & Measurements",
+              "Industrial Codes, Maintenance & Troubleshooting Concepts"
+            ]
+          },
+          {
+            "title": "2. QUANTITATIVE APTITUDE & NUMERICALS",
+            "topics": [
+              "Ratio, Percentage, Average, Profit-Loss & Mensuration",
+              "Time-Work, Speed-Distance & Algebraic Simplification",
+              "Unit Conversions, Engineering Mathematics & Data Graphs",
+              "Fast Numerical Estimation without Calculator"
+            ]
+          },
+          {
+            "title": "3. LOGICAL & ANALYTICAL REASONING",
+            "topics": [
+              "Number & Letter Series, Coding-Decoding & Analogy",
+              "Syllogism, Blood Relations, Direction & Spatial Figures",
+              "Data Sufficiency, Seating & Non-Verbal Reasoning",
+              "Analytical Problem Solving under Time Pressure"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & PSU KNOWLEDGE",
+            "topics": [
+              "Current Affairs (Energy, Infrastructure, Tech & PSUs)",
+              "Indian Polity, Geography, Economy & General Science",
+              "Company/PSU Profile, Industrial Safety & Environment",
+              "Basic English Comprehension & Technical Vocabulary"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. CORE TRADE / BRANCH CONCEPT DRILL",
+            "items": [
+              "Revise 2 core technical chapters & formula sheets from your discipline daily",
+              "Solve 50 previous-year PSU / SSC JE / ITI Trade objective questions daily",
+              "Maintain a dedicated formula & standard-values pocket notebook"
+            ]
+          },
+          {
+            "title": "2. TECHNICAL NUMERICALS & DIAGRAMS",
+            "items": [
+              "Practice unit conversions, circuit/machine diagrams & quick numericals",
+              "Revise workshop tools, safety norms & measuring instruments",
+              "Focus on high-repeat concepts from past PSU / RRB JE papers"
+            ]
+          },
+          {
+            "title": "3. NON-TECH APTITUDE, REASONING & GK",
+            "items": [
+              "Solve 20 Aptitude + 20 Reasoning questions daily for quick non-tech marks",
+              "Revise last 6 months Science, Tech & Infrastructure Current Affairs",
+              "Practice basic English grammar & comprehension"
+            ]
+          },
+          {
+            "title": "4. TIMED CBT MOCK & TRADE TEST PREP",
+            "items": [
+              "Take 1 full Technical + Non-Tech mock test every 2 days",
+              "Review wrong technical concepts immediately from standard reference books",
+              "Keep ITI/Diploma/B.Tech & NAPS/NATS Apprentice portal registration updated"
+            ]
+          }
+        ],
+        "exam_archetype": "Technical_PSU_Apprentice",
+        "dossier_post_specific_v2": true
       },
-      "original_content": {},
       "skydive": {
         "intent": "latest_job",
         "db_category": "latest_jobs",
@@ -428,18 +497,18 @@
         }
       },
       "repaired": {
-        "title": "UKPSC Recruitment 2027: 563 JE, AE, RO ARO Posts",
+        "title": "UKPSC Junior Engineer Online Form 2027",
         "organization": "UKPSC",
         "state": "Uttarakhand",
-        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has announced recruitment for 563 JE, AE, and RO ARO posts.",
-        "qualification_summary": "",
-        "total_posts": "563",
+        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has released the notification for Junior Engineer Recruitment 2027. Eligible candidates can apply online.",
+        "qualification_summary": "Diploma in Related Engineering Stream",
+        "total_posts": "Various Posts",
         "post_classifications": [
-          "JE",
-          "AE",
-          "RO ARO"
+          "Junior Engineer"
         ],
-        "eligibility": [],
+        "eligibility": [
+          "Candidates must have a Diploma in Related Engineering Stream."
+        ],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
@@ -451,14 +520,14 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 316.36/-",
+          "obc_ews": "₹ 316.36/-",
+          "sc_st_pwbd_female": "₹ 166.36 /",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "18 – 21 Years",
+          "maximum_age": "42 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -472,113 +541,217 @@
       "stage1_meta": {
         "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
         "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
+        "resolved_reasons": [],
         "remaining_reasons": [
-          "important_dates",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Recruitment 2027: 563 JE, AE, RO ARO Posts",
+        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Junior Engineer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: UKPSC Junior Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Junior Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 08\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\n\nEXISTING FEEGEN: For General / OBC (Uttarakhand) : ₹ 316.36/\n\nEXISTING FEESC: For SC / ST : ₹ 166.36 /\n\nEXISTING APPLICATION_FEE:\nFor General / OBC (Uttarakhand) : ₹ 316.36/\nFor SC / ST : ₹ 166.36 /\nFor PH Candidates : ₹ 166.36/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 21 Years\nMaximum Age : 42 Years\nUKPSC provides age relaxation for the Junior Engineer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nUKPSC Junior Engineer Candidates must haves a Diploma in Related Engineering Stream . Check Full Vacancy Details on official notification.\nCandidates must haves a Diploma in Related Engineering Stream .\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
+          "Stage1 OptionA failed (PRIMARY:gemini-flash-lite-latest HTTP 503)",
+          "Stage1 OptionA failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
           "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:16:00 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 12:16:12 PM IST"
       }
     },
     {
-      "id": "rev_0112148e16347b7a",
-      "origin": "trending_review",
+      "id": "7490d25f06c9",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_0112148e16347b7a",
-        "trend_hash": "0112148e16347b7a",
-        "slug": "wbpsc-school-si-recruitment-2027",
-        "title": "WBPSC School SI Recruitment 2027",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "WBPSC",
-        "state": "All India",
-        "short_summary": "WBPSC School SI Recruitment 2027 for 296 Posts, No Fee",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "296",
-        "post_classifications": [],
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "No Fee",
-          "obc_ews": "No Fee",
-          "sc_st_pwbd_female": "No Fee",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "eligibility",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "trend_score": 60,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 10:05:49 AM IST",
-          "verified_epoch_ms": 1798778149037,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-          ]
-        }
+        "id": "7490d25f06c9",
+        "intent_signature": "3af3cd8b48__latest_jobs",
+        "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+        "dept": "Railway RRC WR Apprentice",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Railway",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783293,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 118,
+        "isTrendingTop6": false,
+        "total_vacancy": "6473 Posts",
+        "vacancy_number": 6473,
+        "qual": "2631",
+        "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "updatedAt": "2027-01-01T11:31:50.283491+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
+      "original_content": {
+        "overview": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "⚡ [Railway RRC WR Apprentice (6473 Posts) (6473 Posts) Sankalp]: Yeh sirf ek notification nahi, aapke parivar ke sapno ka Appointment Letter hai—multi-shift normalization mein 85+ raw score lane ke liye aaj se roz timed cbt practice karein!",
+        "pay_scale": "",
+        "feeGen": "For General/ OBC/ EWS : ₹ 100/",
+        "feeSc": "For SC/ ST/ PwBD/ Women : ₹ 00/",
+        "ageLimitText": "Minimum Age : 15 Year | Maximum Age : 24 Year",
+        "application_fee": [
+          "For General/ OBC/ EWS : ₹ 100/",
+          "For SC/ ST/ PwBD/ Women : ₹ 00/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 15 Year",
+          "Maximum Age : 24 Year",
+          "Railway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations."
+        ],
+        "eligibility_list": [
+          "Railway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.",
+          "Post Name Eligibility Criteria",
+          "RRC WR Mumbai Apprentice Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+          "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade."
+        ],
+        "post_qual_rows": [
+          [
+            "RRC WR Mumbai Apprentice",
+            "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: Railway RRC WR Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: 6473 Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PwBD/ Women : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 2631",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Awareness & General Science",
+            "qs": "40",
+            "marks": "40",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. Mathematics (Arithmetic & Elementary)",
+            "qs": "30",
+            "marks": "30",
+            "duration": "90 Minutes"
+          },
+          {
+            "subject": "3. General Intelligence & Reasoning",
+            "qs": "30",
+            "marks": "30",
+            "duration": "(1.5 Hours)"
+          },
+          {
+            "subject": "Total (CBT-1 / Screening Stage)",
+            "qs": "100",
+            "marks": "100",
+            "duration": "90 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Multi-Shift Computer Based Test (CBT-1 / CBT-2) with Percentile / Shift Normalization.",
+          "Negative Marking: 1/3rd (0.33) mark deducted for every wrong answer — high accuracy is crucial."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. MATHEMATICS (RRB CBT LEVEL)",
+            "topics": [
+              "Number System, Decimals, Fractions, LCM & HCF",
+              "Ratio & Proportion, Percentage, Mensuration & Time-Work",
+              "Time-Distance, Train Problems, SI & CI, Profit & Loss",
+              "Elementary Algebra, Geometry, Trigonometry & Statistics"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Analogies, Number & Alphabetical Series, Coding-Decoding",
+              "Mathematical Operations, Syllogism, Venn Diagrams & Data Sufficiency",
+              "Statement-Conclusion, Decision Making & Analytical Reasoning",
+              "Blood Relations, Direction Sense & Mirror/Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. GENERAL SCIENCE (NCERT CLASS 9–10)",
+            "topics": [
+              "Physics: Motion, Laws, Optics, Electricity, Units & Magnetism",
+              "Chemistry: Periodic Table, Acids-Bases, Metals, Carbon & Reactions",
+              "Biology: Human Systems, Vitamins, Diseases, Plant Kingdom & Cell",
+              "Space Tech (ISRO), Environment & Everyday Scientific Applications"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & RAILWAY GK",
+            "topics": [
+              "Last 12 Months National & International Current Affairs",
+              "Indian History, Freedom Struggle, Polity & Geography",
+              "Indian Railways Zones, Heritage, Transport & Govt Schemes",
+              "Sports, Awards, Books, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. NCERT SCIENCE & GENERAL AWARENESS",
+            "items": [
+              "Read 1 NCERT Class 9–10 Science chapter daily (Physics numericals + Biology facts)",
+              "Revise Railway-favorite Static GK (Articles, National Parks, Folk Dances, Zones)",
+              "Practice 40 RRB PYQ GA/Science questions daily to master repeat trends"
+            ]
+          },
+          {
+            "title": "2. ARITHMETIC & RAILWAY MATHS",
+            "items": [
+              "Solve 30 chapter-wise RRB NTPC / Group D / ALP previous-year math questions daily",
+              "Focus on Mensuration formulas, Trigonometry identities & Train/Time-Work shortcuts",
+              "Eliminate silly calculation mistakes to avoid heavy 1/3rd negative marking"
+            ]
+          },
+          {
+            "title": "3. HIGH-ACCURACY REASONING DRILL",
+            "items": [
+              "Practice 25 Reasoning questions (Series, Coding, Syllogism, Statement-Conclusion) daily",
+              "Target 95%+ accuracy in Reasoning within 20 minutes",
+              "Review Seating Arrangement & Puzzle variations asked in RRB CBT-2"
+            ]
+          },
+          {
+            "title": "4. CBT MOCK & SKILL / PET PREP",
+            "items": [
+              "Take 1 full 90-minute CBT mock test every alternate day & track percentile",
+              "Maintain an error notebook for wrong Science & Math concepts",
+              "If post includes CBAT / Typing / PET: dedicate 30 mins daily to skill/fitness prep"
+            ]
+          }
+        ],
+        "exam_archetype": "Railway_RRB",
+        "dossier_post_specific_v2": true
+      },
       "skydive": {
         "intent": "latest_job",
         "db_category": "latest_jobs",
         "category_label": "Latest Jobs",
         "primary_intent": "INTENT_APPLY",
         "live_cf": "jobs_content_latest.json",
-        "exam_field": "Police_Defence",
+        "exam_field": "Railway",
         "blueprint": {
           "db_category": "latest_jobs",
           "allowed_dates": [
@@ -599,14 +772,317 @@
         }
       },
       "repaired": {
-        "title": "WBPSC School SI Recruitment 2027",
-        "organization": "West Bengal Public Service Commission",
-        "state": "West Bengal",
-        "short_summary": "West Bengal Public Service Commission (WBPSC) has released the notification for School SI Recruitment 2027.",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
+        "title": "Railway RRC WR Apprentice Online Form 2027",
+        "organization": "Western Railway (RRC WR)",
+        "state": "All India",
+        "short_summary": "Western Railway Railway Recruitment Cell (RRC WR) has invited online applications for the engagement of Act Apprentices under the Apprentices Act, 1961 for the year 2026-27 across various divisions and workshops for 6,473 posts.",
+        "qualification_summary": "Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade from a recognized Board/Institution.",
+        "total_posts": "6473",
+        "post_classifications": [
+          "Fitter",
+          "Welder",
+          "Turner",
+          "Machinist",
+          "Carpenter",
+          "Painter (General)",
+          "Diesel Mechanic",
+          "Mechanic (Motor Vehicle)",
+          "COPA",
+          "Electrician",
+          "Electronics Mechanic",
+          "Wireman"
+        ],
+        "eligibility": [
+          "Candidate must have passed Class 10th examination or its equivalent (under 10+2 examination system) with minimum 50% marks from a recognized Board.",
+          "Candidate must possess ITI certificate in the relevant trade affiliated to NCVT/SCVT."
+        ],
+        "important_dates": {
+          "notification_release_date": "23/12/2026",
+          "apply_start_date": "24/12/2026",
+          "last_date": "23/01/2027",
+          "extended_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "₹ 100/-",
+          "obc_ews": "₹ 100/-",
+          "sc_st_pwbd_female": "₹ 00/-",
+          "payment_mode": "Online"
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "15 Years",
+          "maximum_age": "24 Years",
+          "age_as_on": "23/01/2027",
+          "obc_relaxation": "03 Years",
+          "sc_st_relaxation": "05 Years",
+          "pwbd_relaxation": "10 Years"
+        },
+        "document_verification_requirements": [
+          "Class 10th Marksheet and Certificate",
+          "ITI Certificate and Marksheet",
+          "Caste Certificate (SC/ST/OBC-NCL with Income/Non-Creamy Layer declaration as applicable)",
+          "Discharge Certificate / Service Certificate for Ex-Servicemen and wards",
+          "PwBD Certificate"
+        ],
+        "best_official_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "verified_links": [],
+        "verified_pdfs": [
+          {
+            "url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
+        "original_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "resolved_reasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\n\nEXISTING OVERVIEW: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: Railway RRC WR Apprentice Online Form 2027 (6473 Posts)\nOverview: Application Fee For General/ OBC/ EWS : ₹ 100/- For SC/ ST/ PwBD/ Women : ₹ 00/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: Railway RRC WR Apprentice (All India / Central)\nCategory: Latest Jobs | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: 6473 Posts\nApplication Fee (Gen/OBC/EWS): For General/ OBC/ EWS : ₹ 100/\nApplication Fee (SC/ST/PH): For SC/ ST/ PwBD/ Women : ₹ 00/\nAge Limit: Minimum Age : 15 Year | Maximum Age : 24 Year\nQualification Summary: 2631\n\nEXISTING AGELIMITTEXT: Minimum Age : 15 Year | Maximum Age : 24 Year\n\nEXISTING FEEGEN: For General/ OBC/ EWS : ₹ 100/\n\nEXISTING FEESC: For SC/ ST/ PwBD/ Women : ₹ 00/\n\nEXISTING APPLICATION_FEE:\nFor General/ OBC/ EWS : ₹ 100/\nFor SC/ ST/ PwBD/ Women : ₹ 00/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 15 Year\nMaximum Age : 24 Year\nRailway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nRailway provides age relaxation for the Railway RRC WR Mumbai Apprentice position as per their regulations.\nPost Name Eligibility Criteria\nRRC WR Mumbai Apprentice Candidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\nCandidates must have passed Class 10th (High School) with at least 50% marks and hold an ITI certificate in the relevant trade.\n\nVERIFIED OFFICIAL PDF (https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf):\n \n GOVERNMENT OF INDIA \nMINISTRY OF RAILWAY \nWESTERN RAILWAY \nRAILWAY RECRUITMENT CELL \nPARCEL DEPOT, ALIBHAI PREMJI ROAD, GRANT \nROAD (EAST), MUMBAI – 400 007. \nWebsite : https://www.rrc-wr.com \n \nĤͧश¢ुओं कȧ ǓनयुिÈत \nअͬधसूचना संÉया : RRC/WR/02/2026 Apprentice Ǒदनांक : 23/12/2026 \nऑनलाइन आवेदन Ĥारंभ होने कȧ Ǔतͬथ एवं समय  24/12/2026 @ 11.00 hrs. \nऑनलाइन आवेदन समाÜत होने कȧ Ǔतͬथ एवं समय 23/01/2027 @ 17.00 hrs. \n मह×वपूण[:- \n कृपया इस अͬधसूचना मɅ Ǒदए गए सभी Ǔनदȶशɉ को Úयानपूव[क पढ़Ʌ तथा ऑनलाइन आवेदन पğ भरने से पूव[ यह \nसुǓनिæचत कर लɅ ͩक आप सभी पाğता शतɟ को पूरा करते हɇ। ऑनलाइन आवेदन Ĥèतुत करने हेतु ͪवèतृत Ǒदशा-Ǔनदȶश \nRRC-WR कȧ वेबसाइट www.rrc-wr.com पर उपलÞध हɇ। \n अßयͬथ[यɉ को ͸ढ़तापूव[क सलाह दȣ जाती है ͩक वे अंǓतम Ǔतͬथ कȧ Ĥती¢ा न करते हुए अपना ऑनलाइन आवेदन \nसमय रहते Ĥèतुत करɅ ताͩक वेबसाइट पर अͬधक लोड के कारण होने वालȣ संभाͪवत समèयाओं से बचा जा सके। \n यǑद ͩकसी अßयथȸ के पास वैध åयिÈतगत ई-मेल आईडी नहȣं है, तो आवेदन करने से पूव[ वह एक ई-मेल आईडी बना \nले। यह ई-मेल आईडी संपूण[ भतȸ/Ǔनयोजन ĤͩĐया के दौरान सͩĐय रहनी चाǑहए। \n यह पिæचम रेलवे ɮवारा अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ ǓनयुिÈत \nहेतु एक कɅ ġȣकृत अͬधसूचना है। ऑनलाइन आवेदन ĤाÜत करने हेतु रेलवे भतȸ Ĥकोçठ, पिæचम रेलवे को नोडल एजɅसी \nनाͧमत ͩकया गया है। \n आवेदन केवल ऑनलाइन माÚयम से RRC-WR कȧ वेबसाइट www.rrc-wr.com के माÚयम से हȣ èवीकार ͩकए जाएंगे। \n अßयथȸ कȧ उàमीदवारȣ केवल ऑनलाइन आवेदन पğ मɅ दȣ गई जानकारȣ के आधार पर ͪवचाराथ[ लȣ जाएगी। दèतावेज \nस×यापन संबंͬधत मंडलɉ एवं कारखानɉ ɮवारा ͩकया जाएगा। \n ओपन माकȶट लेवल-1 पदɉ के (वेतनमान ₹18,000 – ₹56,900) पर Ĥ×य¢ भतȸ के मामले मɅ, रेलवे ĤǓतçठानɉ मɅ \nअĤɅǑटस Ĥͧश¢ण (CCAA) पूण[ कर चुके तथा राçĚȣय अĤɅǑटस Ĥमाणपğ (NAC) धारक अßयͬथ[यɉ को RRB/RRC ɮवारा \nǓनधा[ǐरत पाğता शतɟ के अधीन कुल ǐरिÈतयɉ के 20% तक Ĥाथͧमकता Ĥदान कȧ जाएगी। \n पिæचम रेलवे, अĤɅǑटस अͬधǓनयम, 1961 के अंतग[त वष[ 2026-27 हेतु अपने ͪवͧभÛन मंडलɉ एवं कारखानɉ मɅ अͬधसूͬचत \n6,473 ǐरिÈतयɉ के ͪवǽɮध ǓनǑद[çट Ěेडो (Trades) मɅ Ĥͧश¢ण हेतु अͬधǓनयͧमत Ĥͧश¢ुओं (Act Apprentices) कȧ \nǓनयुिÈत के ͧलए इÍछु क अßयͬथ[यɉ से ऑनलाइन आवेदन आमंǒğत करता है। \n \n \n \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n1\n \n1. पाğता शतɏ:- \nA. आयु सीमा (Ǒदनांक 23/01/2027 अथा[त आवेदन कȧ अंǓतम Ǔतͬथ के अनुसार):- \nI. अßयथȸ कȧ आयु 23/01/2027 को Ûयूनतम 15 वष[ तथा अͬधकतम 24 वष[ से कम होनी चाǑहए। \nII. अनुसूͬचत जाǓत (SC) एवं अनुसूͬचत जनजाǓत (ST) के अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 05 वष[ कȧ छू ट Ĥदान \nकȧ जाएगी। \nIII. अÛय ͪपछड़ा वग[ (OBC) के अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 03 वष[ कȧ छू ट Ĥदान कȧ जाएगी। \nIV. Ǒदåयांगजन (PWD) अßयͬथ[यɉ को ऊपरȣ आयु सीमा मɅ 10 वष[ कȧ छू ट Ĥदान कȧ जाएगी। \nV. भूतपूव[ सैǓनकɉ (Ex-Servicemen) के ͧलए ऊपरȣ आयु सीमा मɅ र¢ा सेवा मɅ Ĥदान कȧ गई वाèतͪवक सेवा अवͬध \nके अǓतǐरÈत अͬधकतम 10 वष[ तथा अǓतǐरÈत 03 वष[ कȧ छू ट Ĥदान कȧ जाएगी, बशतȶ ͩक उÛहɉने सशèğ बलɉ मɅ \nÛयूनतम 06 माह कȧ सतत सेवा पूण[ कȧ हो। \nयह आयु छू ट उन भूतपूव[ सैǓनकɉ पर लागू नहȣं होगी िजÛहɉने भूतपूव[ सैǓनक का लाभ ĤाÜत करने के पæचात \nͩकसी सरकारȣ नागǐरक पद पर ǓनयुिÈत ĤाÜत कर लȣ हो। \na) आरͯ¢त कोटे के अंतग[त चयǓनत भूतपूव[ सैǓनक को उसकȧ मूल Įेणी (UR/SC/ST/OBC) मɅ समायोिजत \nͩकया जाएगा। \nb) भूतपूव[ सैǓनक, उनके बÍचे तथा सशèğ बलɉ के काͧम[कɉ के बÍचे Ǔनàनͧलͨखत Įेͨणयɉ के अंतग[त अĤɅǑटस \nǓनयुिÈत हेतु पाğ हɉगे : \nb.i Ǒदवंगत अथवा ͪवकलांग भूतपूव[ सैǓनकɉ के बÍचे, िजनमɅ शांǓतकाल मɅ मृत अथवा ͪवकलांग हुए सैǓनकɉ के \nबÍचे भी सिàमͧलत हɇ। \nb.ii भूतपूव[ सैǓनकɉ के बÍचे। \nb.iii  काय[रत जवानɉ के बÍचे। \nb.iv  काय[रत अͬधकाǐरयɉ के बÍचे। \nb.v  भूतपूव[ सैǓनक। \nVI. उपयु[Èत Ĥावधानɉ के अनुसार ͪवͧभÛन Įेͨणयɉ हेतु जÛमǓतͬथ कȧ पाğता Ǔनàनानुसार होगी : \nसमुदाय / Įेणी \nआवेदकɉ का जÛम Ǔनàनͧलͨखत Ǔतͬथयɉ के बीच होना चाǑहए \nसे तक \nअनारͯ¢त (UR) / आͬथ[क \nǾप से कमजोर वग[ (EWS) \n24/01/2003 23/01/2012 \nअनुसूͬचत जाǓत )SC) 24/01/1998 23/01/2012 \nअनुसूͬचत जनजाǓत )ST) 24/01/1998 23/01/2012 \nअÛय ͪपछड़ा वग[ )OBC) 24/01/2000 23/01/2012 \nPWD-UR / EWS 24/01/1993 23/01/2012 \nPWD-SC/ST 24/01/1988 23/01/2012 \nPWD-OBC 24/01/1990 23/01/2012 \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n2\n \nभूतपूव[ सैǓनक-UR \n24 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nभूतपूव[ सैǓनक-SC/ST \n29 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nभूतपूव[ सैǓनक-OBC \n27 वष[  +र¢ा सेवा ) 10 वष[ तक  + (पैरा V के \nअनुसार 3 वष[ 23/01/2012 \nB. आवæयक शै¢ͨणक योÊयता:- \nअßयͬथ[यɉ ɮवारा इस अͬधसूचना के जारȣ होने कȧ Ǔतͬथ अथा[त 23/12/2026 तक Ǔनधा[ǐरत शै¢ͨणक योÊयता ĤाÜत कर \nलȣ होनी चाǑहए। \nI. शै¢ͨणक योÊयता:- \nअßयथȸ को ͩकसी माÛयता ĤाÜत बोड[ से 10+2 परȣ¢ा Ĥणालȣ के अंतग[त मैǑĚकुलेशन (10वीं क¢ा) Ûयूनतम 50% \nसमĒ अंकɉ के साथ उƣीण[ होना चाǑहए। \nII. तकनीकȧ योÊयता:- \nआवेदकɉ के पास संबंͬधत Ěेड मɅ NCVT/SCVT से संबɮध आईटȣआई (ITI) Ĥमाणपğ होना चाǑहए, जैसा ͩक नीचे \nͪवèतृत Ǿप मɅ Ǒदया गया है: \nĐ.सं. नाͧमत Ěेड ITI Ěेड Đ.सं. नाͧमत Ěेड ITI Ěेड \n1 ͩफटर ͩफटर 11 इलेÈĚॉǓनÈस मैकेǓनक इलेÈĚॉǓनÈस मैकेǓनक \n2 वेãडर वेãडर 12 वायरमैन 1. वायरमैन 2. इलेÈĚȣͧशयन \n3 टन[र टन[र 13 \nमैकेǓनक रेͩĥजरेशन एवं \nए .सी.  \nमैकेǓनक रेͩĥजरेशन एवं ए .सी.  \n4 मशीǓनèट मशीǓनèट 14 पाइप ͩफटर 1. Üलàबर 2. पाइप ͩफटर \n5 कारपɅटर कारपɅटर 15 Üलàबर Üलàबर \n6 पɅटर )जनरल(  पɅटर )जनरल(  16 ĜाÝɪसमैन )ͧसͪवल(  ĜाÝɪसमैन )ͧसͪवल(  \n7 डीजल मैकेǓनक डीजल मैकेǓनक 17 èटेनोĒाफर èटेनोĒाफȧ )अंĒेजी(  \n8 \nमैकेǓनक (मोटर \nåहȣकल) \nमैकेǓनक (मोटर \nåहȣकल) \n18 फॉज[र एवं हȣट Ěȣटर फॉज[र एवं हȣट Ěȣटर \n9 \nĤोĒाͧमंग एवं \nͧसèटम \nएडͧमǓनèĚेशन \nअͧसèटɅट \nकं Üयूटर ऑपरेटर एवं \nĤोĒाͧमंग अͧसèटɅट  \n(COPA) \n19 मशीǓनèट )Ēाइंडर(  \n1. टन[र \n2. मशीǓनèट \n3. मशीǓनèट )Ēाइंडर(  \n10 इलेÈĚȣͧशयन इलेÈĚȣͧशयन 20 मैकेǓनक ऑटो इलेिÈĚकल \nएंड इलेÈĚॉǓनÈस \nमैकेǓनक ऑटो इलेिÈĚकल एंड \nइलेÈĚॉǓनÈस \n \nFile No.WR-HQRS0ESTT(PEAA)/1/2026-O/o CPO(GENL)/HQ/WR\n3\n \nनोट:- \nI. िजन अßयͬथ[यɉ का SSC अथवा ITI का पǐरणाम इस अͬधसूचना कȧ Ǔतͬथ तक घोͪषत नहȣं हुआ है, वे आवेदन \nकरने के पाğ नहȣं हɇ। \nII. ITI मɅ अनुƣीण[ अßयथȸ आवेदन न करɅ। यǑद कोई ऐसा अßयथȸ अनजाने मɅ ǓनयुÈत हो जाता है, तो उसकȧ \nअĤɅǑटसͧशप ǒबना ͩकसी अǓतǐरÈत सूचना के त×काल समाÜत कर दȣ जाएगी। \nIII. इं",
+        "trace": [
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Railway",
+          "Parsed official PDF (16000 chars)",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 12:16:20 PM IST"
+      }
+    },
+    {
+      "id": "4582e1fe8d37",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "4582e1fe8d37",
+        "intent_signature": "39bee7ad3d__latest_jobs",
+        "title": "UKPSC Assistant Engineer Online Form 2027",
+        "dept": "UKPSC Assistant Engineer",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Technical_PSU",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783293,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "61",
+        "link": "https://pscuk.net.in/public/advertisements/1798629029_6b34e6a5bcad7AE%20-%20ADVERTISEMENT%20-Final.pdf",
+        "updatedAt": "2027-01-01T11:31:50.571048+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🎯 [UKPSC Assistant Engineer [Uttarakhand] Lakshya]: Lakhon aavedan aayenge, par chayan unhi ka hoga jo aaj Day-1 se domain engineering/iti trade concepts aur numerical accuracy se is technical exam ko crack karein!",
+        "pay_scale": "",
+        "feeGen": "For General / OBC (Uttarakhand) : ₹ 316.36/",
+        "feeSc": "For SC / ST : ₹ 166.36 /",
+        "ageLimitText": "Minimum Age : 18 – 21 Years | Maximum Age : 42 Years",
+        "application_fee": [
+          "For General / OBC (Uttarakhand) : ₹ 316.36/",
+          "For SC / ST : ₹ 166.36 /",
+          "For PH Candidates : ₹ 166.36/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 18 – 21 Years",
+          "Maximum Age : 42 Years",
+          "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
+        ],
+        "eligibility_list": [
+          "Post Name Eligibility Criteria",
+          "UKPSC Junior Engineer Candidates must haves a B.E / B.Tech in Related Engineering Stream . Check Full Vacancy Details on official notification.",
+          "Candidates must haves a B.E / B.Tech in Related Engineering Stream ."
+        ],
+        "post_qual_rows": [
+          [
+            "UKPSC Junior Engineer",
+            "Candidates must haves a B.E / B.Tech in Related Engineering Stream . Check Full Vacancy Details on official notification.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: UKPSC Assistant Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Assistant Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 61",
+        "selection_process": [
+          "Written Exam",
+          "Document Verification",
+          "Medical Examination"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. Core Technical / Trade / Engineering Discipline",
+            "qs": "70–100",
+            "marks": "70–100",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Aptitude, Reasoning & General Awareness",
+            "qs": "30–50",
+            "marks": "30–50",
+            "duration": "90–120 Mins"
+          },
+          {
+            "subject": "Skill / Trade Test or Merit Screening",
+            "qs": "Practical",
+            "marks": "Qualifying / Merit",
+            "duration": "As Notified"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Selection Mode: Online Technical CBT (or ITI/Diploma Merit + Trade Test for Apprentice posts) followed by DV & Medical.",
+          "Core Weightage: 65%–75% questions come directly from Engineering / Diploma / ITI Trade fundamentals."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. CORE TECHNICAL / ENGINEERING / TRADE",
+            "topics": [
+              "Core Trade / Branch Fundamentals (Electrical, Mech, Civil, ECE, CS)",
+              "Standard Formulas, Circuit/Machine/Structural Principles",
+              "Workshop Practice, Safety Standards, Instruments & Measurements",
+              "Industrial Codes, Maintenance & Troubleshooting Concepts"
+            ]
+          },
+          {
+            "title": "2. QUANTITATIVE APTITUDE & NUMERICALS",
+            "topics": [
+              "Ratio, Percentage, Average, Profit-Loss & Mensuration",
+              "Time-Work, Speed-Distance & Algebraic Simplification",
+              "Unit Conversions, Engineering Mathematics & Data Graphs",
+              "Fast Numerical Estimation without Calculator"
+            ]
+          },
+          {
+            "title": "3. LOGICAL & ANALYTICAL REASONING",
+            "topics": [
+              "Number & Letter Series, Coding-Decoding & Analogy",
+              "Syllogism, Blood Relations, Direction & Spatial Figures",
+              "Data Sufficiency, Seating & Non-Verbal Reasoning",
+              "Analytical Problem Solving under Time Pressure"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & PSU KNOWLEDGE",
+            "topics": [
+              "Current Affairs (Energy, Infrastructure, Tech & PSUs)",
+              "Indian Polity, Geography, Economy & General Science",
+              "Company/PSU Profile, Industrial Safety & Environment",
+              "Basic English Comprehension & Technical Vocabulary"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. CORE TRADE / BRANCH CONCEPT DRILL",
+            "items": [
+              "Revise 2 core technical chapters & formula sheets from your discipline daily",
+              "Solve 50 previous-year PSU / SSC JE / ITI Trade objective questions daily",
+              "Maintain a dedicated formula & standard-values pocket notebook"
+            ]
+          },
+          {
+            "title": "2. TECHNICAL NUMERICALS & DIAGRAMS",
+            "items": [
+              "Practice unit conversions, circuit/machine diagrams & quick numericals",
+              "Revise workshop tools, safety norms & measuring instruments",
+              "Focus on high-repeat concepts from past PSU / RRB JE papers"
+            ]
+          },
+          {
+            "title": "3. NON-TECH APTITUDE, REASONING & GK",
+            "items": [
+              "Solve 20 Aptitude + 20 Reasoning questions daily for quick non-tech marks",
+              "Revise last 6 months Science, Tech & Infrastructure Current Affairs",
+              "Practice basic English grammar & comprehension"
+            ]
+          },
+          {
+            "title": "4. TIMED CBT MOCK & TRADE TEST PREP",
+            "items": [
+              "Take 1 full Technical + Non-Tech mock test every 2 days",
+              "Review wrong technical concepts immediately from standard reference books",
+              "Keep ITI/Diploma/B.Tech & NAPS/NATS Apprentice portal registration updated"
+            ]
+          }
+        ],
+        "exam_archetype": "Technical_PSU_Apprentice",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "latest_job",
+        "db_category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "live_cf": "jobs_content_latest.json",
+        "exam_field": "State_PSC_Civil",
+        "blueprint": {
+          "db_category": "latest_jobs",
+          "allowed_dates": [
+            "notification_release_date",
+            "apply_start_date",
+            "last_date",
+            "extended_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": true,
+          "include_fees": true,
+          "include_age": true,
+          "include_vacancies": true,
+          "include_eligibility": true,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "UKPSC Assistant Engineer Online Form 2027",
+        "organization": "Uttarakhand Public Service Commission (UKPSC)",
+        "state": "Uttarakhand",
+        "short_summary": "Uttarakhand Public Service Commission (UKPSC) has released the Assistant Engineer Online Form 2027. Candidates can apply online.",
+        "qualification_summary": "Candidates must have a B.E / B.Tech in Related Engineering Stream.",
+        "total_posts": "Various Posts",
+        "post_classifications": [
+          "{'post_name': 'Assistant Engineer', 'total_vacancy': '', 'eligibility': 'Candidates must have a B.E / B.Tech in Related Engineering Stream.'}"
+        ],
+        "eligibility": [
+          "B.E / B.Tech in Related Engineering Stream"
+        ],
         "important_dates": {
           "notification_release_date": "",
           "apply_start_date": "",
@@ -618,14 +1094,14 @@
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 316.36/-",
+          "obc_ews": "₹ 316.36/-",
+          "sc_st_pwbd_female": "₹ 166.36 /",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / IMPS / Cash Card / Mobile Wallet)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "18 – 21 Years",
+          "maximum_age": "42 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -637,114 +1113,224 @@
         "verified_pdfs": []
       },
       "stage1_meta": {
-        "engine_used": "Stage1_OptionB_gemini-flash-lite-latest",
+        "engine_used": "Stage1_OptionA_gemini-flash-lite-latest",
         "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_age_limit",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
+        "resolved_reasons": [],
         "remaining_reasons": [
-          "important_dates",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: WBPSC School SI Recruitment 2027",
+        "evidence_excerpt": "ORIGINAL TITLE: UKPSC Assistant Engineer Online Form 2027\n\nEXISTING OVERVIEW: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: UKPSC Assistant Engineer Online Form 2027\nOverview: Application Fee For General / OBC (Uttarakhand) : ₹ 316.36/- For SC / ST : ₹ 166.36 /- For PH Candidates : ₹ 166.36/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: UKPSC Assistant Engineer (Uttarakhand)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): For General / OBC (Uttarakhand) : ₹ 316.36/\nApplication Fee (SC/ST/PH): For SC / ST : ₹ 166.36 /\nAge Limit: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\nQualification Summary: 61\n\nEXISTING AGELIMITTEXT: Minimum Age : 18 – 21 Years | Maximum Age : 42 Years\n\nEXISTING FEEGEN: For General / OBC (Uttarakhand) : ₹ 316.36/\n\nEXISTING FEESC: For SC / ST : ₹ 166.36 /\n\nEXISTING APPLICATION_FEE:\nFor General / OBC (Uttarakhand) : ₹ 316.36/\nFor SC / ST : ₹ 166.36 /\nFor PH Candidates : ₹ 166.36/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 18 – 21 Years\nMaximum Age : 42 Years\nUKPSC provides age relaxation for the Junior Engineer as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nPost Name Eligibility Criteria\nUKPSC Junior Engineer Candidates must haves a B.E / B.Tech in Related Engineering Stream . Check Full Vacancy Details on official notification.\nCandidates must haves a B.E / B.Tech in Related Engineering Stream .\n\nEXISTING SELECTION_PROCESS:\nWritten Exam\nDocument Verification\nMedical Examination",
         "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
-          "Stage1 OptionB BackupLLM succeeded (BACKUP:gemini-flash-lite-latest)"
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
+          "Stage1 OptionA succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:16:04 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 12:16:24 PM IST"
       }
     },
     {
-      "id": "rev_3e4b3220d42e20a7",
-      "origin": "trending_review",
+      "id": "1df89d642d7a",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_3e4b3220d42e20a7",
-        "trend_hash": "3e4b3220d42e20a7",
-        "slug": "mpsc-teaching-recruitment-2026-27-notification-out-apply-online-for-57-high-school-teacher-vacan",
-        "title": "MPSC Teaching Recruitment 2026-27 Notification Out, Apply Online for 57 High School Teacher Vacancies",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "MPSC",
-        "state": "All India",
-        "short_summary": "MPSC Teaching Recruitment 2026-27 Notification Out, Apply Online for 57 High School Teacher Vacancies",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "57",
-        "post_classifications": [],
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 66,
-          "trend_date_display": "31 Dec 2026",
-          "verified_at_ist": "01 Jan 2027, 10:05:50 AM IST",
-          "verified_epoch_ms": 1798778150994,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-          ]
-        }
+        "id": "1df89d642d7a",
+        "intent_signature": "459770cfa7__latest_jobs",
+        "title": "MPPSC Pre 2027 Online Form",
+        "dept": "MPPSC Pre",
+        "category": "latest_jobs",
+        "category_label": "Latest Jobs",
+        "primary_intent": "INTENT_APPLY",
+        "exam_field": "Technical_PSU",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "mp",
+        "state_name": "Madhya Pradesh",
+        "scope": "state",
+        "source": "SarkariResultMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Missing Verified Apply/Last Date"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783293,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "No. Of Post",
+        "link": "https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+        "updatedAt": "2027-01-01T11:31:51.631587+05:30",
+        "cf": "jobs_content_review.json"
       },
-      "original_content": {},
+      "original_content": {
+        "overview": "Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "summary": "Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+        "unique_quote": "🔥 [MPPSC Pre Mission]: Form bharna sirf pehla kadam hai—Apne Core Technical Trade aur Aptitude ki mehnat se is PSU mein apni seat pakki karein!",
+        "pay_scale": "",
+        "feeGen": "For General, Other State : ₹ 500/",
+        "feeSc": "For MP Reserve Category : ₹ 250/",
+        "ageLimitText": "Minimum Age : 21 Years | Maximum Age : 33 Years",
+        "application_fee": [
+          "For General, Other State : ₹ 500/",
+          "For MP Reserve Category : ₹ 250/",
+          "For Correction Charge : ₹ 50/"
+        ],
+        "age_criteria": [
+          "Minimum Age : 21 Years",
+          "Maximum Age : 33 Years",
+          "Maximum Age : 40 Years",
+          "MPPSC provides age relaxation for the Pre Examination position as per their regulations."
+        ],
+        "eligibility_list": [
+          "MPPSC provides age relaxation for the Pre Examination position as per their regulations.",
+          "Exam Name Eligibility Criteria",
+          "State Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+          "Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+          "State Forest Services Examination SFSE Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.",
+          "Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university."
+        ],
+        "post_qual_rows": [
+          [
+            "State Services Examination SSE",
+            "Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+            ""
+          ],
+          [
+            "State Forest Services Examination SFSE",
+            "Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: MPPSC Pre 2027 Online Form\nOverview: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPPSC Pre (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General, Other State : ₹ 500/\nApplication Fee (SC/ST/PH): For MP Reserve Category : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 33 Years\nQualification Summary: No. Of Post",
+        "selection_process": [
+          "Pre Examination Interview",
+          "Mains Examination"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Studies Paper-I (Prelims Screening)",
+            "qs": "100–150",
+            "marks": "150–200",
+            "duration": "2 Hours"
+          },
+          {
+            "subject": "2. CSAT / Aptitude Paper-II (Qualifying)",
+            "qs": "80–100",
+            "marks": "200",
+            "duration": "2 Hours"
+          },
+          {
+            "subject": "3. Mains Written Papers + Personality Interview",
+            "qs": "Descriptive",
+            "marks": "Merit Stage",
+            "duration": "Multi-Day"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: 3-Tier Civil Services Selection (Prelims Objective → Mains Written → Personality Test / Interview).",
+          "Negative Marking: 1/3rd mark deduction in Prelims; State-specific History, Geography & Schemes carry 25%–35% weightage."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. INDIAN POLITY, HISTORY & CULTURE",
+            "topics": [
+              "Indian Constitution, Parliament, Federalism & Panchayati Raj",
+              "Ancient, Medieval & Modern Indian History & Freedom Movement",
+              "Art, Culture, Architecture & Social Reform Movements",
+              "Governance, Public Policy & Constitutional Bodies"
+            ]
+          },
+          {
+            "title": "2. GEOGRAPHY, ENVIRONMENT & ECOLOGY",
+            "topics": [
+              "Physical, Indian & World Geography, Climate & Rivers",
+              "Biodiversity, Climate Change, National Parks & Ramsar Sites",
+              "Environmental Acts, Disaster Management & Sustainable Dev",
+              "State-Specific Physical Features, Agriculture & Minerals"
+            ]
+          },
+          {
+            "title": "3. INDIAN ECONOMY, SCIENCE & STATE SPECIAL",
+            "topics": [
+              "National Income, Inflation, RBI, Union & State Budgets",
+              "Government Welfare Schemes, NITI Aayog & Social Sectors",
+              "Science & Tech (ISRO, Biotech, AI, Defence & Everyday Science)",
+              "State History, Administration, Economy & Current Affairs"
+            ]
+          },
+          {
+            "title": "4. CSAT, COMPREHENSION & ETHICS / ESSAY",
+            "topics": [
+              "Reading Comprehension, Logical Reasoning & Decision Making",
+              "Basic Numeracy & Data Interpretation (Class 10 Level)",
+              "Mains Essay Writing, Ethics & Case Studies",
+              "Current National & International Events (Last 12–18 Months)"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. STANDARD GS & NCERT FOUNDATION",
+            "items": [
+              "Revise Polity, Modern History, Geography & Economy standard sources daily",
+              "Solve 50 previous-year UPSC / State PSC Prelims MCQs with option elimination",
+              "Maintain crisp micro-notes on Constitutional Articles & Committees"
+            ]
+          },
+          {
+            "title": "2. STATE SPECIAL GK & BUDGET SCHEMES",
+            "items": [
+              "Study State-specific History, Geography, Tribes, Art & Administrative structure",
+              "Revise latest Economic Survey, Union & State Budgets & flagship schemes",
+              "Cover last 12 months National, International & State Current Affairs"
+            ]
+          },
+          {
+            "title": "3. CSAT & MAINS ANSWER WRITING",
+            "items": [
+              "Practice 2 Comprehension passages + 15 CSAT reasoning/math questions daily",
+              "Write 2 structured Mains answers (Intro–Body–Data–Way Forward) daily",
+              "Incorporate Supreme Court judgments, committee names & maps in answers"
+            ]
+          },
+          {
+            "title": "4. FULL PRELIMS / MAINS MOCK & REVIEW",
+            "items": [
+              "Attempt 1 full 2-hour GS mock every weekend & analyze accuracy vs attempts",
+              "Revise wrong-question notebook every Sunday to lock high-yield facts",
+              "For Interview: prepare DAF profile, state issues & balanced policy opinions"
+            ]
+          }
+        ],
+        "exam_archetype": "Civil_State_PSC",
+        "dossier_post_specific_v2": true
+      },
       "skydive": {
         "intent": "latest_job",
         "db_category": "latest_jobs",
         "category_label": "Latest Jobs",
         "primary_intent": "INTENT_APPLY",
         "live_cf": "jobs_content_latest.json",
-        "exam_field": "Teaching",
+        "exam_field": "State_PSC_Civil",
         "blueprint": {
           "db_category": "latest_jobs",
           "allowed_dates": [
@@ -765,12 +1351,12 @@
         }
       },
       "repaired": {
-        "title": "MPSC Teaching Recruitment 2026-27 Notification Out, Apply Online for 57 High School Teacher Vacancies",
-        "organization": "MPSC Teaching Recruitment 2026-27",
+        "title": "MPPSC Pre 2027 Online Form",
+        "organization": "MPPSC Pre 2027 Online",
         "state": "All India",
         "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "",
+        "qualification_summary": "State Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.",
+        "total_posts": "Various Posts",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
@@ -779,19 +1365,19 @@
           "last_date": "",
           "extended_date": "",
           "admit_card_date": "",
-          "prelims_exam_date": "",
+          "prelims_exam_date": "07 Feb 2027",
           "mains_exam_date": ""
         },
         "fee_last_date": "",
         "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
+          "general_ur": "₹ 500/-",
+          "obc_ews": "₹ 500",
+          "sc_st_pwbd_female": "₹ 250",
+          "payment_mode": "Online (Debit Card / Credit Card / Net Banking / UPI)"
         },
         "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
+          "minimum_age": "21 Years",
+          "maximum_age": "33 Years",
           "age_as_on": "",
           "obc_relaxation": "",
           "sc_st_relaxation": "",
@@ -805,58 +1391,254 @@
       "stage1_meta": {
         "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
         "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
-        "resolved_reasons": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
+        "resolved_reasons": [],
         "remaining_reasons": [
-          "important_dates",
-          "official_links"
+          "Missing Verified Apply/Last Date"
         ],
         "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: MPSC Teaching Recruitment 2026-27 Notification Out, Apply Online for 57 High School Teacher Vacancies",
+        "evidence_excerpt": "ORIGINAL TITLE: MPPSC Pre 2027 Online Form\n\nEXISTING OVERVIEW: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING SUMMARY: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: MPPSC Pre 2027 Online Form\nOverview: Application Fee For General, Other State : ₹ 500/- For MP Reserve Category : ₹ 250/- For Portal Charge Extra : ₹ 40/- For Correction Charge : ₹ 50/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet\nOrganization / Board: MPPSC Pre (Madhya Pradesh)\nCategory: Latest Jobs | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Feb 2027\nApplication Fee (Gen/OBC/EWS): For General, Other State : ₹ 500/\nApplication Fee (SC/ST/PH): For MP Reserve Category : ₹ 250/\nAge Limit: Minimum Age : 21 Years | Maximum Age : 33 Years\nQualification Summary: No. Of Post\n\nEXISTING AGELIMITTEXT: Minimum Age : 21 Years | Maximum Age : 33 Years\n\nEXISTING FEEGEN: For General, Other State : ₹ 500/\n\nEXISTING FEESC: For MP Reserve Category : ₹ 250/\n\nEXISTING APPLICATION_FEE:\nFor General, Other State : ₹ 500/\nFor MP Reserve Category : ₹ 250/\nFor Correction Charge : ₹ 50/\n\nEXISTING AGE_CRITERIA:\nMinimum Age : 21 Years\nMaximum Age : 33 Years\nMaximum Age : 40 Years\nMPPSC provides age relaxation for the Pre Examination position as per their regulations.\n\nEXISTING ELIGIBILITY_LIST:\nMPPSC provides age relaxation for the Pre Examination position as per their regulations.\nExam Name Eligibility Criteria\nState Services Examination SSE Candidates must hold a Bachelor’s degree in any stream from a recognized university.\nCandidates must hold a Bachelor’s degree in any stream from a recognized university.\nState Forest Services Examination SFSE Candidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\nCandidates must have a Bachelor’s degree in Science, Engineering, or Technology from a recognized university.\n\nEXISTING SELECTION_PROCESS:\nPre Examination Interview\nMains Examination",
         "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Teaching",
+          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=State_PSC_Civil",
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:16:05 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 12:16:39 PM IST"
       }
     },
     {
-      "id": "rev_4b616825bead5a9a",
-      "origin": "trending_review",
+      "id": "6c6999031e71",
+      "origin": "jobs_database",
       "original_post": {
-        "id": "rev_4b616825bead5a9a",
-        "trend_hash": "4b616825bead5a9a",
-        "slug": "ossc-junior-executive-assistant-recruitment-2027-notification-out-for-128-jea-posts-apply-online",
-        "title": "OSSC Junior Executive Assistant Recruitment 2027 Notification Out For 128 JEA Posts, Apply Online",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "OSSC",
+        "id": "6c6999031e71",
+        "intent_signature": "0ff3692613__admit_cards",
+        "title": "APSC Assistant Manager Admit Card 2027 Out",
+        "dept": "APSC Assistant Manager",
+        "category": "admit_cards",
+        "category_label": "Admit Card",
+        "primary_intent": "INTENT_ADMIT_CARD",
+        "exam_field": "Technical_PSU",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "assam",
+        "state_name": "Assam",
+        "scope": "state",
+        "source": "FreeJobAlertMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783289,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Assam Public Service Commission (APSC)",
+        "link": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno",
+        "updatedAt": "2027-01-01T11:31:29.275505+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.",
+        "summary": "Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.",
+        "unique_quote": "⏱️ [APSC Assistant Manager Admit Card Final Sprint]: Hall Ticket haath mein hai—Exam Hall ka pressure wahi jeetega jo aakhiri dino mein core trade theory aur workshop calculation ki pakad hi aapko dusre candidates se aage rakhegi!",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "As per Official Recruitment Rules",
+        "application_fee": [],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Recruiting body Assam Public Service Commission (APSC)",
+          "Organisation Assam Power Generation Corporation Limited (APGCL)",
+          "Yes. APSC has released the e-Admission Certificate for the APGCL Assistant Manager screening test.",
+          "The screening test covers Assistant Manager posts in Civil, Mechanical, Electrical, Instrumentation, Information Technology and Human Resource in APGCL.",
+          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 18 hours ago K Sangeetha"
+        ],
+        "post_qual_rows": [
+          [
+            "Recruiting body",
+            "Assam Public Service Commission (APSC)",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: APSC Assistant Manager Admit Card 2027 Out\nOverview: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\nOrganization / Board: APSC Assistant Manager (Assam)\nCategory: Admit Card | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 03 Jan 2027\nApplication Fee (Gen/OBC/EWS): 3 January 2027 Paper II General Studies and General English 1:30 PM to 3:30 PM\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Assam Public Service Commission (APSC)",
+        "selection_process": [
+          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 18 hours ago K Sangeetha",
+          "AIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 22 hours ago Karthik Rajan"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Awareness & Static GK",
+            "qs": "25",
+            "marks": "50",
+            "duration": "60 Minutes"
+          },
+          {
+            "subject": "3. Quantitative Aptitude",
+            "qs": "25",
+            "marks": "50",
+            "duration": "(1 Hour)"
+          },
+          {
+            "subject": "4. English Comprehension",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Total Time"
+          },
+          {
+            "subject": "Total (Tier-1 CBT Examination)",
+            "qs": "100",
+            "marks": "200",
+            "duration": "60 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
+          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE",
+            "topics": [
+              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
+              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
+              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
+              "Trigonometry, Heights-Distances & Data Interpretation"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Number & Alphabetical Series, Analogy & Classification",
+              "Coding-Decoding, Syllogism, Blood Relation & Direction",
+              "Seating Arrangement, Dice, Cube & Mathematical Operations",
+              "Mirror/Water Image, Paper Folding & Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. ENGLISH COMPREHENSION",
+            "topics": [
+              "Error Spotting, Sentence Improvement & Fill in the Blanks",
+              "Active-Passive Voice & Direct-Indirect Narration",
+              "Cloze Test, Para-Jumbles & Reading Comprehension",
+              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & STATIC GK",
+            "topics": [
+              "Current Affairs (Last 12 Months), Sports & National Awards",
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology)",
+              "Economy, Five-Year Plans, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
+            "items": [
+              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
+              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
+              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
+            ]
+          },
+          {
+            "title": "2. REASONING ABILITY & ACCURACY",
+            "items": [
+              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
+              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
+              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
+            ]
+          },
+          {
+            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
+            "items": [
+              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
+              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
+              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & FULL MOCK",
+            "items": [
+              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
+              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
+              "Revise your wrong-questions notebook before sleeping"
+            ]
+          }
+        ],
+        "exam_archetype": "SSC_General_Govt",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "admit_card",
+        "db_category": "admit_cards",
+        "category_label": "Admit Card",
+        "primary_intent": "INTENT_ADMIT_CARD",
+        "live_cf": "jobs_content_results_admit.json",
+        "exam_field": "State_PSC_Civil",
+        "blueprint": {
+          "db_category": "admit_cards",
+          "allowed_dates": [
+            "notification_release_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": true,
+          "include_eligibility": false,
+          "include_dv_docs": true
+        }
+      },
+      "repaired": {
+        "title": "APSC Assistant Manager Admit Card 2027 Out",
+        "organization": "APSC Assistant Manager Admit",
         "state": "All India",
-        "short_summary": "OSSC Junior Executive Assistant Recruitment 2027 Notification Out For 128 JEA Posts, Apply Online",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "128",
+        "short_summary": "",
+        "qualification_summary": "Assam Public Service Commission (APSC)",
+        "total_posts": "Various Posts",
         "post_classifications": [],
         "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "03 Jan 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
         "category_wise_fees": {
           "general_ur": "",
           "obc_ews": "",
@@ -872,40 +1654,486 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 66,
-          "trend_date_display": "31 Dec 2026",
-          "verified_at_ist": "01 Jan 2027, 10:05:55 AM IST",
-          "verified_epoch_ms": 1798778155071,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        "best_official_url": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno",
+        "verified_links": [
+          {
+            "url": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "resolved_reasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: APSC Assistant Manager Admit Card 2027 Out\n\nEXISTING OVERVIEW: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\n\nEXISTING SUMMARY: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: APSC Assistant Manager Admit Card 2027 Out\nOverview: Use the APSC recruitment portal to access the e-Admission Certificate. The download page is provided for candidates to retrieve their certificate using their application number.\nOrganization / Board: APSC Assistant Manager (Assam)\nCategory: Admit Card | Sector: Govt\nTotal Vacancy: Various Posts\nExam Date: 03 Jan 2027\nApplication Fee (Gen/OBC/EWS): 3 January 2027 Paper II General Studies and General English 1:30 PM to 3:30 PM\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Assam Public Service Commission (APSC)\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules\n\nEXISTING ELIGIBILITY_LIST:\nRecruiting body Assam Public Service Commission (APSC)\nOrganisation Assam Power Generation Corporation Limited (APGCL)\nYes. APSC has released the e-Admission Certificate for the APGCL Assistant Manager screening test.\nThe screening test covers Assistant Manager posts in Civil, Mechanical, Electrical, Instrumentation, Information Technology and Human Resource in APGCL.\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 18 hours ago K Sangeetha\n\nEXISTING SELECTION_PROCESS:\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 18 hours ago K Sangeetha\nAIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 22 hours ago Karthik Rajan",
+        "trace": [
+          "Skydive routed -> intent=admit_card, cat=admit_cards, field=State_PSC_Civil",
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 12:16:40 PM IST"
+      }
+    },
+    {
+      "id": "de606684a079",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "de606684a079",
+        "intent_signature": "4bb5f2509c__admit_cards",
+        "title": "TG TET Hall Ticket 2027 Out",
+        "dept": "TG TET Hall Ticket",
+        "category": "admit_cards",
+        "category_label": "Admit Card",
+        "primary_intent": "INTENT_ADMIT_CARD",
+        "exam_field": "Teaching",
+        "job_type": "Non-Govt + Semi-Govt",
+        "sector": "non_semi_govt",
+        "state": "all",
+        "state_name": "All India / Central",
+        "scope": "central",
+        "source": "FreeJobAlertMirror",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 75,
+        "reviewReasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798783289,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Telangana Teacher Eligibility Test (TG TET), January 2027",
+        "link": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
+        "updatedAt": "2027-01-01T11:31:29.443824+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.",
+        "summary": "Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.",
+        "unique_quote": "⚔️ [TG TET Hall Ticket Admit Card Out]: Ranbhoomi ka bulawa aa chuka hai! Ab naye topics chhodkar child development pedagogy aur core subject ke har concept ko classroom example ki tarah samjhein!",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "As per Official Recruitment Rules",
+        "application_fee": [],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Exam Telangana Teacher Eligibility Test (TG TET), January 2027",
+          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 19 hours ago K Sangeetha"
+        ],
+        "post_qual_rows": [
+          [
+            "Exam",
+            "Telangana Teacher Eligibility Test (TG TET), January 2027",
+            ""
           ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: TG TET Hall Ticket 2027 Out\nOverview: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\nOrganization / Board: TG TET Hall Ticket (All India / Central)\nCategory: Admit Card | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Jan 2027\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Telangana Teacher Eligibility Test (TG TET), January 2027",
+        "selection_process": [
+          "Exam mode Computer-Based Test (CBT)",
+          "Sambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 19 hours ago K Sangeetha",
+          "AIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 23 hours ago Karthik Rajan"
+        ],
+        "exam_pattern_table": [
+          {
+            "subject": "1. Core Teaching Subject / Domain Specialization",
+            "qs": "80–100",
+            "marks": "80–100",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. Child Development, Pedagogy & NEP 2020",
+            "qs": "20–40",
+            "marks": "20–40",
+            "duration": "150–180 Mins"
+          },
+          {
+            "subject": "3. General Hindi / English, Reasoning & GK",
+            "qs": "40–60",
+            "marks": "40–60",
+            "duration": "(CBT / OMR)"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Objective Written Exam (CBT/OMR) followed by Demo Teaching / Interview (for KVS/NVS/Lecturer posts).",
+          "Focus Weightage: Subject Mastery + Pedagogy & NEP 2020 carry maximum selection weightage."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. CHILD DEVELOPMENT & PEDAGOGY",
+            "topics": [
+              "Growth & Development Theories (Piaget, Vygotsky, Kohlberg)",
+              "Inclusive Education, CWSN & Classroom Assessment (CCE)",
+              "NEP 2020, NCF 2023, RTE Act 2009 & Teaching Methodologies",
+              "Learning Disabilities, Motivation & School Leadership"
+            ]
+          },
+          {
+            "title": "2. CONCERNED SUBJECT SPECIALIZATION",
+            "topics": [
+              "NCERT Class 6–12 Core Subject Mastery (PRT/TGT/PGT Level)",
+              "Graduation / Post-Graduation Core Concepts (for PGT/Lecturer)",
+              "Subject Pedagogy, Lesson Planning & Practical Applications",
+              "Previous-Year KVS / NVS / DSSSB / State TET Subject Papers"
+            ]
+          },
+          {
+            "title": "3. LANGUAGE PROFICIENCY (ENGLISH & HINDI)",
+            "topics": [
+              "Reading Comprehension, Grammar & Sentence Correction",
+              "Synonyms, Antonyms, Idioms, Sandhi, Samas & Muhavare",
+              "Language Pedagogy & Classroom Communication Skills",
+              "Error Detection & Vocabulary Building"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS, REASONING & ICT",
+            "topics": [
+              "Education Sector Current Affairs, Awards & Schemes",
+              "Indian Polity, History, Geography & Environment",
+              "Basic Reasoning, Data Interpretation & Numerical Ability",
+              "ICT in Education, Smart Classrooms & Digital Tools"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. NCERT & SUBJECT MASTERY",
+            "items": [
+              "Revise 2 NCERT chapters daily of your concerned teaching subject",
+              "Solve 40 previous-year TGT/PGT/PRT subject-specific MCQs daily",
+              "Prepare concise concept sheets for numerical & theoretical topics"
+            ]
+          },
+          {
+            "title": "2. PEDAGOGY, NEP 2020 & RTE ACT",
+            "items": [
+              "Practice 25 Child Development & Pedagogy scenario questions daily",
+              "Memorize key provisions of NEP 2020, NCF & RTE Act 2009",
+              "Revise educational theorists and inclusive classroom strategies"
+            ]
+          },
+          {
+            "title": "3. LANGUAGES, REASONING & ICT",
+            "items": [
+              "Practice 15 Hindi + 15 English grammar/comprehension questions daily",
+              "Cover ICT digital education portals (DIKSHA, SWAYAM, PM e-VIDYA)",
+              "Revise Reasoning & Education Current Affairs"
+            ]
+          },
+          {
+            "title": "4. FULL MOCK & DEMO TEACHING PREP",
+            "items": [
+              "Attempt 1 full timed mock test every 2 days & analyze weak chapters",
+              "Practice 2 short 10-minute whiteboard demo lessons if Interview applies",
+              "Keep B.Ed./D.El.Ed., CTET/STET & Degree certificates ready"
+            ]
+          }
+        ],
+        "exam_archetype": "Teaching_Academic",
+        "dossier_post_specific_v2": true
+      },
+      "skydive": {
+        "intent": "admit_card",
+        "db_category": "admit_cards",
+        "category_label": "Admit Card",
+        "primary_intent": "INTENT_ADMIT_CARD",
+        "live_cf": "jobs_content_results_admit.json",
+        "exam_field": "Teaching",
+        "blueprint": {
+          "db_category": "admit_cards",
+          "allowed_dates": [
+            "notification_release_date",
+            "admit_card_date",
+            "prelims_exam_date",
+            "mains_exam_date"
+          ],
+          "need_apply_or_last_date": false,
+          "include_fees": false,
+          "include_age": false,
+          "include_vacancies": true,
+          "include_eligibility": false,
+          "include_dv_docs": true
         }
       },
-      "original_content": {},
+      "repaired": {
+        "title": "TG TET Hall Ticket 2027 Out",
+        "organization": "TG TET Hall Ticket",
+        "state": "All India",
+        "short_summary": "",
+        "qualification_summary": "Telangana Teacher Eligibility Test (TG TET), January 2027",
+        "total_posts": "Various Posts",
+        "post_classifications": [],
+        "eligibility": [],
+        "important_dates": {
+          "notification_release_date": "",
+          "admit_card_date": "",
+          "prelims_exam_date": "07 Jan 2027",
+          "mains_exam_date": ""
+        },
+        "fee_last_date": "",
+        "category_wise_fees": {
+          "general_ur": "",
+          "obc_ews": "",
+          "sc_st_pwbd_female": "",
+          "payment_mode": ""
+        },
+        "category_wise_age_limit": {
+          "minimum_age": "",
+          "maximum_age": "",
+          "age_as_on": "",
+          "obc_relaxation": "",
+          "sc_st_relaxation": "",
+          "pwbd_relaxation": ""
+        },
+        "document_verification_requirements": [],
+        "best_official_url": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
+        "verified_links": [
+          {
+            "url": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "verified_pdfs": []
+      },
+      "stage1_meta": {
+        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
+        "original_reasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "resolved_reasons": [
+          "Unverified Non-Official Domain"
+        ],
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: TG TET Hall Ticket 2027 Out\n\nEXISTING OVERVIEW: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\n\nEXISTING SUMMARY: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\n\nEXISTING PLAIN_SHORT_DESCRIPTION: Post Title: TG TET Hall Ticket 2027 Out\nOverview: Carry the Journal Number for the fee paid, the application payment reference details, a printout of the submitted application form and one photograph matching the photograph uploaded with the application. The bulletin says requests for a duplicate hall ticket will not be entertained after the examination.\nOrganization / Board: TG TET Hall Ticket (All India / Central)\nCategory: Admit Card | Sector: Non-Govt + Semi-Govt\nTotal Vacancy: Various Posts\nExam Date: 07 Jan 2027\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Telangana Teacher Eligibility Test (TG TET), January 2027\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules\n\nEXISTING ELIGIBILITY_LIST:\nExam Telangana Teacher Eligibility Test (TG TET), January 2027\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 19 hours ago K Sangeetha\n\nEXISTING SELECTION_PROCESS:\nExam mode Computer-Based Test (CBT)\nSambalpur University Interview Postponed 2026 Out - Chemistry, Mathematics & Physics PG Department Notice 19 hours ago K Sangeetha\nAIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF 23 hours ago Karthik Rajan",
+        "trace": [
+          "Skydive routed -> intent=admit_card, cat=admit_cards, field=Teaching",
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
+          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
+        ],
+        "repaired_at_ist": "01 Jan 2027, 12:16:42 PM IST"
+      }
+    },
+    {
+      "id": "13ce331c5798",
+      "origin": "jobs_database",
+      "original_post": {
+        "id": "13ce331c5798",
+        "intent_signature": "d0f5641080__results",
+        "title": "DSSSB Group B, C Various Post Recruitment 2027",
+        "dept": "DSSSB Group B, C Various Post",
+        "category": "results",
+        "category_label": "Result",
+        "primary_intent": "INTENT_RESULT",
+        "exam_field": "Police_Defence",
+        "job_type": "Govt",
+        "sector": "govt_only",
+        "state": "delhi",
+        "state_name": "Delhi",
+        "scope": "state",
+        "source": "Official Cloud Sync",
+        "status": "review",
+        "isVerified": false,
+        "qualityScore": 80,
+        "reviewReasons": [
+          "Cloud News Backup — Needs Official Date & Link Audit"
+        ],
+        "needsOfficialLinkReview": false,
+        "isAutoPublished": true,
+        "adminSeen": false,
+        "releaseDate": "01 Jan 2027",
+        "notificationDate": "",
+        "applyStartDate": "",
+        "lastDate": "",
+        "feeLastDate": "",
+        "last_date_iso": "",
+        "datePostedIso": "2027-01-01",
+        "post_timestamp": 1798779207,
+        "isExpired": false,
+        "isExtended": false,
+        "isTodayLastDate": false,
+        "isClosingNear7Days": false,
+        "rightEndTag": "",
+        "rightEndBadgeHtml": "",
+        "rushScore": 80,
+        "isTrendingTop6": false,
+        "total_vacancy": "Various Posts",
+        "vacancy_number": 0,
+        "qual": "Refer Official Notification PDF",
+        "link": "https://dsssb.delhi.gov.in",
+        "updatedAt": "2027-01-01T11:31:54.282173+05:30",
+        "cf": "jobs_content_review.json"
+      },
+      "original_content": {
+        "overview": "Official update for DSSSB Group B, C Various Post Recruitment 2027. Verify dates, eligibility and direct links before applying.",
+        "summary": "Official update for DSSSB Group B, C Various Post Recruitment 2027. Verify dates, eligibility and direct links before applying.",
+        "unique_quote": "🎉 [DSSSB Group B, C Various Post Merit List Out]: Chayanit abhyarthi apne original documents aur caste/EWS certificates DV ke liye taiyar rakhein!",
+        "pay_scale": "",
+        "feeGen": "",
+        "feeSc": "",
+        "ageLimitText": "As per Official Recruitment Rules",
+        "application_fee": [],
+        "age_criteria": [
+          "As per Official Recruitment Rules"
+        ],
+        "eligibility_list": [
+          "Refer Official Notification PDF"
+        ],
+        "post_qual_rows": [
+          [
+            "DSSSB Group B, C Various Post Recruitment 2027",
+            "Refer Official Notification PDF",
+            ""
+          ]
+        ],
+        "category_vacancy_rows": [],
+        "plain_short_description": "Post Title: DSSSB Group B, C Various Post Recruitment 2027\nOverview: Official update for DSSSB Group B, C Various Post Recruitment 2027. Verify dates, eligibility and direct links before applying.\nOrganization / Board: DSSSB Group B, C Various Post (Delhi)\nCategory: Result | Sector: Govt\nTotal Vacancy: Various Posts\nApplication Fee (Gen/OBC/EWS): Refer Official Notification PDF\nApplication Fee (SC/ST/PH): SC / ST / PwBD / Ex-SM: As per Rules\nAge Limit: As per Official Recruitment Rules\nQualification Summary: Refer Official Notification PDF",
+        "exam_pattern_table": [
+          {
+            "subject": "1. General Intelligence & Reasoning",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Combined"
+          },
+          {
+            "subject": "2. General Awareness & Static GK",
+            "qs": "25",
+            "marks": "50",
+            "duration": "60 Minutes"
+          },
+          {
+            "subject": "3. Quantitative Aptitude",
+            "qs": "25",
+            "marks": "50",
+            "duration": "(1 Hour)"
+          },
+          {
+            "subject": "4. English Comprehension",
+            "qs": "25",
+            "marks": "50",
+            "duration": "Total Time"
+          },
+          {
+            "subject": "Total (Tier-1 CBT Examination)",
+            "qs": "100",
+            "marks": "200",
+            "duration": "60 Mins"
+          }
+        ],
+        "exam_pattern_highlights": [
+          "Exam Mode: Online Computer Based Test (Tier-1 Objective + Tier-2 / Skill Test as per SSC / Central Govt notice).",
+          "Negative Marking: 0.50 marks deducted per wrong answer in Tier-1 (1/4th penalty)."
+        ],
+        "syllabus_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE",
+            "topics": [
+              "Percentage, Profit & Loss, Discount, Ratio & Partnership",
+              "Simple & Compound Interest, Time & Work, Time-Speed-Distance",
+              "Algebra, Geometry, Mensuration 2D/3D & Coordinate Basics",
+              "Trigonometry, Heights-Distances & Data Interpretation"
+            ]
+          },
+          {
+            "title": "2. GENERAL INTELLIGENCE & REASONING",
+            "topics": [
+              "Number & Alphabetical Series, Analogy & Classification",
+              "Coding-Decoding, Syllogism, Blood Relation & Direction",
+              "Seating Arrangement, Dice, Cube & Mathematical Operations",
+              "Mirror/Water Image, Paper Folding & Embedded Figures"
+            ]
+          },
+          {
+            "title": "3. ENGLISH COMPREHENSION",
+            "topics": [
+              "Error Spotting, Sentence Improvement & Fill in the Blanks",
+              "Active-Passive Voice & Direct-Indirect Narration",
+              "Cloze Test, Para-Jumbles & Reading Comprehension",
+              "Synonyms, Antonyms, Idioms, Phrases & One-Word Substitutions"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & STATIC GK",
+            "topics": [
+              "Current Affairs (Last 12 Months), Sports & National Awards",
+              "Indian Polity, Constitution, History & Geography",
+              "General Science (Physics, Chemistry, Biology)",
+              "Economy, Five-Year Plans, Culture & Static GK"
+            ]
+          }
+        ],
+        "prep_checklist_cards": [
+          {
+            "title": "1. QUANTITATIVE APTITUDE & SPEED MATH",
+            "items": [
+              "Revise Tables 1–30, Squares 1–50, Cubes 1–30 & Fraction Chart daily",
+              "Solve 30 chapter-wise PYQ Arithmetic & Advanced Math questions daily",
+              "Maintain a dedicated Geometry & Trigonometry theorem sheet"
+            ]
+          },
+          {
+            "title": "2. REASONING ABILITY & ACCURACY",
+            "items": [
+              "Practice 25 mixed SSC Reasoning PYQs daily targeting <15 minutes",
+              "Master Number Series, Analogy, Syllogism & Non-Verbal patterns",
+              "Eliminate careless mistakes in Coding-Decoding & Dice questions"
+            ]
+          },
+          {
+            "title": "3. ENGLISH GRAMMAR & VOCABULARY",
+            "items": [
+              "Solve 20 Error Spotting, Voice/Narration & Cloze Test questions daily",
+              "Revise 20 previous-year Idioms, OWS & Synonyms-Antonyms every morning",
+              "Read 1 analytical passage daily to build Cloze Test & RC accuracy"
+            ]
+          },
+          {
+            "title": "4. GENERAL AWARENESS & FULL MOCK",
+            "items": [
+              "Practice Daily 10 GK/CA Quiz + Static GK & Constitutional Articles",
+              "Attempt 1 full 60-minute timed CBT mock test daily & analyze percentile",
+              "Revise your wrong-questions notebook before sleeping"
+            ]
+          }
+        ],
+        "exam_archetype": "SSC_General_Govt",
+        "dossier_post_specific_v2": true
+      },
       "skydive": {
         "intent": "latest_job",
         "db_category": "latest_jobs",
@@ -933,12 +2161,12 @@
         }
       },
       "repaired": {
-        "title": "OSSC Junior Executive Assistant Recruitment 2027 Notification Out For 128 JEA Posts, Apply Online",
-        "organization": "OSSC Junior Executive Assistant",
+        "title": "DSSSB Group B, C Various Post Recruitment 2027",
+        "organization": "DSSSB Group B, C",
         "state": "All India",
         "short_summary": "",
         "qualification_summary": "",
-        "total_posts": "",
+        "total_posts": "Various Posts",
         "post_classifications": [],
         "eligibility": [],
         "important_dates": {
@@ -966,341 +2194,35 @@
           "pwbd_relaxation": ""
         },
         "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
+        "best_official_url": "https://dsssb.delhi.gov.in/",
+        "verified_links": [
+          {
+            "url": "https://dsssb.delhi.gov.in/",
+            "label": "Official Link / Notice",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
         "verified_pdfs": []
       },
       "stage1_meta": {
         "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
         "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
+          "Cloud News Backup — Needs Official Date & Link Audit"
         ],
         "resolved_reasons": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
+          "Cloud News Backup — Needs Official Date & Link Audit"
         ],
-        "remaining_reasons": [
-          "important_dates",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: OSSC Junior Executive Assistant Recruitment 2027 Notification Out For 128 JEA Posts, Apply Online",
+        "remaining_reasons": [],
+        "stage1_ready_for_stage2": true,
+        "evidence_excerpt": "ORIGINAL TITLE: DSSSB Group B, C Various Post Recruitment 2027\n\nEXISTING AGELIMITTEXT: As per Official Recruitment Rules",
         "trace": [
           "Skydive routed -> intent=latest_job, cat=latest_jobs, field=SSC",
+          "Stage1 OptionA failed (PRIMARY:QUOTA_CAP_REACHED(6))",
           "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
         ],
-        "repaired_at_ist": "01 Jan 2027, 10:16:05 AM IST"
-      }
-    },
-    {
-      "id": "rev_7c3bc2779bf3a86b",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_7c3bc2779bf3a86b",
-        "trend_hash": "7c3bc2779bf3a86b",
-        "slug": "haryana-police-si-recruitment-2027-notification-out-for-374-posts-apply-online-from-11-january",
-        "title": "Haryana Police SI Recruitment 2027 Notification Out for 374 Posts, Apply Online from 11 January",
-        "category": "Latest Job",
-        "intent": "latest_job",
-        "primary_cta": "Apply Online",
-        "organization": "Haryana Police SI",
-        "state": "All India",
-        "short_summary": "Haryana Police SI Recruitment 2027 Notification Out for 374 Posts, Apply Online from 11 January — Verified official update queued for admin review.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "total_posts": "374",
-        "post_classifications": [],
-        "eligibility": [],
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "verified_links": {
-          "primary_by_role": {
-            "apply_url": "",
-            "notification_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_ZeroLLM_Deterministic",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit",
-            "official_links"
-          ],
-          "trend_heat": "⚡ Trending Now",
-          "trend_score": 56,
-          "trend_date_display": "01 Jan 2027",
-          "verified_at_ist": "01 Jan 2027, 10:05:55 AM IST",
-          "verified_epoch_ms": 1798778155812,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-          ]
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "latest_job",
-        "db_category": "latest_jobs",
-        "category_label": "Latest Jobs",
-        "primary_intent": "INTENT_APPLY",
-        "live_cf": "jobs_content_latest.json",
-        "exam_field": "Police_Defence",
-        "blueprint": {
-          "db_category": "latest_jobs",
-          "allowed_dates": [
-            "notification_release_date",
-            "apply_start_date",
-            "last_date",
-            "extended_date",
-            "admit_card_date",
-            "prelims_exam_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": true,
-          "include_fees": true,
-          "include_age": true,
-          "include_vacancies": true,
-          "include_eligibility": true,
-          "include_dv_docs": true
-        }
-      },
-      "repaired": {
-        "title": "Haryana Police SI Recruitment 2027 Notification Out for 374 Posts, Apply Online from 11 January",
-        "organization": "Haryana Police SI Recruitment",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "374",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "apply_start_date": "",
-          "last_date": "",
-          "extended_date": "",
-          "admit_card_date": "",
-          "prelims_exam_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "resolved_reasons": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
-        "remaining_reasons": [
-          "important_dates",
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: Haryana Police SI Recruitment 2027 Notification Out for 374 Posts, Apply Online from 11 January",
-        "trace": [
-          "Skydive routed -> intent=latest_job, cat=latest_jobs, field=Police_Defence",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:16:06 AM IST"
-      }
-    },
-    {
-      "id": "rev_a795625b2d03e2ea",
-      "origin": "trending_review",
-      "original_post": {
-        "id": "rev_a795625b2d03e2ea",
-        "trend_hash": "a795625b2d03e2ea",
-        "slug": "neet-pg-2026-counselling-mcc-awaiting-revised-result-from-nbe-amid-speculation-over-cutoff-perce",
-        "title": "NEET PG 2026 counselling: MCC Awaiting Revised Result from NBE amid speculation over cutoff percentile...",
-        "category": "Result",
-        "intent": "prelims_result",
-        "primary_cta": "Download Prelims Result / Merit List",
-        "organization": "NEET PG 2026",
-        "state": "All India",
-        "short_summary": "NEET PG 2026 counselling: MCC Awaiting Revised Result from NBE amid speculation over cutoff percentile... — Verified official update queued for admin review.",
-        "status": "pending_review",
-        "published": false,
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": "",
-          "admit_card_date": ""
-        },
-        "total_posts": "",
-        "post_classifications": [],
-        "verified_links": {
-          "primary_by_role": {
-            "result_url": "",
-            "result_pdf_url": "",
-            "official_website": ""
-          },
-          "official_links": [],
-          "official_pdfs": []
-        },
-        "verification_meta": {
-          "engine_used": "OptionB_ZeroLLM_Deterministic",
-          "double_verified": false,
-          "verification_score": 20,
-          "working_official_links_count": 0,
-          "verified_pdfs_count": 0,
-          "needs_manual_check": [
-            "important_dates",
-            "total_posts",
-            "official_links"
-          ],
-          "trend_heat": "📈 Active 24h",
-          "trend_score": 56,
-          "trend_date_display": "31 Dec 2026",
-          "verified_at_ist": "01 Jan 2027, 10:05:56 AM IST",
-          "verified_epoch_ms": 1798778156554,
-          "trace": [
-            "Verified 0 working official links + 0 official PDFs",
-            "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-          ]
-        }
-      },
-      "original_content": {},
-      "skydive": {
-        "intent": "prelims_result",
-        "db_category": "results",
-        "category_label": "Result",
-        "primary_intent": "INTENT_RESULT",
-        "live_cf": "jobs_content_results_admit.json",
-        "exam_field": "Medical_Healthcare",
-        "blueprint": {
-          "db_category": "results",
-          "allowed_dates": [
-            "notification_release_date",
-            "prelims_exam_date",
-            "prelims_result_date",
-            "mains_exam_date"
-          ],
-          "need_apply_or_last_date": false,
-          "include_fees": false,
-          "include_age": false,
-          "include_vacancies": true,
-          "include_eligibility": false,
-          "include_dv_docs": false
-        }
-      },
-      "repaired": {
-        "title": "NEET PG 2026 counselling: MCC Awaiting Revised Result from NBE amid speculation over cutoff percentile...",
-        "organization": "NEET PG 2026 counselling:",
-        "state": "All India",
-        "short_summary": "",
-        "qualification_summary": "",
-        "total_posts": "",
-        "post_classifications": [],
-        "eligibility": [],
-        "important_dates": {
-          "notification_release_date": "",
-          "prelims_exam_date": "",
-          "prelims_result_date": "",
-          "mains_exam_date": ""
-        },
-        "fee_last_date": "",
-        "category_wise_fees": {
-          "general_ur": "",
-          "obc_ews": "",
-          "sc_st_pwbd_female": "",
-          "payment_mode": ""
-        },
-        "category_wise_age_limit": {
-          "minimum_age": "",
-          "maximum_age": "",
-          "age_as_on": "",
-          "obc_relaxation": "",
-          "sc_st_relaxation": "",
-          "pwbd_relaxation": ""
-        },
-        "document_verification_requirements": [],
-        "best_official_url": "",
-        "verified_links": [],
-        "verified_pdfs": []
-      },
-      "stage1_meta": {
-        "engine_used": "Stage1_OptionB_ZeroLLM_Deterministic",
-        "original_reasons": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "resolved_reasons": [
-          "important_dates (Not Applicable for prelims_result)",
-          "total_posts"
-        ],
-        "remaining_reasons": [
-          "official_links"
-        ],
-        "stage1_ready_for_stage2": false,
-        "evidence_excerpt": "ORIGINAL TITLE: NEET PG 2026 counselling: MCC Awaiting Revised Result from NBE amid speculation over cutoff percentile...",
-        "trace": [
-          "Skydive routed -> intent=prelims_result, cat=results, field=Medical_Healthcare",
-          "Stage1 OptionB Zero-LLM Deterministic Narrow Engine active"
-        ],
-        "repaired_at_ist": "01 Jan 2027, 10:16:06 AM IST"
+        "repaired_at_ist": "01 Jan 2027, 12:16:44 PM IST"
       }
     }
   ]
