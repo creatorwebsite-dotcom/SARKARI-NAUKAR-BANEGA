@@ -1,102 +1,79 @@
 {
-  "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 06:19:16 PM IST",
+  "schema_version": "2.0",
+  "audited_at_ist": "01 Jan 2027, 07:51:47 PM IST",
   "dry_run": false,
-  "items_audited": 10,
+  "items_audited": 6,
   "summary": {
-    "auto_published_live_count": 1,
+    "auto_published_live_count": 2,
     "auto_published_ids": [
-      "97000582df1c"
+      "c2ce45bedf37",
+      "7490d25f06c9"
     ],
-    "held_in_review_count": 9,
-    "total_live_portal_posts": 186,
+    "held_in_review_count": 4,
+    "total_live_portal_posts": 184,
     "part_counts": {
-      "part1_latest": 44,
-      "part2_results_admit": 108,
-      "part3_keys_syl_adm": 34
+      "part1_latest": 42,
+      "part2_results_admit": 110,
+      "part3_keys_syl_adm": 32
     }
   },
   "published_posts": [
     {
-      "id": "97000582df1c",
-      "title": "CISF Constable Driver Result 2026 Out, Download DCPO Result",
-      "category": "results",
-      "link": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice"
+      "id": "c2ce45bedf37",
+      "title": "MPESB MP Police Constable Driver Online Form 2026",
+      "category": "latest_jobs",
+      "link": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+      "all_links_count": 1,
+      "pattern_rows": 3,
+      "syllabus_cards": 3,
+      "prep_cards": 4
+    },
+    {
+      "id": "7490d25f06c9",
+      "title": "Railway RRC WR Apprentice Online Form 2027",
+      "category": "latest_jobs",
+      "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+      "all_links_count": 3,
+      "pattern_rows": 1,
+      "syllabus_cards": 2,
+      "prep_cards": 4
     }
   ],
   "held_posts": [
     {
       "id": "99027e54344a",
       "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "score": 90,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF"
+      ]
+    },
+    {
+      "id": "rev_fdf2dbb0331f9e2e",
+      "title": "AMU Assistant Professor Recruitment 2027",
+      "score": 80,
+      "blockers": [
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_0e5bbf4196fdf59d",
+      "title": "ICMR-NIRWoH Project Technical Support-III Recruitment 2027",
       "score": 70,
       "blockers": [
-        "Missing Verified Official Working Link / PDF"
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
       ]
     },
     {
-      "id": "83cf5a98f45c",
-      "title": "CGPSC State Service Exam SSE Online Form 2027",
-      "score": 70,
+      "id": "rev_b6433281c1125540",
+      "title": "AIIMS Raipur Field Worker Recruitment 2027",
+      "score": 80,
       "blockers": [
-        "Missing Verified Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "80d3e6c6d2ba",
-      "title": "CRPF Paramedical Staff Online Form 2027",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "cb0f6e89fef3",
-      "title": "UKPSC Junior Engineer Online Form 2027",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_4aa6df2ed6097df8",
-      "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_2080dae2450dfc8e",
-      "title": "Kerala House Photographer Recruitment 2027",
-      "score": 40,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "rev_733e3e7830f8a453",
-      "title": "GMSH-16 House Surgeon Recruitment 2026",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_e6373ae989cca11c",
-      "title": "IIM JAP 2027 Portal Live; Register for PI Shortlist by January 10",
-      "score": 70,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_c311a565468bd11d",
-      "title": "MGGAU Recruitment 2027 – Apply Online for 9 Professor, Reader and More Posts",
-      "score": 40,
-      "blockers": [
-        "Missing Verified Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
       ]
     }
   ]

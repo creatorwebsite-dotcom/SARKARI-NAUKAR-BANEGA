@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 06:19:16 PM IST",
+  "last_synced_ist": "01 Jan 2027, 07:51:47 PM IST",
   "last_synced_epoch_ms": 1798806951614,
   "trigger_source": "cron-job.org",
   "total_pending_review": 87,
@@ -730,7 +730,14 @@
           "Hop0 crawled source (21195 chars, 3 official links)",
           "Verified 1 working official links + 0 official PDFs",
           "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 07:51:47 PM IST"
       }
     },
     {
@@ -809,7 +816,15 @@
           "Option B failed (BACKUP:gemini-flash-lite-latest HTTP 503)",
           "Option B failed (BACKUP:gemini-2.5-flash-lite HTTP 404)",
           "Option B Backup LLM succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 07:51:47 PM IST"
       }
     },
     {
@@ -883,7 +898,14 @@
         "trace": [
           "Verified 0 working official links + 0 official PDFs",
           "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "01 Jan 2027, 07:51:47 PM IST"
       }
     },
     {
