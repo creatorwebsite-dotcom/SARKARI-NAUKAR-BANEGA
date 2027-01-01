@@ -1,51 +1,48 @@
 {
   "schema_version": "1.0",
-  "audited_at_ist": "01 Jan 2027, 12:17:05 PM IST",
+  "audited_at_ist": "01 Jan 2027, 02:18:03 PM IST",
   "dry_run": false,
   "items_audited": 8,
   "summary": {
-    "auto_published_live_count": 4,
+    "auto_published_live_count": 1,
     "auto_published_ids": [
-      "e99398be16b4",
-      "7490d25f06c9",
-      "6c6999031e71",
-      "de606684a079"
+      "7490d25f06c9"
     ],
-    "held_in_review_count": 4,
-    "total_live_portal_posts": 182,
+    "held_in_review_count": 7,
+    "total_live_portal_posts": 178,
     "part_counts": {
-      "part1_latest": 41,
-      "part2_results_admit": 109,
+      "part1_latest": 39,
+      "part2_results_admit": 107,
       "part3_keys_syl_adm": 32
     }
   },
   "published_posts": [
     {
-      "id": "e99398be16b4",
-      "title": "Jharkhand Teacher Eligibility Test JHTET Answer Key 2026 – Out",
-      "category": "answer_keys",
-      "link": "https://jacexamportal.in/"
-    },
-    {
       "id": "7490d25f06c9",
       "title": "Railway RRC WR Apprentice Online Form 2027",
       "category": "latest_jobs",
       "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
-    },
-    {
-      "id": "6c6999031e71",
-      "title": "APSC Assistant Manager Admit Card 2027 Out",
-      "category": "admit_cards",
-      "link": "https://apscrecruitment.in/#/auth/admitcard-by-applicationno"
-    },
-    {
-      "id": "de606684a079",
-      "title": "TG TET Hall Ticket 2027 Out",
-      "category": "admit_cards",
-      "link": "https://tgtet.aptonline.in/UI/HallTicket/Generate_HallTicket.aspx"
     }
   ],
   "held_posts": [
+    {
+      "id": "99027e54344a",
+      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "score": 40,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "de370a3477e3",
+      "title": "Indian Army SSC Technical 69th Men October 2027 Online Form",
+      "score": 40,
+      "blockers": [
+        "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
     {
       "id": "cb0f6e89fef3",
       "title": "UKPSC Junior Engineer Online Form 2027",
@@ -56,8 +53,8 @@
       ]
     },
     {
-      "id": "4582e1fe8d37",
-      "title": "UKPSC Assistant Engineer Online Form 2027",
+      "id": "83cf5a98f45c",
+      "title": "CGPSC State Service Exam SSE Online Form 2027",
       "score": 40,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
@@ -67,17 +64,27 @@
     {
       "id": "1df89d642d7a",
       "title": "MPPSC Pre 2027 Online Form",
-      "score": 40,
+      "score": 20,
       "blockers": [
         "Missing Verified Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Insufficient Verified Official Details"
+      ]
+    },
+    {
+      "id": "2731304aa3cb",
+      "title": "OICL Administrative Officer Online Form 2027",
+      "score": 70,
+      "blockers": [
         "Missing Verified Apply/Last Date"
       ]
     },
     {
-      "id": "13ce331c5798",
-      "title": "DSSSB Group B, C Various Post Recruitment 2027",
-      "score": 50,
+      "id": "80d3e6c6d2ba",
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "score": 20,
       "blockers": [
+        "Missing Verified Official Working Link / PDF",
         "Missing Verified Apply/Last Date",
         "Insufficient Verified Official Details"
       ]
