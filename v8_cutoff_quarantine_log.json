@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "01 Jan 2027, 06:47:02 AM IST",
+  "last_updated_ist": "01 Jan 2027, 07:47:04 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "01 Jan 2027, 06:47:02 AM IST",
+    "run_at_ist": "01 Jan 2027, 07:47:04 AM IST",
     "window": "2026-12-12 .. 2027-01-01",
     "bing_news_urls": 5,
     "relevant_articles_fetched": 3,
@@ -25,7 +25,7 @@
     "analysis_live_shifts": 17,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 62.7
+    "elapsed_sec": 70.7
   },
   "quarantined": [
     {
@@ -835,6 +835,25 @@
     },
     {
       "timestamp_ist": "01 Jan 2027, 06:46:59 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "ibps_clerk_mains_2026",
+        "exam_date": "2026-12-27",
+        "source_url": "https://www.bankersadda.com/ibps-clerk-mains-expected-cut-off-2026/",
+        "shift_no": 1,
+        "shift_timing": "",
+        "difficulty": "Moderate",
+        "good_attempts": "",
+        "max_marks": "180",
+        "has_sectional_cutoff": true,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "01 Jan 2027, 07:47:00 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "ibps_clerk_mains_2026",
