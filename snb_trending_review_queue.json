@@ -1,20 +1,497 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "01 Jan 2027, 12:17:05 PM IST",
-  "last_synced_epoch_ms": 1798785384579,
+  "last_synced_ist": "01 Jan 2027, 02:06:37 PM IST",
+  "last_synced_epoch_ms": 1798792597888,
   "trigger_source": "cron-job.org",
   "total_pending_review": 90,
-  "added_this_run": 7,
+  "added_this_run": 6,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 19,
-    "skipped_in_review": 8,
+    "skipped_live": 20,
+    "skipped_in_review": 10,
     "skipped_blog": 2,
     "skipped_processed": 61
   },
   "items": [
+    {
+      "id": "rev_fdf2dbb0331f9e2e",
+      "trend_hash": "fdf2dbb0331f9e2e",
+      "slug": "amu-assistant-professor-recruitment-2027",
+      "title": "AMU Assistant Professor Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Faculty of Unani Medicine, Aligarh Muslim University, Aligarh (AMU)",
+      "state": "Uttar Pradesh",
+      "short_summary": "Faculty of Unani Medicine, Aligarh Muslim University, Aligarh (AMU) has released the Recruitment 2027 notification for the post of Assistant Professor (Temporary) - Tahaffuzi-wa-Samaji-Tib under Advt No. 01 / 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "1 January 2027",
+        "apply_start_date": "",
+        "last_date": "8 January 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1",
+      "post_classifications": [
+        "Assistant Professor (Temporary)"
+      ],
+      "eligibility": [
+        "Postgraduate degree in the concerned specialty or subject from a recognized university (included in Second Schedule of IMCC Act, 1970 or recognized under section 35)",
+        "Valid registration with State Board/Council or NCISM",
+        "Qualified in NTET conducted by NCISM"
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs. 500 (non-refundable processing fee)",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "Exempted for PwD candidates",
+        "payment_mode": "Online"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "https://careers.amuonline.ac.in/",
+          "notification_pdf_url": "",
+          "official_website": "https://careers.amuonline.ac.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://careers.amuonline.ac.in/",
+            "label": "Apply online for AMU Recruitment 2027",
+            "role": "apply_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 74,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 72,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 02:06:02 PM IST",
+        "verified_epoch_ms": 1798792562029,
+        "trace": [
+          "Hop0 crawled source (21195 chars, 3 official links)",
+          "Verified 1 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_0e5bbf4196fdf59d",
+      "trend_hash": "0e5bbf4196fdf59d",
+      "slug": "icmr-nirwoh-project-technical-support-iii-recruitment-2027",
+      "title": "ICMR-NIRWoH Project Technical Support-III Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "ICMR-NIRWoH",
+      "state": "All India",
+      "short_summary": "ICMR-NIRWoH has released a recruitment notification for Project Technical Support-III with 2 posts.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "2",
+      "post_classifications": [
+        "Project Technical Support-III"
+      ],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 02:06:18 PM IST",
+        "verified_epoch_ms": 1798792578907,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
+          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
+          "Option B failed (BACKUP:gemini-flash-lite-latest HTTP 503)",
+          "Option B failed (BACKUP:gemini-2.5-flash-lite HTTP 404)",
+          "Option B Backup LLM succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_b6433281c1125540",
+      "trend_hash": "b6433281c1125540",
+      "slug": "aiims-raipur-field-worker-recruitment-2027",
+      "title": "AIIMS Raipur Field Worker Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "AIIMS Raipur",
+      "state": "All India",
+      "short_summary": "AIIMS Raipur Field Worker Recruitment 2027",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 02:06:22 PM IST",
+        "verified_epoch_ms": 1798792582468,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_491068c811cd985d",
+      "trend_hash": "491068c811cd985d",
+      "slug": "crpf-paramedical-recruitment-2027-applications-open-for-502-posts-at-rect-crpf-gov-in-check-elig",
+      "title": "CRPF Paramedical Recruitment 2027: Applications open for 502 posts at rect.crpf.gov.in, check eligibility and salary",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Central Reserve Police Force",
+      "state": "All India",
+      "short_summary": "The Central Reserve Police Force (CRPF) has started the online application process for 502 paramedical staff vacancies under Advertisement No. PMS-2027/2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 17, 2026",
+        "apply_start_date": "January 1, 2027",
+        "last_date": "January 30, 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "502",
+      "post_classifications": [
+        "SI (Staff Nurse)",
+        "HC (Physiotherapy Assistant)",
+        "Constable (Safai Karamchari)",
+        "HC (X-Ray Assistant)",
+        "Constable (Kitchen Service)",
+        "ASI (Laboratory Technician)",
+        "Constable (Ward Boy/Girl)",
+        "Inspector",
+        "Sub-Inspector",
+        "Assistant Sub-Inspector",
+        "Head Constable",
+        "Constable"
+      ],
+      "eligibility": [
+        "Class 10 qualification",
+        "B.Sc. degrees",
+        "Specialised diplomas",
+        "Relevant nursing, radiography, laboratory, physiotherapy or other technical credentials"
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs. 200 for Group B posts, Rs. 100 for Group C posts",
+        "obc_ews": "Rs. 200 for Group B posts, Rs. 100 for Group C posts",
+        "sc_st_pwbd_female": "exempted",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18 years",
+        "maximum_age": "below 30 years",
+        "age_as_on": "",
+        "obc_relaxation": "as per government rules",
+        "sc_st_relaxation": "as per government rules",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [
+        "photograph",
+        "signature",
+        "required documents"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 50,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 02:06:34 PM IST",
+        "verified_epoch_ms": 1798792594808,
+        "trace": [
+          "Hop0 crawled source (17601 chars, 1 official links)",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_f6072fdf0b7901b8",
+      "trend_hash": "f6072fdf0b7901b8",
+      "slug": "icmr-nirwoh-scientist-d-recruitment-2027",
+      "title": "ICMR-NIRWoH Scientist D Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "ICMR-NIRWoH Scientist D",
+      "state": "All India",
+      "short_summary": "ICMR-NIRWoH Scientist D Recruitment 2027 — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "12 January 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 32,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "total_posts",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 02:06:36 PM IST",
+        "verified_epoch_ms": 1798792596446,
+        "trace": [
+          "Hop0 crawled source (19692 chars, 2 official links)",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
+    {
+      "id": "rev_8e74e0f3a7d1013c",
+      "trend_hash": "8e74e0f3a7d1013c",
+      "slug": "osssc-recruitment-2027-for-1108-pharmacy-officer-posts-notification-out-check-details",
+      "title": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "OSSSC recruitment 2027",
+      "state": "All India",
+      "short_summary": "OSSSC recruitment 2027 for 1108 pharmacy officer posts, notification out check details — Verified official update queued for admin review.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1108",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionB_ZeroLLM_Deterministic",
+        "double_verified": false,
+        "verification_score": 20,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "01 Jan 2027, 02:06:37 PM IST",
+        "verified_epoch_ms": 1798792597228,
+        "trace": [
+          "Verified 0 working official links + 0 official PDFs",
+          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
+        ]
+      }
+    },
     {
       "id": "rev_b9961cb4b71ae689",
       "trend_hash": "b9961cb4b71ae689",
@@ -5820,413 +6297,6 @@
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
         ]
       }
-    },
-    {
-      "id": "rev_b45a8d9c09b48d5e",
-      "trend_hash": "b45a8d9c09b48d5e",
-      "slug": "ibps-rrb-clerk-2026-shift-wise-expected-cut-off-analysis",
-      "title": "IBPS RRB Clerk 2026 Shift-Wise Expected Cut-Off & Analysis",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "IBPS RRB Clerk",
-      "state": "All India",
-      "short_summary": "IBPS RRB Clerk 2026 Shift-Wise Expected Cut-Off & Analysis — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:30:40 PM IST",
-        "verified_epoch_ms": 1798740040705,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_cf07d8a4feaad6ac",
-      "trend_hash": "cf07d8a4feaad6ac",
-      "slug": "regional-mental-hospital-ratnagiri-recruitment-2026-3-posts-offline-form",
-      "title": "Regional Mental Hospital Ratnagiri Recruitment 2026: 3 Posts, Offline Form",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Regional Mental Hospital",
-      "state": "All India",
-      "short_summary": "Regional Mental Hospital Ratnagiri Recruitment 2026: 3 Posts, Offline Form — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 60,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:30:49 PM IST",
-        "verified_epoch_ms": 1798740049002,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a655c9e511308abe",
-      "trend_hash": "a655c9e511308abe",
-      "slug": "cgssb-group-4-recruitment-2026-27-notification-vacancy-eligibility-and-apply-online",
-      "title": "CGSSB Group 4 Recruitment 2026-27: Notification, Vacancy, Eligibility and Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "CGSSB Group 4",
-      "state": "All India",
-      "short_summary": "CGSSB Group 4 Recruitment 2026-27: Notification, Vacancy, Eligibility and Apply Online — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 78,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:30:54 PM IST",
-        "verified_epoch_ms": 1798740054313,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_ea35f3235ab2dccb",
-      "trend_hash": "ea35f3235ab2dccb",
-      "slug": "hpsc-hcs-final-result-2026-out-check-102-posts-merit-list",
-      "title": "HPSC HCS Final Result 2026 Out: Check 102 Posts Merit List",
-      "category": "Result",
-      "intent": "final_result",
-      "primary_cta": "Download Final Result / Selection List",
-      "organization": "HPSC HCS Final",
-      "state": "All India",
-      "short_summary": "HPSC HCS Final Result 2026 Out: Check 102 Posts Merit List — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": "",
-        "interview_date": ""
-      },
-      "total_posts": "102",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:31:25 PM IST",
-        "verified_epoch_ms": 1798740085677,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest err: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_94e75b3be3190a9d",
-      "trend_hash": "94e75b3be3190a9d",
-      "slug": "37-762-shortlisted-in-upsssc-je-result-2026-check-cut-off",
-      "title": "37,762 Shortlisted in UPSSSC JE Result 2026, Check Cut-Off",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "37,762 Shortlisted in",
-      "state": "All India",
-      "short_summary": "37,762 Shortlisted in UPSSSC JE Result 2026, Check Cut-Off — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:31:34 PM IST",
-        "verified_epoch_ms": 1798740094876,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_07633a3a19b86272",
-      "trend_hash": "07633a3a19b86272",
-      "slug": "ssc-chsl-admit-card-2026-december-31-hall-ticket-expected-today-at-ssc-gov-in",
-      "title": "SSC CHSL Admit Card 2026: December 31 Hall Ticket Expected Today At ssc.gov.in",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "primary_cta": "Download Admit Card / City Slip",
-      "organization": "SSC CHSL Admit",
-      "state": "All India",
-      "short_summary": "SSC CHSL Admit Card 2026: December 31 Hall Ticket Expected Today At ssc.gov.in — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "admit_card_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 66,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "31 Dec 2026, 11:31:58 PM IST",
-        "verified_epoch_ms": 1798740118985,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (gemini-flash-latest HTTP 429) -> trying next live model / Option B",
-          "Option A failed (gemini-omni-flash-preview HTTP 429) -> trying next live model / Option B",
-          "Option B LLM attempt failed (gemini-flash-latest HTTP 503)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-flash-preview HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.2-flash HTTP 429)",
-          "Option B LLM attempt failed (gemini-omni-1.1-flash HTTP 429)",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6329,6 +6399,12 @@
     "a329a15bfb5af6f7": 1798785357,
     "7b62d1f13f151060": 1798785361,
     "63b96bab8ee8d533": 1798785367,
-    "f526f1d13288c5d8": 1798785383
+    "f526f1d13288c5d8": 1798785383,
+    "fdf2dbb0331f9e2e": 1798792562,
+    "0e5bbf4196fdf59d": 1798792578,
+    "b6433281c1125540": 1798792582,
+    "491068c811cd985d": 1798792594,
+    "f6072fdf0b7901b8": 1798792596,
+    "8e74e0f3a7d1013c": 1798792597
   }
 }
