@@ -3,7 +3,7 @@
   "retention_days": 20,
   "window_start_iso": "2026-12-13",
   "window_end_iso": "2027-01-02",
-  "last_synced_ist": "02 Jan 2027, 12:46:51 AM IST",
+  "last_synced_ist": "02 Jan 2027, 03:47:26 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -66,7 +66,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "01 Jan 2027, 09:47:14 PM IST"
+              "updated_at_ist": "02 Jan 2027, 03:46:58 AM IST"
             },
             "shift_3": {
               "shift_no": 3,
@@ -105,7 +105,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "01 Jan 2027, 09:47:18 PM IST"
+              "updated_at_ist": "02 Jan 2027, 03:47:01 AM IST"
             }
           }
         }
@@ -326,7 +326,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "01 Jan 2027, 09:47:35 PM IST"
+              "updated_at_ist": "02 Jan 2027, 03:47:14 AM IST"
             },
             "shift_2": {
               "shift_no": 2,
@@ -377,14 +377,17 @@
           "shifts": {
             "shift_1": {
               "shift_no": 1,
-              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
-              "has_cutoffs": false,
+              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
+              "has_cutoffs": true,
               "good_attempts": "116-146",
               "sections_count": 5,
               "sectional_cutoffs_count": 0,
-              "ur_cutoff": null,
-              "locked": false,
-              "updated_at_ist": "01 Jan 2027, 09:47:43 PM IST"
+              "ur_cutoff": {
+                "min": 55.0,
+                "max": 87.0
+              },
+              "locked": true,
+              "updated_at_ist": "02 Jan 2027, 03:47:22 AM IST"
             }
           }
         }
