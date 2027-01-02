@@ -162,6 +162,13 @@ ACADEMIC_FACULTY_RE = re.compile(
     re.I,
 )
 
+WALKIN_DIRECT_RE = re.compile(
+    r"\b(walk[\s-]*in|direct\s*interview|interview\s*only|guest\s*faculty|"
+    r"scientist[\s-]*[a-g]|research\s*associate|fellowship|contractual\s*basis|"
+    r"assistant\s*professor|associate\s*professor|professor|merit[\s-]*based)\b",
+    re.I,
+)
+
 
 EXAM_ARCHETYPE_MAP = {
     "Banking": "Banking_Insurance",
@@ -276,7 +283,7 @@ def build_portal_links_record(
             continue
         if not s1.OFFICIAL_DOMAIN_RE.search(u):
             continue
-        if not mph.is_link_state_compatible(u, final_title):
+        if not mph.is_link_state_compatible(u, final_title) or not s1.is_text_state_compatible(final_title, u + " " + str(rec.get("label") or "")):
             continue
         seen_u.add(u)
         is_pdf = bool(rec.get("is_pdf_verified")) or bool(re.search(r"\.pdf(\?|$)", u, re.I))
@@ -442,7 +449,7 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
         if isinstance(lk, dict) and lk.get("url"):
             all_cand_urls.append(lk)
 
-    all_cand_urls = [lk for lk in all_cand_urls if mph.is_link_state_compatible(str(lk.get("url") or ""), title_clean)]
+    all_cand_urls = [lk for lk in all_cand_urls if mph.is_link_state_compatible(str(lk.get("url") or ""), title_clean) and s1.is_text_state_compatible(title_clean, str(lk.get("url") or "") + " " + str(lk.get("label") or ""))]
 
     has_req_date = (not rules["require_last_or_start_date"]) or bool((rep.get("important_dates") or {}).get("last_date") or (rep.get("important_dates") or {}).get("apply_start_date"))
     need_deep_crawl2 = (not all_cand_urls) or (not has_req_date) or (len(evidence_text) < 2500)
@@ -727,7 +734,13 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
     if rules["include_age"] and not age_lines and is_ugc_faculty:
         age_lines = ["Maximum Age: No Upper Age Limit (UGC / University Faculty Recruitment Norms)"]
 
-    summary_clean = s1.sanitize_scalar(llm_out.get("short_summary")) or s1.sanitize_scalar(rep.get("short_summary")) or f"{final_title} — Verified official update."
+    _cand_s2_sum = s1.sanitize_scalar(llm_out.get("short_summary"))
+    _cand_s1_sum = s1.sanitize_scalar(rep.get("short_summary"))
+    summary_clean = (
+        (_cand_s2_sum if s1.is_text_state_compatible(final_title, _cand_s2_sum) else "")
+        or (_cand_s1_sum if s1.is_text_state_compatible(final_title, _cand_s1_sum) else "")
+        or f"{final_title} — Verified official update."
+    )
     elig_raw = llm_out.get("eligibility") or rep.get("eligibility") or orig_content.get("eligibility_list") or []
     elig_clean = [s1.format_structured_item(x) for x in elig_raw if s1.format_structured_item(x)][:10] if rules["include_eligibility"] else []
     post_cls_raw = llm_out.get("post_classifications") or rep.get("post_classifications") or []
@@ -805,11 +818,18 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
         "Stage-2 Independent Verification Pending (LLM Not Completed)",
     )
 
+    _gate(
+        s1.is_text_state_compatible(final_title, summary_clean + " " + org_name),
+        "Cross-State Data Mismatch Detected (Blocked Hallucination)",
+    )
+
+    is_walkin_or_faculty = bool(WALKIN_DIRECT_RE.search(final_title))
     if rules["require_full_exam_dossier"]:
         _gate(len(sel_clean) >= 1, "Missing Verified Selection Process Stages")
-        _gate(len(pattern_table) >= 1 and len(pattern_highlights) >= 1, "Missing Verified Exam Pattern & Marking Scheme")
-        _gate(len(syllabus_cards) >= 2, "Missing Verified Subject-Wise Syllabus Cards")
-        _gate(len(prep_cards) >= 2 and (len(plan_90) >= 2 or len(plan_30) >= 2), "Missing Verified 90-Day / 30-Day Master Plan")
+        if not is_walkin_or_faculty:
+            _gate(len(pattern_table) >= 1 and len(pattern_highlights) >= 1, "Missing Verified Exam Pattern & Marking Scheme")
+            _gate(len(syllabus_cards) >= 2, "Missing Verified Subject-Wise Syllabus Cards")
+            _gate(len(prep_cards) >= 2 and (len(plan_90) >= 2 or len(plan_30) >= 2), "Missing Verified 90-Day / 30-Day Master Plan")
         if rules["include_eligibility"]:
             _gate(len(elig_clean) >= 1, "Missing Verified Eligibility Criteria")
         if rules["include_age"]:
@@ -846,7 +866,13 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
         qual_summary = elig_clean[0][:180] if elig_clean else ""
 
     pay_scale_str = s1.sanitize_scalar(llm_out.get("pay_scale")) or s1.sanitize_scalar(orig_content.get("pay_scale"))
-    org_name = s1.sanitize_scalar(llm_out.get("organization")) or s1.sanitize_scalar(rep.get("organization")) or str(orig_post.get("dept") or "")
+    _c_org2 = s1.sanitize_scalar(llm_out.get("organization"))
+    _c_org1 = s1.sanitize_scalar(rep.get("organization"))
+    org_name = (
+        (_c_org2 if s1.is_text_state_compatible(final_title, _c_org2) else "")
+        or (_c_org1 if s1.is_text_state_compatible(final_title, _c_org1) else "")
+        or str(orig_post.get("dept") or "")
+    )
 
     updated_db_post = dict(orig_post)
     updated_db_post.update({
@@ -1021,6 +1047,23 @@ def apply_all_updates_to_split_json(results: List[Dict[str, Any]]) -> Dict[str, 
             by_id_idx = {str(p.get("id") or ""): i for i, p in enumerate(db) if isinstance(p, dict) and p.get("id")}
 
         if res["passed_100"]:
+            # Semantic Same-Intent Live Dedup Guard (prevents duplicate with old 2hr SarkariResult/FreeJobAlert scraper!)
+            cur_live_idx = [
+                {
+                    "id": str(lp.get("id") or ""),
+                    "norm": s1.norm_key(s1.clean_title(str(lp.get("title") or ""))),
+                    "tokens": s1.tokenize_entities(str(lp.get("title") or "")),
+                    "year": s1.extract_year(str(lp.get("title") or "")),
+                    "intent": s1.skydive_route_post(str(lp.get("title") or ""), str(lp.get("category") or ""))["intent"],
+                }
+                for lp in db if isinstance(lp, dict) and lp.get("status") == "live" and lp.get("title")
+            ]
+            new_intent = s1.skydive_route_post(str(post_obj.get("title") or ""), str(post_obj.get("category") or ""))["intent"]
+            dup_existing_id = s1.is_duplicate_of_live(str(post_obj.get("title") or ""), new_intent, cur_live_idx)
+            if dup_existing_id and dup_existing_id in by_id_idx:
+                # Replace older duplicate live record with this triple-verified richer version (keeping zero duplicates!)
+                db.pop(by_id_idx[dup_existing_id])
+                by_id_idx = {str(p.get("id") or ""): i for i, p in enumerate(db) if isinstance(p, dict) and p.get("id")}
             db.insert(0, post_obj)
             published_ids.append(pid)
             published_titles_norm.add(s1.norm_key(post_obj["title"]))
@@ -1093,6 +1136,7 @@ def apply_all_updates_to_split_json(results: List[Dict[str, Any]]) -> Dict[str, 
                         vm["stage2_score"] = hr["score"]
                         vm["stage2_blockers"] = hr["blockers"]
                         vm["stage2_audited_at_ist"] = now_str
+                        vm["heal_attempts"] = int(vm.get("heal_attempts") or 0) + 1
                         x["verification_meta"] = vm
                     updated_tr_items.append(x)
                 tr_doc["items"] = updated_tr_items

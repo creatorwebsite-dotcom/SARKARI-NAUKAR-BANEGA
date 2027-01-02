@@ -55,8 +55,8 @@ REVIEW_QUEUE_PATH = REPO_ROOT / os.environ.get("SNB_TRENDING_REVIEW_JSON", "snb_
 HANDOFF_PATH = REPO_ROOT / "snb_stage2_verified_handoff.json"
 
 MAX_BATCH_PER_RUN = max(1, min(40, int(os.environ.get("SNB_MAX_BATCH", "15"))))
-MAX_QUEUE_ITEMS = int(os.environ.get("SNB_MAX_QUEUE_ITEMS", "90"))
-QUEUE_TTL_DAYS = int(os.environ.get("SNB_QUEUE_TTL_DAYS", "4"))
+MAX_QUEUE_ITEMS = int(os.environ.get("SNB_MAX_QUEUE_ITEMS", "60"))
+QUEUE_TTL_DAYS = int(os.environ.get("SNB_QUEUE_TTL_DAYS", "3"))
 TARGET_TITLE_FILTER = os.environ.get("SNB_TARGET_TITLE", "").strip()
 TRIGGER_SOURCE = os.environ.get("SNB_TRIGGER_SOURCE", "auto").strip()
 HTTP_TIMEOUT = 14
@@ -146,7 +146,10 @@ NON_ACTION_BLOG_RE = re.compile(
     r"topic-wise\s+questions\s*&\s*weightage|\|\s*by\s+[a-z]{3,}|"
     r"how\s+to\s+capture|photo\s+rules|photo\s+verification|step[\s-]*by[\s-]*step\s+guide|"
     r"tips\s*(?:&|and)\s*tricks|how\s+to\s+prepare|preparation\s+tips|how\s+to\s+fill\s+.*form|"
-    r"complete\s+guide\s+to|exam\s+day\s+guidelines)\b",
+    r"complete\s+guide\s+to|exam\s+day\s+guidelines|"
+    r"marks\s+vs\.?\s+rank|expected\s+scores?|rank\s+analysis|admission\s+guide|"
+    r"qualifying\s+marks\s*(?:&|and)\s*previous|expected\s+cut[\s-]*off|"
+    r"percentile,\s*category[\s-]*wise)\b",
     re.I,
 )
 
@@ -167,6 +170,54 @@ DATE_REGEX_STR = (
     r"\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*,?\s+202[4-8]|"
     r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+202[4-8])"
 )
+
+
+# ==============================================================================
+# STRICT CROSS-STATE & ENTITY CONSISTENCY GUARD (Blocks WB!=UP, MP!=JNTUA, etc.)
+# ==============================================================================
+STATE_ENTITY_PATTERNS = {
+    "west_bengal": re.compile(r"\b(wb\s*police|wbpsc|wbssc|wbhrb|wb\s*tet|west\s*bengal|kolkata|prb\.wb\.gov\.in|wbpolice\.gov\.in|psc\.wb\.gov\.in)\b", re.I),
+    "uttar_pradesh": re.compile(r"\b(up\s*police|uppbpb|uppsc|upsssc|upessc|up\s*tgt|up\s*pgt|up\s*tet|uttar\s*pradesh|lucknow|allahabadhighcourt|uppbpb\.gov\.in|uppsc\.up\.nic\.in|upsssc\.gov\.in|upessc\.up\.gov\.in)\b", re.I),
+    "madhya_pradesh": re.compile(r"\b(mp\s*police|mppsc|mpesb|mponline|mp\s*assistant\s*professor|mp\s*tet|madhya\s*pradesh|bhopal|indore|mppsc\.mp\.gov\.in|esb\.mp\.gov\.in|mponline\.gov\.in)\b", re.I),
+    "andhra_pradesh": re.compile(r"\b(ap\s*police|appsc|jntua|jntuk|andhra\s*pradesh|vijayawada|visakhapatnam|jntua\.ac\.in|psc\.ap\.gov\.in|aptonline\.in)\b", re.I),
+    "telangana": re.compile(r"\b(ts\s*police|tspsc|tgpsc|telangana|hyderabad|tspsc\.gov\.in|tgpsc\.gov\.in)\b", re.I),
+    "bihar": re.compile(r"\b(bihar\s*police|bpsc|bssc|bseb|csbc|btsc|patna|bpsc\.bih\.nic\.in|csbc\.bih\.nic\.in|bssc\.bihar\.gov\.in)\b", re.I),
+    "rajasthan": re.compile(r"\b(rajasthan\s*police|rpsc|rsmssb|rssb|rajasthan|jaipur|rpsc\.rajasthan\.gov\.in|rsmssb\.rajasthan\.gov\.in)\b", re.I),
+    "haryana": re.compile(r"\b(haryana\s*police|hssc|hpsc|haryana|chandigarh|hssc\.gov\.in|hpsc\.gov\.in)\b", re.I),
+    "maharashtra": re.compile(r"\b(maharashtra\s*police|mpsc|mahagenco|mahadiscom|maharashtra|mumbai|pune|mpsc\.gov\.in)\b", re.I),
+    "tamil_nadu": re.compile(r"\b(tn\s*police|tnpsc|tnusrb|trb\s*tn|tamil\s*nadu|chennai|tnpsc\.gov\.in|tnpscexams\.in)\b", re.I),
+    "odisha": re.compile(r"\b(odisha\s*police|opsc|ossc|osssc|odisha|bhubaneswar|opsc\.gov\.in|ossc\.gov\.in|osssc\.gov\.in)\b", re.I),
+    "jammu_kashmir": re.compile(r"\b(jk\s*police|jkssb|jkpsc|jkbose|jammu|kashmir|srinagar|jkssb\.nic\.in|jkbose\.nic\.in)\b", re.I),
+    "punjab": re.compile(r"\b(punjab\s*police|ppsc|psssb|pspcl|pstcl|punjab|ppsc\.gov\.in|sssb\.punjab\.gov\.in)\b", re.I),
+    "gujarat": re.compile(r"\b(gujarat\s*police|gpsc|gsssb|gujarat|gandhinagar|gpsc\.gujarat\.gov\.in|gsssb\.gujarat\.gov\.in)\b", re.I),
+    "karnataka": re.compile(r"\b(karnataka\s*police|kpsc|kea|karnataka|bengaluru|kpsc\.kar\.nic\.in|cetonline\.karnataka\.gov\.in)\b", re.I),
+    "kerala": re.compile(r"\b(kerala\s*police|kerala\s*psc|kerala|thiruvananthapuram|keralapsc\.gov\.in)\b", re.I),
+    "uttarakhand": re.compile(r"\b(uttarakhand\s*police|ukpsc|uksssc|uttarakhand|dehradun|psc\.uk\.gov\.in|sssc\.uk\.gov\.in)\b", re.I),
+    "chhattisgarh": re.compile(r"\b(cg\s*police|cgpsc|cgvyapam|chhattisgarh|raipur|psc\.cg\.gov\.in|vyapam\.cgstate\.gov\.in)\b", re.I),
+    "jharkhand": re.compile(r"\b(jharkhand\s*police|jpsc|jssc|jac|jharkhand|ranchi|jssc\.nic\.in|jpsc\.gov\.in)\b", re.I),
+    "assam": re.compile(r"\b(assam\s*police|apsc|slprb\s*assam|assam|guwahati|apsc\.nic\.in|apscrecruitment\.in)\b", re.I),
+    "himachal": re.compile(r"\b(hp\s*police|hppsc|hprca|himachal\s*pradesh|shimla|hppsc\.hp\.gov\.in)\b", re.I),
+    "delhi": re.compile(r"\b(delhi\s*police|dsssb|dsssbonline\.nic\.in|dsssb\.delhi\.gov\.in)\b", re.I),
+}
+
+def detect_states_in_text(txt: str) -> Set[str]:
+    s = str(txt or "")
+    found: Set[str] = set()
+    for st_key, rx in STATE_ENTITY_PATTERNS.items():
+        if rx.search(s):
+            found.add(st_key)
+    return found
+
+def is_text_state_compatible(title: str, candidate_text: str) -> bool:
+    """Returns False if title locks to State A (e.g. WB Police / MP) but candidate_text belongs to conflicting State B (e.g. UP Police / JNTUA Andhra)."""
+    t_states = detect_states_in_text(title)
+    if not t_states:
+        return True
+    c_states = detect_states_in_text(candidate_text)
+    if not c_states:
+        return True
+    # Compatible if at least one state matches the title's state; incompatible if candidate ONLY mentions OTHER state(s)!
+    return bool(t_states & c_states)
 
 # ==============================================================================
 # SKYDIVE AI: STRICT INTENT-AWARE FIELD BLUEPRINTS
@@ -929,7 +980,7 @@ def agentic_crawl_evidence(sess: requests.Session, trend_item: Dict[str, Any], s
     seen_u: Set[str] = set()
     for lk in candidate_links:
         u = lk["url"]
-        if u not in seen_u and not (THIRD_PARTY_HOST_RE.search(u) and not lk.get("is_pdf_hint")) and mph.is_link_state_compatible(u, clean_t):
+        if u not in seen_u and not (THIRD_PARTY_HOST_RE.search(u) and not lk.get("is_pdf_hint")) and mph.is_link_state_compatible(u, clean_t) and is_text_state_compatible(clean_t, u + " " + str(lk.get("label") or "")):
             seen_u.add(u)
             uniq_links.append(lk)
 
@@ -1454,9 +1505,17 @@ def devine_double_verify_and_mask(
         "category": sky["category"],
         "intent": sky["intent"],
         "primary_cta": sky["primary_cta"],
-        "organization": sanitize_scalar(raw_draft.get("organization")) or " ".join(final_title.split()[:3]),
+        "organization": (
+            sanitize_scalar(raw_draft.get("organization"))
+            if is_text_state_compatible(final_title, str(raw_draft.get("organization") or ""))
+            else ""
+        ) or " ".join(final_title.split()[:3]),
         "state": sanitize_scalar(raw_draft.get("state")) or "All India",
-        "short_summary": sanitize_scalar(raw_draft.get("short_summary")) or f"{final_title} official update.",
+        "short_summary": (
+            sanitize_scalar(raw_draft.get("short_summary"))
+            if is_text_state_compatible(final_title, str(raw_draft.get("short_summary") or ""))
+            else ""
+        ) or f"{final_title} official update.",
         "status": "pending_review",
         "published": False,
         "important_dates": verified_dates,
@@ -1469,7 +1528,8 @@ def devine_double_verify_and_mask(
         post["total_posts"] = vac
         raw_cls = raw_draft.get("post_classifications") if isinstance(raw_draft.get("post_classifications"), list) else []
         post["post_classifications"] = [format_structured_item(x) for x in raw_cls if format_structured_item(x)][:12]
-        if not vac:
+        # Only Latest Jobs strictly require vacancy count (Board Results / Admit Cards / Cut-Offs do NOT!)
+        if not vac and sky["intent"] == "latest_job":
             needs_manual.append("total_posts")
 
     if bp["include_eligibility"]:
@@ -1564,6 +1624,13 @@ def prune_old_queue_items(items: List[Dict[str, Any]], live_index: List[Dict[str
         if ts and ts < cutoff_ms:
             continue
         t = str(it["title"])
+        if NON_ACTION_BLOG_RE.search(t):
+            continue
+        vm_it = it.get("verification_meta") if isinstance(it.get("verification_meta"), dict) else {}
+        attempts_it = int(vm_it.get("heal_attempts") or (1 if vm_it.get("stage2_audited") else 0))
+        best_sc_it = max(int(vm_it.get("verification_score") or 0), int(vm_it.get("stage2_score") or 0))
+        if attempts_it >= 2 and best_sc_it < 45 and ts and (int(time.time() * 1000) - ts) >= 86400 * 1000:
+            continue
         intent = str(it.get("intent") or "latest_job")
         if is_same_post(t, intent, extract_year(t), tokenize_entities(t), live_index):
             continue

@@ -75,7 +75,10 @@ TRENDING_REVIEW_PATH = REPO_ROOT / "snb_trending_review_queue.json"
 HANDOFF_PATH = REPO_ROOT / "snb_stage2_verified_handoff.json"
 QUARANTINE_LOG_PATH = REPO_ROOT / "snb_review_quarantine_log.json"
 
-MAX_BATCH = max(1, min(30, int(os.environ.get("SNB_STAGE1_BATCH", "6"))))
+MAX_BATCH = max(1, min(30, int(os.environ.get("SNB_STAGE1_BATCH", "10"))))
+TRENDING_QUEUE_TTL_HOURS = int(os.environ.get("SNB_TRENDING_QUEUE_TTL_HOURS", "72"))
+DEAD_POST_TTL_HOURS = int(os.environ.get("SNB_DEAD_POST_TTL_HOURS", "24"))
+MAX_HEAL_RETRIES = int(os.environ.get("SNB_MAX_HEAL_RETRIES", "2"))
 HELD_COOLDOWN_HOURS = max(0, int(os.environ.get("SNB_HELD_COOLDOWN_HOURS", "6")))
 TARGET_FILTER = (os.environ.get("SNB_TARGET_FILTER") or "").strip().lower()
 PRUNE_CONFIRMED_SPAM = (os.environ.get("SNB_PRUNE_CONFIRMED_SPAM", "true").lower() == "true")
@@ -170,7 +173,10 @@ NON_OFFICIAL_SPAM_RE = re.compile(
     r"how\s+to\s+crack|strategy\s+by\s+|marathon\s+class|one\s+shot\s+revision|"
     r"how\s+to\s+capture|photo\s+rules|photo\s+verification|step[\s-]*by[\s-]*step\s+guide|"
     r"tips\s*(?:&|and)\s*tricks|how\s+to\s+prepare|preparation\s+tips|how\s+to\s+fill\s+.*form|"
-    r"complete\s+guide\s+to|exam\s+day\s+guidelines)",
+    r"complete\s+guide\s+to|exam\s+day\s+guidelines|"
+    r"marks\s+vs\.?\s+rank|expected\s+scores?|rank\s+analysis|admission\s+guide|"
+    r"qualifying\s+marks\s*(?:&|and)\s*previous|expected\s+cut[\s-]*off|"
+    r"percentile,\s*category[\s-]*wise|previous\s+year\s+trends|safe\s+score)",
     re.I,
 )
 
@@ -204,6 +210,54 @@ STOP_WORDS = {
     "score", "form", "application", "last", "day", "left", "days", "new", "latest",
     "test", "final", "notice", "bharti", "more", "other", "all", "india", "at", "in", "on", "to", "of"
 }
+
+
+# ==============================================================================
+# STRICT CROSS-STATE & ENTITY CONSISTENCY GUARD (Blocks WB!=UP, MP!=JNTUA, etc.)
+# ==============================================================================
+STATE_ENTITY_PATTERNS = {
+    "west_bengal": re.compile(r"\b(wb\s*police|wbpsc|wbssc|wbhrb|wb\s*tet|west\s*bengal|kolkata|prb\.wb\.gov\.in|wbpolice\.gov\.in|psc\.wb\.gov\.in)\b", re.I),
+    "uttar_pradesh": re.compile(r"\b(up\s*police|uppbpb|uppsc|upsssc|upessc|up\s*tgt|up\s*pgt|up\s*tet|uttar\s*pradesh|lucknow|allahabadhighcourt|uppbpb\.gov\.in|uppsc\.up\.nic\.in|upsssc\.gov\.in|upessc\.up\.gov\.in)\b", re.I),
+    "madhya_pradesh": re.compile(r"\b(mp\s*police|mppsc|mpesb|mponline|mp\s*assistant\s*professor|mp\s*tet|madhya\s*pradesh|bhopal|indore|mppsc\.mp\.gov\.in|esb\.mp\.gov\.in|mponline\.gov\.in)\b", re.I),
+    "andhra_pradesh": re.compile(r"\b(ap\s*police|appsc|jntua|jntuk|andhra\s*pradesh|vijayawada|visakhapatnam|jntua\.ac\.in|psc\.ap\.gov\.in|aptonline\.in)\b", re.I),
+    "telangana": re.compile(r"\b(ts\s*police|tspsc|tgpsc|telangana|hyderabad|tspsc\.gov\.in|tgpsc\.gov\.in)\b", re.I),
+    "bihar": re.compile(r"\b(bihar\s*police|bpsc|bssc|bseb|csbc|btsc|patna|bpsc\.bih\.nic\.in|csbc\.bih\.nic\.in|bssc\.bihar\.gov\.in)\b", re.I),
+    "rajasthan": re.compile(r"\b(rajasthan\s*police|rpsc|rsmssb|rssb|rajasthan|jaipur|rpsc\.rajasthan\.gov\.in|rsmssb\.rajasthan\.gov\.in)\b", re.I),
+    "haryana": re.compile(r"\b(haryana\s*police|hssc|hpsc|haryana|chandigarh|hssc\.gov\.in|hpsc\.gov\.in)\b", re.I),
+    "maharashtra": re.compile(r"\b(maharashtra\s*police|mpsc|mahagenco|mahadiscom|maharashtra|mumbai|pune|mpsc\.gov\.in)\b", re.I),
+    "tamil_nadu": re.compile(r"\b(tn\s*police|tnpsc|tnusrb|trb\s*tn|tamil\s*nadu|chennai|tnpsc\.gov\.in|tnpscexams\.in)\b", re.I),
+    "odisha": re.compile(r"\b(odisha\s*police|opsc|ossc|osssc|odisha|bhubaneswar|opsc\.gov\.in|ossc\.gov\.in|osssc\.gov\.in)\b", re.I),
+    "jammu_kashmir": re.compile(r"\b(jk\s*police|jkssb|jkpsc|jkbose|jammu|kashmir|srinagar|jkssb\.nic\.in|jkbose\.nic\.in)\b", re.I),
+    "punjab": re.compile(r"\b(punjab\s*police|ppsc|psssb|pspcl|pstcl|punjab|ppsc\.gov\.in|sssb\.punjab\.gov\.in)\b", re.I),
+    "gujarat": re.compile(r"\b(gujarat\s*police|gpsc|gsssb|gujarat|gandhinagar|gpsc\.gujarat\.gov\.in|gsssb\.gujarat\.gov\.in)\b", re.I),
+    "karnataka": re.compile(r"\b(karnataka\s*police|kpsc|kea|karnataka|bengaluru|kpsc\.kar\.nic\.in|cetonline\.karnataka\.gov\.in)\b", re.I),
+    "kerala": re.compile(r"\b(kerala\s*police|kerala\s*psc|kerala|thiruvananthapuram|keralapsc\.gov\.in)\b", re.I),
+    "uttarakhand": re.compile(r"\b(uttarakhand\s*police|ukpsc|uksssc|uttarakhand|dehradun|psc\.uk\.gov\.in|sssc\.uk\.gov\.in)\b", re.I),
+    "chhattisgarh": re.compile(r"\b(cg\s*police|cgpsc|cgvyapam|chhattisgarh|raipur|psc\.cg\.gov\.in|vyapam\.cgstate\.gov\.in)\b", re.I),
+    "jharkhand": re.compile(r"\b(jharkhand\s*police|jpsc|jssc|jac|jharkhand|ranchi|jssc\.nic\.in|jpsc\.gov\.in)\b", re.I),
+    "assam": re.compile(r"\b(assam\s*police|apsc|slprb\s*assam|assam|guwahati|apsc\.nic\.in|apscrecruitment\.in)\b", re.I),
+    "himachal": re.compile(r"\b(hp\s*police|hppsc|hprca|himachal\s*pradesh|shimla|hppsc\.hp\.gov\.in)\b", re.I),
+    "delhi": re.compile(r"\b(delhi\s*police|dsssb|dsssbonline\.nic\.in|dsssb\.delhi\.gov\.in)\b", re.I),
+}
+
+def detect_states_in_text(txt: str) -> Set[str]:
+    s = str(txt or "")
+    found: Set[str] = set()
+    for st_key, rx in STATE_ENTITY_PATTERNS.items():
+        if rx.search(s):
+            found.add(st_key)
+    return found
+
+def is_text_state_compatible(title: str, candidate_text: str) -> bool:
+    """Returns False if title locks to State A (e.g. WB Police / MP) but candidate_text belongs to conflicting State B (e.g. UP Police / JNTUA Andhra)."""
+    t_states = detect_states_in_text(title)
+    if not t_states:
+        return True
+    c_states = detect_states_in_text(candidate_text)
+    if not c_states:
+        return True
+    # Compatible if at least one state matches the title's state; incompatible if candidate ONLY mentions OTHER state(s)!
+    return bool(t_states & c_states)
 
 # ==============================================================================
 # SKYDIVE AI: CATEGORY, EXAM FIELD & INTENT ROUTER
@@ -1111,7 +1165,7 @@ def repair_single_review_post(
     tr_existing_dates = post.get("important_dates") if isinstance(post.get("important_dates"), dict) else {}
     tr_existing_fees = post.get("category_wise_fees") if isinstance(post.get("category_wise_fees"), dict) else {}
     tr_existing_age = post.get("category_wise_age_limit") if isinstance(post.get("category_wise_age_limit"), dict) else {}
-    if post.get("short_summary"):
+    if post.get("short_summary") and is_text_state_compatible(clean_t, str(post["short_summary"])):
         evidence_blocks.append(f"EXISTING SUMMARY: {strip_brands(str(post['short_summary']))}")
     if tr_existing_dates:
         d_lines = [f"{k}: {v}" for k, v in tr_existing_dates.items() if sanitize_scalar(v)]
@@ -1179,7 +1233,7 @@ def repair_single_review_post(
     seen_u, uniq_cands = set(), []
     for lk in cand_links:
         u = str(lk.get("url") or "").strip()
-        if u and u not in seen_u and not THIRD_PARTY_HOST_RE.search(u) and mph.is_link_state_compatible(u, clean_t):
+        if u and u not in seen_u and not THIRD_PARTY_HOST_RE.search(u) and mph.is_link_state_compatible(u, clean_t) and is_text_state_compatible(clean_t, u + " " + str(lk.get("label") or "")):
             seen_u.add(u)
             uniq_cands.append(lk)
 
@@ -1319,9 +1373,17 @@ def repair_single_review_post(
         "skydive": sky,
         "repaired": {
             "title": lock_verified_title(clean_t, str(draft.get("title") or clean_t)),
-            "organization": sanitize_scalar(draft.get("organization")) or sanitize_scalar(post.get("dept")) or " ".join(clean_t.split()[:4]),
+            "organization": (
+                sanitize_scalar(draft.get("organization"))
+                if is_text_state_compatible(clean_t, str(draft.get("organization") or ""))
+                else ""
+            ) or sanitize_scalar(post.get("dept")) or " ".join(clean_t.split()[:4]),
             "state": sanitize_scalar(draft.get("state")) or sanitize_scalar(post.get("state_name")) or "All India",
-            "short_summary": sanitize_scalar(draft.get("short_summary")),
+            "short_summary": (
+                sanitize_scalar(draft.get("short_summary"))
+                if is_text_state_compatible(clean_t, str(draft.get("short_summary") or ""))
+                else ""
+            ),
             "qualification_summary": repaired_qual,
             "total_posts": sanitize_scalar(draft.get("total_posts")) or sanitize_scalar(narrow["total_posts"]) or sanitize_scalar(post.get("total_vacancy")),
             "post_classifications": [format_structured_item(x) for x in (draft.get("post_classifications") or []) if format_structured_item(x)][:12],
@@ -1445,18 +1507,59 @@ def main() -> int:
 
         actionable_review_posts.append(("jobs_database", p, rev_content_items.get(pid, {})))
 
-    # 2. Also pull pending items from `snb_trending_review_queue.json` if present
+    # 2. Pull pending items from `snb_trending_review_queue.json` AND auto-prune spam/duplicates/dead/expired backlog!
     tr_doc = load_json_safe(TRENDING_REVIEW_PATH)
+    tr_quarantine_ids: Set[str] = set()
+    now_epoch = time.time()
     if isinstance(tr_doc, dict) and isinstance(tr_doc.get("items"), list):
+        seen_tr_keys: Set[str] = set()
         for tp in tr_doc["items"]:
             if not isinstance(tp, dict) or not tp.get("title"):
                 continue
+            tid = str(tp.get("id") or "")
             title = str(tp["title"])
+            sky_t = skydive_route_post(title, str(tp.get("category") or ""))
+            vm_t = tp.get("verification_meta") if isinstance(tp.get("verification_meta"), dict) else {}
+
+            # Auto-Prune Rule A: Confirmed blog/guide/marks-vs-rank/YouTube spam
+            if NON_OFFICIAL_SPAM_RE.search(title):
+                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": "Non-job blog/guide/marks-vs-rank spam pruned from review queue", "at": now_ist_str()})
+                tr_quarantine_ids.add(tid)
+                continue
+
+            # Auto-Prune Rule B: Already published LIVE duplicate
+            dup_tr_id = is_duplicate_of_live(title, sky_t["intent"], live_index)
+            if dup_tr_id:
+                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": f"Already live duplicate of {dup_tr_id}", "at": now_ist_str()})
+                tr_quarantine_ids.add(tid)
+                continue
+
+            # Auto-Prune Rule C: Duplicate inside review queue itself
+            tk = f"{norm_key(clean_title(title))}|{sky_t['intent']}"
+            if tk in seen_tr_keys:
+                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": "Duplicate entry inside pending review queue", "at": now_ist_str()})
+                tr_quarantine_ids.add(tid)
+                continue
+            seen_tr_keys.add(tk)
+
+            # Auto-Prune Rule D: Age/Retry Expiry Cap (prevents infinite 84+ backlog!)
+            item_ep = _parse_audit_epoch(tp)
+            age_hrs = ((now_epoch - item_ep) / 3600.0) if item_ep > 0 else 0.0
+            attempts = int(vm_t.get("heal_attempts") or (1 if vm_t.get("stage2_audited") else 0))
+            best_sc = max(int(vm_t.get("verification_score") or 0), int(vm_t.get("stage2_score") or 0))
+            if not TARGET_FILTER:
+                if attempts >= MAX_HEAL_RETRIES and best_sc < 45 and age_hrs >= float(DEAD_POST_TTL_HOURS):
+                    quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": f"Auto-expired after {attempts} failed retries (score {best_sc}/100, age {age_hrs:.1f}h)", "at": now_ist_str()})
+                    tr_quarantine_ids.add(tid)
+                    continue
+                if age_hrs >= float(TRENDING_QUEUE_TTL_HOURS):
+                    quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": f"Auto-expired stale pending item (> {TRENDING_QUEUE_TTL_HOURS}h old)", "at": now_ist_str()})
+                    tr_quarantine_ids.add(tid)
+                    continue
+
             if TARGET_FILTER and TARGET_FILTER not in title.lower():
                 continue
-            sky_t = skydive_route_post(title, str(tp.get("category") or ""))
-            if not NON_OFFICIAL_SPAM_RE.search(title) and not is_duplicate_of_live(title, sky_t["intent"], live_index):
-                actionable_review_posts.append(("trending_review", tp, {}))
+            actionable_review_posts.append(("trending_review", tp, {}))
 
     cooldown_count = sum(1 for x in actionable_review_posts if is_in_held_cooldown(x[1]))
     actionable_review_posts.sort(
@@ -1517,7 +1620,14 @@ def main() -> int:
             rev_content_doc["count"] = len(rev_content_items)
             rev_content_doc["updated_at"] = now_ist_str()
             CONTENT_REVIEW_PATH.write_text(json.dumps(rev_content_doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-            print(f"[Stage-1 Quarantine] Cleaned {len(quarantine_ids)} confirmed spam/duplicate items from Pending Review.")
+            print(f"[Stage-1 Quarantine] Cleaned {len(quarantine_ids)} confirmed spam/duplicate items from jobs_database Pending Review.")
+        if PRUNE_CONFIRMED_SPAM and tr_quarantine_ids and isinstance(tr_doc, dict) and isinstance(tr_doc.get("items"), list):
+            cleaned_tr = [x for x in tr_doc["items"] if isinstance(x, dict) and str(x.get("id") or "") not in tr_quarantine_ids]
+            tr_doc["items"] = cleaned_tr
+            tr_doc["total_pending_review"] = len(cleaned_tr)
+            tr_doc["last_synced_ist"] = now_ist_str()
+            TRENDING_REVIEW_PATH.write_text(json.dumps(tr_doc, indent=2, ensure_ascii=False), encoding="utf-8")
+            print(f"[Stage-1 Quarantine] Cleaned {len(tr_quarantine_ids)} spam/duplicate/expired items from snb_trending_review_queue.json (Remaining: {len(cleaned_tr)}).")
 
     handoff_payload = {
         "schema_version": "1.0",
