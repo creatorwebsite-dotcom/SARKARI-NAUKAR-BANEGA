@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at_ist": "2027-01-02 20:55:37 IST",
-  "generated_epoch": 1798903530,
-  "next_refresh_ist": "2027-01-02 23:55:37 IST",
+  "generated_at_ist": "2027-01-02 23:55:37 IST",
+  "generated_epoch": 1798914331,
+  "next_refresh_ist": "2027-01-03 02:55:37 IST",
   "refresh_interval_hours": 3,
   "default_box_count": 6,
   "box_count": 6,
-  "total_live_posts_scanned": 149,
+  "total_live_posts_scanned": 150,
   "ai_pipeline": {
     "skydive_ai": "active",
     "narrow_ai": "active",
-    "agentic_ai": "active (118 local + 10 web signals)",
+    "agentic_ai": "active (116 local + 10 web signals)",
     "llm_engine": "Gemini:gemini-flash-lite-latest",
     "devine_ai_audit": "passed_100_live_only"
   },
@@ -64,9 +64,9 @@
       "lastDate": "",
       "total_vacancy": "Various Posts",
       "link": "https://rrb.digialm.com//EForms/configuredHtml/33244/104089/somdEQ5wx5sKaU9G6Z/login.html",
-      "trend_score": 81.0,
+      "trend_score": 75.0,
       "signals": [
-        "Fresh <6h",
+        "Published Today",
         "High-Demand Exam",
         "2-Day Trend Match"
       ],
@@ -180,9 +180,9 @@
       "lastDate": "",
       "total_vacancy": "Various Posts",
       "link": "https://rrb.digialm.com//EForms/configuredHtml/33244/104089/somdEQ5wx5sKaU9G6Z/login.html",
-      "trend_score": 81.0,
+      "trend_score": 75.0,
       "signals": [
-        "Fresh <6h",
+        "Published Today",
         "High-Demand Exam",
         "2-Day Trend Match"
       ],
@@ -285,42 +285,6 @@
     },
     {
       "rank": 9,
-      "id": "70094df2db45",
-      "title": "UPSSSC Lower PCS Posts Online Form 2027 (667 Vacancy)",
-      "dept": "UPSSSC Lower PCS Posts",
-      "category": "latest_jobs",
-      "category_label": "Latest Jobs",
-      "badge": "TRENDING",
-      "lastDate": "08 Feb 2027",
-      "total_vacancy": "667 Posts",
-      "link": "https://upsssc.gov.in",
-      "trend_score": 69.0,
-      "signals": [
-        "Published Today",
-        "2-Day Trend Match"
-      ],
-      "status": "live"
-    },
-    {
-      "rank": 10,
-      "id": "b0efc55b7458",
-      "title": "UP Police Constable Form (2954 Posts)",
-      "dept": "UP Police Constable Form (2954 Posts)",
-      "category": "latest_jobs",
-      "category_label": "Latest Jobs",
-      "badge": "TRENDING",
-      "lastDate": "",
-      "total_vacancy": "2954 Posts",
-      "link": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Assam_Rifles_Tradesman_Rally_2026_Notice.pdf",
-      "trend_score": 69.0,
-      "signals": [
-        "High-Demand Exam",
-        "2-Day Trend Match"
-      ],
-      "status": "live"
-    },
-    {
-      "rank": 11,
       "id": "e4dbe37e89dd",
       "title": "ESIC MCH Asramam Various Posts Walk-in Form 2026 (95 Vacancy)",
       "dept": "ESIC MCH Asramam Various Posts Walk-in Form",
@@ -339,7 +303,7 @@
       "status": "live"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "02ab0798922e",
       "title": "JKSSB SI Telecommunication Answer Key 2026",
       "dept": "JKSSB SI Telecommunication",
@@ -352,6 +316,42 @@
       "trend_score": 73.0,
       "signals": [
         "Published Today",
+        "High-Demand Exam",
+        "2-Day Trend Match"
+      ],
+      "status": "live"
+    },
+    {
+      "rank": 11,
+      "id": "67f3184c3811",
+      "title": "Railway RRB Technician Grade III CEN 02/2026 Result 2026",
+      "dept": "Railway RRB Technician Grade III CEN 02/",
+      "category": "results",
+      "category_label": "Results",
+      "badge": "RESULT OUT",
+      "lastDate": "",
+      "total_vacancy": "6557 Posts",
+      "link": "https://rrb.digialm.com/EForms/configuredHtml/33128/102593/W0Bq2R5HxK9c3BqWQc/login.html",
+      "trend_score": 69.0,
+      "signals": [
+        "High-Demand Exam",
+        "2-Day Trend Match"
+      ],
+      "status": "live"
+    },
+    {
+      "rank": 12,
+      "id": "b0efc55b7458",
+      "title": "UP Police Constable Form (2954 Posts)",
+      "dept": "UP Police Constable Form (2954 Posts)",
+      "category": "latest_jobs",
+      "category_label": "Latest Jobs",
+      "badge": "TRENDING",
+      "lastDate": "",
+      "total_vacancy": "2954 Posts",
+      "link": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Assam_Rifles_Tradesman_Rally_2026_Notice.pdf",
+      "trend_score": 69.0,
+      "signals": [
         "High-Demand Exam",
         "2-Day Trend Match"
       ],
