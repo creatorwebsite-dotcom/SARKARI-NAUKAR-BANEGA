@@ -1,7 +1,7 @@
 {
   "portal_brand": "SARKARI NAUKAR BANEGA",
-  "updated_at": "02 Jan 2027, 03:31:25 AM IST",
-  "last_2hr_sync_ist": "02 Jan 2027, 03:35:21 AM IST",
+  "updated_at": "02 Jan 2027, 05:28:47 AM IST",
+  "last_2hr_sync_ist": "02 Jan 2027, 05:32:39 AM IST",
   "ticker": {
     "enabled": true,
     "autoAppend": true,
@@ -53,23 +53,13 @@
   ],
   "trending_top_6": [
     {
-      "id": "5ce205af87a2",
-      "postId": "5ce205af87a2",
-      "title": "UP Police Constable Online Form 2026 (2954 Vacancy)",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "The notice is titled \"Direct Recruitment–2026 to the posts of Constable Civil Police and equivalent posts in UP Police\". The Board received the requisition for these posts from the Headquarters of the Director General of Police.",
-      "rushScore": 88,
-      "active": true
-    },
-    {
-      "id": "393c54add03c",
-      "postId": "393c54add03c",
-      "title": "4 DAYS LEFT TNPSC CTSE Non Interview Post II Notification 2026 (1166 Vacancy)",
-      "sub": "Closing Soon",
-      "url": "https://www.tnpscexams.in/",
-      "details": "The Tamil Nadu Public Service Commission (TNPSC) has released the TNPSC CTSE Notification 2026 for 1166 Non Interview Posts under the Combined Technical Services Examination (Non-Interview Posts) - II. The recruitment includes 948 vacancies in Tamil Nadu Power Distribution Corporation Limited (TNPDCL), along with vacancies in the Greater Chennai Corporation, Tamil Nadu Water Supply and Drainage Board and other state government organizations.",
-      "rushScore": 60,
+      "id": "02ab0798922e",
+      "postId": "02ab0798922e",
+      "title": "JKSSB SI Telecommunication Answer Key 2026",
+      "sub": "Answer Key",
+      "url": "https://jkssb.nic.in/Pdf/Provisional_Answer_key_23122026.pdf",
+      "details": "Yes. JKSSB has released the provisional answer key for the OMR Based Written Examination for the post of Sub-Inspector (Telecommunication), Home Department. It was posted on the What's New page of jkssb.nic.in on 23-12-2026.",
+      "rushScore": 80,
       "active": true
     }
   ],
@@ -152,15 +142,15 @@
     "disclaimer": "",
     "terms": ""
   },
-  "last_2hr_sync_iso": "2027-01-02T03:35:21+05:30",
+  "last_2hr_sync_iso": "2027-01-02T05:32:39+05:30",
   "window_days": 15,
-  "pruned_posts_last_run": 0,
+  "pruned_posts_last_run": 2,
   "unseen_auto_published_count": 2,
   "category_counts": {
-    "latest_jobs": 2,
+    "latest_jobs": 0,
     "results": 0,
     "admit_cards": 0,
-    "answer_keys": 0,
+    "answer_keys": 2,
     "syllabus": 0,
     "admissions": 0
   },
@@ -181,33 +171,33 @@
     "recruitment_error": "",
     "rollbacks": [],
     "oversized_warnings": [
-      "jobs_content.json:1424.9KB",
-      "cutoff_live_feed.json:1881.9KB",
-      "shift_cutoff_20d_db.json:1867.8KB"
+      "jobs_content.json:1509.2KB",
+      "cutoff_live_feed.json:1882.0KB",
+      "shift_cutoff_20d_db.json:1867.9KB"
     ],
     "file_sizes_kb": {
-      "jobs_database.json": 322.8,
-      "jobs_part1_latest.json": 97.8,
-      "jobs_part2_results_admit.json": 150.4,
-      "jobs_part3_keys_syl_adm.json": 74.7,
-      "jobs_dates.json": 155.1,
-      "jobs_links.json": 368.4,
-      "jobs_content.json": 1424.9,
+      "jobs_database.json": 374.1,
+      "jobs_part1_latest.json": 106.7,
+      "jobs_part2_results_admit.json": 162.8,
+      "jobs_part3_keys_syl_adm.json": 104.6,
+      "jobs_dates.json": 179.2,
+      "jobs_links.json": 384.7,
+      "jobs_content.json": 1509.2,
       "exam_blueprints.json": 17.7,
       "the_hindu_daily.json": 1.7,
       "editorial_day1.json": 443.7,
       "editorial_day2.json": 406.4,
       "editorial_day3.json": 482.0,
-      "daily_gk_live.json": 105.8,
-      "cutoff_live_feed.json": 1881.9,
-      "shift_cutoff_20d_db.json": 1867.8,
-      "admin_boxes.json": 15.3,
-      "google_jobs_schema.json": 3.8,
-      "sitemap.xml": 1.1
+      "daily_gk_live.json": 102.5,
+      "cutoff_live_feed.json": 1882.0,
+      "shift_cutoff_20d_db.json": 1867.9,
+      "admin_boxes.json": 14.6,
+      "google_jobs_schema.json": 2.4,
+      "sitemap.xml": 0.9
     },
-    "checked_at_ist": "02 Jan 2027, 03:35:21 AM IST"
+    "checked_at_ist": "02 Jan 2027, 05:32:39 AM IST"
   },
-  "editorial_sync_ist": "02 Jan 2027, 03:35:21 AM IST",
+  "editorial_sync_ist": "02 Jan 2027, 05:32:39 AM IST",
   "editorial_split_manifest": {
     "splitVersion": 2,
     "indexFile": "the_hindu_daily.json",
@@ -224,7 +214,7 @@
     "totalArticles": 60
   },
   "daily_gk_total_questions": 35,
-  "review_queue_count": 93,
+  "review_queue_count": 141,
   "split_manifest": {
     "version": 2,
     "master_cards": "jobs_database.json",
@@ -238,9 +228,9 @@
     "content_file": "jobs_content.json",
     "blueprints_file": "exam_blueprints.json",
     "cutoff_file": "cutoff_live_feed.json",
-    "total_posts": 280,
-    "published_posts": 187,
-    "review_posts": 93
+    "total_posts": 325,
+    "published_posts": 184,
+    "review_posts": 141
   },
   "deletedPostIds": [
     "1b3487247bcd",
@@ -594,9 +584,9 @@
     "ca0622ea4591",
     "8656bf049d81"
   ],
-  "posts_last_auto_ist": "02 Jan 2027, 03:35:21 AM IST",
-  "cutoff_last_auto_ist": "02 Jan 2027, 03:35:21 AM IST",
-  "daily_gk_sync_ist": "02 Jan 2027, 03:35:21 AM IST",
+  "posts_last_auto_ist": "02 Jan 2027, 05:32:39 AM IST",
+  "cutoff_last_auto_ist": "02 Jan 2027, 05:32:39 AM IST",
+  "daily_gk_sync_ist": "02 Jan 2027, 05:32:39 AM IST",
   "sponsored_ads": [],
   "mkb_library_sync_ist": "15 Dec 2026, 06:21:54 PM IST",
   "mkb_library_counts": {
