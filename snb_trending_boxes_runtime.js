@@ -1,35 +1,39 @@
 /* ============================================================================
- * Sarkari Naukar Banega — Live Trending Form Boxes Runtime Controller (v3.0)
+ * Sarkari Naukar Banega — Live Trending Form Boxes Runtime Controller (v3.1)
  * File: snb_trending_boxes_runtime.js
- * Fixes in v3.0:
- *  1. 100% INSTANT CLICK-TO-OPEN (4-Layer Bulletproof Engine):
- *     - Layer 1: Auto-captures native portal opener from existing DOM onclick handlers
- *     - Layer 2: Exact + Smart Fuzzy click on matching live item in any category column (li/a/div/span)
- *     - Layer 3: Smart global window.* opener discovery (passes exact ID or full post object)
- *     - Layer 4: Guaranteed Built-in Official Teal Post Detail Modal (reads real jobs_database/dates/links/content)
- *  2. 100% ZERO FLICKER (Fixes 1-2 boxes flashing then jumping to 6 boxes):
- *     - Instant 0ms paint from localStorage cache + synchronous MutationObserver repaint
- *     - CSS shield hides any non-.snb-tb-card child injected by legacy inline script
- *  3. Exact Compact Box Size (34px mobile, 38px desktop), Post Name ONLY, Strictly 2 Rows,
- *     and Own-Color Border Highlight Blink (Zero shifting yellow)
+ * Fixes in v3.1:
+ *  1. REMOVED custom summary popup modal completely — clicking ANY Trending Form box
+ *     now triggers the EXACT SAME native full-post view as clicking a post inside the
+ *     6 categories below (instant 0ms open, zero extra popup on top!).
+ *  2. Smart 3-Stage Native Opener:
+ *     - Stage 1: Exact ID / onclick / title match click on the real live post inside
+ *       any of the 6 category columns (instant 100% native behavior).
+ *     - Stage 2: Auto-captures the exact native onclick/global handler from existing
+ *       category items & original trending boxes and invokes it with post ID / object.
+ *     - Stage 3: Matches existing category link URL pattern (?id= / ?post= / #hash) if needed.
+ *  3. Keeps ALL verified fixes:
+ *     - Zero 1-2 box flicker (0ms localStorage instant paint + synchronous restore + CSS shield)
+ *     - Exact compact box size (34px mobile, 38px desktop)
+ *     - Post Name ONLY (zero category pill/badge)
+ *     - Own-color border highlight blink (zero yellow shifting)
+ *     - Strictly 2 horizontal lines for ANY box count (4->2x2, 6->3x2, 8->4x2, 10->5x2)
  * ============================================================================ */
 (function () {
   "use strict";
-  if (window.__SNB_TRENDING_BOXES_RUNTIME_V30__) return;
-  window.__SNB_TRENDING_BOXES_RUNTIME_V30__ = true;
+  if (window.__SNB_TRENDING_BOXES_RUNTIME_V31__) return;
+  window.__SNB_TRENDING_BOXES_RUNTIME_V31__ = true;
 
   var DEFAULT_BOX_COUNT = 6;
-  var STYLE_ID = "snbTrendingBoxesControllerCssV30";
-  var MODAL_ID = "snbTrendingPostDetailModalV30";
-  var CACHE_KEY = "snb_tb_instant_cache_v30";
+  var STYLE_ID = "snbTrendingBoxesControllerCssV31";
+  var CACHE_KEY = "snb_tb_instant_cache_v31";
   var LAST_RENDER_SIG = "";
   var LAST_RENDERED_BOXES = null;
-  var LAST_BOX_COUNT = DEFAULT_BOX_COUNT;
   var CACHED_LIVE_DOC = null;
   var CACHED_CFG_DOC = null;
   var CACHED_DB_ARRAY = null;
   var CAPTURED_NATIVE_FN = null;
   var CAPTURED_NATIVE_ARG_TYPE = "id"; // "id" | "obj"
+  var CAPTURED_HREF_TEMPLATE = null;   // e.g. "?post=__ID__" or "post.html?id=__ID__"
   var IS_REPAINTING = false;
 
   /* Exact original pastel fills + own-color border highlight blink (NO shifting yellow) */
@@ -107,7 +111,13 @@
   }
 
   function injectCss() {
-    var oldIds = ["snbTrendingBoxesControllerCssV20", "snbTrendingBoxesControllerCssV21", "snbTrendingBoxesControllerCssV22"];
+    var oldIds = [
+      "snbTrendingBoxesControllerCssV20",
+      "snbTrendingBoxesControllerCssV21",
+      "snbTrendingBoxesControllerCssV22",
+      "snbTrendingBoxesControllerCssV30",
+      "snbTrendingPostDetailModalV30"
+    ];
     for (var i = 0; i < oldIds.length; i++) {
       var oldEl = document.getElementById(oldIds[i]);
       if (oldEl && oldEl.parentNode) oldEl.parentNode.removeChild(oldEl);
@@ -183,40 +193,7 @@
       "  .snb-tb-title { font-size: 11px !important; }",
       "  .snb-tb-managed[data-tb-cols='4'] .snb-tb-title { font-size: 10.2px !important; }",
       "  .snb-tb-managed[data-tb-cols='5'] .snb-tb-title { font-size: 9.5px !important; }",
-      "}",
-      /* Guaranteed Built-in Official Teal Post Detail Fallback Modal */
-      "#" + MODAL_ID + " {",
-      "  position: fixed !important; inset: 0 !important; z-index: 2147483640 !important;",
-      "  background: rgba(10, 33, 38, 0.86) !important; display: none; align-items: center; justify-content: center;",
-      "  padding: 10px; box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;",
-      "}",
-      "#" + MODAL_ID + ".snb-m-open { display: flex !important; }",
-      ".snb-m-shell {",
-      "  width: 100%; max-width: 560px; max-height: 90vh; background: #ffffff; color: #0f172a;",
-      "  border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;",
-      "  box-shadow: 0 20px 55px rgba(0,0,0,0.55); border: 1.5px solid #0f766e;",
-      "}",
-      ".snb-m-head {",
-      "  background: linear-gradient(135deg, #0d5648 0%, #0a423a 100%); color: #ffffff;",
-      "  padding: 11px 13px; border-bottom: 3px solid #eab308;",
-      "  display: flex; align-items: center; justify-content: space-between; gap: 10px;",
-      "}",
-      ".snb-m-head-title { font-size: 14.5px; font-weight: 800; line-height: 1.28; }",
-      ".snb-m-x {",
-      "  width: 32px; height: 32px; border-radius: 50%; border: 0; background: #e8534a; color: #fff;",
-      "  font-size: 16px; font-weight: 900; cursor: pointer; flex-shrink: 0;",
-      "}",
-      ".snb-m-body { padding: 12px 13px 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; }",
-      ".snb-m-sec { border: 1px solid #cbd5e1; border-radius: 10px; padding: 9px 11px; margin-bottom: 9px; background: #f8fafc; }",
-      ".snb-m-sec h4 { margin: 0 0 6px; font-size: 12px; font-weight: 900; color: #0f766e; text-transform: uppercase; letter-spacing: 0.04em; }",
-      ".snb-m-kv { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; padding: 3px 0; border-bottom: 1px dashed #e2e8f0; }",
-      ".snb-m-kv:last-child { border-bottom: 0; }",
-      ".snb-m-links { display: flex; flex-direction: column; gap: 7px; }",
-      ".snb-m-btn {",
-      "  display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 12.5px;",
-      "  padding: 9px 12px; border-radius: 9px; background: #0f766e; color: #ffffff !important;",
-      "}",
-      ".snb-m-btn.snb-alt { background: #1e40af; }"
+      "}"
     ].join("\n");
     document.head.appendChild(st);
   }
@@ -257,24 +234,42 @@
   }
 
   /* ==========================================================================
-     4-LAYER BULLETPROOF INSTANT CLICK-TO-OPEN ENGINE
+     100% NATIVE-ONLY INSTANT POST OPENER (EXACT SAME AS 6 CATEGORIES BELOW)
+     Zero custom popup modal! Always opens the real website post view directly.
      ========================================================================== */
   function captureNativeOpenerFromDom(root) {
-    if (CAPTURED_NATIVE_FN) return;
     try {
       var scope = root || document;
-      var nodes = scope.querySelectorAll("[onclick]");
-      for (var i = 0; i < nodes.length; i++) {
-        var code = nodes[i].getAttribute("onclick") || "";
-        var m = code.match(/\b([A-Za-z_$][A-Za-z0-9_$]*)\s*\(/);
-        if (!m) continue;
-        var fname = m[1];
-        if (/^(open|show|view|load|render|select|handle)/i.test(fname) && typeof window[fname] === "function") {
-          CAPTURED_NATIVE_FN = fname;
-          var src = "";
-          try { src = Function.prototype.toString.call(window[fname]); } catch (_e) {}
-          CAPTURED_NATIVE_ARG_TYPE = /\(\s*(?:job|post|item|obj|data)\b/i.test(src) ? "obj" : "id";
-          return;
+      if (!CAPTURED_NATIVE_FN) {
+        var nodes = scope.querySelectorAll("[onclick]");
+        for (var i = 0; i < nodes.length; i++) {
+          var code = nodes[i].getAttribute("onclick") || "";
+          var m = code.match(/\b([A-Za-z_$][A-Za-z0-9_$]*)\s*\(/);
+          if (!m) continue;
+          var fname = m[1];
+          if (/^(open|show|view|load|render|select|handle)/i.test(fname) && typeof window[fname] === "function") {
+            CAPTURED_NATIVE_FN = fname;
+            var src = "";
+            try { src = Function.prototype.toString.call(window[fname]); } catch (_e) {}
+            CAPTURED_NATIVE_ARG_TYPE =
+              /\(\s*(?:job|post|item|obj|data)\b/i.test(src) && !/\(\s*(?:id|jobId|postId)\b/i.test(src)
+                ? "obj"
+                : "id";
+            break;
+          }
+        }
+      }
+      if (!CAPTURED_HREF_TEMPLATE) {
+        var links = scope.querySelectorAll("li a[href], .job-link[href], a[data-id][href], a[data-post-id][href]");
+        for (var j = 0; j < links.length; j++) {
+          var a = links[j];
+          if (a.closest && a.closest(".snb-tb-managed")) continue;
+          var href = a.getAttribute("href") || "";
+          var aid = a.getAttribute("data-id") || a.getAttribute("data-post-id") || "";
+          if (aid && href && href.indexOf(aid) !== -1 && href !== "#" && href.indexOf("javascript:") !== 0) {
+            CAPTURED_HREF_TEMPLATE = href.split(aid).join("__SNB_ID__");
+            break;
+          }
         }
       }
     } catch (_e) {}
@@ -311,24 +306,6 @@
     return null;
   }
 
-  function countVisibleModals() {
-    var c = 0;
-    var els = document.querySelectorAll("div, section, dialog");
-    var vw = window.innerWidth || 360;
-    var vh = window.innerHeight || 640;
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i];
-      if (el.id === MODAL_ID) continue;
-      var cs = window.getComputedStyle ? window.getComputedStyle(el) : null;
-      if (!cs || cs.position !== "fixed" || cs.display === "none" || cs.visibility === "hidden" || parseFloat(cs.opacity) < 0.1) continue;
-      var r = el.getBoundingClientRect ? el.getBoundingClientRect() : null;
-      if (r && r.width > vw * 0.6 && r.height > vh * 0.45 && (el.textContent || "").trim().length > 40) {
-        c++;
-      }
-    }
-    return c;
-  }
-
   function tryClickMatchingColumnItem(pid, title) {
     var grid = findTrendingGrid();
     var targetToks = normCoreTokens(title);
@@ -343,14 +320,17 @@
     for (var i = 0; i < candidates.length; i++) {
       var el = candidates[i];
       if (!el || (grid && grid.contains(el))) continue;
-      if (el.closest && (el.closest("#" + MODAL_ID) || el.closest(".snb-tb-managed"))) continue;
-      // Skip large wrapper containers
+      if (el.closest && el.closest(".snb-tb-managed")) continue;
+      // Ignore breaking news marquee/ticker links so we match real category column items
+      if (el.closest && el.closest("marquee, .breaking-news, .ticker, #breakingNews")) continue;
+
       var txt = String(el.textContent || "").replace(/\s+/g, " ").trim();
       if (!txt || txt.length < 6 || txt.length > 260) continue;
 
       var attrId = el.getAttribute("data-id") || el.getAttribute("data-job-id") || el.getAttribute("data-post-id") || "";
       var oc = el.getAttribute("onclick") || "";
-      if (pid && (attrId === pid || (oc && oc.indexOf(pid) !== -1))) {
+      var href = el.getAttribute("href") || "";
+      if (pid && (attrId === pid || (oc && oc.indexOf(pid) !== -1) || (href && href.indexOf(pid) !== -1))) {
         bestEl = el;
         bestScore = 1000;
         break;
@@ -378,7 +358,6 @@
     }
 
     if (bestEl && bestScore >= 60) {
-      // Prefer inner clickable <a> or [onclick] if matched an <li>
       var target = bestEl.querySelector("a, [onclick]") || bestEl;
       try {
         target.click();
@@ -394,10 +373,9 @@
       CAPTURED_NATIVE_FN,
       "openJobDetail", "openJobModal", "openPostModal", "showJobDetail", "showPostDetail",
       "viewJobDetail", "openPostById", "openJobById", "openJob", "openPost", "showJob", "showPost",
-      "openDossier", "openJobDossier", "openNoticeModal"
+      "openDossier", "openJobDossier", "openNoticeModal", "openDetails", "showDetails"
     ];
 
-    // Also auto-discover any matching global window function
     try {
       var ks = Object.keys(window);
       for (var w = 0; w < ks.length; w++) {
@@ -408,202 +386,83 @@
       }
     } catch (_e) {}
 
-    var beforeModals = countVisibleModals();
     for (var i = 0; i < preferred.length; i++) {
       var fnName = preferred[i];
       if (!fnName || typeof window[fnName] !== "function") continue;
       var fn = window[fnName];
       var fnSrc = "";
       try { fnSrc = Function.prototype.toString.call(fn); } catch (_e) {}
-      var wantsObj = /\(\s*(?:job|post|item|obj|data)\b/i.test(fnSrc) && !/\(\s*(?:id|jobId|postId)\b/i.test(fnSrc);
+      var wantsObj =
+        /\(\s*(?:job|post|item|obj|data)\b/i.test(fnSrc) && !/\(\s*(?:id|jobId|postId)\b/i.test(fnSrc);
 
       try {
         if (wantsObj && fullObj) {
           fn(fullObj);
-        } else if (pid) {
-          fn(pid);
-        } else if (fullObj) {
-          fn(fullObj);
+          return true;
         }
-        if (countVisibleModals() > beforeModals) return true;
-        // Try alternate arg type if first did not open modal
-        if (!wantsObj && fullObj) {
+        if (pid) {
+          fn(pid);
+          return true;
+        }
+        if (fullObj) {
           fn(fullObj);
-          if (countVisibleModals() > beforeModals) return true;
+          return true;
         }
       } catch (_e) {}
     }
     return false;
   }
 
-  function ensureFallbackModal() {
-    var existing = document.getElementById(MODAL_ID);
-    if (existing) return existing;
-    var wrap = document.createElement("div");
-    wrap.id = MODAL_ID;
-    wrap.innerHTML =
-      '<div class="snb-m-shell" role="dialog" aria-modal="true">' +
-        '<div class="snb-m-head">' +
-          '<div class="snb-m-head-title" id="snbMHeadTitle">Loading Post...</div>' +
-          '<button type="button" class="snb-m-x" id="snbMCloseBtn">\u00D7</button>' +
-        "</div>" +
-        '<div class="snb-m-body" id="snbMBody">Loading verified details...</div>' +
-      "</div>";
-    wrap.addEventListener("click", function (ev) {
-      if (ev.target === wrap) closeFallbackModal();
-    });
-    wrap.querySelector("#snbMCloseBtn").addEventListener("click", closeFallbackModal);
-    document.body.appendChild(wrap);
-    return wrap;
-  }
-
-  function closeFallbackModal() {
-    var m = document.getElementById(MODAL_ID);
-    if (m) m.classList.remove("snb-m-open");
-  }
-
-  function openBuiltInPostModal(box) {
-    injectCss();
-    var modal = ensureFallbackModal();
-    var headTitle = modal.querySelector("#snbMHeadTitle");
-    var bodyEl = modal.querySelector("#snbMBody");
-    var cleanT = cleanTitleDisplay(box.title || "Post Details");
-    headTitle.textContent = cleanT;
-    bodyEl.innerHTML = '<div style="padding:18px;text-align:center;color:#475569;font-weight:700;">Loading verified live details...</div>';
-    modal.classList.add("snb-m-open");
-
-    var bust = "?t=" + Math.floor(Date.now() / 120000);
-    var pid = String(box.id || "");
-    Promise.all([
-      CACHED_DB_ARRAY
-        ? Promise.resolve(CACHED_DB_ARRAY)
-        : fetch("./jobs_database.json" + bust, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
-      fetch("./jobs_dates.json" + bust, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch("./jobs_links.json" + bust, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch("./jobs_content.json" + bust, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
-    ]).then(function (res) {
-      var dbArr = Array.isArray(res[0]) ? res[0] : (res[0] && (res[0].jobs || res[0].posts || res[0].items)) || [];
-      CACHED_DB_ARRAY = dbArr;
-      var datesMap = (res[1] && res[1].items) || {};
-      var linksMap = (res[2] && res[2].items) || {};
-      var contentMap = (res[3] && res[3].items) || {};
-
-      var post = findFullPostObjectInMemory(pid, box.title) || {};
-      var realId = String(post.id || pid);
-      var dRec = datesMap[realId] || {};
-      var lRec = linksMap[realId] || {};
-      var cRec = contentMap[realId] || {};
-
-      var displayTitle = cleanTitleDisplay(post.title || box.title);
-      headTitle.textContent = displayTitle;
-
-      var html = "";
-
-      // Overview section
-      var overviewRows = [];
-      if (post.dept || box.dept) overviewRows.push(["Organization", post.dept || box.dept]);
-      if (post.category_label || box.category_label) overviewRows.push(["Category", post.category_label || box.category_label]);
-      if (post.total_vacancy || box.total_vacancy) overviewRows.push(["Total Vacancy", post.total_vacancy || box.total_vacancy]);
-      if (post.qual) overviewRows.push(["Qualification", post.qual]);
-      if (overviewRows.length) {
-        html += '<div class="snb-m-sec"><h4>Post Overview</h4>';
-        for (var o = 0; o < overviewRows.length; o++) {
-          html += '<div class="snb-m-kv"><span><strong>' + esc(overviewRows[o][0]) + '</strong></span><span style="text-align:right;">' + esc(overviewRows[o][1]) + "</span></div>";
-        }
-        html += "</div>";
-      }
-
-      // Important Dates section
-      var dateRows = [];
-      var rel = dRec.releaseDate || post.releaseDate || post.notificationDate || "";
-      var start = dRec.applyStartDate || post.applyStartDate || "";
-      var last = dRec.lastDate || post.lastDate || box.lastDate || dRec.last_date_iso || post.last_date_iso || "";
-      if (rel) dateRows.push(["Notification / Release Date", rel]);
-      if (start) dateRows.push(["Apply Start Date", start]);
-      if (last) dateRows.push(["Last Date", last]);
-      if (dRec.important_dates && typeof dRec.important_dates === "object") {
-        var dks = Object.keys(dRec.important_dates);
-        for (var di = 0; di < dks.length; di++) {
-          var dv = dRec.important_dates[dks[di]];
-          if (dv && typeof dv === "string" && !dateRows.some(function (r) { return r[1] === dv; })) {
-            dateRows.push([dks[di].replace(/_/g, " ").replace(/\b\w/g, function (ch) { return ch.toUpperCase(); }), dv]);
-          }
-        }
-      }
-      if (dateRows.length) {
-        html += '<div class="snb-m-sec"><h4>Important Dates</h4>';
-        for (var dr = 0; dr < dateRows.length; dr++) {
-          html += '<div class="snb-m-kv"><span>' + esc(dateRows[dr][0]) + '</span><strong>' + esc(dateRows[dr][1]) + "</strong></div>";
-        }
-        html += "</div>";
-      }
-
-      // Fees section (if available in content)
-      if (cRec.feeGen || cRec.feeSc) {
-        html += '<div class="snb-m-sec"><h4>Application Fee</h4>';
-        if (cRec.feeGen) html += '<div class="snb-m-kv"><span>Gen / OBC / EWS</span><strong>' + esc(cRec.feeGen) + "</strong></div>";
-        if (cRec.feeSc) html += '<div class="snb-m-kv"><span>SC / ST / Female / PH</span><strong>' + esc(cRec.feeSc) + "</strong></div>";
-        html += "</div>";
-      }
-
-      // Official Verified Links section
-      var linksOut = [];
-      var seenUrl = {};
-      function addLink(label, url) {
-        var u = String(url || "").trim();
-        if (!/^https?:\/\//i.test(u) || seenUrl[u]) return;
-        seenUrl[u] = 1;
-        linksOut.push({ label: label, url: u });
-      }
-      if (Array.isArray(lRec.all_links)) {
-        for (var li = 0; li < lRec.all_links.length; li++) {
-          var x = lRec.all_links[li];
-          if (x && x.url) addLink(x.label || x.title || "Official Link", x.url);
-        }
-      }
-      addLink("Apply / Direct Link", lRec.apply_link || lRec.link || post.link || box.link);
-      addLink("Official Notification PDF", lRec.notif_url);
-      addLink("Official Website", lRec.official_website);
-
-      if (linksOut.length) {
-        html += '<div class="snb-m-sec"><h4>Verified Official Links</h4><div class="snb-m-links">';
-        for (var lk = 0; lk < linksOut.length; lk++) {
-          html += '<a class="snb-m-btn' + (lk > 0 ? " snb-alt" : "") + '" href="' + esc(linksOut[lk].url) + '" target="_blank" rel="noopener noreferrer">' + esc(linksOut[lk].label) + " \u2197</a>";
-        }
-        html += "</div></div>";
-      } else {
-        html += '<div class="snb-m-sec">Direct official link is syncing — please check this post in the category column below.</div>';
-      }
-
-      bodyEl.innerHTML = html;
-    });
-  }
-
   function openLivePostOnPortal(box) {
     var pid = String(box.id || "");
     var title = String(box.title || "");
-    var beforeModals = countVisibleModals();
 
-    // Layer 1 & 2: Click matching native live item in page columns (most authentic portal behavior!)
-    var clickedDom = tryClickMatchingColumnItem(pid, title);
-    if (clickedDom && countVisibleModals() > beforeModals) return;
-
-    // Layer 3: Try portal's global opener function
-    var fullObj = findFullPostObjectInMemory(pid, title);
-    if (!clickedDom) {
-      var openedGlobal = tryGlobalPortalOpener(pid, title, fullObj);
-      if (openedGlobal) return;
+    /* Stage 1: Instant click on the exact live item inside the 6 categories below.
+       When found, stop immediately — opens the EXACT native full post with ZERO extra popup! */
+    if (tryClickMatchingColumnItem(pid, title)) {
+      return;
     }
 
-    // Layer 4: Wait 180ms to see if native async click opened portal's modal; if not, open guaranteed Official Teal modal!
-    window.setTimeout(function () {
-      if (countVisibleModals() > beforeModals) return;
-      if (clickedDom) {
-        // Also try global opener once before fallback
-        if (tryGlobalPortalOpener(pid, title, fullObj)) return;
-      }
-      openBuiltInPostModal(box);
-    }, 180);
+    /* Stage 2: If post is not currently visible in the top column items (e.g. beyond View More),
+       invoke the website's own native opener function directly. */
+    var fullObj = findFullPostObjectInMemory(pid, title);
+    if (tryGlobalPortalOpener(pid, title, fullObj)) {
+      return;
+    }
+
+    /* Stage 3: Load jobs_database.json if fullObj wasn't in memory yet, then invoke native opener or exact portal URL */
+    if (!CACHED_DB_ARRAY) {
+      fetch("./jobs_database.json?t=" + Math.floor(Date.now() / 120000), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (db) {
+          CACHED_DB_ARRAY = Array.isArray(db) ? db : (db && (db.jobs || db.posts || db.items)) || [];
+          var obj2 = findFullPostObjectInMemory(pid, title);
+          if (tryGlobalPortalOpener(pid, title, obj2)) return;
+          navigateNativeUrlFallback(pid, box.link);
+        })
+        .catch(function () {
+          navigateNativeUrlFallback(pid, box.link);
+        });
+      return;
+    }
+
+    navigateNativeUrlFallback(pid, box.link);
+  }
+
+  function navigateNativeUrlFallback(pid, directLink) {
+    if (pid && CAPTURED_HREF_TEMPLATE) {
+      window.location.href = CAPTURED_HREF_TEMPLATE.split("__SNB_ID__").join(encodeURIComponent(pid));
+      return;
+    }
+    if (pid) {
+      var u = new URL(window.location.href);
+      u.searchParams.set("post", pid);
+      window.location.href = u.toString();
+      return;
+    }
+    if (directLink && /^https?:\/\//i.test(directLink)) {
+      window.open(directLink, "_blank", "noopener,noreferrer");
+    }
   }
 
   function buildFallbackFromJobsDb(dbData, count) {
@@ -666,7 +525,7 @@
 
   function loadInstantCache() {
     try {
-      var raw = window.localStorage.getItem(CACHE_KEY);
+      var raw = window.localStorage.getItem(CACHE_KEY) || window.localStorage.getItem("snb_tb_instant_cache_v30");
       if (!raw) return null;
       var parsed = JSON.parse(raw);
       if (!parsed || !Array.isArray(parsed.pool) || !parsed.pool.length) return null;
@@ -686,7 +545,6 @@
     if (!finalList.length) return;
 
     LAST_RENDERED_BOXES = cleanPool;
-    LAST_BOX_COUNT = boxCount;
 
     var cols = (finalList.length <= 2) ? finalList.length : Math.ceil(finalList.length / 2);
     var sig = cols + "|" + finalList.length + "|" + finalList.map(function (b) { return b.id; }).join(",");
@@ -699,7 +557,6 @@
     LAST_RENDER_SIG = sig;
     IS_REPAINTING = true;
     try {
-      // Capture any native opener from existing nodes before replacing
       captureNativeOpenerFromDom(grid);
       injectCss();
       grid.classList.add("snb-tb-managed");
@@ -795,7 +652,6 @@
       var hasForeign = grid.children.length !== ourCards;
       if (hasForeign || ourCards !== targetCount || !grid.classList.contains("snb-tb-managed")) {
         if (LAST_RENDERED_BOXES && LAST_RENDERED_BOXES.length) {
-          /* SYNCHRONOUS 0ms RESTORE — ZERO 1-2 BOX FLICKER! */
           renderBoxes(LAST_RENDERED_BOXES, targetCount, true);
         } else {
           syncTrendingBoxes();
@@ -807,15 +663,12 @@
 
   function init() {
     injectCss();
-    // 1. Instant 0ms paint from localStorage cache so 1-2 old boxes NEVER flash
     var cached = loadInstantCache();
     if (cached && cached.pool && cached.pool.length) {
       renderBoxes(cached.pool, resolveBoxCount(null, { box_count: cached.count }), true);
     }
     attachZeroFlickerObserver();
-    // 2. Fresh background sync from GitHub live JSON
     syncTrendingBoxes();
-    // 3. Re-check observer after portal finishes initial column render
     window.setTimeout(function () {
       captureNativeOpenerFromDom(document);
       attachZeroFlickerObserver();
