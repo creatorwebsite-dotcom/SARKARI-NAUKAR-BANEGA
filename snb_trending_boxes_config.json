@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "default_box_count": 6,
+  "box_count": 6,
+  "allowed_counts": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "refresh_interval_hours": 3,
+  "balance_all_6_categories": true,
+  "categories": [
+    "latest_jobs",
+    "results",
+    "admit_cards",
+    "answer_keys",
+    "syllabus",
+    "admissions"
+  ],
+  "updated_by": "default",
+  "updated_at_ist": "2027-01-02 08:00:00 IST"
+}
