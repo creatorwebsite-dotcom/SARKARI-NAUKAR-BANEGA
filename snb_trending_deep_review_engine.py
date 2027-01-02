@@ -542,6 +542,25 @@ def skydive_classify(title: str, hint_category: str = "", snippet: str = "") -> 
 # ==============================================================================
 # BOT 1: DELTA WATCHER BOT (EXACT LIVE + REVIEW DEDUPLICATION)
 # ==============================================================================
+
+def clean_utf8_text(val: Any) -> str:
+    """Strips broken UTF-16 lone surrogates (from govt PDFs/HTML) so UTF-8 JSON write NEVER crashes."""
+    return str(val or "").encode("utf-8", errors="ignore").decode("utf-8", errors="ignore")
+
+
+def safe_write_json(path: Path, obj: Any, compact: bool = False) -> None:
+    raw = (
+        json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+        if compact
+        else json.dumps(obj, indent=2, ensure_ascii=False)
+    )
+    safe_txt = raw.encode("utf-8", errors="ignore").decode("utf-8", errors="ignore")
+    json.loads(safe_txt)
+    tmp = Path(str(path) + ".tmp")
+    tmp.write_text(safe_txt, encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def load_json_safe(path: Path) -> Any:
     if not path.exists():
         return None
@@ -899,7 +918,7 @@ def verify_single_url_and_read_pdf(sess: requests.Session, url: str, read_pdf: b
                         reader = PdfReader(io.BytesIO(raw_bytes))
                         pages_txt = []
                         for pg in reader.pages[:8]:  # First 8 pages cover dates/vacancies/fee/age/eligibility/DV
-                            t = pg.extract_text() or ""
+                            t = clean_utf8_text(pg.extract_text() or "")
                             if t.strip():
                                 pages_txt.append(t)
                         res["pdf_text"] = "\n".join(pages_txt)[:14000]
@@ -1773,7 +1792,7 @@ def main() -> int:
         "processed_hashes": processed_hashes,
     }
 
-    REVIEW_QUEUE_PATH.write_text(json.dumps(out_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    safe_write_json(REVIEW_QUEUE_PATH, out_payload, compact=False)
     print(f"[Atomic Queue Sync] Saved {len(merged_items)} pending posts (+{len(newly_verified)} new) to {REVIEW_QUEUE_PATH.name}")
 
     # INSTANT 0-SECOND TRANSFER HANDOFF -> Stage-2 Independent 24-Point Auditor & Live Auto-Publisher!
@@ -1784,7 +1803,7 @@ def main() -> int:
         "total_transferred": len(stage2_handoff_items),
         "items": stage2_handoff_items,
     }
-    HANDOFF_PATH.write_text(json.dumps(handoff_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    safe_write_json(HANDOFF_PATH, handoff_payload, compact=False)
     print(f"[Instant Transfer -> Stage-2] Transferred {len(stage2_handoff_items)} trending posts to {HANDOFF_PATH.name} for independent verification & live auto-publish!")
     return 0
 

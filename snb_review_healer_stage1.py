@@ -506,6 +506,25 @@ def sanitize_scalar(val: Any) -> str:
     return s
 
 
+
+def clean_utf8_text(val: Any) -> str:
+    """Strips broken UTF-16 lone surrogates (from govt PDFs/HTML) so UTF-8 JSON write NEVER crashes."""
+    return str(val or "").encode("utf-8", errors="ignore").decode("utf-8", errors="ignore")
+
+
+def safe_write_json(path: Path, obj: Any, compact: bool = False) -> None:
+    raw = (
+        json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+        if compact
+        else json.dumps(obj, indent=2, ensure_ascii=False)
+    )
+    safe_txt = raw.encode("utf-8", errors="ignore").decode("utf-8", errors="ignore")
+    json.loads(safe_txt)
+    tmp = Path(str(path) + ".tmp")
+    tmp.write_text(safe_txt, encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def load_json_safe(path: Path) -> Any:
     if not path.exists():
         return None
@@ -746,7 +765,7 @@ def verify_url_live(sess: requests.Session, url: str, read_pdf: bool = False) ->
                 if is_pdf and HAS_PYPDF and len(raw) > 500:
                     try:
                         reader = PdfReader(io.BytesIO(raw))
-                        res["pdf_text"] = "\n".join((pg.extract_text() or "") for pg in reader.pages[:10])[:16000]
+                        res["pdf_text"] = clean_utf8_text("\n".join((pg.extract_text() or "") for pg in reader.pages[:10]))[:16000]
                     except Exception:
                         pass
             else:
@@ -1608,25 +1627,26 @@ def main() -> int:
     if quarantined_records and not OFFLINE_DRY_RUN:
         q_prev = load_json_safe(QUARANTINE_LOG_PATH)
         prev_list = q_prev.get("items", []) if isinstance(q_prev, dict) else []
-        QUARANTINE_LOG_PATH.write_text(
-            json.dumps({"updated_at_ist": now_ist_str(), "total_quarantined": len(quarantined_records), "items": (quarantined_records + prev_list)[:300]}, indent=2, ensure_ascii=False),
-            encoding="utf-8",
+        safe_write_json(
+            QUARANTINE_LOG_PATH,
+            {"updated_at_ist": now_ist_str(), "total_quarantined": len(quarantined_records), "items": (quarantined_records + prev_list)[:300]},
+            compact=False,
         )
         if PRUNE_CONFIRMED_SPAM and quarantine_ids:
             new_db = [p for p in db if str(p.get("id") or "") not in quarantine_ids]
             for qid in quarantine_ids:
                 rev_content_items.pop(qid, None)
-            JOBS_DB_PATH.write_text(json.dumps(new_db, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            safe_write_json(JOBS_DB_PATH, new_db, compact=True)
             rev_content_doc["count"] = len(rev_content_items)
             rev_content_doc["updated_at"] = now_ist_str()
-            CONTENT_REVIEW_PATH.write_text(json.dumps(rev_content_doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            safe_write_json(CONTENT_REVIEW_PATH, rev_content_doc, compact=True)
             print(f"[Stage-1 Quarantine] Cleaned {len(quarantine_ids)} confirmed spam/duplicate items from jobs_database Pending Review.")
         if PRUNE_CONFIRMED_SPAM and tr_quarantine_ids and isinstance(tr_doc, dict) and isinstance(tr_doc.get("items"), list):
             cleaned_tr = [x for x in tr_doc["items"] if isinstance(x, dict) and str(x.get("id") or "") not in tr_quarantine_ids]
             tr_doc["items"] = cleaned_tr
             tr_doc["total_pending_review"] = len(cleaned_tr)
             tr_doc["last_synced_ist"] = now_ist_str()
-            TRENDING_REVIEW_PATH.write_text(json.dumps(tr_doc, indent=2, ensure_ascii=False), encoding="utf-8")
+            safe_write_json(TRENDING_REVIEW_PATH, tr_doc, compact=False)
             print(f"[Stage-1 Quarantine] Cleaned {len(tr_quarantine_ids)} spam/duplicate/expired items from snb_trending_review_queue.json (Remaining: {len(cleaned_tr)}).")
 
     handoff_payload = {
@@ -1639,7 +1659,7 @@ def main() -> int:
         "remaining_review_backlog": max(0, len(actionable_review_posts) - len(batch)),
         "items": handoff_items,
     }
-    HANDOFF_PATH.write_text(json.dumps(handoff_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    safe_write_json(HANDOFF_PATH, handoff_payload, compact=False)
     print(f"[Stage-1 -> Stage-2 Instant Transfer] Wrote {len(handoff_items)} items ({ready_count} fully repaired) to {HANDOFF_PATH.name}")
     return 0
 

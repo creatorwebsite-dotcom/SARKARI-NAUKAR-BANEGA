@@ -1002,6 +1002,7 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
 
 def atomic_write_json(path: Path, obj: Any, compact: bool = True) -> None:
     txt = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=2)
+    txt = txt.encode("utf-8", errors="ignore").decode("utf-8", errors="ignore")
     json.loads(txt)
     tmp = Path(str(path) + ".tmp")
     tmp.write_text(txt, encoding="utf-8")
