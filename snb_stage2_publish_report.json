@@ -1,23 +1,35 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 10:06:06 AM IST",
+  "audited_at_ist": "02 Jan 2027, 10:19:45 AM IST",
   "dry_run": false,
-  "items_audited": 3,
+  "items_audited": 6,
   "summary": {
-    "auto_published_live_count": 2,
+    "auto_published_live_count": 4,
     "auto_published_ids": [
+      "rev_c932a922466d3bbe",
       "rev_c7b5901a3593c21a",
-      "rev_c932a922466d3bbe"
+      "a82488255773",
+      "7490d25f06c9"
     ],
-    "held_in_review_count": 1,
-    "total_live_portal_posts": 153,
+    "held_in_review_count": 2,
+    "total_live_portal_posts": 155,
     "part_counts": {
-      "part1_latest": 36,
+      "part1_latest": 38,
       "part2_results_admit": 92,
       "part3_keys_syl_adm": 25
     }
   },
   "published_posts": [
+    {
+      "id": "rev_c932a922466d3bbe",
+      "title": "JEE Main 2027 OBC cut-off: Check previous 5 years' qualifying percentile for NITs",
+      "category": "results",
+      "link": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612311271073850.pdf",
+      "all_links_count": 8,
+      "pattern_rows": 0,
+      "syllabus_cards": 0,
+      "prep_cards": 0
+    },
     {
       "id": "rev_c7b5901a3593c21a",
       "title": "21 Zone Panels Out: ISRO Final Result 2027 Declared",
@@ -29,23 +41,43 @@
       "prep_cards": 0
     },
     {
-      "id": "rev_c932a922466d3bbe",
-      "title": "JEE Main 2027 OBC cut-off: Check previous 5 years' qualifying percentile for NITs",
-      "category": "results",
-      "link": "https://jeemain.nta.nic.in/",
-      "all_links_count": 2,
-      "pattern_rows": 0,
-      "syllabus_cards": 0,
-      "prep_cards": 0
+      "id": "a82488255773",
+      "title": "NTA CUET PG Online Form 2027",
+      "category": "latest_jobs",
+      "link": "https://nta.gov.in/exams/cuet-pg/",
+      "all_links_count": 6,
+      "pattern_rows": 1,
+      "syllabus_cards": 3,
+      "prep_cards": 4
+    },
+    {
+      "id": "7490d25f06c9",
+      "title": "Railway RRC WR Apprentice Online Form 2027",
+      "category": "latest_jobs",
+      "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+      "all_links_count": 3,
+      "pattern_rows": 1,
+      "syllabus_cards": 2,
+      "prep_cards": 4
     }
   ],
   "held_posts": [
     {
-      "id": "rev_a9b57276fac91532",
-      "title": "JEE Advanced 2027 Marks vs Rank: Expected Scores, Rank Analysis & IIT Admission Guide",
+      "id": "rev_637b090fb37c693b",
+      "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
+      "score": 70,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_8e356641160a20d7",
+      "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
       "score": 90,
       "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF"
+        "Missing Verified Apply/Last Date"
       ]
     }
   ]
