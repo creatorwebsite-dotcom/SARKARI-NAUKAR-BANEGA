@@ -1,0 +1,570 @@
+{
+  "schema_version": "1.0",
+  "audited_at_ist": "2027-01-02 17:06:55 IST",
+  "duration_seconds": 77.9,
+  "total_live_posts_audited": 155,
+  "urls_verified": 260,
+  "live_health_score_pct": 98.1,
+  "auto_healed_summary": {
+    "titles_cleaned": 0,
+    "fees_healed": 20,
+    "links_healed": 125,
+    "dates_healed": 15,
+    "dead_urls_detected": 10,
+    "aggregator_urls_detected": 21
+  },
+  "auto_healed_posts_count": 131,
+  "manual_attention_count": 3,
+  "auto_healed_posts": [
+    {
+      "id": "rev_f5c9bad90c4fdf2c",
+      "title": "WB Police recruitment 2027: Notification out for 11,056 constable & lady constable posts; check vacancy & other details",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "9e873255cc90",
+      "title": "NHM MP Staff Nurse Admit Card 2027 Out",
+      "category": "admit_cards",
+      "fixes": [
+        "synced_notificationDate_to_dates_map"
+      ]
+    },
+    {
+      "id": "6af1c7ed0546",
+      "title": "UP Police SI Online Form 2027 (1668 Vacancies)",
+      "category": "latest_jobs",
+      "fixes": [
+        "refreshed_rightEndTag",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "a7268d88065d",
+      "title": "OPSC OCS Posts Online Form 2026 (187 Vacancy)",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "cfae9f8c4db8",
+      "title": "HSSC 10,983 Group C and TGT Online Form 2027",
+      "category": "latest_jobs",
+      "fixes": [
+        "removed_all_link_dead(HTTP 0)",
+        "reordered_links_by_intent",
+        "moved_misplaced_general_fee_from_feeSc_to_feeGen"
+      ]
+    },
+    {
+      "id": "234683e4f167",
+      "title": "DRDO CEPTAM 11 Technician-A Final Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "30501923e395",
+      "title": "CISF Constable / Driver 2024 Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "67f3184c3811",
+      "title": "Railway RRB Technician Grade III CEN 02/2026 Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "06352825c20d",
+      "title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_notif_url_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "692227bb4636",
+      "title": "UPSC CDS I 2026 OTA Final Result",
+      "category": "results",
+      "fixes": [
+        "removed_link_blocked_aggregator",
+        "removed_apply_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_dead(HTTP 404)",
+        "reordered_links_by_intent",
+        "repaired_primary_link_from_blocked_aggregator"
+      ]
+    },
+    {
+      "id": "e48c0f497cf9",
+      "title": "Railway RRB Isolated Categories Exam City Details 2027 – Out",
+      "category": "admit_cards",
+      "fixes": [
+        "removed_notif_url_dead(HTTP 404)",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "641ede0364ab",
+      "title": "Bihar BPSC School Teacher TRE 4 Exam Date 2026",
+      "category": "admit_cards",
+      "fixes": [
+        "filled_display_lastDate",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "d41ef13a2533",
+      "title": "IBPS Clerk 16th Mains Admit Card 2026",
+      "category": "admit_cards",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "a69f5873baa4",
+      "title": "ISRO URSC Technician and Driver Admit Card 2026",
+      "category": "admit_cards",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "f45e441c2fa4",
+      "title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
+      "category": "answer_keys",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "6e0d0b97bd55",
+      "title": "UPSSSC Forest Guard / Wildlife Guard Final Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "73bb6e126d89",
+      "title": "CISF ASI Paramedical Answer Key 2026 Out",
+      "category": "answer_keys",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "a2ac19eb33c5",
+      "title": "UPSSSC Auditor / Assistant Accountant Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "e6ee5c23bbfd",
+      "title": "NTA UGC NET JRF December Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "02ab0798922e",
+      "title": "JKSSB SI Telecommunication Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "507fd5edd5e3",
+      "title": "IBPS RRB PO Prelims Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "filled_display_lastDate"
+      ]
+    },
+    {
+      "id": "eade2120b44d",
+      "title": "District Programme Officer (ICDS), Mau Anganwadi Sahayika Online Form 2026 (200 Vacancy)",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "f811dcda27d1",
+      "title": "Jalandhar District Court Various Posts Offline Form 2027 (23 Vacancy)",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format"
+      ]
+    },
+    {
+      "id": "8151e02d916a",
+      "title": "BARC OCES DGFS Scientific Officer Online Form 2027",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "86dcc26cbcf2",
+      "title": "RRC ECOR Apprentice Online Form 2026",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "b95fa5860e8a",
+      "title": "Up Police Result",
+      "category": "results",
+      "fixes": [
+        "removed_link_blocked_aggregator",
+        "removed_apply_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "repaired_primary_link_from_blocked_aggregator",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "02c4e1f4fcae",
+      "title": "Bihar Police Result",
+      "category": "results",
+      "fixes": [
+        "removed_link_blocked_aggregator",
+        "removed_apply_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_dead(HTTP 0)",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "repaired_primary_link_from_blocked_aggregator",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "ed7ecafed443",
+      "title": "UPSSSC Junior Engineer Electrical Eligibility Result 2026 | Advt. No.25-Exam/2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator"
+      ]
+    },
+    {
+      "id": "51119ac55809",
+      "title": "Bank of Baroda Local Bank Officer LBO Result 2026",
+      "category": "results",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "5b258753d31f",
+      "title": "UPSSSC Junior Engineer JE (Agriculture) Exam City Details 2026",
+      "category": "admit_cards",
+      "fixes": [
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "5a8d1dc607ae",
+      "title": "CTET Exam Admit Card 2026",
+      "category": "admit_cards",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "8096461ef4cc",
+      "title": "UPSC CGSPE Combined Geo Scientist Admit Card 2027",
+      "category": "admit_cards",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_dead(HTTP 404)",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "dfb1ed9d4034",
+      "title": "UPSSSC Veterinary Pharmacist Admit Card 2026",
+      "category": "admit_cards",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "211bbcd11734",
+      "title": "BEL Probationary Engineer Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "filled_display_lastDate",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "f6828fc534df",
+      "title": "NTA RMS CET 2027 Admissions Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "665ef6b20e0a",
+      "title": "UPSSSC PET Revised Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "5f2a0e8d20e8",
+      "title": "UPSC EPFO APFC Exam Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "trimmed_off_intent_stale_links",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "ff41406ba64c",
+      "title": "DSSSB Latest Final Answer Key 2026",
+      "category": "answer_keys",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "408a8a8db08d",
+      "title": "OPSC Various Posts Online Form 2026 (187 Vacancy)",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "ff3a7670fa55",
+      "title": "SSC Grade C Stenographer (LDCE) Online Form 2026 (320 Vacancy)",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "d5a611195aab",
+      "title": "District Programme Officer, Ambedkar Nagar Anganwadi Worker Online Form 2026 (154 Vacancy)",
+      "category": "latest_jobs",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "9d4379867acd",
+      "title": "DSSSB Caretaker Result 2026",
+      "category": "results",
+      "fixes": [
+        "filled_display_lastDate",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "9b0c91214539",
+      "title": "UPSSSC PET Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "d21c47f05ce6",
+      "title": "UPSC Engineering Services Final Result / Marks 2026",
+      "category": "results",
+      "fixes": [
+        "removed_link_blocked_aggregator",
+        "removed_apply_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent",
+        "repaired_primary_link_from_blocked_aggregator",
+        "cleaned_feeGen_format",
+        "cleaned_feeSc_format"
+      ]
+    },
+    {
+      "id": "424d80bfbb55",
+      "title": "UPSSSC Pharmacist Mains Exam Result 2026 | Advt No 01-Exam/2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "f40576c7924a",
+      "title": "UPSSSC Preliminary Examination Test PET Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "75fdba617feb",
+      "title": "Railway RRB ALP Result 2026 | CEN 01/2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_dead(HTTP 404)",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "b6b959d2e73c",
+      "title": "MPESB MP Police ASI, Subedar Steno First Phase Result 2026",
+      "category": "results",
+      "fixes": [
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "6a8a41248caf",
+      "title": "SBI Probationary Officers PO Final Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    },
+    {
+      "id": "78c4612ec4b4",
+      "title": "BSF HC Ministerial and ASI Steno 2024 Result 2026",
+      "category": "results",
+      "fixes": [
+        "removed_all_link_blocked_aggregator",
+        "reordered_links_by_intent"
+      ]
+    }
+  ],
+  "manual_attention_needed": [
+    {
+      "id": "cfae9f8c4db8",
+      "title": "HSSC 10,983 Group C and TGT Online Form 2027",
+      "category": "latest_jobs",
+      "issues": [
+        "date_anomaly:applyStartDate_equals_lastDate(2027-01-11)"
+      ]
+    },
+    {
+      "id": "f811dcda27d1",
+      "title": "Jalandhar District Court Various Posts Offline Form 2027 (23 Vacancy)",
+      "category": "latest_jobs",
+      "issues": [
+        "date_anomaly:applyStartDate_equals_lastDate(2027-01-12)"
+      ]
+    },
+    {
+      "id": "1e74a6155c4c",
+      "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 (124 Vacancy)",
+      "category": "latest_jobs",
+      "issues": [
+        "date_anomaly:lastDate(2026-12-21)_before_applyStartDate(2027-01-20)"
+      ]
+    }
+  ]
+}
