@@ -1,0 +1,67 @@
+name: SNB Live Trending Form Boxes Auto-Updater (Every 3 Hours)
+
+on:
+  workflow_dispatch:
+    inputs:
+      box_count_override:
+        description: "Optional box count override (leave blank to use snb_trending_boxes_config.json)"
+        required: false
+        default: ""
+  push:
+    paths:
+      - "snb_trending_boxes_config.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snb-trending-boxes-updater
+  cancel-in-progress: false
+
+jobs:
+  update-trending-boxes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Dependencies
+        run: pip install --quiet requests urllib3
+
+      - name: Run 5-AI Live Trending Boxes Controller
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_BACKUP: ${{ secrets.GEMINI_API_KEY_BACKUP }}
+          SEO_GEMINI_API_KEY: ${{ secrets.SEO_GEMINI_API_KEY }}
+          KBT_GEMINI_API_KEY: ${{ secrets.KBT_GEMINI_API_KEY }}
+          CUTOFF_GEMINI_API_KEY: ${{ secrets.CUTOFF_GEMINI_API_KEY }}
+          SNB_BOX_COUNT_OVERRIDE: ${{ github.event.inputs.box_count_override }}
+        run: python3 snb_trending_boxes_engine.py
+
+      - name: Commit & Safe Retry Push (Zero Clash with Other Workflows)
+        run: |
+          git config user.name "snb-trending-bot"
+          git config user.email "bot@sarkarinaukarbanega.local"
+          git add snb_trending_boxes_live.json snb_trending_boxes_config.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update live trending form boxes (cron-job.org 3h Multi-AI sync)"
+            for i in 1 2 3; do
+              git pull --rebase origin main || git pull --rebase origin master || true
+              if git push; then
+                echo "Push succeeded on attempt $i"
+                exit 0
+              fi
+              sleep 5
+            done
+            echo "Push failed after 3 attempts"
+            exit 1
+          else
+            echo "No changes in trending boxes."
+          fi
