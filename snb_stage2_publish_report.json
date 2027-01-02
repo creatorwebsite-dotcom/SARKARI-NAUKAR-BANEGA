@@ -1,14 +1,12 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 06:06:34 AM IST",
+  "audited_at_ist": "02 Jan 2027, 06:17:21 AM IST",
   "dry_run": false,
-  "items_audited": 1,
+  "items_audited": 6,
   "summary": {
-    "auto_published_live_count": 1,
-    "auto_published_ids": [
-      "rev_d3043474cbdc8ffc"
-    ],
-    "held_in_review_count": 0,
+    "auto_published_live_count": 0,
+    "auto_published_ids": [],
+    "held_in_review_count": 6,
     "total_live_portal_posts": 185,
     "part_counts": {
       "part1_latest": 37,
@@ -16,17 +14,62 @@
       "part3_keys_syl_adm": 36
     }
   },
-  "published_posts": [
+  "published_posts": [],
+  "held_posts": [
     {
-      "id": "rev_d3043474cbdc8ffc",
-      "title": "Pondicherry University opens 2027–28 PG admissions through CUET-PG until Jan 11",
-      "category": "admissions",
-      "link": "https://nta.gov.in/exams/cuet-pg/",
-      "all_links_count": 7,
-      "pattern_rows": 1,
-      "syllabus_cards": 2,
-      "prep_cards": 4
+      "id": "rev_8efca1d7a31307bd",
+      "title": "OKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline",
+      "score": 80,
+      "blockers": [
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_9395ada3ef43612c",
+      "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
+      "score": 80,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "rev_8ad43887403eea04",
+      "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
+      "score": 70,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_029d084b08d0750e",
+      "title": "NMC proposes ending post graduate diploma admissions after 2026-27, makes NEET-PG transition provision",
+      "score": 90,
+      "blockers": [
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_19cbc7d370a6dce0",
+      "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
+      "score": 60,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Subject-Wise Syllabus Cards",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_e7490688b61d5a40",
+      "title": "CISF Driver Result 2027",
+      "score": 75,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF"
+      ]
     }
-  ],
-  "held_posts": []
+  ]
 }

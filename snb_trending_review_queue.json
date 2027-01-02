@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 06:06:34 AM IST",
+  "last_synced_ist": "02 Jan 2027, 06:17:21 AM IST",
   "last_synced_epoch_ms": 1798850181001,
   "trigger_source": "cron-job.org",
   "total_pending_review": 85,
@@ -820,7 +820,7 @@
           "Missing Verified Apply/Last Date",
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
     },
     {
@@ -908,7 +908,7 @@
           "Missing Verified State-Matched Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
     },
     {
@@ -996,7 +996,7 @@
           "Missing Verified Apply/Last Date",
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
     },
     {
@@ -1103,7 +1103,7 @@
         "stage2_blockers": [
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 12:08:43 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
     },
     {
@@ -1428,13 +1428,14 @@
           "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
         ],
         "stage2_audited": true,
-        "stage2_score": 70,
+        "stage2_score": 60,
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF",
           "Missing Verified Apply/Last Date",
+          "Missing Verified Subject-Wise Syllabus Cards",
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
     },
     {
@@ -1498,7 +1499,7 @@
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "01 Jan 2027, 10:08:01 PM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
     },
     {
