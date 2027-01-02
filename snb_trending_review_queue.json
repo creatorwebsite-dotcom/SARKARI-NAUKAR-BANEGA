@@ -1,20 +1,274 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 06:07:03 PM IST",
-  "last_synced_epoch_ms": 1798893423154,
+  "last_synced_ist": "02 Jan 2027, 08:07:15 PM IST",
+  "last_synced_epoch_ms": 1798900635978,
   "trigger_source": "cron-job.org",
   "total_pending_review": 60,
-  "added_this_run": 8,
+  "added_this_run": 3,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 18,
-    "skipped_in_review": 12,
-    "skipped_blog": 6,
-    "skipped_processed": 59
+    "skipped_live": 19,
+    "skipped_in_review": 13,
+    "skipped_blog": 5,
+    "skipped_processed": 64
   },
   "items": [
+    {
+      "id": "rev_26f1fe45bab30c52",
+      "trend_hash": "26f1fe45bab30c52",
+      "slug": "punjab-master-cadre-recruitment-2027-notification-out-apply-online-for-5-051-posts",
+      "title": "Punjab Master Cadre Recruitment 2027 Notification Out – Apply Online for 5,051 Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Education Recruitment Directorate (ERD), Punjab",
+      "state": "Punjab",
+      "short_summary": "Education Recruitment Directorate Punjab has released 5,051 Master Cadre teacher vacancies, including 4,425 fresh and 626 backlog posts. Online applications are scheduled from 11 January to 10 February 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "11 January 2027",
+        "last_date": "10 February 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "5,051",
+      "post_classifications": [
+        "Master Cadre Teacher and Special Educator Teacher: Relevant graduation subject with at least 55% marks as prescribed in the advertisement, plus B.Ed. with the relevant subject as a teaching subject."
+      ],
+      "eligibility": [
+        "Relevant graduation subject with at least 55% marks as prescribed in the advertisement, plus B.Ed. with the relevant subject as a teaching subject."
+      ],
+      "category_wise_fees": {
+        "general_ur": "₹2,000",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "₹1,000",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18",
+        "maximum_age": "37",
+        "age_as_on": "1 January 2026",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://www.incredibleindia.gov.in/en/punjab"
+        },
+        "official_links": [
+          {
+            "url": "https://www.incredibleindia.gov.in/en/punjab",
+            "label": "Punjab - Incredible India",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.incredibleindia.gov.in/en",
+            "label": "Official Portal",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.incredibleindia.gov.in/en",
+            "label": "My profile",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 74,
+        "working_official_links_count": 3,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com",
+          "OFFICIAL:incredibleindia.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:fee_last_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED",
+          "fee:general_ur": "SINGLE_PORTAL_EXTRACTED",
+          "fee:sc_st_pwbd_female": "SINGLE_PORTAL_EXTRACTED",
+          "age:age_as_on": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 78,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 08:06:50 PM IST",
+        "verified_epoch_ms": 1798900610589,
+        "trace": [
+          "Hop0 crawled source (21299 chars, 3 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=punjab)",
+          "Harvested freejobalert.com (15146 chars, 3 official links extracted)",
+          "Official portal verified & parsed (incredibleindia.gov.in)",
+          "Double-Verification consensus: 0/7 fields cross/official-verified",
+          "Verified 3 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_67822aeeb7e636bc",
+      "trend_hash": "67822aeeb7e636bc",
+      "slug": "gsssb-mphw-admit-card-2026-out-at-gsssb-gujarat-gov-in-download-multi-purpose-health-worker-admi",
+      "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "CDRI",
+      "state": "All India",
+      "short_summary": "CDRI has released the admit card for the Trade Test for Technician posts under Advertisement No. 10/2025 at cdri.res.in.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "admit_card_date": "January 02, 2027",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [
+        "Technician"
+      ],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "https://cdri.res.in/102025/",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [
+          {
+            "url": "https://cdri.res.in/102025/",
+            "label": "Download CDRI Technician Trade Test Admit Card 2027",
+            "role": "admit_card_url",
+            "http_status": 200,
+            "is_official": false,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://cdri.res.in/",
+            "label": "cdri.res.in",
+            "role": "other",
+            "http_status": 200,
+            "is_official": false,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 62,
+        "working_official_links_count": 2,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 08:07:06 PM IST",
+        "verified_epoch_ms": 1798900626110,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=gujarat)",
+          "Harvested freejobalert.com (7037 chars, 2 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 2 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_202eee67d7acb6a7",
+      "trend_hash": "202eee67d7acb6a7",
+      "slug": "jkbose-class-12-result-2026-results-to-be-declared-on-january-2-check-official-link",
+      "title": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "Baba Saheb Ambedkar Education University (BSAEU)",
+      "state": "All India",
+      "short_summary": "Baba Saheb Ambedkar Education University (BSAEU) has published B.Ed and M.Ed examination result notices for 2026, including semester web results and a downloadable B.Ed result PDF.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 08:07:15 PM IST",
+        "verified_epoch_ms": 1798900635358,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (11497 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ]
+      }
+    },
     {
       "id": "rev_74bdb1b4db12a77a",
       "trend_hash": "74bdb1b4db12a77a",
@@ -224,92 +478,6 @@
           "Double-Verification consensus: 0/0 fields cross/official-verified",
           "Verified 0 working official links + 0 official PDFs",
           "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_89a6e94c02cc8be3",
-      "trend_hash": "89a6e94c02cc8be3",
-      "slug": "cisf-constable-result-2026-out-download-driver-score-card-pdf-at-cisfrectt-cisf-gov-in",
-      "title": "CISF Constable Result 2026 (OUT): Download Driver Score Card PDF at cisfrectt.cisf.gov.in",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "The Goa Building and Other Constructions Workers Welfare Board (GBOCWWB)",
-      "state": "Goa",
-      "short_summary": "The Goa Building and Other Constructions Workers Welfare Board (GBOCWWB) has released the Light Vehicle Driver Result 2027 as a marklist for the examination held on 29/11/2026.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "29/11/2026",
-        "prelims_result_date": "02/01/2027",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [
-        "Light Vehicle Driver"
-      ],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
-          "official_website": "https://www.goa.gov.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://www.goa.gov.in/",
-            "label": "www.goa.gov.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.goa.gov.in/citizen/recruitment-results/",
-            "label": "Open Goa Government Recruitment Results Page",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
-            "label": "Download GBOCWWB Light Vehicle Driver Result 2027 PDF",
-            "role": "result_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 94,
-        "working_official_links_count": 2,
-        "verified_pdfs_count": 1,
-        "portals_crawled": [
-          "freejobalert.com"
-        ],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {},
-        "needs_manual_check": [],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 66,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "02 Jan 2027, 06:06:21 PM IST",
-        "verified_epoch_ms": 1798893381707,
-        "trace": [
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (8275 chars, 3 official links extracted)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 2 working official links + 1 official PDFs",
-          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
         ]
       }
     },
@@ -5315,158 +5483,6 @@
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
         ]
       }
-    },
-    {
-      "id": "rev_f35ba143f47510cb",
-      "trend_hash": "f35ba143f47510cb",
-      "slug": "jee-main-2027-new-centres-3-cities-added-check-removed-cities-list",
-      "title": "JEE Main 2027 New Centres: 3 Cities Added, Check Removed Cities List",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "JEE Main 2027",
-      "state": "All India",
-      "short_summary": "JEE Main 2027 New Centres: 3 Cities Added, Check Removed Cities List — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 10:06:10 AM IST",
-        "verified_epoch_ms": 1798778170747,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_1612584d2923edc1",
-      "trend_hash": "1612584d2923edc1",
-      "slug": "ibps-recruitment-2027-apply-online-for-2-professor-deputy-manager-posts",
-      "title": "IBPS Recruitment 2027 – Apply Online for 2 Professor, Deputy Manager Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "IBPS Recruitment 2027",
-      "state": "All India",
-      "short_summary": "IBPS Recruitment 2027 – Apply Online for 2 Professor, Deputy Manager Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "07",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": "https://www.ibps.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://www.ibps.in/",
-            "label": "www.ibps.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 40,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 10:06:13 AM IST",
-        "verified_epoch_ms": 1798778173595,
-        "trace": [
-          "Hop0 crawled source (34302 chars, 2 official links)",
-          "Verified 1 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -5647,6 +5663,9 @@
     "59e1884b635a08c3": 1798893405,
     "7486862c06d59e88": 1798893412,
     "c1d6123e496e6695": 1798893416,
-    "fe36264dd9dec208": 1798893422
+    "fe36264dd9dec208": 1798893422,
+    "26f1fe45bab30c52": 1798900610,
+    "67822aeeb7e636bc": 1798900626,
+    "202eee67d7acb6a7": 1798900635
   }
 }
