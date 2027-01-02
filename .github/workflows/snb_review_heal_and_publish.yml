@@ -8,7 +8,7 @@ on:
         description: "Max Pending Review posts to heal & audit in this run (1-30)"
         required: false
         type: string
-        default: "6"
+        default: "10"
       target_filter:
         description: "Optional: specific post ID or title keyword to heal & publish now"
         required: false
@@ -45,9 +45,9 @@ jobs:
       SEO_GEMINI_API_KEY: ${{ secrets.SEO_GEMINI_API_KEY }}
       KBT_GEMINI_API_KEY: ${{ secrets.KBT_GEMINI_API_KEY }}
       CUTOFF_GEMINI_API_KEY: ${{ secrets.CUTOFF_GEMINI_API_KEY }}
-      SNB_STAGE1_BATCH: ${{ github.event.inputs.max_batch || '6' }}
-      SNB_STAGE1_MAX_GEMINI_CALLS: "22"
-      SNB_STAGE2_MAX_GEMINI_CALLS: "22"
+      SNB_STAGE1_BATCH: ${{ github.event.inputs.max_batch || '10' }}
+      SNB_STAGE1_MAX_GEMINI_CALLS: "28"
+      SNB_STAGE2_MAX_GEMINI_CALLS: "28"
       SNB_MAX_SEARCH_CALLS: "8"
       SNB_HELD_COOLDOWN_HOURS: "6"
       SNB_TARGET_FILTER: ${{ github.event.inputs.target_filter || '' }}
@@ -104,6 +104,13 @@ jobs:
           python -m py_compile snb_master_auditor_publisher_stage2.py
           python -u snb_master_auditor_publisher_stage2.py
 
+      - name: FILE 3 — Instant Live Same-Intent Duplicate Guard (Zero Clash with 2hr Scraper)
+        run: |
+          if [ -f snb_live_dedup_healer.py ]; then
+            python -m py_compile snb_live_dedup_healer.py
+            python -u snb_live_dedup_healer.py
+          fi
+
       - name: JSON Integrity & Anti-Wipe Rollback Guard
         run: |
           python -u - << 'PYEOF'
@@ -157,6 +164,7 @@ jobs:
             snb_stage2_verified_handoff.json
             snb_stage2_publish_report.json
             snb_review_quarantine_log.json
+            snb_live_dedup_report.json
           )
 
           rm -rf /tmp/snb_stage_push

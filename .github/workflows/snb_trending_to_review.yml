@@ -107,6 +107,13 @@ jobs:
           python -m py_compile snb_master_auditor_publisher_stage2.py
           python -u snb_master_auditor_publisher_stage2.py
 
+      - name: STAGE 3 — Instant Live Same-Intent Duplicate Guard (Zero Clash with 2hr Scraper)
+        run: |
+          if [ -f snb_live_dedup_healer.py ]; then
+            python -m py_compile snb_live_dedup_healer.py
+            python -u snb_live_dedup_healer.py
+          fi
+
       - name: JSON Integrity & Anti-Wipe Rollback Guard
         run: |
           python -u - << 'PYEOF'
@@ -159,6 +166,7 @@ jobs:
             snb_trending_review_queue.json
             snb_stage2_verified_handoff.json
             snb_stage2_publish_report.json
+            snb_live_dedup_report.json
           )
 
           rm -rf /tmp/snb_tr_push
