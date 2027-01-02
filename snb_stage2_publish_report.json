@@ -1,78 +1,167 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 02:18:55 PM IST",
+  "audited_at_ist": "02 Jan 2027, 04:12:57 PM IST",
   "dry_run": false,
-  "items_audited": 6,
+  "items_audited": 15,
   "summary": {
-    "auto_published_live_count": 2,
+    "auto_published_live_count": 7,
     "auto_published_ids": [
-      "8574dd250de8",
-      "c2ce45bedf37"
+      "rev_a7fe4f2c884576be",
+      "rev_74411e3410edf305",
+      "rev_f04b384aed8afd64",
+      "rev_0df632f19da0ae48",
+      "rev_f1c36060d837c366",
+      "rev_52c539ee34d995f8",
+      "rev_a53cccc99c70ea05"
     ],
-    "held_in_review_count": 4,
-    "total_live_portal_posts": 165,
+    "held_in_review_count": 8,
+    "total_live_portal_posts": 170,
     "part_counts": {
-      "part1_latest": 36,
-      "part2_results_admit": 100,
-      "part3_keys_syl_adm": 29
+      "part1_latest": 35,
+      "part2_results_admit": 105,
+      "part3_keys_syl_adm": 30
     }
   },
   "published_posts": [
     {
-      "id": "8574dd250de8",
-      "title": "SSC GD Constable Medical Admit Card 2027 Out for 47,295 Shortlisted Candidates; Get Link Here",
+      "id": "rev_a7fe4f2c884576be",
+      "title": "NCL Admit Card 2027 For Mining Sirdar & Surveyor Posts at nclcil.in soon: Download Exam Schedule PDF Notice Here",
       "category": "admit_cards",
-      "link": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F8565c6b3-f106-be0c-d9ee-432f16d5b6a6&response_type=code&scope=openid",
+      "link": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F9582fe2c-9670-7d13-6f39-8750e41159df&response_type=code&scope=openid",
       "all_links_count": 5,
       "pattern_rows": 2,
       "syllabus_cards": 4,
       "prep_cards": 4
     },
     {
-      "id": "c2ce45bedf37",
-      "title": "MPESB MP Police Constable Driver Online Form 2026",
+      "id": "rev_74411e3410edf305",
+      "title": "JEE Main 2027: Over 43,000 Aspirants Get Another Shot at Choosing Exam City, Deadline January 4",
+      "category": "admit_cards",
+      "link": "https://jeemain.nta.nic.in/",
+      "all_links_count": 3,
+      "pattern_rows": 3,
+      "syllabus_cards": 3,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_f04b384aed8afd64",
+      "title": "HSSC SI Recruitment 2027 Notification Out – Apply Online for 374 Sub-Inspector Posts",
       "category": "latest_jobs",
-      "link": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-      "all_links_count": 1,
+      "link": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements",
+      "all_links_count": 2,
       "pattern_rows": 1,
-      "syllabus_cards": 2,
+      "syllabus_cards": 3,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_0df632f19da0ae48",
+      "title": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in",
+      "category": "admit_cards",
+      "link": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F211d48d8-f96b-2dca-d4d9-f86c1861a630&response_type=code&scope=openid",
+      "all_links_count": 5,
+      "pattern_rows": 2,
+      "syllabus_cards": 4,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_f1c36060d837c366",
+      "title": "SSC GD Constable Medical Admit Card 2027 Out for 47,295 Shortlisted Candidates; Get Link Here",
+      "category": "admit_cards",
+      "link": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2Fefe73dbb-7925-50d5-287a-d146a4926779&response_type=code&scope=openid",
+      "all_links_count": 5,
+      "pattern_rows": 2,
+      "syllabus_cards": 4,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_52c539ee34d995f8",
+      "title": "NHM MP Staff Nurse Admit Card 2026 Out, Download Hall Ticket for 301 Posts",
+      "category": "admit_cards",
+      "link": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F64b669c3-dc27-0b8c-4224-71e5e1fa610c&response_type=code&scope=openid",
+      "all_links_count": 5,
+      "pattern_rows": 2,
+      "syllabus_cards": 4,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_a53cccc99c70ea05",
+      "title": "HSSC Recruitment 2027 Notification Out for 10983 Posts, Check HSSC New Vacancy and Apply Online",
+      "category": "latest_jobs",
+      "link": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+      "all_links_count": 7,
+      "pattern_rows": 3,
+      "syllabus_cards": 4,
       "prep_cards": 4
     }
   ],
   "held_posts": [
     {
-      "id": "1f840d77e68b",
-      "title": "UPSSSC ADC Recruitment 2027: Apply Online For Assistant Deputy Controller Posts, Check Eligibility",
-      "score": 90,
+      "id": "rev_4031e136195fba52",
+      "title": "XAT 2027 Question Paper Soon: Answer Key and Solution PDF",
+      "score": 75,
       "blockers": [
         "Missing Verified State-Matched Official Working Link / PDF"
       ]
     },
     {
-      "id": "rev_8efca1d7a31307bd",
-      "title": "OKDISCD Field Investigator Recruitment 2027: 4 Posts, Apply Offline",
-      "score": 80,
+      "id": "rev_d217e4e4bdfa1019",
+      "title": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active",
+      "score": 50,
       "blockers": [
-        "Missing Verified Apply/Last Date",
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Stage/Release Date"
+      ]
+    },
+    {
+      "id": "rev_c5c52f318460abde",
+      "title": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
+      "score": 90,
+      "blockers": [
         "Missing Verified Age Limit & Relaxation"
       ]
     },
     {
-      "id": "rev_9395ada3ef43612c",
-      "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out for 105 Posts",
-      "score": 90,
+      "id": "rev_29560c538dd34ecc",
+      "title": "Sainik School Counselling 2027: AISSAC Dates Out",
+      "score": 80,
       "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF"
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
       ]
     },
     {
-      "id": "rev_8ad43887403eea04",
-      "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
+      "id": "rev_83b69a23f6fa883b",
+      "title": "IIM Mumbai Admission Policy 2027-29 Soon; Check CAT Cutoffs & Selection Criteria",
       "score": 70,
       "blockers": [
         "Missing Verified State-Matched Official Working Link / PDF",
         "Missing Verified Apply/Last Date",
         "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "rev_48b74546150a215c",
+      "title": "RVUNL Junior Assistant Answer Key 2027",
+      "score": 75,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF"
+      ]
+    },
+    {
+      "id": "rev_e9ad0d5b6f020046",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+      "score": 80,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "rev_591e74602c62aa1b",
+      "title": "CRPF Recruitment 2027: 502 Paramedical Vacancies, Apply by January 30",
+      "score": 90,
+      "blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF"
       ]
     }
   ]

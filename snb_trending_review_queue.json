@@ -1,20 +1,703 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 02:18:55 PM IST",
-  "last_synced_epoch_ms": 1798864552606,
+  "last_synced_ist": "02 Jan 2027, 04:12:57 PM IST",
+  "last_synced_epoch_ms": 1798886371060,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 84,
-  "added_this_run": 3,
-  "remaining_unpublished_backlog": 0,
+  "total_pending_review": 83,
+  "added_this_run": 15,
+  "remaining_unpublished_backlog": 3,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 10,
+    "skipped_live": 17,
     "skipped_in_review": 14,
-    "skipped_blog": 1,
+    "skipped_blog": 2,
     "skipped_processed": 49
   },
   "items": [
+    {
+      "id": "rev_4031e136195fba52",
+      "trend_hash": "4031e136195fba52",
+      "slug": "xat-2027-question-paper-soon-answer-key-and-solution-pdf",
+      "title": "XAT 2027 Question Paper Soon: Answer Key and Solution PDF",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "Telangana State Level Police Recruitment Board (TGPRB)",
+      "state": "Telangana",
+      "short_summary": "Telangana State Level Police Recruitment Board (TGPRB) has released the Preliminary Key for the Preliminary Written Test (PWT) of SCT PCs (Civil) and / or Equivalent Posts.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "20 December 2026",
+        "mains_exam_date": "",
+        "answer_key_date": "4 January 2027",
+        "last_date": "4 January 2027"
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:answer_key_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 60,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:06:27 PM IST",
+        "verified_epoch_ms": 1798886187462,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (12329 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/5 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 75,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_d217e4e4bdfa1019",
+      "trend_hash": "d217e4e4bdfa1019",
+      "slug": "bob-lbo-result-2027-out-at-bankofbaroda-bank-in-download-local-bank-officer-merit-list-pdf-link-",
+      "title": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "Bank of Baroda",
+      "state": "All India",
+      "short_summary": "Bank of Baroda has released the BOB LBO Result 2027. Candidates can download the Local Bank Officer Merit List PDF from the official website bankofbaroda.bank.in.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-3.5-flash-lite",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "total_posts",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 66,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:08:02 PM IST",
+        "verified_epoch_ms": 1798886282643,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (CUTOFF_KEY:gemini-flash-lite-latest HTTP 503 (transient))",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-3.5-flash-lite)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 50,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Stage/Release Date"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_c5c52f318460abde",
+      "trend_hash": "c5c52f318460abde",
+      "slug": "jee-main-2027-scribe-registration-begins-for-pwd-pwbd-candidates-apply-by-january-4",
+      "title": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "National Testing Agency (NTA)",
+      "state": "All India",
+      "short_summary": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 30, 2026",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "13 January 2027",
+        "prelims_exam_date": "28 January 2027"
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": "Online (UPI / Debit Card / Credit Card / Net Banking)"
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+          "official_website": "https://jeemain.nta.nic.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jeemain.nta.nic.in/",
+            "label": "jeemain.nta.nic.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+            "label": "JEE Main Information Bulletin 2027",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.nta.gov.in/",
+            "label": "NTA Official Website",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
+            "label": "Click to Download",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 100,
+        "working_official_links_count": 3,
+        "verified_pdfs_count": 1,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "eligibility",
+          "category_wise_age_limit"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 66,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:08:34 PM IST",
+        "verified_epoch_ms": 1798886314489,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (18831 chars, 4 official links extracted)",
+          "Double-Verification consensus: 0/3 fields cross/official-verified",
+          "Verified 3 working official links + 1 official PDFs",
+          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_29560c538dd34ecc",
+      "trend_hash": "29560c538dd34ecc",
+      "slug": "sainik-school-counselling-2027-aissac-dates-out",
+      "title": "Sainik School Counselling 2027: AISSAC Dates Out",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "Sainik School Counselling",
+      "state": "All India",
+      "short_summary": "Sainik School Counselling 2027: AISSAC Dates Out",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 66,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:08:37 PM IST",
+        "verified_epoch_ms": 1798886317357,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_83b69a23f6fa883b",
+      "trend_hash": "83b69a23f6fa883b",
+      "slug": "iim-mumbai-admission-policy-2027-29-soon-check-cat-cutoffs-selection-criteria",
+      "title": "IIM Mumbai Admission Policy 2027-29 Soon; Check CAT Cutoffs & Selection Criteria",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "IIM Mumbai",
+      "state": "All India",
+      "short_summary": "IIM Mumbai Admission Policy 2027-29 will be released soon along with CAT cutoffs and selection criteria.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 60,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:08:47 PM IST",
+        "verified_epoch_ms": 1798886327170,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=maharashtra)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 70,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_48b74546150a215c",
+      "trend_hash": "48b74546150a215c",
+      "slug": "rvunl-junior-assistant-answer-key-2027",
+      "title": "RVUNL Junior Assistant Answer Key 2027",
+      "category": "Answer Key",
+      "intent": "answer_key",
+      "primary_cta": "Download Answer Key / Raise Objection",
+      "organization": "Telangana State Level Police Recruitment Board (TGPRB)",
+      "state": "All India",
+      "short_summary": "RVUNL Junior Assistant Answer Key 2027 at energy.rajasthan.gov.in: Download Response Sheet PDF Link soon",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "prelims_exam_date": "20 December 2026",
+        "mains_exam_date": "",
+        "answer_key_date": "4 January 2027",
+        "last_date": "4 January 2027"
+      },
+      "verified_links": {
+        "primary_by_role": {
+          "answer_key_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "rajasthanjob.in",
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:answer_key_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 60,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:09:07 PM IST",
+        "verified_epoch_ms": 1798886347413,
+        "trace": [
+          "69-Portal Discovery: found 2 matching private portals + 0 official hits (state=rajasthan)",
+          "Harvested rajasthanjob.in (8116 chars, 3 official links extracted)",
+          "Harvested freejobalert.com (12329 chars, 0 official links extracted)",
+          "All required fields filled & cross-checked across 2+ portals -> stopping private crawl early",
+          "Double-Verification consensus: 0/5 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 75,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_e9ad0d5b6f020046",
+      "trend_hash": "e9ad0d5b6f020046",
+      "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "CRPF",
+      "state": "All India",
+      "short_summary": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "502",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 56,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:09:18 PM IST",
+        "verified_epoch_ms": 1798886358516,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 80,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF",
+          "Missing Verified Apply/Last Date"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
+    {
+      "id": "rev_591e74602c62aa1b",
+      "trend_hash": "591e74602c62aa1b",
+      "slug": "crpf-recruitment-2027-502-paramedical-vacancies-apply-by-january-30",
+      "title": "CRPF Recruitment 2027: 502 Paramedical Vacancies, Apply by January 30",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Central Reserve Police Force (CRPF)",
+      "state": "All India",
+      "short_summary": "The Central Reserve Police Force (CRPF) has invited online applications for its Paramedical Staff Recruitment 2027, announcing 502 vacancies across 18 categories under Group B and Group C.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "02 Jan 2027",
+        "apply_start_date": "01 Jan 2027",
+        "last_date": "30 Jan 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "502",
+      "post_classifications": [
+        "Inspector (Dietician)",
+        "Sub-Inspector (Staff Nurse)",
+        "Sub-Inspector (Radiographer)",
+        "ASI (Physiotherapist)",
+        "ASI (Operation Theatre Technician)",
+        "ASI (Dental Technician)",
+        "ASI (Laboratory Technician)",
+        "Head Constable (X-ray Assistant)",
+        "Head Constable (Radiographer – Veterinary)",
+        "Head Constable (Veterinary)",
+        "Head Constable (Laboratory Assistant)",
+        "Head Constable (Electrician)"
+      ],
+      "eligibility": [
+        "Inspector (Dietician): Prescribed degree in Home Science or Home Economics with Nutrition, along with required qualification in dietetics or an eligible postgraduate degree.",
+        "Sub-Inspector (Staff Nurse): Passed Class 12, completed prescribed General Nursing and Midwifery diploma course and hold registration with Central or State Nursing Council.",
+        "Radiographer: Relevant science qualifications and recognised diploma or certificate in the field.",
+        "Technical posts such as Laboratory Technician, Dental Technician and Physiotherapist: Specific professional qualifications.",
+        "Constable and Head Constable positions: Matriculation or Class 12 qualifications prescribed along with trade-specific experience or certificates."
+      ],
+      "category_wise_fees": {
+        "general_ur": "₹200 for Group B posts and ₹100 for Group C posts (for male candidates)",
+        "obc_ews": "₹200 for Group B posts and ₹100 for Group C posts (for male candidates)",
+        "sc_st_pwbd_female": "Exempt from the examination fee",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18",
+        "maximum_age": "30",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-3.5-flash-lite",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 04:09:30 PM IST",
+        "verified_epoch_ms": 1798886370428,
+        "trace": [
+          "Hop0 crawled source (8695 chars, 1 official links)",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A failed (CUTOFF_KEY:gemini-flash-lite-latest HTTP 503 (transient))",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-3.5-flash-lite)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
+      }
+    },
     {
       "id": "rev_a9b57276fac91532",
       "trend_hash": "a9b57276fac91532",
@@ -1324,70 +2007,6 @@
           "Missing Verified Apply/Last Date",
           "Missing Verified Subject-Wise Syllabus Cards",
           "Missing Verified Age Limit & Relaxation"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
-      }
-    },
-    {
-      "id": "rev_e7490688b61d5a40",
-      "trend_hash": "e7490688b61d5a40",
-      "slug": "cisf-driver-result-2027",
-      "title": "CISF Driver Result 2027",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "CISF",
-      "state": "All India",
-      "short_summary": "CISF Driver Result 2027 Out for 1,512 Posts, Check Marks.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "1,512",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 30,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "portals_crawled": [],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {},
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 10:06:29 PM IST",
-        "verified_epoch_ms": 1798821389912,
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 75,
-        "stage2_blockers": [
-          "Missing Verified State-Matched Official Working Link / PDF"
         ],
         "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
       }
@@ -6219,527 +6838,6 @@
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
         ]
       }
-    },
-    {
-      "id": "rev_d289c64888154294",
-      "trend_hash": "d289c64888154294",
-      "slug": "dsssb-recruitment-2027-notification-out-for-1994-posts-check-eligibility-criteria-and-apply-onli",
-      "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "DSSSB Recruitment 2027",
-      "state": "All India",
-      "short_summary": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "30 December 2026",
-        "apply_start_date": "7 January 2027",
-        "last_date": "5 February 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1994",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "Rs. 100/-",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026_1.pdf",
-          "official_website": "https://viteee.vit.ac.in/?utm_source=RE27QKE1&utm_campaign=viteee2027"
-        },
-        "official_links": [
-          {
-            "url": "https://viteee.vit.ac.in/?utm_source=RE27QKE1&utm_campaign=viteee2027",
-            "label": "VIT",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026_1.pdf",
-            "label": "Download Here",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": true,
-        "verification_score": 90,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:06:26 AM IST",
-        "verified_epoch_ms": 1798749386155,
-        "trace": [
-          "Hop0 crawled source (13762 chars, 2 official links)",
-          "Verified & parsed PDF (14000 chars)",
-          "Verified 1 working official links + 1 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_805f2920f6d85aac",
-      "trend_hash": "805f2920f6d85aac",
-      "slug": "assam-rifles-recruitment-2026-applications-reopen-for-354-posts-apply-till-january-18",
-      "title": "Assam Rifles Recruitment 2026: Applications Reopen for 354 Posts, Apply Till January 18",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Assam Rifles Recruitment",
-      "state": "All India",
-      "short_summary": "Assam Rifles Recruitment 2026: Applications Reopen for 354 Posts, Apply Till January 18 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "December 29, 2026",
-        "apply_start_date": "",
-        "last_date": "January 18, 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "1,994",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 44,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:06:27 AM IST",
-        "verified_epoch_ms": 1798749387274,
-        "trace": [
-          "Hop0 crawled source (7800 chars, 0 official links)",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_4e059154246c1253",
-      "trend_hash": "4e059154246c1253",
-      "slug": "planning-to-apply-for-cuet-ug-2027-points-to-remember-before-selecting-cuet-subject-combination",
-      "title": "Planning to Apply for CUET UG 2027? Points to Remember Before Selecting CUET Subject Combination",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "Planning to Apply",
-      "state": "All India",
-      "short_summary": "Planning to Apply for CUET UG 2027? Points to Remember Before Selecting CUET Subject Combination — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:06:28 AM IST",
-        "verified_epoch_ms": 1798749388067,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_02fea57be649b793",
-      "trend_hash": "02fea57be649b793",
-      "slug": "oav-entrance-exam-application-form-link-2027",
-      "title": "OAV Entrance Exam Application Form Link 2027",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "OAV Entrance Exam",
-      "state": "All India",
-      "short_summary": "OAV Entrance Exam Application Form Link 2027 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 02:06:28 AM IST",
-        "verified_epoch_ms": 1798749388852,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_8b9bb628c542675c",
-      "trend_hash": "8b9bb628c542675c",
-      "slug": "mh-set-result-2026-out-at-setexam-unipune-ac-in-download-result-pdf-and-final-answer-key-link-he",
-      "title": "MH SET Result 2026 OUT at setexam.unipune.ac.in: Download Result PDF and Final Answer Key Link Here",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "MH SET Result",
-      "state": "All India",
-      "short_summary": "MH SET Result 2026 has been released at setexam.unipune.ac.in along with the final answer key and result PDF.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": "https://setexam.unipune.ac.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://setexam.unipune.ac.in/",
-            "label": "Official Portal (setexam.unipune.ac.in)",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 40,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:05:50 AM IST",
-        "verified_epoch_ms": 1798742150262,
-        "trace": [
-          "Verified 1 working official links + 0 official PDFs",
-          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_866f65cf17a24a23",
-      "trend_hash": "866f65cf17a24a23",
-      "slug": "rbi-grade-b-final-result-2026-declared-check-selection-list",
-      "title": "RBI Grade B Final Result 2026 Declared: Check Selection List",
-      "category": "Result",
-      "intent": "final_result",
-      "primary_cta": "Download Final Result / Selection List",
-      "organization": "Reserve Bank of India",
-      "state": "All India",
-      "short_summary": "RBI Grade B Final Result 2026 Declared: Check Selection List",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": "",
-        "interview_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:05:53 AM IST",
-        "verified_epoch_ms": 1798742153847,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_78c016498373104b",
-      "trend_hash": "78c016498373104b",
-      "slug": "87-subjects-ugc-net-answer-key-out-challenge-by-dec-29",
-      "title": "87 Subjects: UGC NET Answer Key Out, Challenge by Dec 29",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "87 Subjects: UGC",
-      "state": "All India",
-      "short_summary": "UGC NET Answer Key Out for 87 Subjects, Challenge by Dec 29",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": "Dec 29"
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 32,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:05:59 AM IST",
-        "verified_epoch_ms": 1798742159685,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_46331758fa6c5d10",
-      "trend_hash": "46331758fa6c5d10",
-      "slug": "kea-fda-sda-hall-ticket-2026-out-download-kannada-language-test-admit-card",
-      "title": "KEA FDA SDA Hall Ticket 2026 Out, Download Kannada Language Test Admit Card",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "primary_cta": "Download Admit Card / City Slip",
-      "organization": "KEA FDA SDA",
-      "state": "All India",
-      "short_summary": "KEA FDA SDA Hall Ticket 2026 Out, Download Kannada Language Test Admit Card",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "admit_card_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "30 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 12:06:01 AM IST",
-        "verified_epoch_ms": 1798742161215,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6897,6 +6995,21 @@
     "d3043474cbdc8ffc": 1798850180,
     "c7b5901a3593c21a": 1798864532,
     "c932a922466d3bbe": 1798864546,
-    "a9b57276fac91532": 1798864551
+    "a9b57276fac91532": 1798864551,
+    "a7fe4f2c884576be": 1798886176,
+    "74411e3410edf305": 1798886182,
+    "4031e136195fba52": 1798886187,
+    "f04b384aed8afd64": 1798886276,
+    "d217e4e4bdfa1019": 1798886282,
+    "0df632f19da0ae48": 1798886287,
+    "f1c36060d837c366": 1798886291,
+    "52c539ee34d995f8": 1798886309,
+    "c5c52f318460abde": 1798886314,
+    "29560c538dd34ecc": 1798886317,
+    "83b69a23f6fa883b": 1798886327,
+    "48b74546150a215c": 1798886347,
+    "a53cccc99c70ea05": 1798886355,
+    "e9ad0d5b6f020046": 1798886358,
+    "591e74602c62aa1b": 1798886370
   }
 }
