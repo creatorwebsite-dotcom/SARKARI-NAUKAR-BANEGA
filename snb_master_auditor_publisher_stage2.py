@@ -885,8 +885,8 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
         "primary_intent": sky["primary_intent"],
         "exam_field": sky["exam_field"],
         "source": "Official Portal Verified",
-        "status": "live" if passed_100 else "review",
-        "isVerified": passed_100,
+        "status": "live" if (passed_100 or handoff_item.get("origin") in ("live_dossier_enrich", "live_schema_repair")) else "review",
+        "isVerified": True if (passed_100 or orig_post.get("isVerified")) else False,
         "qualityScore": score,
         "reviewReasons": [] if passed_100 else blockers,
         "needsOfficialLinkReview": not bool(best_url),
@@ -899,7 +899,7 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
         "feeLastDate": portal_dates_rec["feeLastDate"],
         "last_date_iso": last_date_iso,
         "datePostedIso": s1.now_ist().strftime("%Y-%m-%d"),
-        "post_timestamp": int(time.time()) if passed_100 else int(orig_post.get("post_timestamp") or time.time()),
+        "post_timestamp": int(orig_post.get("post_timestamp") or time.time()) if handoff_item.get("origin") in ("live_dossier_enrich", "live_schema_repair") else (int(time.time()) if passed_100 else int(orig_post.get("post_timestamp") or time.time())),
         "isExpired": deadline_flags["isExpired"],
         "isExtended": bool(final_dates.get("extended_date")),
         "isTodayLastDate": deadline_flags["isTodayLastDate"],
@@ -984,6 +984,9 @@ def stage2_enrich_and_verify(sess: requests.Session, handoff_item: Dict[str, Any
             "trace": audit_trace,
         },
         "dossier_post_specific_v2": True,
+        "dossier_auto_enriched_v1": bool(
+            len(pattern_table) >= 1 and len(pattern_highlights) >= 1 and len(syllabus_cards) >= 2 and len(prep_cards) >= 2
+        ),
     }
 
     return {
@@ -1044,11 +1047,48 @@ def apply_all_updates_to_split_json(results: List[Dict[str, Any]]) -> Dict[str, 
         detail_obj = res["content_detail"]
 
         if pid in by_id_idx:
+            res["orig_db_index"] = by_id_idx[pid]
             db.pop(by_id_idx[pid])
             by_id_idx = {str(p.get("id") or ""): i for i, p in enumerate(db) if isinstance(p, dict) and p.get("id")}
 
+        is_live_enrich = res.get("origin") in ("live_dossier_enrich", "live_schema_repair")
+
+        if is_live_enrich:
+            # ZERO-DEMOTION SAFE LIVE ENRICHMENT:
+            # Keeps manually-approved LIVE post 100% LIVE, preserves user's manual dates/fees/links,
+            # and fills newly generated Exam Pattern, Marking Scheme, Syllabus & 30/90-Day Plan!
+            orig_live_pos = res.get("orig_db_index", 0)
+            post_obj["status"] = "live"
+            shard = get_live_shard(res["live_cf"])
+            existing_detail = dict(shard["items"].get(pid) or (content_master["items"].get(pid) if content_master else None) or {})
+            merged_detail = dict(existing_detail)
+            for dk_rich in (
+                "selection_process", "exam_pattern_table", "exam_pattern_highlights",
+                "syllabus_cards", "prep_checklist_cards", "plan_90_days", "plan_30_days",
+                "document_verification_requirements", "audit_meta", "dossier_post_specific_v2", "dossier_auto_enriched_v1",
+            ):
+                new_v = detail_obj.get(dk_rich)
+                if new_v:
+                    merged_detail[dk_rich] = new_v
+            for dk_basic, new_bv in detail_obj.items():
+                if not merged_detail.get(dk_basic) and new_bv:
+                    merged_detail[dk_basic] = new_bv
+
+            insert_at = min(max(0, orig_live_pos), len(db))
+            db.insert(insert_at, post_obj)
+            shard["items"][pid] = merged_detail
+            if content_master is not None:
+                content_master["items"][pid] = merged_detail
+            if pid not in dates_map["items"] or "important_dates" not in (dates_map["items"].get(pid) or {}):
+                dates_map["items"][pid] = res["portal_dates_rec"]
+            if pid not in links_map["items"] or ("primary" in (links_map["items"].get(pid) or {}) and "all_links" not in (links_map["items"].get(pid) or {})):
+                if res["portal_links_rec"].get("all_links"):
+                    links_map["items"][pid] = res["portal_links_rec"]
+            published_ids.append(pid)
+            by_id_idx = {str(p.get("id") or ""): i for i, p in enumerate(db) if isinstance(p, dict) and p.get("id")}
+            continue
+
         if res["passed_100"]:
-            # Semantic Same-Intent Live Dedup Guard (prevents duplicate with old 2hr SarkariResult/FreeJobAlert scraper!)
             cur_live_idx = [
                 {
                     "id": str(lp.get("id") or ""),
@@ -1062,7 +1102,6 @@ def apply_all_updates_to_split_json(results: List[Dict[str, Any]]) -> Dict[str, 
             new_intent = s1.skydive_route_post(str(post_obj.get("title") or ""), str(post_obj.get("category") or ""))["intent"]
             dup_existing_id = s1.is_duplicate_of_live(str(post_obj.get("title") or ""), new_intent, cur_live_idx)
             if dup_existing_id and dup_existing_id in by_id_idx:
-                # Replace older duplicate live record with this triple-verified richer version (keeping zero duplicates!)
                 db.pop(by_id_idx[dup_existing_id])
                 by_id_idx = {str(p.get("id") or ""): i for i, p in enumerate(db) if isinstance(p, dict) and p.get("id")}
             db.insert(0, post_obj)
@@ -1078,10 +1117,6 @@ def apply_all_updates_to_split_json(results: List[Dict[str, Any]]) -> Dict[str, 
             if res.get("origin") != "trending_review":
                 db.append(post_obj)
                 rev_content["items"][pid] = detail_obj
-                if res.get("origin") == "live_schema_repair":
-                    get_live_shard(res["live_cf"])["items"].pop(pid, None)
-                    if content_master is not None:
-                        content_master["items"].pop(pid, None)
 
         by_id_idx = {str(p.get("id") or ""): i for i, p in enumerate(db) if isinstance(p, dict) and p.get("id")}
         dates_map["items"][pid] = res["portal_dates_rec"]

@@ -57,6 +57,18 @@ HANDOFF_PATH = REPO_ROOT / "snb_stage2_verified_handoff.json"
 MAX_BATCH_PER_RUN = max(1, min(40, int(os.environ.get("SNB_MAX_BATCH", "15"))))
 MAX_QUEUE_ITEMS = int(os.environ.get("SNB_MAX_QUEUE_ITEMS", "60"))
 QUEUE_TTL_DAYS = int(os.environ.get("SNB_QUEUE_TTL_DAYS", "3"))
+MIN_PRE_LLM_DETAILS_PCT = max(0, min(90, int(os.environ.get("SNB_MIN_PRE_LLM_DETAILS_PCT", "41"))))  # Strictly > 40% details before LLM
+MIN_PORTAL_TREND_SCORE = max(0, min(100, int(os.environ.get("SNB_MIN_PORTAL_TREND_SCORE", "30"))))  # Approved Job Portals >= 30 (<30 permanently deleted)
+MIN_NEWS_TREND_SCORE = max(0, min(100, int(os.environ.get("SNB_MIN_TREND_SCORE", "50"))))            # General News >= 50 (<50 permanently deleted)
+HIGH_PRIORITY_SCORE = 50
+GOVT_OFFICIAL_SOURCE_RX = re.compile(r"employment\s*news|employmentnews\.gov\.in|rojgar\s*samachar|rojgarsamachar\.gov\.in", re.I)
+APPROVED_JOB_PORTAL_RX = re.compile(
+    r"freejobalert|sarkarinaukriexams|sarkarialert|govtjobguru|jobrasta|sarkarinaukridaily|"
+    r"freesarkarialert|sarkariprep|sarkarijobfind|vacancyguru|sarkarisangam|karmakshetra|"
+    r"naukrinama|majhinaukri|mahasarkar|mahanmk|sarkariujala|sarkaridishayen|govtjobsportal|"
+    r"adda247|testbook|careerpower|sarkaripariksha|bankersadda|sscadda|oliveboard|guidely|jagranjosh|sarkariresult",
+    re.I,
+)
 TARGET_TITLE_FILTER = os.environ.get("SNB_TARGET_TITLE", "").strip()
 TRIGGER_SOURCE = os.environ.get("SNB_TRIGGER_SOURCE", "auto").strip()
 HTTP_TIMEOUT = 14
@@ -149,7 +161,9 @@ NON_ACTION_BLOG_RE = re.compile(
     r"complete\s+guide\s+to|exam\s+day\s+guidelines|"
     r"marks\s+vs\.?\s+rank|expected\s+scores?|rank\s+analysis|admission\s+guide|"
     r"qualifying\s+marks\s*(?:&|and)\s*previous|expected\s+cut[\s-]*off|"
-    r"percentile,\s*category[\s-]*wise)\b",
+    r"percentile,\s*category[\s-]*wise|"
+    r"policy\s+202\d[\-–]\d{2,4}\s+soon|releasing\s+soon|link\s+soon|"
+    r"coming\s+soon|to\s+be\s+released\s+soon|expected\s+soon|likely\s+soon)\b",
     re.I,
 )
 
@@ -162,7 +176,7 @@ STOP_WORDS = {
     "available", "website", "portal", "wise", "level", "list", "merit", "hall", "ticket",
     "card", "admit", "result", "results", "key", "answer", "cut", "off", "cutoff",
     "score", "form", "application", "last", "day", "left", "days", "new", "latest",
-    "test", "final", "notice", "bharti", "more", "other", "all", "india", "at", "in", "on", "to", "of"
+    "test", "final", "notice", "bharti", "more", "other", "all", "india", "at", "in", "on", "to", "of", "by", "till", "until", "before", "after", "begins", "begin", "starts", "start", "closes", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec", "january", "february", "march", "april", "june", "july", "august", "september", "october", "november", "december", "staff", "various", "positions", "position"
 }
 
 DATE_REGEX_STR = (
@@ -431,7 +445,7 @@ def tokenize_entities(title: str) -> Set[str]:
     s = re.sub(r"[^a-z0-9\s]", " ", s)
     return {
         w for w in s.split()
-        if len(w) >= 2 and w not in STOP_WORDS and not re.match(r"^202[0-9]$", w) and not re.match(r"^\d{3,}$", w)
+        if len(w) >= 2 and w not in STOP_WORDS and not re.match(r"^202[0-9]$", w) and not re.match(r"^\d+$", w)
     }
 
 
@@ -670,13 +684,103 @@ def collect_existing_live_and_review_index() -> Tuple[List[Dict[str, Any]], List
     return live_entries, review_entries
 
 
+
+def get_item_trend_score(it: Dict[str, Any]) -> int:
+    raw_sc = it.get("trend_score")
+    if raw_sc is None:
+        raw_sc = it.get("score")
+    try:
+        return int(float(raw_sc or 0))
+    except Exception:
+        return 0
+
+
+def detect_item_source_tier(it: Dict[str, Any]) -> str:
+    explicit = str(it.get("source_tier") or "").strip().lower()
+    if explicit in ("employment_news", "job_portal", "general_news"):
+        return explicit
+    blob = " ".join([
+        str(it.get("primary_url") or ""),
+        str(it.get("backup_url") or ""),
+        " ".join(str(x) for x in (it.get("sources") or [])),
+        str(it.get("source") or ""),
+    ])
+    if GOVT_OFFICIAL_SOURCE_RX.search(blob):
+        return "employment_news"
+    if APPROVED_JOB_PORTAL_RX.search(blob):
+        return "job_portal"
+    return "general_news"
+
+
+def item_passes_tier_score_gate(it: Dict[str, Any]) -> bool:
+    """
+    3-Tier Threshold Rule:
+      - employment_news (Employment News / Rojgar Samachar): 0 score limit -> ALWAYS True!
+      - job_portal (20 Approved Portals + FreeJobAlert): score >= 30
+      - general_news (legacy): score >= 50
+    """
+    tier = detect_item_source_tier(it)
+    if tier == "employment_news":
+        return True
+    sc = get_item_trend_score(it)
+    if tier == "job_portal":
+        return sc >= MIN_PORTAL_TREND_SCORE
+    return sc >= MIN_NEWS_TREND_SCORE
+
+
+def purge_low_score_from_today_trending() -> int:
+    """
+    Permanently deletes any post failing its 3-Tier threshold directly from today_trending_2day.json
+    (Employment News = 0 limit, Job Portals < 30 deleted, News < 50 deleted) — ZERO trash/storage!
+    """
+    raw = load_json_safe(TRENDING_JSON_PATH)
+    if not isinstance(raw, dict):
+        return 0
+
+    removed = 0
+    changed = False
+
+    if isinstance(raw.get("items"), list):
+        before = len(raw["items"])
+        kept_top = [it for it in raw["items"] if isinstance(it, dict) and item_passes_tier_score_gate(it)]
+        if len(kept_top) != before:
+            removed += (before - len(kept_top))
+            raw["items"] = kept_top
+            changed = True
+
+    col_total = 0
+    if isinstance(raw.get("date_columns"), list):
+        for col in raw["date_columns"]:
+            if not isinstance(col, dict) or not isinstance(col.get("items"), list):
+                continue
+            b_col = len(col["items"])
+            k_col = [it for it in col["items"] if isinstance(it, dict) and item_passes_tier_score_gate(it)]
+            if len(k_col) != b_col:
+                removed += (b_col - len(k_col))
+                col["items"] = k_col
+                changed = True
+            col_total += len(k_col)
+            for ck in ("count", "total", "total_items", "items_count"):
+                if ck in col and isinstance(col[ck], int):
+                    col[ck] = len(k_col)
+
+    if changed:
+        final_total = col_total if isinstance(raw.get("date_columns"), list) and raw["date_columns"] else len(raw.get("items") or [])
+        for tk in ("total_active", "total_items", "total_trends", "active_total", "count", "total_active_2day"):
+            if tk in raw and isinstance(raw[tk], int):
+                raw[tk] = final_total
+        safe_write_json(TRENDING_JSON_PATH, raw, compact=False)
+        print(f"[Today Trending 3-Tier Gate] Permanently deleted {removed} below-threshold items from {TRENDING_JSON_PATH.name} (ZERO stored anywhere).")
+    return removed
+
+
 def load_unpublished_trending_candidates(
     live_index: List[Dict[str, Any]],
     review_index: List[Dict[str, Any]],
     processed_hashes: Dict[str, Any],
 ) -> Tuple[List[Dict[str, Any]], Dict[str, int]]:
     raw = load_json_safe(TRENDING_JSON_PATH)
-    stats = {"total_trending_raw": 0, "skipped_live": 0, "skipped_in_review": 0, "skipped_blog": 0, "skipped_processed": 0}
+    stats = {"total_trending_raw": 0, "deleted_below_50_score": 0, "skipped_live": 0, "skipped_in_review": 0, "skipped_blog": 0, "skipped_processed": 0}
     if not isinstance(raw, dict):
         return [], stats
 
@@ -708,18 +812,31 @@ def load_unpublished_trending_candidates(
             copy_it["_norm"] = key
             dedup_map[key] = copy_it
 
-    # Sort: Super Hot (last 2h) + newest + highest trend_score first
-    unique_items = sorted(
-        dedup_map.values(),
-        key=lambda x: (1 if x.get("in_last_2_hours") else 0, x["_rank"], x["_ep"]),
-        reverse=True,
-    )
+    # Priority Sort: 1) Official Employment News (0-limit) -> 2) Score >= 50 High Priority -> 3) Score 30-49 Portals -> Latest
+    def _priority_rank(x: Dict[str, Any]) -> Tuple[int, int, int, int]:
+        t_tier = detect_item_source_tier(x)
+        sc = get_item_trend_score(x)
+        if t_tier == "employment_news":
+            p_grp = 3
+        elif sc >= HIGH_PRIORITY_SCORE:
+            p_grp = 2
+        else:
+            p_grp = 1
+        return (p_grp, sc, 1 if x.get("in_last_2_hours") else 0, int(x.get("_ep") or 0))
+
+    unique_items = sorted(dedup_map.values(), key=_priority_rank, reverse=True)
 
     candidates: List[Dict[str, Any]] = []
     for it in unique_items:
         title = str(it.get("title") or "").strip()
         if TARGET_TITLE_FILTER and TARGET_TITLE_FILTER.lower() not in title.lower():
             continue
+
+        # STRICT 3-TIER SCORE GATE: Employment News=0 limit, Approved Portals>=30, News>=50 (below permanently dropped!)
+        if not item_passes_tier_score_gate(it) and not TARGET_TITLE_FILTER:
+            stats["deleted_below_50_score"] += 1
+            continue
+        it["_source_tier"] = detect_item_source_tier(it)
 
         sky = skydive_classify(title, str(it.get("category") or ""), str(it.get("snippet") or ""))
         if sky["is_blog_noise"] and not TARGET_TITLE_FILTER:
@@ -1126,6 +1243,84 @@ def narrow_extract_facts(evidence_text: str, verified_links: List[Dict[str, Any]
         "age": age,
         "links": links_map,
     }
+
+def compute_pre_llm_details_pct(
+    crawl: Dict[str, Any],
+    narrow: Dict[str, Any],
+    sky: Dict[str, Any],
+    trend_item: Dict[str, Any],
+) -> Tuple[int, List[str]]:
+    """
+    Calculates 0-100% real scraped detail completeness BEFORE spending any Gemini LLM quota.
+    Only posts with > 40% real scraped details proceed to Gemini & Pending Review!
+    """
+    intent = sky["intent"]
+    signals: List[str] = []
+    pct = 0
+
+    v_links = crawl.get("verified_links") or []
+    v_pdfs = crawl.get("verified_pdfs") or []
+    has_off_link = bool(v_links or v_pdfs)
+    ev_len = len(str(crawl.get("evidence_text") or "").strip())
+    dates = narrow.get("dates") or {}
+    fees = narrow.get("fees") or {}
+    age = narrow.get("age") or {}
+    vac = str(narrow.get("total_posts") or "").strip()
+    dom_hint = extract_domain_hint(str(trend_item.get("title") or "") + " " + str(trend_item.get("snippet") or ""))
+
+    if intent in ("latest_job", "admission"):
+        if has_off_link:
+            pct += 25
+            signals.append("official_link_or_pdf")
+        if dates.get("last_date") or dates.get("extended_date") or dates.get("apply_start_date"):
+            pct += 20
+            signals.append("apply_or_last_date")
+        other_dates = [
+            v for k, v in dates.items()
+            if v and k not in ("last_date", "extended_date", "apply_start_date")
+        ]
+        if other_dates:
+            pct += 10
+            signals.append("other_dates")
+        if intent == "latest_job":
+            if vac:
+                pct += 12
+                signals.append("total_vacancy")
+        else:
+            if ev_len >= 900 or dom_hint:
+                pct += 12
+                signals.append("admission_context")
+        if any(str(v or "").strip() for v in fees.values()):
+            pct += 11
+            signals.append("fees")
+        if age.get("minimum_age") or age.get("maximum_age") or age.get("age_as_on"):
+            pct += 11
+            signals.append("age_limit")
+        if ev_len >= 1200:
+            pct += 11
+            signals.append("rich_scraped_evidence")
+        elif ev_len >= 500:
+            pct += 6
+            signals.append("partial_scraped_evidence")
+    else:
+        if has_off_link:
+            pct += 40
+            signals.append("official_link_or_pdf")
+        if any(str(v or "").strip() for v in dates.values()):
+            pct += 30
+            signals.append("stage_dates")
+        if ev_len >= 1000:
+            pct += 20
+            signals.append("rich_scraped_evidence")
+        elif ev_len >= 400:
+            pct += 12
+            signals.append("partial_scraped_evidence")
+        if vac or dom_hint:
+            pct += 10
+            signals.append("entity_or_domain_signal")
+
+    return min(100, pct), signals
+
 
 
 # ==============================================================================
@@ -1596,7 +1791,7 @@ def devine_double_verify_and_mask(
         "official_pdfs": crawl["verified_pdfs"][:6],
     }
 
-    # Verification score (0-100) based purely on real verified evidence
+    # Honest Verification Score (0-100): NEVER displays misleading 100/100 when mandatory fields are missing!
     score = 20
     if dates_found > 0:
         score += min(30, dates_found * 12)
@@ -1607,10 +1802,12 @@ def devine_double_verify_and_mask(
     if engine_used.startswith("OptionA"):
         score += 10
     score = min(100, score)
+    if needs_manual:
+        score = min(score, max(40, 90 - (len(needs_manual) * 6)), 85)
 
     post["verification_meta"] = {
         "engine_used": engine_used,
-        "double_verified": (score >= 55 and len(crawl["verified_links"] + crawl["verified_pdfs"]) > 0) or (int(crawl.get("cross_verified_count") or 0) >= 2),
+        "double_verified": (len(needs_manual) == 0 and score >= 85 and len(crawl["verified_links"] + crawl["verified_pdfs"]) > 0),
         "verification_score": score,
         "working_official_links_count": len(crawl["verified_links"]),
         "verified_pdfs_count": len(crawl["verified_pdfs"]),
@@ -1621,6 +1818,7 @@ def devine_double_verify_and_mask(
         "needs_manual_check": needs_manual,
         "trend_heat": str(trend_item.get("trend_heat") or ""),
         "trend_score": int(trend_item.get("trend_score") or 0),
+        "source_tier": detect_item_source_tier(trend_item),
         "trend_date_display": str(trend_item.get("date_display") or ""),
         "verified_at_ist": now_ist_str(),
         "verified_epoch_ms": int(time.time() * 1000),
@@ -1634,11 +1832,18 @@ def devine_double_verify_and_mask(
 # ==============================================================================
 def prune_old_queue_items(items: List[Dict[str, Any]], live_index: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     cutoff_ms = int((time.time() - QUEUE_TTL_DAYS * 86400) * 1000)
+    ranked_items = sorted(
+        [it for it in items if isinstance(it, dict) and it.get("title")],
+        key=lambda x: (
+            int((x.get("verification_meta") or {}).get("verification_score") or 0),
+            int((x.get("verification_meta") or {}).get("verified_epoch_ms") or 0),
+        ),
+        reverse=True,
+    )
     kept: List[Dict[str, Any]] = []
+    kept_index: List[Dict[str, Any]] = []
     seen: Set[str] = set()
-    for it in items:
-        if not isinstance(it, dict) or not it.get("title"):
-            continue
+    for it in ranked_items:
         ts = int((it.get("verification_meta") or {}).get("verified_epoch_ms") or 0)
         if ts and ts < cutoff_ms:
             continue
@@ -1646,18 +1851,29 @@ def prune_old_queue_items(items: List[Dict[str, Any]], live_index: List[Dict[str
         if NON_ACTION_BLOG_RE.search(t):
             continue
         vm_it = it.get("verification_meta") if isinstance(it.get("verification_meta"), dict) else {}
+        tr_tier_it = str(vm_it.get("source_tier") or detect_item_source_tier(it))
+        tr_sc_it = int(vm_it.get("trend_score") or 0)
+        if tr_tier_it != "employment_news" and tr_sc_it > 0:
+            min_req_sc = MIN_PORTAL_TREND_SCORE if tr_tier_it == "job_portal" else MIN_NEWS_TREND_SCORE
+            if tr_sc_it < min_req_sc:
+                continue
         attempts_it = int(vm_it.get("heal_attempts") or (1 if vm_it.get("stage2_audited") else 0))
         best_sc_it = max(int(vm_it.get("verification_score") or 0), int(vm_it.get("stage2_score") or 0))
         if attempts_it >= 2 and best_sc_it < 45 and ts and (int(time.time() * 1000) - ts) >= 86400 * 1000:
             continue
         intent = str(it.get("intent") or "latest_job")
-        if is_same_post(t, intent, extract_year(t), tokenize_entities(t), live_index):
+        yr = extract_year(t)
+        toks = tokenize_entities(t)
+        if is_same_post(t, intent, yr, toks, live_index):
             continue
-        nk = norm_key(t)
+        if is_same_post(t, intent, yr, toks, kept_index):
+            continue
+        nk = norm_key(clean_official_title(t))
         if nk in seen:
             continue
         seen.add(nk)
         kept.append(it)
+        kept_index.append({"title": t, "norm": nk, "tokens": toks, "year": yr, "intent": intent, "is_live": False})
     return kept[:MAX_QUEUE_ITEMS]
 
 
@@ -1673,12 +1889,16 @@ def main() -> int:
     hash_cutoff = int(time.time()) - 7 * 86400
     processed_hashes = {k: v for k, v in processed_hashes.items() if int(v or 0) >= hash_cutoff}
 
+    purged_tt_low = purge_low_score_from_today_trending()
     live_index, review_index = collect_existing_live_and_review_index()
     print(f"[Delta Watcher] Live indexed: {len(live_index)} | Existing review indexed: {len(review_index)}")
 
     candidates, scan_stats = load_unpublished_trending_candidates(live_index, review_index, processed_hashes)
-    batch = candidates[:MAX_BATCH_PER_RUN]
-    print(f"[Delta Watcher] Scan stats: {scan_stats} | Selected batch: {len(batch)} / {len(candidates)} unpublished")
+    scan_stats["purged_from_today_trending_below_50"] = purged_tt_low
+    scan_stats["skipped_below_40pct"] = 0
+    max_scan_pool = min(len(candidates), max(MAX_BATCH_PER_RUN * 3, 18))
+    scan_pool = candidates[:max_scan_pool]
+    print(f"[Delta Watcher] Scan stats: {scan_stats} | Scanning up to {len(scan_pool)} candidates to pick {MAX_BATCH_PER_RUN} posts with >{MIN_PRE_LLM_DETAILS_PCT - 1}% details")
 
     sess = make_session()
     newly_verified: List[Dict[str, Any]] = []
@@ -1753,20 +1973,37 @@ def main() -> int:
             },
         }
 
-    for idx, item in enumerate(batch, 1):
+    for idx, item in enumerate(scan_pool, 1):
+        if len(newly_verified) >= MAX_BATCH_PER_RUN:
+            break
         sky = item["_skydive"]
-        print(f"  [{idx}/{len(batch)}] {sky['intent']} -> {item['title'][:80]}")
+        print(f"  [{idx}/{len(scan_pool)}] {sky['intent']} -> {item['title'][:80]}")
         try:
             crawl = agentic_crawl_evidence(sess, item, sky)
             narrow = narrow_extract_facts(crawl["evidence_text"], crawl["verified_links"], crawl["verified_pdfs"])
             narrow = _merge_narrow_with_harvest(narrow, crawl.get("harvest_merged") or {})
+
+            # STRICT ABOVE-40% DETAILS PRE-LLM GATE (Zero Gemini quota wasted on thin 20-30% teasers!)
+            pre_pct, pre_sigs = compute_pre_llm_details_pct(crawl, narrow, sky, item)
+            is_emp_official = (item.get("_source_tier") == "employment_news")
+            if not TARGET_TITLE_FILTER and (not is_emp_official) and pre_pct < MIN_PRE_LLM_DETAILS_PCT:
+                scan_stats["skipped_below_40pct"] += 1
+                print(
+                    f"      -> [SKIPPED <=40% Details Gate] pre_details={pre_pct}% ({pre_sigs}) "
+                    f"| Zero Gemini Quota Spent (will auto-pick later once official details appear)"
+                )
+                time.sleep(0.3)
+                continue
+
             draft, eng, elog = run_option_a_then_b(crawl["clean_title"], sky, narrow, crawl)
             verified_post = devine_double_verify_and_mask(draft, narrow, crawl, sky, item, eng, elog)
+            verified_post["verification_meta"]["pre_llm_details_pct"] = pre_pct
+            verified_post["verification_meta"]["pre_llm_signals"] = pre_sigs
             newly_verified.append(verified_post)
             stage2_handoff_items.append(_to_stage2_handoff(verified_post, crawl))
             processed_hashes[item["_hash"]] = int(time.time())
             print(
-                f"      -> {eng} | score={verified_post['verification_meta']['verification_score']} "
+                f"      -> {eng} | pre={pre_pct}% | score={verified_post['verification_meta']['verification_score']} "
                 f"| portals={len(crawl.get('portals_crawled') or [])} "
                 f"| cross_verified={crawl.get('cross_verified_count', 0)} "
                 f"| links={verified_post['verification_meta']['working_official_links_count']} "
@@ -1786,7 +2023,7 @@ def main() -> int:
         "trigger_source": TRIGGER_SOURCE,
         "total_pending_review": len(merged_items),
         "added_this_run": len(newly_verified),
-        "remaining_unpublished_backlog": max(0, len(candidates) - len(batch)),
+        "remaining_unpublished_backlog": max(0, len(candidates) - len(newly_verified) - scan_stats["skipped_below_40pct"]),
         "scan_stats": scan_stats,
         "items": merged_items,
         "processed_hashes": processed_hashes,

@@ -79,6 +79,17 @@ MAX_BATCH = max(1, min(30, int(os.environ.get("SNB_STAGE1_BATCH", "10"))))
 TRENDING_QUEUE_TTL_HOURS = int(os.environ.get("SNB_TRENDING_QUEUE_TTL_HOURS", "72"))
 DEAD_POST_TTL_HOURS = int(os.environ.get("SNB_DEAD_POST_TTL_HOURS", "24"))
 MAX_HEAL_RETRIES = int(os.environ.get("SNB_MAX_HEAL_RETRIES", "2"))
+MIN_PORTAL_TREND_SCORE = max(0, min(100, int(os.environ.get("SNB_MIN_PORTAL_TREND_SCORE", "30"))))  # Job Portals >= 30
+MIN_NEWS_TREND_SCORE = max(0, min(100, int(os.environ.get("SNB_MIN_TREND_SCORE", "50"))))            # General News >= 50
+GOVT_OFFICIAL_SOURCE_RX = re.compile(r"employment\s*news|employmentnews\.gov\.in|rojgar\s*samachar|rojgarsamachar\.gov\.in", re.I)
+APPROVED_JOB_PORTAL_RX = re.compile(
+    r"freejobalert|sarkarinaukriexams|sarkarialert|govtjobguru|jobrasta|sarkarinaukridaily|"
+    r"freesarkarialert|sarkariprep|sarkarijobfind|vacancyguru|sarkarisangam|karmakshetra|"
+    r"naukrinama|majhinaukri|mahasarkar|mahanmk|sarkariujala|sarkaridishayen|govtjobsportal|"
+    r"adda247|testbook|careerpower|sarkaripariksha|bankersadda|sscadda|oliveboard|guidely|jagranjosh|sarkariresult",
+    re.I,
+)
+TODAY_TRENDING_PATH = REPO_ROOT / "today_trending_2day.json"
 HELD_COOLDOWN_HOURS = max(0, int(os.environ.get("SNB_HELD_COOLDOWN_HOURS", "6")))
 TARGET_FILTER = (os.environ.get("SNB_TARGET_FILTER") or "").strip().lower()
 PRUNE_CONFIRMED_SPAM = (os.environ.get("SNB_PRUNE_CONFIRMED_SPAM", "true").lower() == "true")
@@ -176,7 +187,9 @@ NON_OFFICIAL_SPAM_RE = re.compile(
     r"complete\s+guide\s+to|exam\s+day\s+guidelines|"
     r"marks\s+vs\.?\s+rank|expected\s+scores?|rank\s+analysis|admission\s+guide|"
     r"qualifying\s+marks\s*(?:&|and)\s*previous|expected\s+cut[\s-]*off|"
-    r"percentile,\s*category[\s-]*wise|previous\s+year\s+trends|safe\s+score)",
+    r"percentile,\s*category[\s-]*wise|previous\s+year\s+trends|safe\s+score|"
+    r"policy\s+202\d[\-–]\d{2,4}\s+soon|releasing\s+soon|link\s+soon|"
+    r"coming\s+soon|to\s+be\s+released\s+soon|expected\s+soon|likely\s+soon)",
     re.I,
 )
 
@@ -208,7 +221,7 @@ STOP_WORDS = {
     "available", "website", "portal", "wise", "level", "list", "merit", "hall", "ticket",
     "card", "admit", "result", "results", "key", "answer", "cut", "off", "cutoff",
     "score", "form", "application", "last", "day", "left", "days", "new", "latest",
-    "test", "final", "notice", "bharti", "more", "other", "all", "india", "at", "in", "on", "to", "of"
+    "test", "final", "notice", "bharti", "more", "other", "all", "india", "at", "in", "on", "to", "of", "by", "till", "until", "before", "after", "begins", "begin", "starts", "start", "closes", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec", "january", "february", "march", "april", "june", "july", "august", "september", "october", "november", "december", "staff", "various", "positions", "position"
 }
 
 
@@ -408,7 +421,7 @@ def tokenize_entities(title: str) -> Set[str]:
     s = re.sub(r"https?://\S+", " ", s)
     s = re.sub(r"[a-z0-9-]+\.(gov|nic|ac|org|com|in)(\.[a-z]{2})?", " ", s)
     s = re.sub(r"[^a-z0-9\s]", " ", s)
-    return {w for w in s.split() if len(w) >= 2 and w not in STOP_WORDS and not re.match(r"^202\d$", w) and not re.match(r"^\d{3,}$", w)}
+    return {w for w in s.split() if len(w) >= 2 and w not in STOP_WORDS and not re.match(r"^202\d$", w) and not re.match(r"^\d+$", w)}
 
 
 def extract_year(title: str) -> str:
@@ -1442,6 +1455,42 @@ def repair_single_review_post(
 # ==============================================================================
 # MAIN ORCHESTRATOR (FILE 1 -> INSTANT HANDOFF TO FILE 2)
 # ==============================================================================
+
+def detect_tier_s1(obj: Dict[str, Any]) -> str:
+    vm = obj.get("verification_meta") if isinstance(obj.get("verification_meta"), dict) else {}
+    ex = str(obj.get("source_tier") or vm.get("source_tier") or "").strip().lower()
+    if ex in ("employment_news", "job_portal", "general_news"):
+        return ex
+    blob = " ".join([
+        str(obj.get("primary_url") or ""),
+        str(obj.get("link") or ""),
+        str(obj.get("source") or ""),
+        " ".join(str(x) for x in (obj.get("sources") or [])),
+    ])
+    if GOVT_OFFICIAL_SOURCE_RX.search(blob):
+        return "employment_news"
+    if APPROVED_JOB_PORTAL_RX.search(blob):
+        return "job_portal"
+    return "general_news"
+
+
+def passes_tier_gate_s1(obj: Dict[str, Any]) -> bool:
+    tier = detect_tier_s1(obj)
+    if tier == "employment_news":
+        return True
+    vm = obj.get("verification_meta") if isinstance(obj.get("verification_meta"), dict) else {}
+    sc = obj.get("trend_score")
+    if sc is None:
+        sc = vm.get("trend_score")
+    try:
+        sc_i = int(float(sc or 0))
+    except Exception:
+        sc_i = 0
+    if sc_i <= 0:
+        return True
+    return sc_i >= (MIN_PORTAL_TREND_SCORE if tier == "job_portal" else MIN_NEWS_TREND_SCORE)
+
+
 def main() -> int:
     print(f"[File 1: Stage-1 Review Healer] Starting at {now_ist_str()} | batch={MAX_BATCH} | dry_run={OFFLINE_DRY_RUN}")
 
@@ -1472,13 +1521,28 @@ def main() -> int:
     actionable_review_posts: List[Tuple[str, Dict[str, Any], Dict[str, Any]]] = []
     quarantine_ids: Set[str] = set()
 
-    # 0. Auto-Repair Scanner: detect any already-LIVE posts published earlier with broken schema
+    # 0. Auto-Repair & Live Dossier Auto-Enricher Scanner:
+    #    Detects (a) broken links/dates schema AND (b) ANY manually-published LIVE post
+    #    (Latest Job / Syllabus / Admission) missing Exam Pattern, Marking Scheme, Syllabus, or 30/90-Day Plan!
     live_links_doc = load_json_safe(REPO_ROOT / "jobs_links.json") or {}
     live_dates_doc = load_json_safe(REPO_ROOT / "jobs_dates.json") or {}
-    live_content_doc = load_json_safe(REPO_ROOT / "jobs_content.json") or {}
     live_links_items = live_links_doc.get("items") if isinstance(live_links_doc, dict) else {}
     live_dates_items = live_dates_doc.get("items") if isinstance(live_dates_doc, dict) else {}
-    live_content_items = live_content_doc.get("items") if isinstance(live_content_doc, dict) else {}
+
+    live_content_items: Dict[str, Any] = {}
+    for cf_name in ("jobs_content.json", "jobs_content_latest.json", "jobs_content_results_admit.json", "jobs_content_keys_syl_adm.json"):
+        cf_doc = load_json_safe(REPO_ROOT / cf_name)
+        if isinstance(cf_doc, dict) and isinstance(cf_doc.get("items"), dict):
+            for ck, cv in cf_doc["items"].items():
+                if ck not in live_content_items or (isinstance(cv, dict) and len(cv) > len(live_content_items.get(ck) or {})):
+                    live_content_items[ck] = cv
+
+    walkin_skip_rx = re.compile(
+        r"\b(walk[\s-]*in|direct\s*interview|interview\s*only|guest\s*faculty|"
+        r"scientist[\s-]*[a-g]|research\s*associate|fellowship|contractual\s*basis|"
+        r"assistant\s*professor|associate\s*professor|professor|merit[\s-]*based)\b",
+        re.I,
+    )
     live_repair_posts: List[Tuple[str, Dict[str, Any], Dict[str, Any]]] = []
 
     for p in db:
@@ -1490,16 +1554,33 @@ def main() -> int:
             continue
         if TARGET_FILTER and TARGET_FILTER not in title.lower() and TARGET_FILTER != pid.lower():
             continue
+        if is_in_held_cooldown(p):
+            continue
+
         lk_rec = live_links_items.get(pid) if isinstance(live_links_items, dict) else None
         dt_rec = live_dates_items.get(pid) if isinstance(live_dates_items, dict) else None
-        ct_rec = live_content_items.get(pid) if isinstance(live_content_items, dict) else None
+        ct_rec = live_content_items.get(pid) if isinstance(live_content_items, dict) else {}
+        if not isinstance(ct_rec, dict):
+            ct_rec = {}
+
+        sky_live = skydive_route_post(title, str(p.get("category") or ""))
+        needs_exam_dossier = (sky_live["intent"] in ("latest_job", "syllabus", "admission")) and not walkin_skip_rx.search(title)
+
         has_broken_links = isinstance(lk_rec, dict) and ("primary" in lk_rec) and ("all_links" not in lk_rec)
         has_broken_dates = isinstance(dt_rec, dict) and ("important_dates" not in dt_rec)
-        has_missing_dossier = isinstance(ct_rec, dict) and ("audit_meta" in ct_rec) and (not ct_rec.get("prep_checklist_cards") or not ct_rec.get("exam_pattern_highlights"))
+
+        missing_pattern = not (isinstance(ct_rec.get("exam_pattern_table"), list) and len(ct_rec.get("exam_pattern_table")) >= 1)
+        missing_marking = not (isinstance(ct_rec.get("exam_pattern_highlights"), list) and len(ct_rec.get("exam_pattern_highlights")) >= 1)
+        missing_syllabus = not (isinstance(ct_rec.get("syllabus_cards"), list) and len(ct_rec.get("syllabus_cards")) >= 2)
+        missing_plan = not (isinstance(ct_rec.get("prep_checklist_cards"), list) and len(ct_rec.get("prep_checklist_cards")) >= 2)
+        already_enriched = bool(ct_rec.get("dossier_auto_enriched_v1"))
+
+        has_missing_dossier = needs_exam_dossier and (not already_enriched) and (missing_pattern or missing_marking or missing_syllabus or missing_plan)
+
         if has_broken_links or has_broken_dates or has_missing_dossier:
             p_copy = dict(p)
-            p_copy["reviewReasons"] = ["Live Schema Auto-Repair: Re-verify Official Links, Dates, Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"]
-            live_repair_posts.append(("live_schema_repair", p_copy, ct_rec if isinstance(ct_rec, dict) else {}))
+            p_copy["reviewReasons"] = ["Live Dossier Auto-Enrich: Auto-Fill Exam Pattern, Marking Scheme, Syllabus & 90/30-Day Plan"]
+            live_repair_posts.append(("live_dossier_enrich", p_copy, ct_rec))
 
     # 1. Scan ALL `status == "review"` posts in jobs_database.json
     for p in db:
@@ -1531,35 +1612,55 @@ def main() -> int:
     tr_quarantine_ids: Set[str] = set()
     now_epoch = time.time()
     if isinstance(tr_doc, dict) and isinstance(tr_doc.get("items"), list):
+        sorted_tr_items = sorted(
+            [x for x in tr_doc["items"] if isinstance(x, dict) and x.get("title")],
+            key=lambda x: (
+                max(
+                    int((x.get("verification_meta") or {}).get("verification_score") or 0),
+                    int((x.get("verification_meta") or {}).get("stage2_score") or 0),
+                ),
+                int((x.get("verification_meta") or {}).get("verified_epoch_ms") or 0),
+            ),
+            reverse=True,
+        )
         seen_tr_keys: Set[str] = set()
-        for tp in tr_doc["items"]:
-            if not isinstance(tp, dict) or not tp.get("title"):
-                continue
+        seen_tr_index: List[Dict[str, Any]] = []
+        for tp in sorted_tr_items:
             tid = str(tp.get("id") or "")
             title = str(tp["title"])
             sky_t = skydive_route_post(title, str(tp.get("category") or ""))
             vm_t = tp.get("verification_meta") if isinstance(tp.get("verification_meta"), dict) else {}
 
-            # Auto-Prune Rule A: Confirmed blog/guide/marks-vs-rank/YouTube spam
-            if NON_OFFICIAL_SPAM_RE.search(title):
-                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": "Non-job blog/guide/marks-vs-rank spam pruned from review queue", "at": now_ist_str()})
+            # Permanent Silent 3-Tier Delete Rule (Employment News=0 limit, Portal<30 deleted, News<50 deleted — store NOWHERE!)
+            if (not passes_tier_gate_s1(tp)) and not TARGET_FILTER:
                 tr_quarantine_ids.add(tid)
                 continue
 
-            # Auto-Prune Rule B: Already published LIVE duplicate
+            if NON_OFFICIAL_SPAM_RE.search(title):
+                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": "Non-job blog/guide/Soon-teaser spam pruned from review queue", "at": now_ist_str()})
+                tr_quarantine_ids.add(tid)
+                continue
+
             dup_tr_id = is_duplicate_of_live(title, sky_t["intent"], live_index)
             if dup_tr_id:
                 quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": f"Already live duplicate of {dup_tr_id}", "at": now_ist_str()})
                 tr_quarantine_ids.add(tid)
                 continue
 
-            # Auto-Prune Rule C: Duplicate inside review queue itself
             tk = f"{norm_key(clean_title(title))}|{sky_t['intent']}"
-            if tk in seen_tr_keys:
-                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": "Duplicate entry inside pending review queue", "at": now_ist_str()})
+            dup_q_id = is_duplicate_of_live(title, sky_t["intent"], seen_tr_index)
+            if tk in seen_tr_keys or dup_q_id:
+                quarantined_records.append({"id": tid, "title": title, "origin": "trending_review", "reason": f"Semantic duplicate inside pending review queue (kept higher-score {dup_q_id or tk})", "at": now_ist_str()})
                 tr_quarantine_ids.add(tid)
                 continue
             seen_tr_keys.add(tk)
+            seen_tr_index.append({
+                "id": tid,
+                "norm": norm_key(clean_title(title)),
+                "tokens": tokenize_entities(title),
+                "year": extract_year(title),
+                "intent": sky_t["intent"],
+            })
 
             # Auto-Prune Rule D: Age/Retry Expiry Cap (prevents infinite 84+ backlog!)
             item_ep = _parse_audit_epoch(tp)
@@ -1581,15 +1682,23 @@ def main() -> int:
             actionable_review_posts.append(("trending_review", tp, {}))
 
     cooldown_count = sum(1 for x in actionable_review_posts if is_in_held_cooldown(x[1]))
-    actionable_review_posts.sort(
-        key=lambda tup: (
-            1 if is_in_held_cooldown(tup[1]) else 0,
+    def _s1_prio(tup):
+        p_it = tup[1]
+        vm_p = p_it.get("verification_meta") if isinstance(p_it.get("verification_meta"), dict) else {}
+        t_tier = detect_tier_s1(p_it)
+        t_sc = int(vm_p.get("trend_score") or p_it.get("trend_score") or 0)
+        tier_rank = 0 if t_tier == "employment_news" else (1 if t_sc >= 50 else 2)
+        return (
+            1 if is_in_held_cooldown(p_it) else 0,
+            tier_rank,
+            -t_sc,
             0 if tup[0] == "jobs_database" else 1,
-            len(tup[1].get("reviewReasons") or []),
-            0 if OFFICIAL_DOMAIN_RE.search(str(tup[1].get("link") or "")) else 1,
-            -int(tup[1].get("post_timestamp") or 0),
+            len(p_it.get("reviewReasons") or []),
+            0 if OFFICIAL_DOMAIN_RE.search(str(p_it.get("link") or "")) else 1,
+            -int(p_it.get("post_timestamp") or 0),
         )
-    )
+
+    actionable_review_posts.sort(key=_s1_prio)
 
     repair_slots = live_repair_posts[: min(3, MAX_BATCH)]
     rem_slots = max(0, MAX_BATCH - len(repair_slots))
@@ -1623,15 +1732,16 @@ def main() -> int:
         if not OFFLINE_DRY_RUN:
             time.sleep(0.5)
 
-    # Save Quarantine Log & optionally prune confirmed spam/duplicates from jobs_database.json + jobs_content_review.json
-    if quarantined_records and not OFFLINE_DRY_RUN:
-        q_prev = load_json_safe(QUARANTINE_LOG_PATH)
-        prev_list = q_prev.get("items", []) if isinstance(q_prev, dict) else []
-        safe_write_json(
-            QUARANTINE_LOG_PATH,
-            {"updated_at_ist": now_ist_str(), "total_quarantined": len(quarantined_records), "items": (quarantined_records + prev_list)[:300]},
-            compact=False,
-        )
+    # Save Quarantine Log & prune confirmed spam/duplicates + permanently delete <50 trend_score items (zero storage)
+    if not OFFLINE_DRY_RUN:
+        if quarantined_records:
+            q_prev = load_json_safe(QUARANTINE_LOG_PATH)
+            prev_list = q_prev.get("items", []) if isinstance(q_prev, dict) else []
+            safe_write_json(
+                QUARANTINE_LOG_PATH,
+                {"updated_at_ist": now_ist_str(), "total_quarantined": len(quarantined_records), "items": (quarantined_records + prev_list)[:300]},
+                compact=False,
+            )
         if PRUNE_CONFIRMED_SPAM and quarantine_ids:
             new_db = [p for p in db if str(p.get("id") or "") not in quarantine_ids]
             for qid in quarantine_ids:
@@ -1647,7 +1757,41 @@ def main() -> int:
             tr_doc["total_pending_review"] = len(cleaned_tr)
             tr_doc["last_synced_ist"] = now_ist_str()
             safe_write_json(TRENDING_REVIEW_PATH, tr_doc, compact=False)
-            print(f"[Stage-1 Quarantine] Cleaned {len(tr_quarantine_ids)} spam/duplicate/expired items from snb_trending_review_queue.json (Remaining: {len(cleaned_tr)}).")
+            print(f"[Stage-1 Cleanup] Permanently removed {len(tr_quarantine_ids)} below-threshold/spam/duplicate/expired items from snb_trending_review_queue.json (Remaining: {len(cleaned_tr)}).")
+        # Keep today_trending_2day.json aligned with 3-Tier threshold (Employment News=0 limit, Portals>=30, News>=50)
+        tt_doc = load_json_safe(TODAY_TRENDING_PATH)
+        if isinstance(tt_doc, dict):
+            tt_removed = 0
+            tt_changed = False
+            if isinstance(tt_doc.get("items"), list):
+                b0 = len(tt_doc["items"])
+                k0 = [x for x in tt_doc["items"] if isinstance(x, dict) and passes_tier_gate_s1(x)]
+                if len(k0) != b0:
+                    tt_removed += (b0 - len(k0))
+                    tt_doc["items"] = k0
+                    tt_changed = True
+            col_tot = 0
+            if isinstance(tt_doc.get("date_columns"), list):
+                for col in tt_doc["date_columns"]:
+                    if not isinstance(col, dict) or not isinstance(col.get("items"), list):
+                        continue
+                    bc = len(col["items"])
+                    kc = [x for x in col["items"] if isinstance(x, dict) and passes_tier_gate_s1(x)]
+                    if len(kc) != bc:
+                        tt_removed += (bc - len(kc))
+                        col["items"] = kc
+                        tt_changed = True
+                    col_tot += len(kc)
+                    for ck in ("count", "total", "total_items", "items_count"):
+                        if ck in col and isinstance(col[ck], int):
+                            col[ck] = len(kc)
+            if tt_changed:
+                ft = col_tot if isinstance(tt_doc.get("date_columns"), list) and tt_doc["date_columns"] else len(tt_doc.get("items") or [])
+                for tk in ("total_active", "total_items", "total_trends", "active_total", "count", "total_active_2day"):
+                    if tk in tt_doc and isinstance(tt_doc[tk], int):
+                        tt_doc[tk] = ft
+                safe_write_json(TODAY_TRENDING_PATH, tt_doc, compact=False)
+                print(f"[Stage-1 Today Trending 3-Tier Gate] Permanently deleted {tt_removed} below-threshold items from today_trending_2day.json.")
 
     handoff_payload = {
         "schema_version": "1.0",

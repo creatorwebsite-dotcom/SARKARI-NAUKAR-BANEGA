@@ -22,11 +22,11 @@
  * ============================================================================ */
 (function () {
   "use strict";
-  if (window.__SNB_ADMIN_LIVE_HEALTH_WIDGET_V2__) return;
-  window.__SNB_ADMIN_LIVE_HEALTH_WIDGET_V2__ = true;
+  if (window.__SNB_ADMIN_LIVE_HEALTH_WIDGET_V3__) return;
+  window.__SNB_ADMIN_LIVE_HEALTH_WIDGET_V3__ = true;
 
   var ROOT_ID = "snbAdminLiveHealthWidget";
-  var STYLE_ID = "snbAdminLiveHealthWidgetCssV2";
+  var STYLE_ID = "snbAdminLiveHealthWidgetCssV3";
   var SIDEBAR_CACHE_KEY = "snb_admin_sidebar_dynamic_btns_v2";
 
   var ACTIVE_TAB = "alerts"; // Health widget internal tab: "alerts" | "healed" | "dedup"
@@ -207,6 +207,53 @@
       "  text-align: center; padding: 16px 10px; font-size: 12px; font-weight: 700;",
       "  color: #475569; background: #f8fafc; border-radius: 9px; border: 1px dashed #cbd5e1;",
       "}",
+
+      "#snbTtColorFilterBar {",
+      "  background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 11px;",
+      "  padding: 9px 10px; margin: 8px 0 10px; box-shadow: 0 2px 8px rgba(15,23,42,0.06);",
+      "  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;",
+      "}",
+      ".snb-tt-bar-head {",
+      "  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;",
+      "  gap: 6px; margin-bottom: 7px; font-size: 11.5px; font-weight: 800; color: #0f172a;",
+      "}",
+      ".snb-tt-bar-sub { font-size: 10.5px; font-weight: 700; color: #0f766e; }",
+      ".snb-tt-boxes {",
+      "  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;",
+      "}",
+      "@media (min-width: 780px) { .snb-tt-boxes { grid-template-columns: repeat(6, minmax(0, 1fr)); } }",
+      ".snb-tt-box {",
+      "  border-radius: 9px; padding: 6px 7px; border: 1.5px solid #cbd5e1; cursor: pointer;",
+      "  text-align: left; transition: transform 0.12s ease, box-shadow 0.12s ease; background: #f8fafc;",
+      "}",
+      ".snb-tt-box:active { transform: scale(0.97); }",
+      ".snb-tt-box.active { box-shadow: 0 0 0 2.5px #0f172a; transform: translateY(-1px); }",
+      ".snb-tt-box-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }",
+      ".snb-tt-box-lbl { font-size: 10.5px; font-weight: 900; line-height: 1.15; }",
+      ".snb-tt-box-cnt { font-size: 12px; font-weight: 900; padding: 1px 6px; border-radius: 999px; background: rgba(15,23,42,0.1); }",
+      ".snb-tt-box-desc { font-size: 9.2px; font-weight: 700; opacity: 0.85; margin-top: 2px; line-height: 1.15; }",
+      ".snb-tt-box.b-all { background: #0f766e; border-color: #0d5648; color: #ffffff; }",
+      ".snb-tt-box.b-all .snb-tt-box-cnt { background: rgba(255,255,255,0.22); color: #ffffff; }",
+      ".snb-tt-box.b-green { background: #dcfce7; border-color: #16a34a; color: #14532d; }",
+      ".snb-tt-box.b-blue { background: #dbeafe; border-color: #2563eb; color: #1e3a8a; }",
+      ".snb-tt-box.b-yellow { background: #fef9c3; border-color: #ca8a04; color: #713f12; }",
+      ".snb-tt-box.b-white { background: #ffffff; border-color: #94a3b8; color: #334155; }",
+      ".snb-tt-box.b-amber { background: #ffedd5; border-color: #ea580c; color: #9a3412; }",
+      ".snb-tt-card-hidden-live, .snb-tt-card-filtered-out { display: none !important; }",
+      ".snb-tt-tone-ready_100 { background: #dcfce7 !important; border: 1.5px solid #16a34a !important; border-left: 5px solid #15803d !important; }",
+      ".snb-tt-tone-official_emp { background: #eff6ff !important; border: 1.5px solid #3b82f6 !important; border-left: 5px solid #1d4ed8 !important; }",
+      ".snb-tt-tone-high_50 { background: #fefce8 !important; border: 1.5px solid #eab308 !important; border-left: 5px solid #ca8a04 !important; }",
+      ".snb-tt-tone-portal_30 { background: #ffffff !important; border: 1.5px solid #cbd5e1 !important; border-left: 5px solid #64748b !important; }",
+      ".snb-tt-tone-manual_hold { background: #fff7ed !important; border: 1.5px solid #f97316 !important; border-left: 5px solid #ea580c !important; }",
+      ".snb-tt-pill-tag {",
+      "  display: inline-block; font-size: 9.8px; font-weight: 900; padding: 2px 7px; border-radius: 999px;",
+      "  margin: 0 0 5px; letter-spacing: 0.01em;",
+      "}",
+      ".snb-tt-pill-tag.t-ready_100 { background: #16a34a; color: #ffffff; }",
+      ".snb-tt-pill-tag.t-official_emp { background: #2563eb; color: #ffffff; }",
+      ".snb-tt-pill-tag.t-high_50 { background: #ca8a04; color: #ffffff; }",
+      ".snb-tt-pill-tag.t-portal_30 { background: #475569; color: #ffffff; }",
+      ".snb-tt-pill-tag.t-manual_hold { background: #ea580c; color: #ffffff; }",
       /* Keep all sidebar items crisp & never hidden */
       "aside button, aside a, .sidebar button, .sidebar a, [data-snb-cached-btn='1'] { opacity: 1 !important; visibility: visible !important; }"
     ].join("\n");
@@ -599,6 +646,10 @@
         p.style.setProperty("display", "none", "important");
       }
     }
+    if (activeTab === "today_trending") {
+      if (!TT_DATA_LOADED) loadTodayTrendingMeta();
+      enhanceTodayTrendingCards();
+    }
   }
 
   /* ==========================================================================
@@ -820,6 +871,278 @@
     });
   }
 
+
+  /* ==========================================================================
+     PART D2: TODAY TRENDING COLOR-CODED CLICKABLE FILTER BOXES + AUTO-HIDE LIVE
+     ========================================================================== */
+  var TT_FILTER_BAR_ID = "snbTtColorFilterBar";
+  var TT_ACTIVE_FILTER = "all"; // "all" | "ready_100" | "official_emp" | "high_50" | "portal_30" | "manual_hold"
+  var TT_DATA_ITEMS = [];
+  var TT_REVIEW_ITEMS = [];
+  var TT_DATA_LOADED = false;
+  var TT_STYLING_BUSY = false;
+
+  var TT_BUCKET_META = {
+    ready_100:    { cls: "b-green",  label: "100% Verified",    desc: "Ready — Sirf Publish Baaki", pill: "100% Verified — Ready to Publish" },
+    official_emp: { cls: "b-blue",   label: "Employment News",  desc: "Official Govt (0 Limit)",    pill: "Official Employment News (0-Limit)" },
+    high_50:      { cls: "b-yellow", label: "High Priority 50+",desc: "Score 50+ Top Preference",   pill: "High Priority (Score 50+)" },
+    portal_30:    { cls: "b-white",  label: "Portals 30–49",    desc: "Active Portal Score 30–49",  pill: "Active Portal (Score 30–49)" },
+    manual_hold:  { cls: "b-amber",  label: "Manual Check",     desc: "1–2 Fields Missing",         pill: "Manual Check Hold" }
+  };
+
+  function normMatchKey(s) {
+    return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  }
+
+  function loadTodayTrendingMeta() {
+    var bust = "?t=" + Date.now();
+    Promise.all([
+      fetch("./today_trending_2day.json" + bust, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; }),
+      fetch("./snb_trending_review_queue.json" + bust, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; })
+    ]).then(function (pair) {
+      var ttDoc = pair[0];
+      var rqDoc = pair[1];
+      TT_DATA_ITEMS = (ttDoc && Array.isArray(ttDoc.items)) ? ttDoc.items : [];
+      TT_REVIEW_ITEMS = (rqDoc && Array.isArray(rqDoc.items)) ? rqDoc.items : [];
+      TT_DATA_LOADED = true;
+      enhanceTodayTrendingCards();
+    });
+  }
+
+  function findMatchingJsonItem(cardTxt) {
+    var cNorm = normMatchKey(cardTxt);
+    if (!cNorm || cNorm.length < 12) return null;
+    for (var i = 0; i < TT_DATA_ITEMS.length; i++) {
+      var it = TT_DATA_ITEMS[i];
+      if (!it || !it.title) continue;
+      var tNorm = normMatchKey(it.title);
+      if (tNorm.length >= 10 && cNorm.indexOf(tNorm.slice(0, 36)) !== -1) {
+        return it;
+      }
+    }
+    return null;
+  }
+
+  function findMatchingReviewItem(cardTxt) {
+    var cNorm = normMatchKey(cardTxt);
+    if (!cNorm || cNorm.length < 12) return null;
+    for (var i = 0; i < TT_REVIEW_ITEMS.length; i++) {
+      var it = TT_REVIEW_ITEMS[i];
+      if (!it || !it.title) continue;
+      var tNorm = normMatchKey(it.title);
+      if (tNorm.length >= 10 && cNorm.indexOf(tNorm.slice(0, 36)) !== -1) {
+        return it;
+      }
+    }
+    return null;
+  }
+
+  function classifyTrendingCard(cardEl) {
+    var txt = normText(cardEl.textContent || "");
+    // 1. Auto-hide ANY card marked Already Live Published!
+    if (/already\s+live\s+published/i.test(txt)) {
+      return { hideLive: true, bucket: "live" };
+    }
+
+    // 2. Match against JSON metadata (today_trending_2day.json + snb_trending_review_queue.json)
+    var jItem = findMatchingJsonItem(txt);
+    var rItem = findMatchingReviewItem(txt);
+
+    if (rItem) {
+      var vm = rItem.verification_meta || {};
+      var vSc = Math.max(Number(vm.verification_score || 0), Number(vm.stage2_score || 0));
+      var blk = (vm.stage2_blockers && vm.stage2_blockers.length) ? vm.stage2_blockers : (vm.needs_manual_check || []);
+      if (vSc >= 100 && (!blk || !blk.length)) {
+        return { hideLive: false, bucket: "ready_100" };
+      }
+      if (blk && blk.length) {
+        return { hideLive: false, bucket: "manual_hold" };
+      }
+    }
+
+    if (jItem && jItem.ui_status_bucket && TT_BUCKET_META[jItem.ui_status_bucket]) {
+      return { hideLive: false, bucket: jItem.ui_status_bucket };
+    }
+
+    // 3. Fallback directly from visible card text (Sources + Score: XX/100)
+    if (/employment\s*news|rojgar\s*samachar|employmentnews\.gov|rojgarsamachar\.gov/i.test(txt)) {
+      return { hideLive: false, bucket: "official_emp" };
+    }
+    var mSc = txt.match(/Score\s*:\s*(\d{1,3})\s*\/\s*100/i);
+    var numSc = mSc ? parseInt(mSc[1], 10) : (jItem ? Number(jItem.trend_score || 0) : 0);
+    if (numSc >= 50) return { hideLive: false, bucket: "high_50" };
+    return { hideLive: false, bucket: "portal_30" };
+  }
+
+  function locateTrendingCards(ttRoot) {
+    var cards = [];
+    if (!ttRoot) return cards;
+    // Find every card containing "Send to Smart Scraper" button inside Today Trending
+    var btns = ttRoot.querySelectorAll("button, a");
+    var seen = [];
+    for (var i = 0; i < btns.length; i++) {
+      var bTxt = normText(btns[i].textContent || "");
+      if (!/send\s+to\s+smart\s+scraper/i.test(bTxt)) continue;
+      // Walk up to the individual card container (stops before column wrapper containing multiple cards)
+      var cur = btns[i].parentElement;
+      var card = null;
+      var guard = 0;
+      while (cur && cur !== ttRoot && guard < 8) {
+        var scrapeBtnsInside = 0;
+        var allB = cur.querySelectorAll("button, a");
+        for (var j = 0; j < allB.length; j++) {
+          if (/send\s+to\s+smart\s+scraper/i.test(allB[j].textContent || "")) scrapeBtnsInside++;
+        }
+        if (scrapeBtnsInside === 1) {
+          card = cur;
+        } else if (scrapeBtnsInside > 1) {
+          break;
+        }
+        cur = cur.parentElement;
+        guard++;
+      }
+      if (card && seen.indexOf(card) === -1) {
+        seen.push(card);
+        cards.push(card);
+      }
+    }
+    return cards;
+  }
+
+  function renderTodayTrendingFilterBar(ttRoot, counts, hiddenLiveCount) {
+    if (!ttRoot) return;
+    var bar = document.getElementById(TT_FILTER_BAR_ID);
+    if (!bar) {
+      bar = document.createElement("div");
+      bar.id = TT_FILTER_BAR_ID;
+      // Insert right before the 2-day columns container or after header/search box
+      var colAnchor = null;
+      var divs = ttRoot.querySelectorAll("div, section");
+      for (var i = 0; i < divs.length; i++) {
+        var t = normText(divs[i].textContent || "");
+        if (/Today\s*[•·\-]\s*\d{2}/i.test(t) && /Yesterday\s*[•·\-]\s*\d{2}/i.test(t) && divs[i].parentNode) {
+          colAnchor = divs[i];
+        }
+      }
+      if (colAnchor && colAnchor.parentNode) {
+        colAnchor.parentNode.insertBefore(bar, colAnchor);
+      } else {
+        ttRoot.insertBefore(bar, ttRoot.firstChild);
+      }
+    }
+
+    var keys = ["ready_100", "official_emp", "high_50", "portal_30", "manual_hold"];
+    var boxesHtml =
+      '<button type="button" class="snb-tt-box b-all' + (TT_ACTIVE_FILTER === "all" ? " active" : "") + '" data-tt-filter="all">' +
+        '<div class="snb-tt-box-top"><span class="snb-tt-box-lbl">All Pending</span><span class="snb-tt-box-cnt">' + counts.all + "</span></div>" +
+        '<div class="snb-tt-box-desc">Sirf Unpublished Trends</div>' +
+      "</button>";
+
+    for (var k = 0; k < keys.length; k++) {
+      var key = keys[k];
+      var meta = TT_BUCKET_META[key];
+      boxesHtml +=
+        '<button type="button" class="snb-tt-box ' + meta.cls + (TT_ACTIVE_FILTER === key ? " active" : "") + '" data-tt-filter="' + key + '">' +
+          '<div class="snb-tt-box-top"><span class="snb-tt-box-lbl">' + esc(meta.label) + '</span><span class="snb-tt-box-cnt">' + (counts[key] || 0) + "</span></div>" +
+          '<div class="snb-tt-box-desc">' + esc(meta.desc) + "</div>" +
+        "</button>";
+    }
+
+    bar.innerHTML =
+      '<div class="snb-tt-bar-head">' +
+        "<span>Status Color Filter (Box par Click karke Filter karein)</span>" +
+        '<span class="snb-tt-bar-sub">Already Live Hidden: ' + hiddenLiveCount + " &bull; 2-Day Hard Purge Active</span>" +
+      "</div>" +
+      '<div class="snb-tt-boxes">' + boxesHtml + "</div>";
+
+    var fBtns = bar.querySelectorAll("[data-tt-filter]");
+    for (var b = 0; b < fBtns.length; b++) {
+      fBtns[b].addEventListener("click", function (ev) {
+        TT_ACTIVE_FILTER = ev.currentTarget.getAttribute("data-tt-filter") || "all";
+        enhanceTodayTrendingCards();
+      });
+    }
+  }
+
+  function enhanceTodayTrendingCards() {
+    if (TT_STYLING_BUSY) return;
+    if (CURRENT_PAGE_TAB !== "today_trending") return;
+    var panels = findTodayTrendingPanels();
+    if (!panels.length) return;
+
+    TT_STYLING_BUSY = true;
+    try {
+      var allCards = [];
+      for (var p = 0; p < panels.length; p++) {
+        var found = locateTrendingCards(panels[p]);
+        for (var f = 0; f < found.length; f++) {
+          if (allCards.indexOf(found[f]) === -1) allCards.push(found[f]);
+        }
+      }
+
+      var counts = { all: 0, ready_100: 0, official_emp: 0, high_50: 0, portal_30: 0, manual_hold: 0 };
+      var hiddenLive = 0;
+      var toneClasses = ["snb-tt-tone-ready_100", "snb-tt-tone-official_emp", "snb-tt-tone-high_50", "snb-tt-tone-portal_30", "snb-tt-tone-manual_hold"];
+
+      for (var i = 0; i < allCards.length; i++) {
+        var card = allCards[i];
+        var info = classifyTrendingCard(card);
+
+        for (var t = 0; t < toneClasses.length; t++) card.classList.remove(toneClasses[t]);
+
+        if (info.hideLive) {
+          hiddenLive++;
+          card.classList.add("snb-tt-card-hidden-live");
+          card.classList.remove("snb-tt-card-filtered-out");
+          continue;
+        }
+
+        card.classList.remove("snb-tt-card-hidden-live");
+        counts.all++;
+        counts[info.bucket] = (counts[info.bucket] || 0) + 1;
+
+        card.classList.add("snb-tt-tone-" + info.bucket);
+
+        // Add or update crisp color-coded status badge at top of card
+        var pill = card.querySelector(".snb-tt-pill-tag");
+        var meta = TT_BUCKET_META[info.bucket];
+        if (!pill) {
+          pill = document.createElement("div");
+          card.insertBefore(pill, card.firstChild);
+        }
+        pill.className = "snb-tt-pill-tag t-" + info.bucket;
+        pill.textContent = meta ? meta.pill : info.bucket;
+
+        if (TT_ACTIVE_FILTER !== "all" && TT_ACTIVE_FILTER !== info.bucket) {
+          card.classList.add("snb-tt-card-filtered-out");
+        } else {
+          card.classList.remove("snb-tt-card-filtered-out");
+        }
+      }
+
+      // Hide old redundant "Live Published Filter" legend box if present so UI stays clean
+      for (var q = 0; q < panels.length; q++) {
+        var oldLegends = panels[q].querySelectorAll("div");
+        for (var ol = 0; ol < oldLegends.length; ol++) {
+          var oEl = oldLegends[ol];
+          if (oEl.id === TT_FILTER_BAR_ID || (oEl.closest && oEl.closest("#" + TT_FILTER_BAR_ID))) continue;
+          var oTxt = normText(oEl.textContent || "");
+          if (oTxt.length >= 60 && oTxt.length <= 320 && /Live\s+Published\s+Filter/i.test(oTxt) && /Already\s+Live\s+Published/i.test(oTxt)) {
+            oEl.style.display = "none";
+          }
+        }
+      }
+
+      renderTodayTrendingFilterBar(panels[0], counts, hiddenLive);
+    } finally {
+      TT_STYLING_BUSY = false;
+    }
+  }
+
   /* ==========================================================================
      PART E: GLOBAL NAVIGATION LISTENERS & CONTINUOUS DOM WATCHDOG
      ========================================================================== */
@@ -886,6 +1209,7 @@
     enforceTabIsolation();
     bindNavigationTrackers();
     loadReports();
+    loadTodayTrendingMeta();
   }
 
   if (document.readyState === "loading") {
