@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Sarkari Naukar Banega — Dedicated 2-Hourly "Today Trending" Admin Engine (V5.0)
+Sarkari Naukar Banega — Dedicated 2-Hourly "Today Trending" Admin Engine (V5.1)
 ===============================================================================
 21 APPROVED PORTALS ONLY (ZERO General News Sites!):
   - Tier 1 (Official Govt — 0 Score Limit, 0% Gate, 7-Day Fresh Issue Window):
@@ -65,6 +65,13 @@ except Exception:
     HAS_BS4 = False
 
 try:
+    from lxml import html as lxml_html
+    HAS_LXML_HTML = True
+except Exception:
+    lxml_html = None
+    HAS_LXML_HTML = False
+
+try:
     from curl_cffi import requests as cffi_requests
     HAS_CURL_CFFI = True
 except Exception:
@@ -108,7 +115,10 @@ OFFICIAL_GOVT_PORTALS: List[Dict[str, Any]] = [
         "domain": "employmentnews.gov.in",
         "tier": "employment_news",
         "urls": [
+            "https://www.employmentnews.gov.in/NewEmp/MoreJobs.aspx",
             "https://www.employmentnews.gov.in/NewEmp/Home.aspx",
+            "https://www.employmentnews.gov.in/NewEmp/WhatsNew.aspx",
+            "https://employmentnews.gov.in/NewEmp/MoreJobs.aspx",
             "https://www.employmentnews.gov.in/",
         ],
         "rss": [],
@@ -118,12 +128,31 @@ OFFICIAL_GOVT_PORTALS: List[Dict[str, Any]] = [
         "domain": "rojgarsamachar.gov.in",
         "tier": "employment_news",
         "urls": [
+            "https://rojgarsamachar.gov.in/NewRS/MoreJobs.aspx",
             "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+            "https://rojgarsamachar.gov.in/NewRS/WhatsNew.aspx",
             "https://rojgarsamachar.gov.in/",
         ],
         "rss": [],
     },
 ]
+
+# Dedicated Weekly Employment News / Rozgar Samachar pages on APPROVED portals ONLY (Zero general news!)
+EMPLOYMENT_NEWS_WEEKLY_PAGES: List[Dict[str, str]] = [
+    {"name": "FreeJobAlert", "domain": "freejobalert.com", "url": "https://www.freejobalert.com/employment-news/"},
+    {"name": "GovtJobGuru", "domain": "govtjobguru.in", "url": "https://www.govtjobguru.in/employment-news/"},
+    {"name": "SarkariNaukriExams", "domain": "sarkarinaukriexams.com", "url": "https://www.sarkarinaukriexams.com/employment-news/"},
+    {"name": "SarkariPrep", "domain": "sarkariprep.in", "url": "https://www.sarkariprep.in/employment-news/"},
+    {"name": "JobRasta", "domain": "jobrasta.com", "url": "https://www.jobrasta.com/employment-news/"},
+    {"name": "SarkariAlert", "domain": "sarkarialert.net", "url": "https://www.sarkarialert.net/employment-news/"},
+    {"name": "SarkariUjala", "domain": "sarkariujala.com", "url": "https://www.sarkariujala.com/employment-news/"},
+]
+
+EMPLOYMENT_NEWS_SIGNAL_RE = re.compile(
+    r"(employment\s*news|employmentnews\.gov\.in|rojgar\s*samachar|rozgar\s*samachar|"
+    r"rojgarsamachar\.gov\.in|रोजगार\s*समाचार|एम्प्लॉयमेंट\s*न्यूज़|weekly\s*employment\s*news)",
+    re.I,
+)
 
 # TIER 2: 19 Approved Dedicated Govt Job Portals (Score >= 30, Priority >= 50, < 30 Permanently Deleted)
 APPROVED_JOB_PORTALS: List[Dict[str, Any]] = [
@@ -332,8 +361,14 @@ class NarrowGovExamFilter:
         if cls.HARD_REJECT_RE.search(blob):
             return False
         if is_official_govt:
-            # Employment News / Rojgar Samachar: allow any genuine recruitment/vacancy/exam/result/admission notice
-            return bool(re.search(r"(recruit|vacanc|post|job|apply|exam|result|admit|answer|admission|apprentice|fellow|officer|assistant|clerk|engineer|teacher|faculty|constable|manager|director|scientist|advt|notice)", blob, re.I))
+            # Employment News / Rojgar Samachar (English + Hindi/Devanagari notices — 0 score limit)
+            return bool(re.search(
+                r"(recruit|vacanc|post|job|apply|exam|result|admit|answer|admission|apprentice|"
+                r"fellow|officer|assistant|clerk|engineer|teacher|faculty|constable|manager|"
+                r"director|scientist|advt|notice|engagement|consultant|specialist|professor|"
+                r"bharti|naukri|भर्ती|रिक्ति|पदों|पद|आवेदन|परीक्षा|परिणाम|प्रवेश|विज्ञापन|अधिसूचना|नियुक्ति)",
+                blob, re.I
+            ))
         if not any(sig in blob for sig in cls.GOVT_SIGNALS):
             return False
         if not any(any(k in blob for k in kws) for _, kws in cls.CATEGORY_RULES):
@@ -371,10 +406,18 @@ class NarrowGovExamFilter:
         s = re.sub(r"\bunder\s*graduate\b|\bundergraduate\b", "ug", s)
         s = re.sub(r"\bpost\s*graduate\b|\bpostgraduate\b", "pg", s)
         s = re.sub(r"\bsub[\s-]*inspector\b", "si", s)
-        return {
+        ascii_toks = {
             t for t in re.findall(r"[a-z0-9]+", s)
             if len(t) >= 2 and t not in cls.STOP_WORDS and not re.match(r"^202\d$", t) and not re.match(r"^\d+$", t)
         }
+        if len(ascii_toks) >= 2:
+            return ascii_toks
+        # Support Hindi/Devanagari/Regional Rojgar Samachar headlines cleanly!
+        uni_toks = {
+            t for t in re.findall(r"[a-z0-9\u0900-\u097f\u0980-\u09ff]+", s)
+            if len(t) >= 2 and t not in cls.STOP_WORDS and not re.match(r"^202\d$", t) and not re.match(r"^\d+$", t)
+        }
+        return uni_toks
 
     @classmethod
     def extract_year(cls, title: str) -> str:
@@ -387,7 +430,8 @@ class NarrowGovExamFilter:
         words = [w for w in clean.split() if w not in ("check", "here", "direct", "link", "live", "updates")]
         slug = "-".join(words[:10]).strip("-")
         if len(slug) < 6:
-            slug = re.sub(r"[^a-z0-9]+", "-", f"{cat}-{title}".lower()).strip("-")
+            base_c = re.sub(r"[^a-z0-9]+", "-", str(cat or "govt-job").lower()).strip("-")
+            slug = f"{base_c}-{hashlib.sha1(title.encode('utf-8', errors='ignore')).hexdigest()[:10]}"
         return slug[:72].strip("-")
 
     @classmethod
@@ -733,6 +777,444 @@ class ApprovedPortalHarvester:
         return name, found, layer_used
 
 
+
+
+# ==============================================================================
+# TARGETED OFFICIAL EMPLOYMENT NEWS & ROJGAR SAMACHAR HARVESTER (4-LAYER)
+#   Layer 1: Direct ASPX Subpages (MoreJobs.aspx, Home.aspx, WhatsNew.aspx) incl. <tr>/<li>/marquee
+#   Layer 2: DuckDuckGo Web Search (html.duckduckgo.com + lite.duckduckgo.com)
+#   Layer 3: Bing Web Search (bing.com/search HTML + RSS — NOT news-only!)
+#   Layer 4: Approved Portals' Dedicated Weekly /employment-news/ Pages (Zero General News!)
+# ==============================================================================
+class OfficialEmploymentNewsHarvester:
+    GENERIC_NAV_RX = re.compile(
+        r"^(home|about\s*us|contact|archive|subscribe|editorial|feedback|sitemap|more\s*jobs|"
+        r"view\s*all|click\s*here|read\s*more|download|previous|next|e-?version|subscription|"
+        r"advertise|disclaimer|privacy|terms|hindi|english|login|register|search|jobs|employment\s*news|"
+        r"rojgar\s*samachar|whats?\s*new|current\s*issue|back\s*issues|skip\s*to\s*main)$",
+        re.I,
+    )
+
+    @staticmethod
+    def decode_ddg_url(raw_href: str) -> str:
+        href = str(raw_href or "").strip()
+        m = re.search(r"[?&]uddg=([^&]+)", href)
+        if m:
+            return unquote(m.group(1))
+        return href
+
+    @classmethod
+    def url_in_allowed(cls, url: str, allowed_domains: Set[str]) -> bool:
+        if not url or not url.startswith(("http://", "https://")):
+            return False
+        for d in allowed_domains:
+            if url_matches_domain(url, d):
+                return True
+        return False
+
+    @classmethod
+    def scrape_official_aspx_page(
+        cls,
+        html_txt: str,
+        base_url: str,
+        portal: Dict[str, Any],
+        cur_dt: datetime,
+    ) -> List[Dict[str, Any]]:
+        """Parses ASPX govt pages (<a>, <tr> tables, <li>, <marquee>) even when links use javascript:__doPostBack."""
+        out: List[Dict[str, Any]] = []
+        if not html_txt or (not HAS_BS4 and not HAS_LXML_HTML):
+            return out
+
+        seen: Set[str] = set()
+
+        def _add_candidate(raw_title: str, href: str, extra_snip: str = "") -> None:
+            t_clean = NarrowGovExamFilter.clean_title(raw_title)
+            if len(t_clean) < 14 or len(t_clean) > 180 or cls.GENERIC_NAV_RX.match(t_clean):
+                return
+            if not NarrowGovExamFilter.is_valid_topic(t_clean, extra_snip, is_official_govt=True):
+                return
+            k = t_clean.lower()
+            if k in seen:
+                return
+            seen.add(k)
+            eff_u = base_url
+            if href and not href.startswith(("#", "javascript:", "mailto:", "tel:")):
+                cand_u = urljoin(base_url, href)
+                if cand_u.startswith(("http://", "https://")):
+                    eff_u = cand_u
+            out.append({
+                "title": t_clean,
+                "snippet": (extra_snip or f"{t_clean} — Official {portal['name']} ({portal['domain']})")[:320],
+                "url": eff_u,
+                "source": portal["name"],
+                "domain": portal["domain"],
+                "source_tier": "employment_news",
+                "pub_dt": cur_dt,
+            })
+
+        if HAS_BS4:
+            try:
+                soup = BeautifulSoup(html_txt, "lxml")
+            except Exception:
+                return out
+            for tag in soup(["script", "style", "noscript", "footer", "svg", "nav"]):
+                tag.decompose()
+            for tr in soup.find_all("tr"):
+                cells = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)) for td in tr.find_all(["td", "th"])]
+                cells = [c for c in cells if c and len(c) >= 3]
+                if len(cells) >= 2:
+                    joined = " — ".join(cells[:3])
+                    a_el = tr.find("a", href=True)
+                    href = str(a_el.get("href") or "") if a_el else ""
+                    _add_candidate(joined, href, " | ".join(cells))
+                if len(out) >= 30:
+                    return out
+            for a in soup.find_all("a", href=True):
+                _add_candidate(a.get_text(" ", strip=True), str(a.get("href") or ""))
+                if len(out) >= 30:
+                    return out
+            for el in soup.find_all(["li", "marquee"]):
+                a_el = el.find("a", href=True)
+                href = str(a_el.get("href") or "") if a_el else ""
+                _add_candidate(el.get_text(" ", strip=True), href)
+                if len(out) >= 30:
+                    return out
+            return out
+
+        # Fallback: lxml.html parser (zero bs4 dependency)
+        try:
+            doc = lxml_html.fromstring(html_txt)
+        except Exception:
+            return out
+        for bad in doc.xpath("//script|//style|//noscript|//footer|//svg|//nav"):
+            par = bad.getparent()
+            if par is not None:
+                par.remove(bad)
+        for tr in doc.xpath(".//tr"):
+            cells = [re.sub(r"\s+", " ", "".join(td.itertext())).strip() for td in tr.xpath("./td|./th")]
+            cells = [c for c in cells if c and len(c) >= 3]
+            if len(cells) >= 2:
+                joined = " — ".join(cells[:3])
+                a_els = tr.xpath(".//a[@href]")
+                href = str(a_els[0].get("href") or "") if a_els else ""
+                _add_candidate(joined, href, " | ".join(cells))
+            if len(out) >= 30:
+                return out
+        for a in doc.xpath(".//a[@href]"):
+            _add_candidate("".join(a.itertext()), str(a.get("href") or ""))
+            if len(out) >= 30:
+                return out
+        for el in doc.xpath(".//li|.//marquee"):
+            a_els = el.xpath(".//a[@href]")
+            href = str(a_els[0].get("href") or "") if a_els else ""
+            _add_candidate("".join(el.itertext()), href)
+            if len(out) >= 30:
+                return out
+        return out
+
+    @classmethod
+    def search_ddg_web(
+        cls,
+        query: str,
+        allowed_domains: Set[str],
+        source_name: str,
+        cur_dt: datetime,
+        max_results: int = 12,
+    ) -> List[Dict[str, Any]]:
+        """DuckDuckGo HTML/Lite web search strictly restricted to allowed official/approved domains."""
+        out: List[Dict[str, Any]] = []
+        if OFFLINE_DRY_RUN or not HAS_BS4 or time_budget_exceeded(margin_sec=25):
+            return out
+
+        endpoints = [
+            f"https://html.duckduckgo.com/html/?q={quote_plus(query)}",
+            f"https://lite.duckduckgo.com/lite/?q={quote_plus(query)}",
+        ]
+        for ep in endpoints:
+            st, _, html_txt = smart_http_get(ep, timeout=11, prefer_cffi=True)
+            if not (200 <= st < 400 and html_txt and len(html_txt) > 300):
+                continue
+            try:
+                soup = BeautifulSoup(html_txt, "lxml")
+            except Exception:
+                continue
+
+            links = soup.select("a.result__a") or soup.select("a.result-link")
+            if not links:
+                continue
+            for a in links:
+                raw_u = cls.decode_ddg_url(a.get("href") or "")
+                if not cls.url_in_allowed(raw_u, allowed_domains):
+                    continue
+                t_clean = NarrowGovExamFilter.clean_title(a.get_text(" ", strip=True))
+                if cls.GENERIC_NAV_RX.match(t_clean):
+                    continue
+                parent = a.find_parent("div", class_=re.compile("result")) or a.find_parent("tr")
+                snip = ""
+                if parent:
+                    sn_el = parent.select_one(".result__snippet, .result-snippet")
+                    snip = sn_el.get_text(" ", strip=True) if sn_el else ""
+                if not NarrowGovExamFilter.is_valid_topic(t_clean, snip, is_official_govt=True):
+                    continue
+                dom = urlparse(raw_u).netloc.lower().replace("www.", "")
+                out.append({
+                    "title": t_clean,
+                    "snippet": (snip or f"{t_clean} — {source_name} Weekly Govt Jobs")[:320],
+                    "url": raw_u,
+                    "source": source_name,
+                    "domain": dom,
+                    "source_tier": "employment_news",
+                    "pub_dt": cur_dt,
+                })
+                if len(out) >= max_results:
+                    break
+            if out:
+                break
+        return out
+
+    @classmethod
+    def search_bing_web(
+        cls,
+        query: str,
+        allowed_domains: Set[str],
+        source_name: str,
+        cur_dt: datetime,
+        max_results: int = 12,
+    ) -> List[Dict[str, Any]]:
+        """Bing Web Search (RSS + HTML) strictly restricted to allowed official/approved domains (NOT News RSS!)."""
+        out: List[Dict[str, Any]] = []
+        if OFFLINE_DRY_RUN or time_budget_exceeded(margin_sec=25):
+            return out
+
+        # 1. Bing Web RSS (clean XML, indexes .gov.in pages reliably)
+        rss_u = f"https://www.bing.com/search?q={quote_plus(query)}&format=rss&mkt=en-IN"
+        st, _, xml_txt = smart_http_get(rss_u, timeout=11, prefer_cffi=False)
+        if 200 <= st < 400 and xml_txt and "<item>" in xml_txt:
+            try:
+                root = ET.fromstring(xml_txt.strip())
+                for it in root.findall(".//item")[:20]:
+                    title = (it.findtext("title") or "").strip()
+                    link = unwrap_url((it.findtext("link") or "").strip())
+                    desc = (it.findtext("description") or "").strip()
+                    if not cls.url_in_allowed(link, allowed_domains):
+                        continue
+                    t_clean = NarrowGovExamFilter.clean_title(title)
+                    if cls.GENERIC_NAV_RX.match(t_clean):
+                        continue
+                    if not NarrowGovExamFilter.is_valid_topic(t_clean, desc, is_official_govt=True):
+                        continue
+                    dom = urlparse(link).netloc.lower().replace("www.", "")
+                    out.append({
+                        "title": t_clean,
+                        "snippet": html_lib.unescape(re.sub(r"<[^>]+>", " ", desc))[:320].strip() or f"{t_clean} — {source_name}",
+                        "url": link,
+                        "source": source_name,
+                        "domain": dom,
+                        "source_tier": "employment_news",
+                        "pub_dt": cur_dt,
+                    })
+                    if len(out) >= max_results:
+                        return out
+            except Exception:
+                pass
+
+        # 2. Bing Web HTML fallback
+        if not out and HAS_BS4:
+            html_u = f"https://www.bing.com/search?q={quote_plus(query)}&mkt=en-IN&setlang=en-IN"
+            st2, _, html_txt = smart_http_get(html_u, timeout=11, prefer_cffi=True)
+            if 200 <= st2 < 400 and html_txt:
+                try:
+                    soup = BeautifulSoup(html_txt, "lxml")
+                    for li in soup.select("li.b_algo")[:20]:
+                        a = li.select_one("h2 a")
+                        if not a:
+                            continue
+                        link = unwrap_url(str(a.get("href") or "").strip())
+                        if not cls.url_in_allowed(link, allowed_domains):
+                            continue
+                        t_clean = NarrowGovExamFilter.clean_title(a.get_text(" ", strip=True))
+                        if cls.GENERIC_NAV_RX.match(t_clean):
+                            continue
+                        p_el = li.select_one(".b_caption p") or li.select_one("p")
+                        desc = p_el.get_text(" ", strip=True) if p_el else ""
+                        if not NarrowGovExamFilter.is_valid_topic(t_clean, desc, is_official_govt=True):
+                            continue
+                        dom = urlparse(link).netloc.lower().replace("www.", "")
+                        out.append({
+                            "title": t_clean,
+                            "snippet": (desc or f"{t_clean} — {source_name}")[:320],
+                            "url": link,
+                            "source": source_name,
+                            "domain": dom,
+                            "source_tier": "employment_news",
+                            "pub_dt": cur_dt,
+                        })
+                        if len(out) >= max_results:
+                            break
+                except Exception:
+                    pass
+        return out
+
+    @classmethod
+    def scrape_weekly_employment_news_page(
+        cls,
+        page_cfg: Dict[str, str],
+        cur_dt: datetime,
+    ) -> Tuple[str, List[Dict[str, Any]]]:
+        """Scrapes dedicated /employment-news/ weekly job listing page on an APPROVED job portal."""
+        out: List[Dict[str, Any]] = []
+        if OFFLINE_DRY_RUN or not HAS_BS4 or time_budget_exceeded(margin_sec=20):
+            return page_cfg["name"], out
+        st, final_u, html_txt = smart_http_get(page_cfg["url"], timeout=11, prefer_cffi=True)
+        if not (200 <= st < 400 and html_txt):
+            return page_cfg["name"], out
+        try:
+            soup = BeautifulSoup(html_txt, "lxml")
+        except Exception:
+            return page_cfg["name"], out
+        for tag in soup(["script", "style", "noscript", "footer", "svg", "header", "nav"]):
+            tag.decompose()
+
+        # Focus on main content area so sidebar/menu links don't pollute weekly Employment News!
+        content_root = (
+            soup.select_one("article, main, .entry-content, .post-content, #content, .content")
+            or soup
+        )
+        seen: Set[str] = set()
+
+        # 1. Structured weekly Employment News tables (Organization | Post | Last Date | Link)
+        for tr in content_root.find_all("tr"):
+            cells = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)) for td in tr.find_all(["td", "th"])]
+            cells = [c for c in cells if c and len(c) >= 2]
+            if len(cells) < 2:
+                continue
+            header_blob = " ".join(cells[:2]).lower()
+            if any(h in header_blob for h in ("organization name", "post name", "board name", "sl. no", "sr. no")):
+                continue
+            a_el = tr.find("a", href=True)
+            href = urljoin(final_u, str(a_el.get("href") or "")) if a_el else final_u
+            title_cand = NarrowGovExamFilter.clean_title(" — ".join(cells[:2]))
+            if len(title_cand) < 14 or len(title_cand) > 170 or cls.GENERIC_NAV_RX.match(title_cand):
+                continue
+            if not NarrowGovExamFilter.is_valid_topic(title_cand, " ".join(cells), is_official_govt=True):
+                continue
+            k = title_cand.lower()
+            if k in seen:
+                continue
+            seen.add(k)
+            out.append({
+                "title": title_cand,
+                "snippet": f"Employment News Weekly ({page_cfg['name']}): {' | '.join(cells[:4])}"[:320],
+                "url": href if href.startswith("http") else final_u,
+                "source": "Employment News",
+                "domain": page_cfg["domain"],
+                "source_tier": "employment_news",
+                "pub_dt": cur_dt,
+            })
+            if len(out) >= 18:
+                return page_cfg["name"], out
+
+        # 2. Direct job links inside the weekly Employment News article
+        for a in content_root.find_all("a", href=True):
+            href = str(a.get("href") or "").strip()
+            if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
+                continue
+            abs_u = urljoin(final_u, href)
+            if not abs_u.startswith(("http://", "https://")):
+                continue
+            t_clean = NarrowGovExamFilter.clean_title(a.get_text(" ", strip=True))
+            if len(t_clean) < 16 or len(t_clean) > 165 or cls.GENERIC_NAV_RX.match(t_clean):
+                continue
+            if not NarrowGovExamFilter.is_valid_topic(t_clean, "", is_official_govt=True):
+                continue
+            k = t_clean.lower()
+            if k in seen:
+                continue
+            seen.add(k)
+            out.append({
+                "title": t_clean,
+                "snippet": f"Employment News Weekly Listing via {page_cfg['name']}",
+                "url": abs_u,
+                "source": "Employment News",
+                "domain": page_cfg["domain"],
+                "source_tier": "employment_news",
+                "pub_dt": cur_dt,
+            })
+            if len(out) >= 18:
+                break
+
+        return page_cfg["name"], out
+
+    @classmethod
+    def harvest_all(cls, cur_dt: datetime) -> Tuple[List[Dict[str, Any]], Dict[str, str]]:
+        """Runs all 4 official Employment News & Rojgar Samachar layers in parallel."""
+        all_items: List[Dict[str, Any]] = []
+        telemetry: Dict[str, str] = {}
+        yr = cur_dt.year
+        mon = cur_dt.strftime("%B")
+
+        # Layer 1: Direct ASPX scrape of employmentnews.gov.in & rojgarsamachar.gov.in
+        def _direct_govt(portal: Dict[str, Any]) -> Tuple[str, List[Dict[str, Any]], str]:
+            for page_u in portal["urls"]:
+                st, final_u, html_txt = smart_http_get(page_u, timeout=11, prefer_cffi=True)
+                if 200 <= st < 400 and html_txt:
+                    found = cls.scrape_official_aspx_page(html_txt, final_u, portal, cur_dt)
+                    if found:
+                        return portal["name"], found, f"L1_DIRECT_ASPX({len(found)})"
+            return portal["name"], [], "L1_DIRECT_0"
+
+        # Layer 2 & 3: Targeted DuckDuckGo + Bing Web Search (strictly .gov.in + approved job portals ONLY!)
+        web_tasks = [
+            ("EmpNews_DDG_Gov", cls.search_ddg_web, f"site:employmentnews.gov.in recruitment OR vacancy OR jobs {yr}", {"employmentnews.gov.in"}, "Employment News"),
+            ("EmpNews_Bing_Gov", cls.search_bing_web, f"site:employmentnews.gov.in recruitment OR vacancy OR jobs {yr}", {"employmentnews.gov.in"}, "Employment News"),
+            ("Rojgar_DDG_Gov", cls.search_ddg_web, f"site:rojgarsamachar.gov.in recruitment OR vacancy OR bharti {yr}", {"rojgarsamachar.gov.in"}, "Rojgar Samachar"),
+            ("Rojgar_Bing_Gov", cls.search_bing_web, f"site:rojgarsamachar.gov.in recruitment OR vacancy OR bharti {yr}", {"rojgarsamachar.gov.in"}, "Rojgar Samachar"),
+            ("EmpNews_DDG_Weekly", cls.search_ddg_web, f'"Employment News" {mon} {yr} recruitment OR vacancy site:freejobalert.com OR site:govtjobguru.in OR site:sarkarinaukriexams.com OR site:jobrasta.com', ALL_APPROVED_DOMAINS, "Employment News"),
+            ("EmpNews_Bing_Weekly", cls.search_bing_web, f'"Employment News" {yr} recruitment OR vacancy site:freejobalert.com OR site:sarkariujala.com OR site:sarkarialert.net OR site:sarkariprep.in', ALL_APPROVED_DOMAINS, "Employment News"),
+            ("Rojgar_Bing_Weekly", cls.search_bing_web, f'"Rojgar Samachar" {yr} recruitment OR bharti site:freejobalert.com OR site:sarkariujala.com OR site:sarkaridishayen.com OR site:govtjobguru.in', ALL_APPROVED_DOMAINS, "Rojgar Samachar"),
+        ]
+
+        if OFFLINE_DRY_RUN:
+            return all_items, telemetry
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+            futs_direct = [ex.submit(_direct_govt, p) for p in OFFICIAL_GOVT_PORTALS]
+            futs_weekly = [ex.submit(cls.scrape_weekly_employment_news_page, w, cur_dt) for w in EMPLOYMENT_NEWS_WEEKLY_PAGES]
+            futs_web = [(lbl, ex.submit(fn, q, doms, sname, cur_dt)) for lbl, fn, q, doms, sname in web_tasks]
+
+            for fut in futs_direct:
+                try:
+                    nm, items, tag = fut.result()
+                    all_items.extend(items)
+                    telemetry[nm] = tag
+                except Exception:
+                    pass
+
+            weekly_total = 0
+            for fut in futs_weekly:
+                try:
+                    wnm, witems = fut.result()
+                    all_items.extend(witems)
+                    weekly_total += len(witems)
+                    if witems:
+                        telemetry[f"WeeklyEmp({wnm})"] = str(len(witems))
+                except Exception:
+                    pass
+
+            web_total = 0
+            for lbl, fut in futs_web:
+                try:
+                    items = fut.result()
+                    all_items.extend(items)
+                    web_total += len(items)
+                    if items:
+                        telemetry[lbl] = str(len(items))
+                except Exception:
+                    pass
+
+        telemetry["TOTAL_OFFICIAL_EMP"] = f"{len(all_items)} (weekly_pages={weekly_total}, ddg_bing_web={web_total})"
+        return all_items, telemetry
+
 # ==============================================================================
 # SKYDIVE AI: CROSS-PORTAL CLUSTERING, GOOGLE POPULARITY BOOST & TIER SCORING
 # ==============================================================================
@@ -755,9 +1237,13 @@ class SkydiveVelocityClusterer:
         clusters: List[Dict[str, Any]] = []
 
         for sig in raw_signals:
-            is_govt = sig.get("source_tier") == "employment_news"
             title = NarrowGovExamFilter.clean_title(sig.get("title", ""))
             snippet = clean_utf8(sig.get("snippet", ""))[:360]
+            sig_url_chk = str(sig.get("url") or "")
+            is_govt = (
+                sig.get("source_tier") == "employment_news"
+                or bool(EMPLOYMENT_NEWS_SIGNAL_RE.search(f"{title} {snippet} {sig_url_chk}"))
+            )
             if not NarrowGovExamFilter.is_valid_topic(title, snippet, is_official_govt=is_govt):
                 continue
 
@@ -1034,7 +1520,7 @@ class Devine48HourPurgeAuditor:
 def run_engine() -> int:
     cur_dt = now_ist()
     cur_ms = now_epoch_ms()
-    print(f"[BOOT] SNB Today Trending 21-Portal + Official Govt Engine (V5.0) | IST: {now_ist_str()}")
+    print(f"[BOOT] SNB Today Trending 21-Portal + 4-Layer Official Employment News Engine (V5.1) | IST: {now_ist_str()}")
 
     old_doc = load_json_safe(OUTPUT_JSON_PATH, {})
     prior_items = old_doc.get("items") if isinstance(old_doc, dict) and isinstance(old_doc.get("items"), list) else []
@@ -1047,14 +1533,18 @@ def run_engine() -> int:
     gt_token_sets = GoogleSearchDemandPulse.fetch_google_trends_token_sets()
     print(f"[DEMAND] Loaded {len(gt_token_sets)} live Google Trends India demand signals (background boost only)")
 
-    # 2. Parallel 3-layer scrape of ALL 21 approved portals (2 Official Govt + 19 Dedicated Job Portals)
-    all_portals = OFFICIAL_GOVT_PORTALS + APPROVED_JOB_PORTALS
+    # 2A. Targeted 4-Layer Official Employment News & Rojgar Samachar Harvest (Direct ASPX + DDG Web + Bing Web + Weekly Pages)
     raw_signals: List[Dict[str, Any]] = []
     portal_telemetry: Dict[str, str] = {}
+    emp_signals, emp_telemetry = OfficialEmploymentNewsHarvester.harvest_all(cur_dt)
+    raw_signals.extend(emp_signals)
+    print(f"[OFFICIAL EMP NEWS] Harvested {len(emp_signals)} signals | Telemetry: {emp_telemetry}")
 
+    # 2B. Parallel 3-layer scrape of ALL 19 Approved Dedicated Job Portals (incl. FreeJobAlert)
+    all_portals = OFFICIAL_GOVT_PORTALS + APPROVED_JOB_PORTALS
     if not OFFLINE_DRY_RUN:
         with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-            futs = [ex.submit(ApprovedPortalHarvester.fetch_single_portal, p, cur_dt) for p in all_portals]
+            futs = [ex.submit(ApprovedPortalHarvester.fetch_single_portal, p, cur_dt) for p in APPROVED_JOB_PORTALS]
             for fut in concurrent.futures.as_completed(futs):
                 try:
                     p_name, p_items, layer = fut.result()
@@ -1062,6 +1552,18 @@ def run_engine() -> int:
                     portal_telemetry[p_name] = f"{len(p_items)} ({layer})"
                 except Exception as exc:
                     print(f"[WARN] Portal worker error: {exc}")
+
+    emp_ok = 0
+    if any(x.get("source") == "Employment News" for x in emp_signals):
+        emp_ok += 1
+        portal_telemetry["Employment News"] = f"{sum(1 for x in emp_signals if x.get('source') == 'Employment News')} (4-Layer)"
+    else:
+        portal_telemetry["Employment News"] = "0 (blocked)"
+    if any(x.get("source") == "Rojgar Samachar" for x in emp_signals):
+        emp_ok += 1
+        portal_telemetry["Rojgar Samachar"] = f"{sum(1 for x in emp_signals if x.get('source') == 'Rojgar Samachar')} (4-Layer)"
+    else:
+        portal_telemetry["Rojgar Samachar"] = "0 (blocked)"
 
     ok_portals = sum(1 for v in portal_telemetry.values() if not v.startswith("0 "))
     print(f"[SCAN] Collected {len(raw_signals)} fresh signals from {ok_portals}/{len(all_portals)} approved portals (ZERO general news sites!)")
