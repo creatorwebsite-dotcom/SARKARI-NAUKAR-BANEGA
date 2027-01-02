@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at_ist": "2027-01-02 17:55:30 IST",
-  "generated_epoch": 1798892729,
-  "next_refresh_ist": "2027-01-02 20:55:30 IST",
+  "generated_at_ist": "2027-01-02 20:55:37 IST",
+  "generated_epoch": 1798903530,
+  "next_refresh_ist": "2027-01-02 23:55:37 IST",
   "refresh_interval_hours": 3,
   "default_box_count": 6,
   "box_count": 6,
-  "total_live_posts_scanned": 147,
+  "total_live_posts_scanned": 149,
   "ai_pipeline": {
     "skydive_ai": "active",
     "narrow_ai": "active",
-    "agentic_ai": "active (120 local + 10 web signals)",
+    "agentic_ai": "active (118 local + 10 web signals)",
     "llm_engine": "Gemini:gemini-flash-lite-latest",
     "devine_ai_audit": "passed_100_live_only"
   },
@@ -26,7 +26,7 @@
       "lastDate": "04 Jan 2027",
       "total_vacancy": "1,668 Posts",
       "link": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-      "trend_score": 108.0,
+      "trend_score": 93.0,
       "signals": [
         "Fresh <6h",
         "Closing in 2d",
@@ -41,7 +41,7 @@
       "dept": "RRB JE",
       "category": "results",
       "category_label": "Results",
-      "badge": "CLOSING SOON",
+      "badge": "RESULT OUT",
       "lastDate": "2027-01-05",
       "total_vacancy": "4,487 Posts",
       "link": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
@@ -112,19 +112,19 @@
     },
     {
       "rank": 6,
-      "id": "b3ca5355830c",
-      "title": "CGSSB Assistant Teacher Answer Key 2026",
-      "dept": "CGSSB Assistant Teacher",
-      "category": "answer_keys",
-      "category_label": "Answer Keys",
-      "badge": "CLOSING SOON",
-      "lastDate": "2027-01-04",
-      "total_vacancy": "Various Posts",
-      "link": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798445344404-275606437.pdf",
-      "trend_score": 74.0,
+      "id": "30501923e395",
+      "title": "CISF Constable / Driver 2024 Result 2026",
+      "dept": "CISF Constable / Driver",
+      "category": "results",
+      "category_label": "Results",
+      "badge": "RESULT OUT",
+      "lastDate": "",
+      "total_vacancy": "1124 Posts",
+      "link": "https://cisfrectt.cisf.gov.in/ct_driver_dcpo2024/driver_dcpo_login.php",
+      "trend_score": 73.0,
       "signals": [
         "Hot <3d",
-        "Closing in 2d",
+        "High-Demand Exam",
         "2-Day Trend Match"
       ],
       "status": "live"
@@ -142,7 +142,7 @@
       "lastDate": "04 Jan 2027",
       "total_vacancy": "1,668 Posts",
       "link": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-      "trend_score": 108.0,
+      "trend_score": 93.0,
       "signals": [
         "Fresh <6h",
         "Closing in 2d",
@@ -157,7 +157,7 @@
       "dept": "RRB JE",
       "category": "results",
       "category_label": "Results",
-      "badge": "CLOSING SOON",
+      "badge": "RESULT OUT",
       "lastDate": "2027-01-05",
       "total_vacancy": "4,487 Posts",
       "link": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
@@ -228,63 +228,6 @@
     },
     {
       "rank": 6,
-      "id": "b3ca5355830c",
-      "title": "CGSSB Assistant Teacher Answer Key 2026",
-      "dept": "CGSSB Assistant Teacher",
-      "category": "answer_keys",
-      "category_label": "Answer Keys",
-      "badge": "CLOSING SOON",
-      "lastDate": "2027-01-04",
-      "total_vacancy": "Various Posts",
-      "link": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798445344404-275606437.pdf",
-      "trend_score": 74.0,
-      "signals": [
-        "Hot <3d",
-        "Closing in 2d",
-        "2-Day Trend Match"
-      ],
-      "status": "live"
-    },
-    {
-      "rank": 7,
-      "id": "1bc18515be27",
-      "title": "RRB 35600 Group D Online Form 2027",
-      "dept": "RRB 35600 Group D",
-      "category": "latest_jobs",
-      "category_label": "Latest Jobs",
-      "badge": "TRENDING",
-      "lastDate": "03 Feb 2027",
-      "total_vacancy": "35,600 Posts",
-      "link": "https://www.rrbapply.gov.in/",
-      "trend_score": 81.0,
-      "signals": [
-        "Hot <3d",
-        "35,600 Posts",
-        "High-Demand Exam"
-      ],
-      "status": "live"
-    },
-    {
-      "rank": 8,
-      "id": "1ad97ff96807",
-      "title": "TNPSC Group 4 Hall Ticket 2027 out",
-      "dept": "TNPSC Group 4 Hall Ticket",
-      "category": "admit_cards",
-      "category_label": "Admit Cards",
-      "badge": "ADMIT CARD",
-      "lastDate": "",
-      "total_vacancy": "6,574 Posts",
-      "link": "https://apply.tnpscexams.in/otr?app_id=UElZMDAwMDAwMQ==",
-      "trend_score": 76.8,
-      "signals": [
-        "Hot <3d",
-        "High-Demand Exam",
-        "2-Day Trend Match"
-      ],
-      "status": "live"
-    },
-    {
-      "rank": 9,
       "id": "30501923e395",
       "title": "CISF Constable / Driver 2024 Result 2026",
       "dept": "CISF Constable / Driver",
@@ -303,7 +246,7 @@
       "status": "live"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": "8096461ef4cc",
       "title": "UPSC CGSPE Combined Geo Scientist Admit Card 2027",
       "dept": "UPSC CGSPE Combined Geo Scientist",
@@ -316,6 +259,61 @@
       "trend_score": 70.0,
       "signals": [
         "Hot <3d",
+        "High-Demand Exam",
+        "2-Day Trend Match"
+      ],
+      "status": "live"
+    },
+    {
+      "rank": 8,
+      "id": "b3ca5355830c",
+      "title": "CGSSB Assistant Teacher Answer Key 2026",
+      "dept": "CGSSB Assistant Teacher",
+      "category": "answer_keys",
+      "category_label": "Answer Keys",
+      "badge": "ANSWER KEY",
+      "lastDate": "2027-01-04",
+      "total_vacancy": "Various Posts",
+      "link": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798445344404-275606437.pdf",
+      "trend_score": 74.0,
+      "signals": [
+        "Hot <3d",
+        "Closing in 2d",
+        "2-Day Trend Match"
+      ],
+      "status": "live"
+    },
+    {
+      "rank": 9,
+      "id": "70094df2db45",
+      "title": "UPSSSC Lower PCS Posts Online Form 2027 (667 Vacancy)",
+      "dept": "UPSSSC Lower PCS Posts",
+      "category": "latest_jobs",
+      "category_label": "Latest Jobs",
+      "badge": "TRENDING",
+      "lastDate": "08 Feb 2027",
+      "total_vacancy": "667 Posts",
+      "link": "https://upsssc.gov.in",
+      "trend_score": 69.0,
+      "signals": [
+        "Published Today",
+        "2-Day Trend Match"
+      ],
+      "status": "live"
+    },
+    {
+      "rank": 10,
+      "id": "b0efc55b7458",
+      "title": "UP Police Constable Form (2954 Posts)",
+      "dept": "UP Police Constable Form (2954 Posts)",
+      "category": "latest_jobs",
+      "category_label": "Latest Jobs",
+      "badge": "TRENDING",
+      "lastDate": "",
+      "total_vacancy": "2954 Posts",
+      "link": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Assam_Rifles_Tradesman_Rally_2026_Notice.pdf",
+      "trend_score": 69.0,
+      "signals": [
         "High-Demand Exam",
         "2-Day Trend Match"
       ],
