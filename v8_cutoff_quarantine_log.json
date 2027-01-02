@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "02 Jan 2027, 08:01:24 PM IST",
+  "last_updated_ist": "02 Jan 2027, 08:47:44 PM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "02 Jan 2027, 08:01:24 PM IST",
+    "run_at_ist": "02 Jan 2027, 08:47:44 PM IST",
     "window": "2026-12-13 .. 2027-01-02",
     "bing_news_urls": 6,
     "relevant_articles_fetched": 6,
@@ -16,7 +16,7 @@
       "Slat Test 1 Analysis Check Paper Difficulty 2027"
     ],
     "sample_titles": [],
-    "gemini_calls_used": 5,
+    "gemini_calls_used": 7,
     "active_model": "gemini-3.5-flash-lite",
     "newly_saved_or_upgraded_shifts": 0,
     "purged_total": 0,
@@ -24,8 +24,8 @@
     "locked_cutoff_shifts": 10,
     "analysis_live_shifts": 15,
     "bundle_errors": [],
-    "last_error": "",
-    "elapsed_sec": 96.1
+    "last_error": "HTTP 503 on gemini-flash-lite-latest: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+    "elapsed_sec": 87.9
   },
   "quarantined": [
     {
@@ -1785,6 +1785,25 @@
     },
     {
       "timestamp_ist": "02 Jan 2027, 08:01:24 PM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
+        "exam_date": "2026-12-19",
+        "source_url": "https://www.jagranjosh.com/articles/slat-2027-test-1-analysis-check-paper-difficulty-good-attempts-and-cut-off-1800020870-1",
+        "shift_no": 1,
+        "shift_timing": "9 AM to 10 AM",
+        "difficulty": "Easy to Moderate",
+        "good_attempts": "45–50",
+        "max_marks": "60",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "02 Jan 2027, 08:47:44 PM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
