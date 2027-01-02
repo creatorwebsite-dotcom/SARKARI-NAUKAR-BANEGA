@@ -1,10 +1,177 @@
 {
-  "healed_at_ist": "2027-01-03 02:20:43 IST",
-  "total_records_before": 152,
-  "total_records_after": 152,
-  "live_posts_before": 152,
+  "healed_at_ist": "2027-01-03 02:55:30 IST",
+  "total_records_before": 251,
+  "total_records_after": 236,
+  "live_posts_before": 167,
   "live_posts_after": 152,
-  "duplicate_live_posts_removed": 0,
-  "countdown_prefix_titles_cleaned": 0,
-  "merged_clusters": []
+  "duplicate_live_posts_removed": 15,
+  "countdown_prefix_titles_cleaned": 2,
+  "merged_clusters": [
+    {
+      "category": "latest_jobs",
+      "kept_id": "6af1c7ed0546",
+      "kept_title": "UP Police SI Online Form 2027 (1668 Vacancies)",
+      "removed_duplicates": [
+        {
+          "id": "5c18d254bb99",
+          "title": "UP Police SI Online Form 2026 (1668 Vacancies)",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "latest_jobs",
+      "kept_id": "e098ad0bf02e",
+      "kept_title": "UP Police Constable Online Form 2026 (2954 Vacancy)",
+      "removed_duplicates": [
+        {
+          "id": "5ce205af87a2",
+          "title": "UP Police Constable Online Form 2026 (2954 Vacancy)",
+          "reason": "exact_canonical_title"
+        },
+        {
+          "id": "b0efc55b7458",
+          "title": "UP Police Constable Form (2954 Posts)",
+          "reason": "exact_canonical_title"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "67f3184c3811",
+      "kept_title": "Railway RRB Technician Grade III CEN 02/2026 Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "e023346b0a9d",
+          "title": "Railway RRB Technician Grade-III Result / Score Card 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "06352825c20d",
+      "kept_title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "74e1e6a2c502",
+          "title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "692227bb4636",
+      "kept_title": "UPSC CDS I 2026 OTA Final Result",
+      "removed_duplicates": [
+        {
+          "id": "526e796cd037",
+          "title": "UPSC CDS-I OTA Final Result 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "073426906f05",
+      "kept_title": "ISRO ISTRAC Various Post Recruitment 2026 Result",
+      "removed_duplicates": [
+        {
+          "id": "7d30bec75a5d",
+          "title": "ISRO ISTRAC Various Post Result 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "234683e4f167",
+      "kept_title": "DRDO CEPTAM 11 Technician-A Final Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "5a0c4f546993",
+          "title": "DRDO CEPTAM-11 Tech-A Final Result 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "30501923e395",
+      "kept_title": "CISF Constable / Driver 2024 Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "64144ae00019",
+          "title": "CISF Constable Driver & DCPO Result 2027",
+          "reason": "semantic_jaccard(0.75)"
+        },
+        {
+          "id": "866fd98f795f",
+          "title": "CISF Constable Driver Result 2026 – Out",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "641ede0364ab",
+      "kept_title": "Bihar BPSC School Teacher TRE 4 Exam Date 2026",
+      "removed_duplicates": [
+        {
+          "id": "e01b340f6bb0",
+          "title": "BPSC School Teacher TRE 4.0 Exam Date 2027",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "d41ef13a2533",
+      "kept_title": "IBPS Clerk 16th Mains Admit Card 2026",
+      "removed_duplicates": [
+        {
+          "id": "dbaeda6054f7",
+          "title": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "a69f5873baa4",
+      "kept_title": "ISRO URSC Technician and Driver Admit Card 2026",
+      "removed_duplicates": [
+        {
+          "id": "080549bcbc5c",
+          "title": "ISRO URSC Various Post Admit Card 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "6e0d0b97bd55",
+      "kept_title": "UPSSSC Forest Guard / Wildlife Guard Final Answer Key 2026",
+      "removed_duplicates": [
+        {
+          "id": "55a13ce6317d",
+          "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "f45e441c2fa4",
+      "kept_title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
+      "removed_duplicates": [
+        {
+          "id": "4cc1fea1a554",
+          "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
+          "reason": "same_intent"
+        }
+      ]
+    }
+  ]
 }
