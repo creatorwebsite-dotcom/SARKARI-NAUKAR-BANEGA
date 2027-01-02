@@ -5,19 +5,19 @@
   "retention_days": 2,
   "min_portal_score": 30,
   "high_priority_score": 50,
-  "last_synced_ist": "02 Jan 2027, 09:32:06 PM IST",
-  "last_synced_epoch_ms": 1798905650445,
+  "last_synced_ist": "02 Jan 2027, 11:32:04 PM IST",
+  "last_synced_epoch_ms": 1798912849163,
   "total_active_2day": 116,
   "permanently_deleted_older_than_2days": 0,
-  "permanently_deleted_below_score": 0,
-  "hidden_already_live_count": 15,
+  "permanently_deleted_below_score": 1,
+  "hidden_already_live_count": 13,
   "ui_bucket_counts": {
     "all": 116,
-    "ready_100": 3,
-    "official_emp": 25,
-    "high_50": 56,
-    "portal_30": 12,
-    "manual_hold": 20
+    "ready_100": 4,
+    "official_emp": 17,
+    "high_50": 68,
+    "portal_30": 13,
+    "manual_hold": 14
   },
   "portals_responded": "17/21",
   "date_columns": [
@@ -118,6 +118,40 @@
           "verification_score": 100
         },
         {
+          "id": "443aa76f9156e0",
+          "slug": "chhattisgarh-swami-vivekanand-technical-university-bhilai-assistant-prof",
+          "title": "Chhattisgarh Swami Vivekanand Technical University, Bhilai — Assistant Professor, Lecturer",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Chhattisgarh Swami Vivekanand Technical University, Bhilai | Assistant Professor, Lecturer - 44 Vacancy | 22-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849145,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/csvtu-recruitment-2026-assistant-professor-lecturer-3096073",
+          "backup_url": "",
+          "keywords": [
+            "Chhattisgarh Swami Vivekanand Technical University Bhilai",
+            "Chhattisgarh Swami Vivekanand Technical University Bhilai 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "ready_100",
+          "ui_status_label": "100% Verified Ready to Publish",
+          "verification_score": 100
+        },
+        {
           "id": "687687b72fb51c",
           "slug": "mangalore-university-deo-research-assistant-and-more",
           "title": "Mangalore University — DEO, Research Assistant and More",
@@ -132,9 +166,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650445,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849163,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News",
             "FreeJobAlert"
@@ -166,9 +200,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650444,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849162,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News",
             "FreeJobAlert"
@@ -200,9 +234,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650443,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849161,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News",
             "FreeJobAlert"
@@ -254,38 +288,6 @@
           "ui_status_label": "Employment News / Rojgar Samachar"
         },
         {
-          "id": "9c1fcef21e3622",
-          "slug": "latest-job-460e8ebb7b",
-          "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "केंद्रीय दत्तक संसाधन प्राधिकरण | विभिन्न पद | प्रतिनियुक्ति | 13/08/2025",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650441,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Rojgar Samachar"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
-          "backup_url": "",
-          "keywords": [
-            "2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
           "id": "59662ceefacfbb",
           "slug": "latest-job-88a2f55db7",
           "title": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण — वरिष्ठ सलाहकार (शहर बाढ़ प्रबंधन) — अनुबंध आधार पर",
@@ -300,9 +302,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650440,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849158,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -332,9 +334,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650439,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849157,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -364,9 +366,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650438,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849156,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -396,9 +398,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650437,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849155,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -428,9 +430,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650436,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849154,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -460,9 +462,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650435,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849153,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -492,9 +494,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650434,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849152,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -525,9 +527,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650433,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849151,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -537,72 +539,6 @@
           "keywords": [
             "Institute of Liver Biliary Sciences",
             "Institute of Liver Biliary Sciences 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "57e164c5341250",
-          "slug": "office-of-the-controller-general-of-patents-designs-trade-marks",
-          "title": "Office of The Controller General of Patents, Designs & Trade Marks",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): Office of The Controller General of Patents, Designs &amp; Trade Marks | Intern - 10 Vacancy | 15-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650432,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/cgpdtm-intern-recruitment-2027-3096106",
-          "backup_url": "",
-          "keywords": [
-            "Office of The Controller General of",
-            "Office of The Controller General of 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "8e7983c1c5ba1f",
-          "slug": "swarna-jayanti-haryana-institute-for-fiscal-management-research-assistan",
-          "title": "Swarna Jayanti Haryana Institute for Fiscal Management — Research Assistant, Research Coordinator (HQ)",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): Swarna Jayanti Haryana Institute for Fiscal Management | Research Assistant, Research Coordinator (HQ) - 3 Vacancy | 13-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650431,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
-          "backup_url": "",
-          "keywords": [
-            "Swarna Jayanti Haryana Institute for Fiscal",
-            "Swarna Jayanti Haryana Institute for Fiscal 2027",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -624,9 +560,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650430,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849148,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -657,9 +593,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650429,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849147,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -690,9 +626,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650428,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849146,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -702,171 +638,6 @@
           "keywords": [
             "Education Recruitment Directorate Punjab Master Cadre",
             "Education Recruitment Directorate Punjab Master Cadre 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "443aa76f9156e0",
-          "slug": "chhattisgarh-swami-vivekanand-technical-university-bhilai-assistant-prof",
-          "title": "Chhattisgarh Swami Vivekanand Technical University, Bhilai — Assistant Professor, Lecturer",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): Chhattisgarh Swami Vivekanand Technical University, Bhilai | Assistant Professor, Lecturer - 44 Vacancy | 22-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650427,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/csvtu-recruitment-2026-assistant-professor-lecturer-3096073",
-          "backup_url": "",
-          "keywords": [
-            "Chhattisgarh Swami Vivekanand Technical University Bhilai",
-            "Chhattisgarh Swami Vivekanand Technical University Bhilai 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "26c71be0ce7350",
-          "slug": "all-india-institute-of-medical-sciences-bibinagar",
-          "title": "All India Institute of Medical Sciences, Bibinagar",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): All India Institute of Medical Sciences, Bibinagar | Yoga Spokesperson - 1 Vacancy | 16-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650426,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/aiims-bibinagar-yoga-spokesperson-recruitment-2027-3096071",
-          "backup_url": "",
-          "keywords": [
-            "All India Institute of Medical Sciences",
-            "All India Institute of Medical Sciences 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "9464536f87d0bc",
-          "slug": "office-of-the-cdm-pho-cum-district-mission-director-nabarangpur",
-          "title": "Office of the CDM & PHO cum District Mission Director, Nabarangpur",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): Office of the CDM &amp; PHO cum District Mission Director, Nabarangpur | Peer Supporter - 2 Vacancy | 15-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650425,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/cdm-pho-peer-supporter-recruitment-2027-3096069",
-          "backup_url": "",
-          "keywords": [
-            "Office of the CDM PHO cum",
-            "Office of the CDM PHO cum 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "9697051acda98b",
-          "slug": "professor-jayashankar-telangana-agricultural-university",
-          "title": "Professor Jayashankar Telangana Agricultural University",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): Professor Jayashankar Telangana Agricultural University | Teaching Associate - 1 Vacancy | 07-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650424,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-recruitment-2027-3096067",
-          "backup_url": "",
-          "keywords": [
-            "Professor Jayashankar Telangana Agricultural University",
-            "Professor Jayashankar Telangana Agricultural University 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
-          "id": "dc4ba5d6c32dcb",
-          "slug": "defence-research-and-development-laboratory-drdl-ministry-of-defence-con",
-          "title": "Defence Research and Development Laboratory (DRDL), Ministry of Defence — Consultant (Admin)",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Employment News Weekly (FreeJobAlert): Defence Research and Development Laboratory (DRDL), Ministry of Defence | Consultant (Admin) - 1 Vacancy | 24-01-2027 | Get Details",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 43,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679119,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-          "sources": [
-            "Employment News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/drdl-consultant-admin-recruitment-2027-3096065",
-          "backup_url": "",
-          "keywords": [
-            "Defence Research and Development Laboratory DRDL",
-            "Defence Research and Development Laboratory DRDL 2027",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -938,6 +709,41 @@
           ],
           "ui_status_bucket": "official_emp",
           "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "3d27eb00ac7a00",
+          "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
+          "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
+          "source_tier": "job_portal",
+          "priority_tier": 2,
+          "trend_score": 78,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849139,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "JobRasta",
+            "MajhiNaukri",
+            "SarkariAlert",
+            "News"
+          ],
+          "sources_count": 4,
+          "primary_url": "https://jobrasta.com/crpf-paramedical-staff-recruitment/",
+          "backup_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
+          "keywords": [
+            "CRPF Paramedical Staff Recruitment 2027 Notification",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (78/100)"
         },
         {
           "id": "82af1bc325f7b4",
@@ -1014,9 +820,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650418,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849136,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep",
             "SarkariAlert"
@@ -1047,9 +853,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650415,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849135,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "NaukriNama",
             "MajhiNaukri"
@@ -1065,6 +871,44 @@
           ],
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (67/100)"
+        },
+        {
+          "id": "68e204d5747365",
+          "slug": "crpf-paramedical-recruitment-2027",
+          "title": "CRPF Paramedical Recruitment 2027",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
+          "source_tier": "job_portal",
+          "priority_tier": 2,
+          "trend_score": 67,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679108,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "MajhiNaukri",
+            "SarkariAlert"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
+          "backup_url": "https://sarkarialert.net/crpf-paramedical-recruitment/",
+          "keywords": [
+            "CRPF Paramedical Recruitment 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (67/100)",
+          "verification_score": 80,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date"
+          ]
         },
         {
           "id": "b8d718273ede4f",
@@ -1099,6 +943,40 @@
           ],
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (67/100)"
+        },
+        {
+          "id": "e0bb27deab7e3e",
+          "slug": "bob-lbo-result-2027-out-at-bankofbaroda-bank-in-download",
+          "title": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active",
+          "category": "Result",
+          "snippet": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active    Jagran Josh",
+          "trend_score": 66,
+          "trend_heat": "📈 Active 24h",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+          "fetched_epoch_ms": 1798898445858,
+          "published_at_ist": "02 Jan 2027, 09:34 AM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTVJZmlWamZQWmtGMlNFX3dkV3hlUEhpNmNGSkZNdkFRcmU3Mkd0Qk9KcldoSVlpSzJLc3Nfb0VUXzF3RVBMcVk1WWp6cWYtbUhxTHA3N3ZCNlRuXzhJTk43QzNjdDFTeGdIV3RuRzNnNGdUV0h4UUFtV1RWSEExUnZoSVRleDF3dmRibFRodFh0ZUMxSTV1U0tCbXhERHFrU1dRZUFKSmtadTdxREswc3VfbTV0UmU4QUNVa1hGOWstZmo0TElfeUxJT1kxNUR5UU81MNIB2wFBVV95cUxPTnNLM2VvZHVzYkJ0QW1sSzZJTXNZVVIwc0ZfQkZrX3VLZXRPTWVoa0JQaEJubXBta0FSMEdUNFhuU253NWc1YTA1OXNGZWpNcWM2RjYtRHhYMXV3QjBXekxBRElyVUR2cm04YTFERW5VU1NYaUVvNkJ4R2N2dXprd2IzUVBCUVZHZVVycUM2X194QVFqSHdaNnI1SUFUNGVfaFFjUVVTcFltY1FwUFZoN3VteXFYS2x1NVk2Z2NmX3RwaXktS1hrMzdwUjRhZ0RWcjQ5bHpzeHQ0djg?oc=5",
+          "backup_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcG1sSnh5bVFOYm52cndONnVkSjRmUHctcFVCYzVWaE9XZTJRckFYd3RGbFU2ZnNyamh5T2d0bXQ2V29EUkN0eExrMkNOLXBlUkw4a19PN0h3YmF5elJ4YUpQU3J4N3dCWWItVnBueWFtMlR3Q3hUUXRfLUlGYWxSRVFLVWh4RzlnLWxBQ0RpX3RjSGtveG5yZjM0TlhERElWQzU3YXV4aXZDM0hqS1YxMUZqNm5ZZVV4eEF1Ymw5czdTRC1kd2s1SG1vZE1aY1VEYWdFa3pFd0hRLWh3M3FDX0R5QUjSAesBQVVfeXFMUE16LWp2aWlvVXhWUmtzbmhoZUNLZk5BTTdxQVhmeFlta25IQWNiUlBWNlRDUGxMemo0YlpHaEVPU1lrcVItUXBSajVuWmRKaTVlaXBTdXpSMi1aYkxMTXlYU2ExdFVzaVVWOGs0V01rTE5hTmlIUXR6dkhNUmtpZzR2aVJRU3M5MUFuUW5abDhDV2xUQk41UFhyZmxuR29wZ3NxNU9ibXBvZmdrT0U3Rkd1RTdKWkV0aTJTTUFLT2tvYWw0TDIxdzAwajQzM2pfNF8tdWV4WWIzOTUwMkdXdmJtd2hHX2J0TEVhcw?oc=5",
+          "keywords": [
+            "BOB LBO Result 2027 Out at",
+            "Result 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 50,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Stage/Release Date"
+          ]
         },
         {
           "id": "402ab3e418ac14",
@@ -1219,6 +1097,42 @@
           "ui_status_label": "High Priority (66/100)"
         },
         {
+          "id": "9d71a694b3bc82",
+          "slug": "how-to-download-rrb-ntpc-undergraduate-admit-card-2027",
+          "title": "How to Download RRB NTPC Undergraduate Admit Card 2027?",
+          "category": "Admit Card",
+          "snippet": "How to Download RRB NTPC Undergraduate Admit Card 2027?    PW",
+          "trend_score": 66,
+          "trend_heat": "📈 Active 24h",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+          "fetched_epoch_ms": 1798898445845,
+          "published_at_ist": "02 Jan 2027, 12:16 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXBlRkxJdnlJQmJtdGpXR2FMV2NwbjVGX2xrYzdGZk1GT29ObnZQbEpnT05kZ1QzSFRpX2FzbTdsdFZoSHpLTUdPZ3Vja2kwZVFQTnQ5d2M2T29VOWpMSnVEU29fT2tTeTlDeGJhSDVHTUtZYWNGcUNleXpUUkpUNDN5M1lvZC02MWZ6Q19uVDd0UQ?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "How to Download RRB NTPC Undergraduate",
+            "How to Download RRB NTPC Undergraduate 2027",
+            "Admit Card 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 20,
+          "verification_blockers": [
+            "important_dates",
+            "total_posts",
+            "official_links"
+          ]
+        },
+        {
           "id": "846c19dcce970f",
           "slug": "osssc-junior-assistant-recruitment-2027-notification-out-for-1712-distri",
           "title": "OSSSC Junior Assistant Recruitment 2027 Notification Out For 1712 District Cadre Group C Posts",
@@ -1276,6 +1190,42 @@
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (66/100)",
           "verification_score": 20,
+          "verification_blockers": [
+            "important_dates",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit"
+          ]
+        },
+        {
+          "id": "c83d0e838cbcdf",
+          "slug": "nabfid-recruitment-2027-notification-out-for-50-analyst-and-senior",
+          "title": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF",
+          "category": "Latest Job",
+          "snippet": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF    Adda247",
+          "trend_score": 66,
+          "trend_heat": "⚡ Trending Now",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+          "fetched_epoch_ms": 1798898445833,
+          "published_at_ist": "02 Jan 2027, 04:22 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TRC04aWhuVmREOVJBR1BsOFBId2FTcUwycXR1cXktX3lsWEpIX3VoWkFmaFFneVJOUWVibktkRGVVUkoxR0RSMjdEMjhyUGN1alJtWHhvelFtRWJrTDhuNmF3QzIzM1FEUGVF?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "NaBFID Recruitment 2027 Notification Out For",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 30,
           "verification_blockers": [
             "important_dates",
             "eligibility",
@@ -1342,6 +1292,39 @@
           "ui_status_label": "High Priority (66/100)"
         },
         {
+          "id": "caf54877b201b6",
+          "slug": "rrc-swr-sports-quota-recruitment-2027-apply-online-for-46",
+          "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts — Official listing from GovtJobGuru",
+          "source_tier": "job_portal",
+          "priority_tier": 2,
+          "trend_score": 60,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849134,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "GovtJobGuru",
+            "JobRasta"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
+          "backup_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
+          "keywords": [
+            "RRC SWR Sports Quota Recruitment 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (60/100)"
+        },
+        {
           "id": "fbe32d9234ae49",
           "slug": "rrc-swr-sports-quota-recruitment-2027-notification-out-for-46",
           "title": "RRC SWR Sports Quota Recruitment 2027 Notification Out for 46 Posts",
@@ -1366,39 +1349,6 @@
           "sources_count": 2,
           "primary_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
           "backup_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
-          "keywords": [
-            "RRC SWR Sports Quota Recruitment 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "high_50",
-          "ui_status_label": "High Priority (60/100)"
-        },
-        {
-          "id": "caf54877b201b6",
-          "slug": "rrc-swr-sports-quota-recruitment-2027-apply-online-for-46",
-          "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 2,
-          "trend_score": 60,
-          "trend_heat": "⚡ High Priority (50+)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
-          "fetched_epoch_ms": 1798904066685,
-          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
-          "sources": [
-            "GovtJobGuru",
-            "JobRasta"
-          ],
-          "sources_count": 2,
-          "primary_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
-          "backup_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
           "keywords": [
             "RRC SWR Sports Quota Recruitment 2027",
             "Latest Job 2027",
@@ -1627,9 +1577,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650420,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849138,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "FreeJobAlert",
             "GovtJobGuru"
@@ -1660,9 +1610,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650414,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849132,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "MajhiNaukri",
             "MahaSarkar"
@@ -1768,190 +1718,6 @@
           "ui_status_label": "High Priority (50/100)"
         },
         {
-          "id": "3d27eb00ac7a00",
-          "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
-          "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
-          "source_tier": "job_portal",
-          "priority_tier": 2,
-          "trend_score": 78,
-          "trend_heat": "⚡ High Priority (50+)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650423,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-          "sources": [
-            "JobRasta",
-            "MajhiNaukri",
-            "SarkariAlert",
-            "News"
-          ],
-          "sources_count": 4,
-          "primary_url": "https://jobrasta.com/crpf-paramedical-staff-recruitment/",
-          "backup_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
-          "keywords": [
-            "CRPF Paramedical Staff Recruitment 2027 Notification",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (80/100)",
-          "verification_score": 80,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date"
-          ]
-        },
-        {
-          "id": "68e204d5747365",
-          "slug": "crpf-paramedical-recruitment-2027",
-          "title": "CRPF Paramedical Recruitment 2027",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
-          "source_tier": "job_portal",
-          "priority_tier": 2,
-          "trend_score": 67,
-          "trend_heat": "⚡ High Priority (50+)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679108,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-          "sources": [
-            "MajhiNaukri",
-            "SarkariAlert"
-          ],
-          "sources_count": 2,
-          "primary_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
-          "backup_url": "https://sarkarialert.net/crpf-paramedical-recruitment/",
-          "keywords": [
-            "CRPF Paramedical Recruitment 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (80/100)",
-          "verification_score": 80,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date"
-          ]
-        },
-        {
-          "id": "e0bb27deab7e3e",
-          "slug": "bob-lbo-result-2027-out-at-bankofbaroda-bank-in-download",
-          "title": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active",
-          "category": "Result",
-          "snippet": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active    Jagran Josh",
-          "trend_score": 66,
-          "trend_heat": "📈 Active 24h",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-          "fetched_epoch_ms": 1798898445858,
-          "published_at_ist": "02 Jan 2027, 09:34 AM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTVJZmlWamZQWmtGMlNFX3dkV3hlUEhpNmNGSkZNdkFRcmU3Mkd0Qk9KcldoSVlpSzJLc3Nfb0VUXzF3RVBMcVk1WWp6cWYtbUhxTHA3N3ZCNlRuXzhJTk43QzNjdDFTeGdIV3RuRzNnNGdUV0h4UUFtV1RWSEExUnZoSVRleDF3dmRibFRodFh0ZUMxSTV1U0tCbXhERHFrU1dRZUFKSmtadTdxREswc3VfbTV0UmU4QUNVa1hGOWstZmo0TElfeUxJT1kxNUR5UU81MNIB2wFBVV95cUxPTnNLM2VvZHVzYkJ0QW1sSzZJTXNZVVIwc0ZfQkZrX3VLZXRPTWVoa0JQaEJubXBta0FSMEdUNFhuU253NWc1YTA1OXNGZWpNcWM2RjYtRHhYMXV3QjBXekxBRElyVUR2cm04YTFERW5VU1NYaUVvNkJ4R2N2dXprd2IzUVBCUVZHZVVycUM2X194QVFqSHdaNnI1SUFUNGVfaFFjUVVTcFltY1FwUFZoN3VteXFYS2x1NVk2Z2NmX3RwaXktS1hrMzdwUjRhZ0RWcjQ5bHpzeHQ0djg?oc=5",
-          "backup_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcG1sSnh5bVFOYm52cndONnVkSjRmUHctcFVCYzVWaE9XZTJRckFYd3RGbFU2ZnNyamh5T2d0bXQ2V29EUkN0eExrMkNOLXBlUkw4a19PN0h3YmF5elJ4YUpQU3J4N3dCWWItVnBueWFtMlR3Q3hUUXRfLUlGYWxSRVFLVWh4RzlnLWxBQ0RpX3RjSGtveG5yZjM0TlhERElWQzU3YXV4aXZDM0hqS1YxMUZqNm5ZZVV4eEF1Ymw5czdTRC1kd2s1SG1vZE1aY1VEYWdFa3pFd0hRLWh3M3FDX0R5QUjSAesBQVVfeXFMUE16LWp2aWlvVXhWUmtzbmhoZUNLZk5BTTdxQVhmeFlta25IQWNiUlBWNlRDUGxMemo0YlpHaEVPU1lrcVItUXBSajVuWmRKaTVlaXBTdXpSMi1aYkxMTXlYU2ExdFVzaVVWOGs0V01rTE5hTmlIUXR6dkhNUmtpZzR2aVJRU3M5MUFuUW5abDhDV2xUQk41UFhyZmxuR29wZ3NxNU9ibXBvZmdrT0U3Rkd1RTdKWkV0aTJTTUFLT2tvYWw0TDIxdzAwajQzM2pfNF8tdWV4WWIzOTUwMkdXdmJtd2hHX2J0TEVhcw?oc=5",
-          "keywords": [
-            "BOB LBO Result 2027 Out at",
-            "Result 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (50/100)",
-          "verification_score": 50,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Stage/Release Date"
-          ]
-        },
-        {
-          "id": "9d71a694b3bc82",
-          "slug": "how-to-download-rrb-ntpc-undergraduate-admit-card-2027",
-          "title": "How to Download RRB NTPC Undergraduate Admit Card 2027?",
-          "category": "Admit Card",
-          "snippet": "How to Download RRB NTPC Undergraduate Admit Card 2027?    PW",
-          "trend_score": 66,
-          "trend_heat": "📈 Active 24h",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-          "fetched_epoch_ms": 1798898445845,
-          "published_at_ist": "02 Jan 2027, 12:16 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXBlRkxJdnlJQmJtdGpXR2FMV2NwbjVGX2xrYzdGZk1GT29ObnZQbEpnT05kZ1QzSFRpX2FzbTdsdFZoSHpLTUdPZ3Vja2kwZVFQTnQ5d2M2T29VOWpMSnVEU29fT2tTeTlDeGJhSDVHTUtZYWNGcUNleXpUUkpUNDN5M1lvZC02MWZ6Q19uVDd0UQ?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "How to Download RRB NTPC Undergraduate",
-            "How to Download RRB NTPC Undergraduate 2027",
-            "Admit Card 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (20/100)",
-          "verification_score": 20,
-          "verification_blockers": [
-            "important_dates",
-            "total_posts",
-            "official_links"
-          ]
-        },
-        {
-          "id": "c83d0e838cbcdf",
-          "slug": "nabfid-recruitment-2027-notification-out-for-50-analyst-and-senior",
-          "title": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF",
-          "category": "Latest Job",
-          "snippet": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF    Adda247",
-          "trend_score": 66,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-          "fetched_epoch_ms": 1798898445833,
-          "published_at_ist": "02 Jan 2027, 04:22 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TRC04aWhuVmREOVJBR1BsOFBId2FTcUwycXR1cXktX3lsWEpIX3VoWkFmaFFneVJOUWVibktkRGVVUkoxR0RSMjdEMjhyUGN1alJtWHhvelFtRWJrTDhuNmF3QzIzM1FEUGVF?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "NaBFID Recruitment 2027 Notification Out For",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (30/100)",
-          "verification_score": 30,
-          "verification_blockers": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit"
-          ]
-        },
-        {
           "id": "a7bb004e3ae2c1",
           "slug": "xat-2027-question-paper-soon-answer-key-and-solution-pdf",
           "title": "XAT 2027 Question Paper Soon: Answer Key and Solution PDF",
@@ -2018,40 +1784,268 @@
           ]
         },
         {
-          "id": "92cdb9386ebfcb",
-          "slug": "crpf-paramedical-staff-recruitment-2027-apply-online-for-502-si",
-          "title": "CRPF Paramedical Staff Recruitment 2027 – Apply Online for 502 SI, ASI, HC & Constable Posts",
+          "id": "9c1fcef21e3622",
+          "slug": "latest-job-460e8ebb7b",
+          "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
           "category": "Latest Job",
           "intent": "latest_job",
-          "snippet": "CRPF Paramedical Staff Recruitment 2027 – Apply Online for 502 SI, ASI, HC & Constable Posts — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
+          "snippet": "केंद्रीय दत्तक संसाधन प्राधिकरण | विभिन्न पद | प्रतिनियुक्ति | 13/08/2025",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
           "google_search_trending": false,
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650371,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849159,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
-            "GovtJobGuru"
+            "Rojgar Samachar"
           ],
           "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/crpf-paramedical-staff-recruitment-2027/",
+          "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
           "backup_url": "",
           "keywords": [
-            "CRPF Paramedical Staff Recruitment 2027 Apply",
+            "2027",
             "Latest Job 2027",
             "Govt Job"
           ],
           "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (80/100)",
-          "verification_score": 80,
+          "ui_status_label": "Manual Check Hold (42/100)",
+          "verification_score": 42,
           "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date"
+            "total_posts",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit"
+          ]
+        },
+        {
+          "id": "57e164c5341250",
+          "slug": "office-of-the-controller-general-of-patents-designs-trade-marks",
+          "title": "Office of The Controller General of Patents, Designs & Trade Marks",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Office of The Controller General of Patents, Designs &amp; Trade Marks | Intern - 10 Vacancy | 15-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849150,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/cgpdtm-intern-recruitment-2027-3096106",
+          "backup_url": "",
+          "keywords": [
+            "Office of The Controller General of",
+            "Office of The Controller General of 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (82/100)",
+          "verification_score": 82,
+          "verification_blockers": [
+            "category_wise_fees"
+          ]
+        },
+        {
+          "id": "8e7983c1c5ba1f",
+          "slug": "swarna-jayanti-haryana-institute-for-fiscal-management-research-assistan",
+          "title": "Swarna Jayanti Haryana Institute for Fiscal Management — Research Assistant, Research Coordinator (HQ)",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Swarna Jayanti Haryana Institute for Fiscal Management | Research Assistant, Research Coordinator (HQ) - 3 Vacancy | 13-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849149,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
+          "backup_url": "",
+          "keywords": [
+            "Swarna Jayanti Haryana Institute for Fiscal",
+            "Swarna Jayanti Haryana Institute for Fiscal 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (78/100)",
+          "verification_score": 78,
+          "verification_blockers": [
+            "category_wise_fees",
+            "category_wise_age_limit"
+          ]
+        },
+        {
+          "id": "26c71be0ce7350",
+          "slug": "all-india-institute-of-medical-sciences-bibinagar",
+          "title": "All India Institute of Medical Sciences, Bibinagar",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): All India Institute of Medical Sciences, Bibinagar | Yoga Spokesperson - 1 Vacancy | 16-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849144,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/aiims-bibinagar-yoga-spokesperson-recruitment-2027-3096071",
+          "backup_url": "",
+          "keywords": [
+            "All India Institute of Medical Sciences",
+            "All India Institute of Medical Sciences 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (54/100)",
+          "verification_score": 54,
+          "verification_blockers": [
+            "category_wise_fees",
+            "official_links"
+          ]
+        },
+        {
+          "id": "9464536f87d0bc",
+          "slug": "office-of-the-cdm-pho-cum-district-mission-director-nabarangpur",
+          "title": "Office of the CDM & PHO cum District Mission Director, Nabarangpur",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Office of the CDM &amp; PHO cum District Mission Director, Nabarangpur | Peer Supporter - 2 Vacancy | 15-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849143,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/cdm-pho-peer-supporter-recruitment-2027-3096069",
+          "backup_url": "",
+          "keywords": [
+            "Office of the CDM PHO cum",
+            "Office of the CDM PHO cum 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (84/100)",
+          "verification_score": 84,
+          "verification_blockers": [
+            "category_wise_fees"
+          ]
+        },
+        {
+          "id": "9697051acda98b",
+          "slug": "professor-jayashankar-telangana-agricultural-university",
+          "title": "Professor Jayashankar Telangana Agricultural University",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Professor Jayashankar Telangana Agricultural University | Teaching Associate - 1 Vacancy | 07-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849142,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-recruitment-2027-3096067",
+          "backup_url": "",
+          "keywords": [
+            "Professor Jayashankar Telangana Agricultural University",
+            "Professor Jayashankar Telangana Agricultural University 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (78/100)",
+          "verification_score": 78,
+          "verification_blockers": [
+            "category_wise_fees",
+            "category_wise_age_limit"
+          ]
+        },
+        {
+          "id": "dc4ba5d6c32dcb",
+          "slug": "defence-research-and-development-laboratory-drdl-ministry-of-defence-con",
+          "title": "Defence Research and Development Laboratory (DRDL), Ministry of Defence — Consultant (Admin)",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Defence Research and Development Laboratory (DRDL), Ministry of Defence | Consultant (Admin) - 1 Vacancy | 24-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679119,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/drdl-consultant-admin-recruitment-2027-3096065",
+          "backup_url": "",
+          "keywords": [
+            "Defence Research and Development Laboratory DRDL",
+            "Defence Research and Development Laboratory DRDL 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (42/100)",
+          "verification_score": 42,
+          "verification_blockers": [
+            "category_wise_fees",
+            "official_links"
           ]
         },
         {
@@ -2069,9 +2063,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650386,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849104,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2102,9 +2096,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650385,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849103,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2135,9 +2129,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650384,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849102,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2168,9 +2162,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650382,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849100,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2201,9 +2195,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650381,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849099,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2234,9 +2228,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650380,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849098,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2267,9 +2261,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650379,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849097,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2300,9 +2294,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650378,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849096,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2333,9 +2327,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650377,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849095,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2366,9 +2360,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650376,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849094,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2399,9 +2393,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650374,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849091,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2431,9 +2425,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-          "fetched_epoch_ms": 1798905650373,
-          "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849090,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2442,6 +2436,38 @@
           "backup_url": "",
           "keywords": [
             "JKSSB Recruitment 2027 Apply Online for",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "portal_30",
+          "ui_status_label": "Active Portal (48/100)"
+        },
+        {
+          "id": "be94545941d5ce",
+          "slug": "dpo-shamli-anganwadi-bharti-2027-apply-online-for-176-aww",
+          "title": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts — Official listing from GovtJobGuru",
+          "source_tier": "job_portal",
+          "priority_tier": 3,
+          "trend_score": 48,
+          "trend_heat": "📈 Active Portal (30–49)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798912849089,
+          "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+          "sources": [
+            "GovtJobGuru"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://govtjobguru.in/jobs/dpo-shamli-anganwadi-bharti-2027/",
+          "backup_url": "",
+          "keywords": [
+            "DPO Shamli Anganwadi Bharti 2027 Apply",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -2456,6 +2482,43 @@
       "day_label": "Yesterday (01 Jan 2027)",
       "count": 41,
       "items": [
+        {
+          "id": "743c4dec745c7f",
+          "slug": "ayub-registers-highest-pakistan-list-a-score-with-264",
+          "title": "Ayub registers highest Pakistan List A score with 264*",
+          "category": "Result",
+          "snippet": "saim ayub 264 scorecard",
+          "trend_score": 80,
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 09:30:46 PM IST",
+          "fetched_epoch_ms": 1798819246518,
+          "published_at_ist": "01 Jan 2027, 08:50 PM IST",
+          "sources": [
+            "GoogleTrendsIN"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.espn.in/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
+          "backup_url": "",
+          "keywords": [
+            "Ayub registers highest Pakistan List A",
+            "Ayub registers highest Pakistan List A 2027",
+            "Result 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (80/100)",
+          "verification_score": 50,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date",
+            "Missing Verified Subject-Wise Syllabus Cards",
+            "Missing Verified 90-Day / 30-Day Master Plan"
+          ]
+        },
         {
           "id": "ca4c9ec671c79b",
           "slug": "upsc-geo-scientist-admit-card-2027-out-download-hall-ticket",
@@ -2611,6 +2674,40 @@
           "ui_status_label": "High Priority (66/100)"
         },
         {
+          "id": "5b3e25e6cffb7f",
+          "slug": "wbp-constable-notification-2027-out-for-11056-posts-at-psc",
+          "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+          "category": "Latest Job",
+          "snippet": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy    Adda247",
+          "trend_score": 66,
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449916,
+          "published_at_ist": "01 Jan 2027, 09:52 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4MjBFbG5qR19sa3NudmNiSFk1a19taXV6WF9IWF94cktDZDd5OEppQlVORk0xU1lNWFVDeHFCa2JPTVdvSVdFMUxoakYwcVhiY2FHbnFhSl9GTWo2NEY4UWVzQkVtQk9RSVVfbDlJS3k2eG41UnBmaDA5UEp4dw?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "WBP Constable Notification 2027 Out For",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 80,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date"
+          ]
+        },
+        {
           "id": "0b594757d7be71",
           "slug": "karnataka-pu-lecturer-recruitment-2026-last-date-extended-to-31",
           "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
@@ -2669,6 +2766,76 @@
           ],
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (66/100)"
+        },
+        {
+          "id": "bd6a872c0fcd21",
+          "slug": "si-met-confidential-assistant-to-principal-recruitment-2027-apply-offlin",
+          "title": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline",
+          "category": "Latest Job",
+          "snippet": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline    FreeJobAlert.Com",
+          "trend_score": 66,
+          "trend_heat": "⚡ Trending Now",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449908,
+          "published_at_ist": "01 Jan 2027, 08:20 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQk1LUmY3VzRnVHpfUzY3eHhsUmZYRGpFcTE3eEhCYTJTdzJEdVhHaWNFTC0zUXBuZHYwQnI4U0VFVzR3Y3F1ZnItSHVHUzFBRE1BQUNwaXNlTFYzTVNGa1B2TDVxRXJuanlDM3BBbUowTGRKbUxMMEpEN2JwM1ZjSzZRNTVrbVp6SkpoMm1WLWZNN0hDQ1dXMUhvN1FmVHJpX0pERmYxMVpkMzlp?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "SI-MET Confidential Assistant to Principal Recruitment",
+            "SI-MET Confidential Assistant to Principal Recruitment 2027",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 80,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date"
+          ]
+        },
+        {
+          "id": "0592e4f1a51c5c",
+          "slug": "cutn-subject-experts-recruitment-2027-apply-online",
+          "title": "CUTN Subject Experts Recruitment 2027 – Apply Online",
+          "category": "Latest Job",
+          "snippet": "CUTN Subject Experts Recruitment 2027 – Apply Online    FreeJobAlert.Com",
+          "trend_score": 66,
+          "trend_heat": "⚡ Trending Now",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449907,
+          "published_at_ist": "01 Jan 2027, 08:30 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHlobU9XS0RDQm9KRE9NNlZrWFhzMEtpSldvaWxWSDFEZldqUzlGWk0zVXkzMFFvcTBfaUlxNm1NVjlaZDdULVI0Q2FOSDF4dEE5cVRzOXBkT3JFYkczTjRLZzhvRXN5QXpNbW9pa0U0U2RvTzZCWmt3LWt4N2paYVNydGowcm8xeUtz?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "CUTN Subject Experts Recruitment 2027 Apply",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 70,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date",
+            "Missing Verified Age Limit & Relaxation"
+          ]
         },
         {
           "id": "a21221f0f83654",
@@ -2942,6 +3109,41 @@
           ]
         },
         {
+          "id": "c74d3c39731708",
+          "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket",
+          "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
+          "category": "Admit Card",
+          "snippet": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise    Adda247",
+          "trend_score": 66,
+          "trend_heat": "⚡ Trending Now",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
+          "fetched_epoch_ms": 1798812046541,
+          "published_at_ist": "01 Jan 2027, 05:00 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2ZWUkdpU1dmYm1PT1RRNXBKZDI5UzF4QTRvWlVVR25CWFIzSnd0akxYb1hrc2ZVVmpGT1JpUlY4aktCUTFOT091NzN1ZWtDWlRjS25ORG9jNUpodTM5c1ZOQ2h2bDd4WmR0RGVQUFlVVUFF?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "RRB NTPC UG Admit Card 2027",
+            "Admit Card 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 20,
+          "verification_blockers": [
+            "important_dates",
+            "total_posts",
+            "official_links"
+          ]
+        },
+        {
           "id": "8f6b2a1b48d2ee",
           "slug": "hssc-recruitment-2027-11-317-vacancies-announced-across-9-notifications",
           "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
@@ -2974,6 +3176,77 @@
           "verification_blockers": [
             "category_wise_fees",
             "category_wise_age_limit"
+          ]
+        },
+        {
+          "id": "53885ff885a571",
+          "slug": "gkk-recruitment-2027-8-posts-offline-form",
+          "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
+          "category": "Latest Job",
+          "snippet": "GKK Recruitment 2027: 8 Posts, Offline Form    FreeJobAlert.Com",
+          "trend_score": 60,
+          "trend_heat": "⚡ Trending Now",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449910,
+          "published_at_ist": "01 Jan 2027, 09:20 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzhuNHFLZWR6YzlXcERQMDVReEVNNkNyUDVGSUNHWnlKdlFWRFNvY014QVJjOXlFRjhha0VyLXN5ampraC1VZVRRbUhCTlM5ektNanhIT0VvWkFHSGRTSzBqYk1oUXJRUWNiOF93bXVNQk9SUjZVRDQtVkZvbmlZTWU4ZUs2QnlqSlFvbDc3SzR2Y1d6WmQ1QlhBQUUzLW55MERpQ0thbk8xZw?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "GKK Recruitment 2027 8 Posts Offline",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (60/100)",
+          "verification_score": 60,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date",
+            "Missing Verified Subject-Wise Syllabus Cards",
+            "Missing Verified Age Limit & Relaxation"
+          ]
+        },
+        {
+          "id": "9b5116d871fb55",
+          "slug": "mht-cet-2027-admission-maharashtra-govt-tightens-minority-quota-rules",
+          "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
+          "category": "Admission",
+          "snippet": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges    Shiksha.com",
+          "trend_score": 60,
+          "trend_heat": "⚡ Trending Now",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449900,
+          "published_at_ist": "01 Jan 2027, 09:26 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOTU3RnY5OFU5ZkU3azVXakNSYk9FaU5qZF9nU3NUTTVvWWFZM2ZMZndHeVR6MjVkbzMwNDNnR05fVGJvX1dKLUpzelFRTmFHRXJ3X0RyNWU1M2tyQUU3dndfMVFLWE5vdnBBLUtyeUtYbHZMeGJneU1DVjJLRVc5dGNvV1d2Z2I2QmJUMzFzMllpbFRkMXZDdHNUY1BPeWtGR0JPbTNuVVpEd0R5NllIRnVxNG55d0JMd1dCamZFZHc0aFZRd21DcTFPREE?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "MHT CET 2027 Admission Maharashtra Govt",
+            "Admission 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (60/100)",
+          "verification_score": 70,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date",
+            "Missing Verified Age Limit & Relaxation"
           ]
         },
         {
@@ -3335,43 +3608,6 @@
           "ui_status_label": "High Priority (50/100)"
         },
         {
-          "id": "743c4dec745c7f",
-          "slug": "ayub-registers-highest-pakistan-list-a-score-with-264",
-          "title": "Ayub registers highest Pakistan List A score with 264*",
-          "category": "Result",
-          "snippet": "saim ayub 264 scorecard",
-          "trend_score": 80,
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 09:30:46 PM IST",
-          "fetched_epoch_ms": 1798819246518,
-          "published_at_ist": "01 Jan 2027, 08:50 PM IST",
-          "sources": [
-            "GoogleTrendsIN"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.espn.in/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
-          "backup_url": "",
-          "keywords": [
-            "Ayub registers highest Pakistan List A",
-            "Ayub registers highest Pakistan List A 2027",
-            "Result 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (50/100)",
-          "verification_score": 50,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date",
-            "Missing Verified Subject-Wise Syllabus Cards",
-            "Missing Verified 90-Day / 30-Day Master Plan"
-          ]
-        },
-        {
           "id": "f1b8181f1cfd35",
           "slug": "ceed-uceed-admit-card-2027-released-download-and-exam-schedule",
           "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
@@ -3402,40 +3638,6 @@
           "verification_score": 75,
           "verification_blockers": [
             "Missing Verified State-Matched Official Working Link / PDF"
-          ]
-        },
-        {
-          "id": "5b3e25e6cffb7f",
-          "slug": "wbp-constable-notification-2027-out-for-11056-posts-at-psc",
-          "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
-          "category": "Latest Job",
-          "snippet": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy    Adda247",
-          "trend_score": 66,
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449916,
-          "published_at_ist": "01 Jan 2027, 09:52 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4MjBFbG5qR19sa3NudmNiSFk1a19taXV6WF9IWF94cktDZDd5OEppQlVORk0xU1lNWFVDeHFCa2JPTVdvSVdFMUxoakYwcVhiY2FHbnFhSl9GTWo2NEY4UWVzQkVtQk9RSVVfbDlJS3k2eG41UnBmaDA5UEp4dw?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "WBP Constable Notification 2027 Out For",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (80/100)",
-          "verification_score": 80,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date"
           ]
         },
         {
@@ -3473,76 +3675,6 @@
           ]
         },
         {
-          "id": "bd6a872c0fcd21",
-          "slug": "si-met-confidential-assistant-to-principal-recruitment-2027-apply-offlin",
-          "title": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline",
-          "category": "Latest Job",
-          "snippet": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline    FreeJobAlert.Com",
-          "trend_score": 66,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449908,
-          "published_at_ist": "01 Jan 2027, 08:20 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQk1LUmY3VzRnVHpfUzY3eHhsUmZYRGpFcTE3eEhCYTJTdzJEdVhHaWNFTC0zUXBuZHYwQnI4U0VFVzR3Y3F1ZnItSHVHUzFBRE1BQUNwaXNlTFYzTVNGa1B2TDVxRXJuanlDM3BBbUowTGRKbUxMMEpEN2JwM1ZjSzZRNTVrbVp6SkpoMm1WLWZNN0hDQ1dXMUhvN1FmVHJpX0pERmYxMVpkMzlp?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "SI-MET Confidential Assistant to Principal Recruitment",
-            "SI-MET Confidential Assistant to Principal Recruitment 2027",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (80/100)",
-          "verification_score": 80,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date"
-          ]
-        },
-        {
-          "id": "0592e4f1a51c5c",
-          "slug": "cutn-subject-experts-recruitment-2027-apply-online",
-          "title": "CUTN Subject Experts Recruitment 2027 – Apply Online",
-          "category": "Latest Job",
-          "snippet": "CUTN Subject Experts Recruitment 2027 – Apply Online    FreeJobAlert.Com",
-          "trend_score": 66,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449907,
-          "published_at_ist": "01 Jan 2027, 08:30 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHlobU9XS0RDQm9KRE9NNlZrWFhzMEtpSldvaWxWSDFEZldqUzlGWk0zVXkzMFFvcTBfaUlxNm1NVjlaZDdULVI0Q2FOSDF4dEE5cVRzOXBkT3JFYkczTjRLZzhvRXN5QXpNbW9pa0U0U2RvTzZCWmt3LWt4N2paYVNydGowcm8xeUtz?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "CUTN Subject Experts Recruitment 2027 Apply",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (70/100)",
-          "verification_score": 70,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date",
-            "Missing Verified Age Limit & Relaxation"
-          ]
-        },
-        {
           "id": "6522c7f61f96db",
           "slug": "kerala-house-photographer-recruitment-2027-apply-offline",
           "title": "Kerala House Photographer Recruitment 2027 – Apply Offline",
@@ -3574,112 +3706,6 @@
           "verification_blockers": [
             "Missing Verified Official Working Link / PDF",
             "Missing Verified Apply/Last Date"
-          ]
-        },
-        {
-          "id": "c74d3c39731708",
-          "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket",
-          "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
-          "category": "Admit Card",
-          "snippet": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise    Adda247",
-          "trend_score": 66,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
-          "fetched_epoch_ms": 1798812046541,
-          "published_at_ist": "01 Jan 2027, 05:00 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2ZWUkdpU1dmYm1PT1RRNXBKZDI5UzF4QTRvWlVVR25CWFIzSnd0akxYb1hrc2ZVVmpGT1JpUlY4aktCUTFOT091NzN1ZWtDWlRjS25ORG9jNUpodTM5c1ZOQ2h2bDd4WmR0RGVQUFlVVUFF?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "RRB NTPC UG Admit Card 2027",
-            "Admit Card 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (20/100)",
-          "verification_score": 20,
-          "verification_blockers": [
-            "important_dates",
-            "total_posts",
-            "official_links"
-          ]
-        },
-        {
-          "id": "53885ff885a571",
-          "slug": "gkk-recruitment-2027-8-posts-offline-form",
-          "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
-          "category": "Latest Job",
-          "snippet": "GKK Recruitment 2027: 8 Posts, Offline Form    FreeJobAlert.Com",
-          "trend_score": 60,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449910,
-          "published_at_ist": "01 Jan 2027, 09:20 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzhuNHFLZWR6YzlXcERQMDVReEVNNkNyUDVGSUNHWnlKdlFWRFNvY014QVJjOXlFRjhha0VyLXN5ampraC1VZVRRbUhCTlM5ektNanhIT0VvWkFHSGRTSzBqYk1oUXJRUWNiOF93bXVNQk9SUjZVRDQtVkZvbmlZTWU4ZUs2QnlqSlFvbDc3SzR2Y1d6WmQ1QlhBQUUzLW55MERpQ0thbk8xZw?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "GKK Recruitment 2027 8 Posts Offline",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (60/100)",
-          "verification_score": 60,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date",
-            "Missing Verified Subject-Wise Syllabus Cards",
-            "Missing Verified Age Limit & Relaxation"
-          ]
-        },
-        {
-          "id": "9b5116d871fb55",
-          "slug": "mht-cet-2027-admission-maharashtra-govt-tightens-minority-quota-rules",
-          "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
-          "category": "Admission",
-          "snippet": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges    Shiksha.com",
-          "trend_score": 60,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449900,
-          "published_at_ist": "01 Jan 2027, 09:26 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOTU3RnY5OFU5ZkU3azVXakNSYk9FaU5qZF9nU3NUTTVvWWFZM2ZMZndHeVR6MjVkbzMwNDNnR05fVGJvX1dKLUpzelFRTmFHRXJ3X0RyNWU1M2tyQUU3dndfMVFLWE5vdnBBLUtyeUtYbHZMeGJneU1DVjJLRVc5dGNvV1d2Z2I2QmJUMzFzMllpbFRkMXZDdHNUY1BPeWtGR0JPbTNuVVpEd0R5NllIRnVxNG55d0JMd1dCamZFZHc0aFZRd21DcTFPREE?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "MHT CET 2027 Admission Maharashtra Govt",
-            "Admission 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (70/100)",
-          "verification_score": 70,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date",
-            "Missing Verified Age Limit & Relaxation"
           ]
         },
         {
@@ -3845,6 +3871,40 @@
       "verification_score": 100
     },
     {
+      "id": "443aa76f9156e0",
+      "slug": "chhattisgarh-swami-vivekanand-technical-university-bhilai-assistant-prof",
+      "title": "Chhattisgarh Swami Vivekanand Technical University, Bhilai — Assistant Professor, Lecturer",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Chhattisgarh Swami Vivekanand Technical University, Bhilai | Assistant Professor, Lecturer - 44 Vacancy | 22-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849145,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/csvtu-recruitment-2026-assistant-professor-lecturer-3096073",
+      "backup_url": "",
+      "keywords": [
+        "Chhattisgarh Swami Vivekanand Technical University Bhilai",
+        "Chhattisgarh Swami Vivekanand Technical University Bhilai 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "ready_100",
+      "ui_status_label": "100% Verified Ready to Publish",
+      "verification_score": 100
+    },
+    {
       "id": "687687b72fb51c",
       "slug": "mangalore-university-deo-research-assistant-and-more",
       "title": "Mangalore University — DEO, Research Assistant and More",
@@ -3859,9 +3919,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650445,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849163,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News",
         "FreeJobAlert"
@@ -3893,9 +3953,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650444,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849162,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News",
         "FreeJobAlert"
@@ -3927,9 +3987,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650443,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849161,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News",
         "FreeJobAlert"
@@ -3981,38 +4041,6 @@
       "ui_status_label": "Employment News / Rojgar Samachar"
     },
     {
-      "id": "9c1fcef21e3622",
-      "slug": "latest-job-460e8ebb7b",
-      "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "केंद्रीय दत्तक संसाधन प्राधिकरण | विभिन्न पद | प्रतिनियुक्ति | 13/08/2025",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650441,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Rojgar Samachar"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
-      "backup_url": "",
-      "keywords": [
-        "2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
       "id": "59662ceefacfbb",
       "slug": "latest-job-88a2f55db7",
       "title": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण — वरिष्ठ सलाहकार (शहर बाढ़ प्रबंधन) — अनुबंध आधार पर",
@@ -4027,9 +4055,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650440,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849158,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4059,9 +4087,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650439,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849157,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4091,9 +4119,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650438,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849156,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4123,9 +4151,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650437,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849155,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4155,9 +4183,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650436,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849154,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4187,9 +4215,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650435,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849153,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4219,9 +4247,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650434,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849152,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4252,9 +4280,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650433,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849151,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4264,72 +4292,6 @@
       "keywords": [
         "Institute of Liver Biliary Sciences",
         "Institute of Liver Biliary Sciences 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "57e164c5341250",
-      "slug": "office-of-the-controller-general-of-patents-designs-trade-marks",
-      "title": "Office of The Controller General of Patents, Designs & Trade Marks",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): Office of The Controller General of Patents, Designs &amp; Trade Marks | Intern - 10 Vacancy | 15-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650432,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/cgpdtm-intern-recruitment-2027-3096106",
-      "backup_url": "",
-      "keywords": [
-        "Office of The Controller General of",
-        "Office of The Controller General of 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "8e7983c1c5ba1f",
-      "slug": "swarna-jayanti-haryana-institute-for-fiscal-management-research-assistan",
-      "title": "Swarna Jayanti Haryana Institute for Fiscal Management — Research Assistant, Research Coordinator (HQ)",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): Swarna Jayanti Haryana Institute for Fiscal Management | Research Assistant, Research Coordinator (HQ) - 3 Vacancy | 13-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650431,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
-      "backup_url": "",
-      "keywords": [
-        "Swarna Jayanti Haryana Institute for Fiscal",
-        "Swarna Jayanti Haryana Institute for Fiscal 2027",
         "Latest Job 2027",
         "Govt Job"
       ],
@@ -4351,9 +4313,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650430,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849148,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4384,9 +4346,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650429,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849147,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4417,9 +4379,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650428,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849146,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4429,171 +4391,6 @@
       "keywords": [
         "Education Recruitment Directorate Punjab Master Cadre",
         "Education Recruitment Directorate Punjab Master Cadre 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "443aa76f9156e0",
-      "slug": "chhattisgarh-swami-vivekanand-technical-university-bhilai-assistant-prof",
-      "title": "Chhattisgarh Swami Vivekanand Technical University, Bhilai — Assistant Professor, Lecturer",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): Chhattisgarh Swami Vivekanand Technical University, Bhilai | Assistant Professor, Lecturer - 44 Vacancy | 22-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650427,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/csvtu-recruitment-2026-assistant-professor-lecturer-3096073",
-      "backup_url": "",
-      "keywords": [
-        "Chhattisgarh Swami Vivekanand Technical University Bhilai",
-        "Chhattisgarh Swami Vivekanand Technical University Bhilai 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "26c71be0ce7350",
-      "slug": "all-india-institute-of-medical-sciences-bibinagar",
-      "title": "All India Institute of Medical Sciences, Bibinagar",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): All India Institute of Medical Sciences, Bibinagar | Yoga Spokesperson - 1 Vacancy | 16-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650426,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/aiims-bibinagar-yoga-spokesperson-recruitment-2027-3096071",
-      "backup_url": "",
-      "keywords": [
-        "All India Institute of Medical Sciences",
-        "All India Institute of Medical Sciences 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "9464536f87d0bc",
-      "slug": "office-of-the-cdm-pho-cum-district-mission-director-nabarangpur",
-      "title": "Office of the CDM & PHO cum District Mission Director, Nabarangpur",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): Office of the CDM &amp; PHO cum District Mission Director, Nabarangpur | Peer Supporter - 2 Vacancy | 15-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650425,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/cdm-pho-peer-supporter-recruitment-2027-3096069",
-      "backup_url": "",
-      "keywords": [
-        "Office of the CDM PHO cum",
-        "Office of the CDM PHO cum 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "9697051acda98b",
-      "slug": "professor-jayashankar-telangana-agricultural-university",
-      "title": "Professor Jayashankar Telangana Agricultural University",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): Professor Jayashankar Telangana Agricultural University | Teaching Associate - 1 Vacancy | 07-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650424,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-recruitment-2027-3096067",
-      "backup_url": "",
-      "keywords": [
-        "Professor Jayashankar Telangana Agricultural University",
-        "Professor Jayashankar Telangana Agricultural University 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
-      "id": "dc4ba5d6c32dcb",
-      "slug": "defence-research-and-development-laboratory-drdl-ministry-of-defence-con",
-      "title": "Defence Research and Development Laboratory (DRDL), Ministry of Defence — Consultant (Admin)",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Employment News Weekly (FreeJobAlert): Defence Research and Development Laboratory (DRDL), Ministry of Defence | Consultant (Admin) - 1 Vacancy | 24-01-2027 | Get Details",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 43,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679119,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-      "sources": [
-        "Employment News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/drdl-consultant-admin-recruitment-2027-3096065",
-      "backup_url": "",
-      "keywords": [
-        "Defence Research and Development Laboratory DRDL",
-        "Defence Research and Development Laboratory DRDL 2027",
         "Latest Job 2027",
         "Govt Job"
       ],
@@ -4665,6 +4462,41 @@
       ],
       "ui_status_bucket": "official_emp",
       "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "3d27eb00ac7a00",
+      "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
+      "source_tier": "job_portal",
+      "priority_tier": 2,
+      "trend_score": 78,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849139,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "JobRasta",
+        "MajhiNaukri",
+        "SarkariAlert",
+        "News"
+      ],
+      "sources_count": 4,
+      "primary_url": "https://jobrasta.com/crpf-paramedical-staff-recruitment/",
+      "backup_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
+      "keywords": [
+        "CRPF Paramedical Staff Recruitment 2027 Notification",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (78/100)"
     },
     {
       "id": "82af1bc325f7b4",
@@ -4741,9 +4573,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650418,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849136,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep",
         "SarkariAlert"
@@ -4774,9 +4606,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650415,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849135,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "NaukriNama",
         "MajhiNaukri"
@@ -4792,6 +4624,44 @@
       ],
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (67/100)"
+    },
+    {
+      "id": "68e204d5747365",
+      "slug": "crpf-paramedical-recruitment-2027",
+      "title": "CRPF Paramedical Recruitment 2027",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
+      "source_tier": "job_portal",
+      "priority_tier": 2,
+      "trend_score": 67,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679108,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "MajhiNaukri",
+        "SarkariAlert"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
+      "backup_url": "https://sarkarialert.net/crpf-paramedical-recruitment/",
+      "keywords": [
+        "CRPF Paramedical Recruitment 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (67/100)",
+      "verification_score": 80,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
     },
     {
       "id": "b8d718273ede4f",
@@ -4826,6 +4696,40 @@
       ],
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (67/100)"
+    },
+    {
+      "id": "e0bb27deab7e3e",
+      "slug": "bob-lbo-result-2027-out-at-bankofbaroda-bank-in-download",
+      "title": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active",
+      "category": "Result",
+      "snippet": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active    Jagran Josh",
+      "trend_score": 66,
+      "trend_heat": "📈 Active 24h",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+      "fetched_epoch_ms": 1798898445858,
+      "published_at_ist": "02 Jan 2027, 09:34 AM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTVJZmlWamZQWmtGMlNFX3dkV3hlUEhpNmNGSkZNdkFRcmU3Mkd0Qk9KcldoSVlpSzJLc3Nfb0VUXzF3RVBMcVk1WWp6cWYtbUhxTHA3N3ZCNlRuXzhJTk43QzNjdDFTeGdIV3RuRzNnNGdUV0h4UUFtV1RWSEExUnZoSVRleDF3dmRibFRodFh0ZUMxSTV1U0tCbXhERHFrU1dRZUFKSmtadTdxREswc3VfbTV0UmU4QUNVa1hGOWstZmo0TElfeUxJT1kxNUR5UU81MNIB2wFBVV95cUxPTnNLM2VvZHVzYkJ0QW1sSzZJTXNZVVIwc0ZfQkZrX3VLZXRPTWVoa0JQaEJubXBta0FSMEdUNFhuU253NWc1YTA1OXNGZWpNcWM2RjYtRHhYMXV3QjBXekxBRElyVUR2cm04YTFERW5VU1NYaUVvNkJ4R2N2dXprd2IzUVBCUVZHZVVycUM2X194QVFqSHdaNnI1SUFUNGVfaFFjUVVTcFltY1FwUFZoN3VteXFYS2x1NVk2Z2NmX3RwaXktS1hrMzdwUjRhZ0RWcjQ5bHpzeHQ0djg?oc=5",
+      "backup_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcG1sSnh5bVFOYm52cndONnVkSjRmUHctcFVCYzVWaE9XZTJRckFYd3RGbFU2ZnNyamh5T2d0bXQ2V29EUkN0eExrMkNOLXBlUkw4a19PN0h3YmF5elJ4YUpQU3J4N3dCWWItVnBueWFtMlR3Q3hUUXRfLUlGYWxSRVFLVWh4RzlnLWxBQ0RpX3RjSGtveG5yZjM0TlhERElWQzU3YXV4aXZDM0hqS1YxMUZqNm5ZZVV4eEF1Ymw5czdTRC1kd2s1SG1vZE1aY1VEYWdFa3pFd0hRLWh3M3FDX0R5QUjSAesBQVVfeXFMUE16LWp2aWlvVXhWUmtzbmhoZUNLZk5BTTdxQVhmeFlta25IQWNiUlBWNlRDUGxMemo0YlpHaEVPU1lrcVItUXBSajVuWmRKaTVlaXBTdXpSMi1aYkxMTXlYU2ExdFVzaVVWOGs0V01rTE5hTmlIUXR6dkhNUmtpZzR2aVJRU3M5MUFuUW5abDhDV2xUQk41UFhyZmxuR29wZ3NxNU9ibXBvZmdrT0U3Rkd1RTdKWkV0aTJTTUFLT2tvYWw0TDIxdzAwajQzM2pfNF8tdWV4WWIzOTUwMkdXdmJtd2hHX2J0TEVhcw?oc=5",
+      "keywords": [
+        "BOB LBO Result 2027 Out at",
+        "Result 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 50,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Stage/Release Date"
+      ]
     },
     {
       "id": "402ab3e418ac14",
@@ -4946,6 +4850,42 @@
       "ui_status_label": "High Priority (66/100)"
     },
     {
+      "id": "9d71a694b3bc82",
+      "slug": "how-to-download-rrb-ntpc-undergraduate-admit-card-2027",
+      "title": "How to Download RRB NTPC Undergraduate Admit Card 2027?",
+      "category": "Admit Card",
+      "snippet": "How to Download RRB NTPC Undergraduate Admit Card 2027?    PW",
+      "trend_score": 66,
+      "trend_heat": "📈 Active 24h",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+      "fetched_epoch_ms": 1798898445845,
+      "published_at_ist": "02 Jan 2027, 12:16 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXBlRkxJdnlJQmJtdGpXR2FMV2NwbjVGX2xrYzdGZk1GT29ObnZQbEpnT05kZ1QzSFRpX2FzbTdsdFZoSHpLTUdPZ3Vja2kwZVFQTnQ5d2M2T29VOWpMSnVEU29fT2tTeTlDeGJhSDVHTUtZYWNGcUNleXpUUkpUNDN5M1lvZC02MWZ6Q19uVDd0UQ?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "How to Download RRB NTPC Undergraduate",
+        "How to Download RRB NTPC Undergraduate 2027",
+        "Admit Card 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 20,
+      "verification_blockers": [
+        "important_dates",
+        "total_posts",
+        "official_links"
+      ]
+    },
+    {
       "id": "846c19dcce970f",
       "slug": "osssc-junior-assistant-recruitment-2027-notification-out-for-1712-distri",
       "title": "OSSSC Junior Assistant Recruitment 2027 Notification Out For 1712 District Cadre Group C Posts",
@@ -5003,6 +4943,42 @@
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (66/100)",
       "verification_score": 20,
+      "verification_blockers": [
+        "important_dates",
+        "eligibility",
+        "category_wise_fees",
+        "category_wise_age_limit"
+      ]
+    },
+    {
+      "id": "c83d0e838cbcdf",
+      "slug": "nabfid-recruitment-2027-notification-out-for-50-analyst-and-senior",
+      "title": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF",
+      "category": "Latest Job",
+      "snippet": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF    Adda247",
+      "trend_score": 66,
+      "trend_heat": "⚡ Trending Now",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+      "fetched_epoch_ms": 1798898445833,
+      "published_at_ist": "02 Jan 2027, 04:22 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TRC04aWhuVmREOVJBR1BsOFBId2FTcUwycXR1cXktX3lsWEpIX3VoWkFmaFFneVJOUWVibktkRGVVUkoxR0RSMjdEMjhyUGN1alJtWHhvelFtRWJrTDhuNmF3QzIzM1FEUGVF?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "NaBFID Recruitment 2027 Notification Out For",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 30,
       "verification_blockers": [
         "important_dates",
         "eligibility",
@@ -5069,6 +5045,39 @@
       "ui_status_label": "High Priority (66/100)"
     },
     {
+      "id": "caf54877b201b6",
+      "slug": "rrc-swr-sports-quota-recruitment-2027-apply-online-for-46",
+      "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts — Official listing from GovtJobGuru",
+      "source_tier": "job_portal",
+      "priority_tier": 2,
+      "trend_score": 60,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849134,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "GovtJobGuru",
+        "JobRasta"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
+      "backup_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
+      "keywords": [
+        "RRC SWR Sports Quota Recruitment 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (60/100)"
+    },
+    {
       "id": "fbe32d9234ae49",
       "slug": "rrc-swr-sports-quota-recruitment-2027-notification-out-for-46",
       "title": "RRC SWR Sports Quota Recruitment 2027 Notification Out for 46 Posts",
@@ -5093,39 +5102,6 @@
       "sources_count": 2,
       "primary_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
       "backup_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
-      "keywords": [
-        "RRC SWR Sports Quota Recruitment 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "high_50",
-      "ui_status_label": "High Priority (60/100)"
-    },
-    {
-      "id": "caf54877b201b6",
-      "slug": "rrc-swr-sports-quota-recruitment-2027-apply-online-for-46",
-      "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 2,
-      "trend_score": 60,
-      "trend_heat": "⚡ High Priority (50+)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
-      "fetched_epoch_ms": 1798904066685,
-      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
-      "sources": [
-        "GovtJobGuru",
-        "JobRasta"
-      ],
-      "sources_count": 2,
-      "primary_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
-      "backup_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
       "keywords": [
         "RRC SWR Sports Quota Recruitment 2027",
         "Latest Job 2027",
@@ -5354,9 +5330,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650420,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849138,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "FreeJobAlert",
         "GovtJobGuru"
@@ -5387,9 +5363,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650414,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849132,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "MajhiNaukri",
         "MahaSarkar"
@@ -5495,190 +5471,6 @@
       "ui_status_label": "High Priority (50/100)"
     },
     {
-      "id": "3d27eb00ac7a00",
-      "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
-      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
-      "source_tier": "job_portal",
-      "priority_tier": 2,
-      "trend_score": 78,
-      "trend_heat": "⚡ High Priority (50+)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650423,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
-      "sources": [
-        "JobRasta",
-        "MajhiNaukri",
-        "SarkariAlert",
-        "News"
-      ],
-      "sources_count": 4,
-      "primary_url": "https://jobrasta.com/crpf-paramedical-staff-recruitment/",
-      "backup_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
-      "keywords": [
-        "CRPF Paramedical Staff Recruitment 2027 Notification",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (80/100)",
-      "verification_score": 80,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "68e204d5747365",
-      "slug": "crpf-paramedical-recruitment-2027",
-      "title": "CRPF Paramedical Recruitment 2027",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
-      "source_tier": "job_portal",
-      "priority_tier": 2,
-      "trend_score": 67,
-      "trend_heat": "⚡ High Priority (50+)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679108,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-      "sources": [
-        "MajhiNaukri",
-        "SarkariAlert"
-      ],
-      "sources_count": 2,
-      "primary_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
-      "backup_url": "https://sarkarialert.net/crpf-paramedical-recruitment/",
-      "keywords": [
-        "CRPF Paramedical Recruitment 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (80/100)",
-      "verification_score": 80,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "e0bb27deab7e3e",
-      "slug": "bob-lbo-result-2027-out-at-bankofbaroda-bank-in-download",
-      "title": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active",
-      "category": "Result",
-      "snippet": "BOB LBO Result 2027 Out at bankofbaroda.bank.in: Download Local Bank Officer Merit List PDF Link Active    Jagran Josh",
-      "trend_score": 66,
-      "trend_heat": "📈 Active 24h",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-      "fetched_epoch_ms": 1798898445858,
-      "published_at_ist": "02 Jan 2027, 09:34 AM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTVJZmlWamZQWmtGMlNFX3dkV3hlUEhpNmNGSkZNdkFRcmU3Mkd0Qk9KcldoSVlpSzJLc3Nfb0VUXzF3RVBMcVk1WWp6cWYtbUhxTHA3N3ZCNlRuXzhJTk43QzNjdDFTeGdIV3RuRzNnNGdUV0h4UUFtV1RWSEExUnZoSVRleDF3dmRibFRodFh0ZUMxSTV1U0tCbXhERHFrU1dRZUFKSmtadTdxREswc3VfbTV0UmU4QUNVa1hGOWstZmo0TElfeUxJT1kxNUR5UU81MNIB2wFBVV95cUxPTnNLM2VvZHVzYkJ0QW1sSzZJTXNZVVIwc0ZfQkZrX3VLZXRPTWVoa0JQaEJubXBta0FSMEdUNFhuU253NWc1YTA1OXNGZWpNcWM2RjYtRHhYMXV3QjBXekxBRElyVUR2cm04YTFERW5VU1NYaUVvNkJ4R2N2dXprd2IzUVBCUVZHZVVycUM2X194QVFqSHdaNnI1SUFUNGVfaFFjUVVTcFltY1FwUFZoN3VteXFYS2x1NVk2Z2NmX3RwaXktS1hrMzdwUjRhZ0RWcjQ5bHpzeHQ0djg?oc=5",
-      "backup_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcG1sSnh5bVFOYm52cndONnVkSjRmUHctcFVCYzVWaE9XZTJRckFYd3RGbFU2ZnNyamh5T2d0bXQ2V29EUkN0eExrMkNOLXBlUkw4a19PN0h3YmF5elJ4YUpQU3J4N3dCWWItVnBueWFtMlR3Q3hUUXRfLUlGYWxSRVFLVWh4RzlnLWxBQ0RpX3RjSGtveG5yZjM0TlhERElWQzU3YXV4aXZDM0hqS1YxMUZqNm5ZZVV4eEF1Ymw5czdTRC1kd2s1SG1vZE1aY1VEYWdFa3pFd0hRLWh3M3FDX0R5QUjSAesBQVVfeXFMUE16LWp2aWlvVXhWUmtzbmhoZUNLZk5BTTdxQVhmeFlta25IQWNiUlBWNlRDUGxMemo0YlpHaEVPU1lrcVItUXBSajVuWmRKaTVlaXBTdXpSMi1aYkxMTXlYU2ExdFVzaVVWOGs0V01rTE5hTmlIUXR6dkhNUmtpZzR2aVJRU3M5MUFuUW5abDhDV2xUQk41UFhyZmxuR29wZ3NxNU9ibXBvZmdrT0U3Rkd1RTdKWkV0aTJTTUFLT2tvYWw0TDIxdzAwajQzM2pfNF8tdWV4WWIzOTUwMkdXdmJtd2hHX2J0TEVhcw?oc=5",
-      "keywords": [
-        "BOB LBO Result 2027 Out at",
-        "Result 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (50/100)",
-      "verification_score": 50,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Stage/Release Date"
-      ]
-    },
-    {
-      "id": "9d71a694b3bc82",
-      "slug": "how-to-download-rrb-ntpc-undergraduate-admit-card-2027",
-      "title": "How to Download RRB NTPC Undergraduate Admit Card 2027?",
-      "category": "Admit Card",
-      "snippet": "How to Download RRB NTPC Undergraduate Admit Card 2027?    PW",
-      "trend_score": 66,
-      "trend_heat": "📈 Active 24h",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-      "fetched_epoch_ms": 1798898445845,
-      "published_at_ist": "02 Jan 2027, 12:16 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXBlRkxJdnlJQmJtdGpXR2FMV2NwbjVGX2xrYzdGZk1GT29ObnZQbEpnT05kZ1QzSFRpX2FzbTdsdFZoSHpLTUdPZ3Vja2kwZVFQTnQ5d2M2T29VOWpMSnVEU29fT2tTeTlDeGJhSDVHTUtZYWNGcUNleXpUUkpUNDN5M1lvZC02MWZ6Q19uVDd0UQ?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "How to Download RRB NTPC Undergraduate",
-        "How to Download RRB NTPC Undergraduate 2027",
-        "Admit Card 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (20/100)",
-      "verification_score": 20,
-      "verification_blockers": [
-        "important_dates",
-        "total_posts",
-        "official_links"
-      ]
-    },
-    {
-      "id": "c83d0e838cbcdf",
-      "slug": "nabfid-recruitment-2027-notification-out-for-50-analyst-and-senior",
-      "title": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF",
-      "category": "Latest Job",
-      "snippet": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF    Adda247",
-      "trend_score": 66,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-      "fetched_epoch_ms": 1798898445833,
-      "published_at_ist": "02 Jan 2027, 04:22 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TRC04aWhuVmREOVJBR1BsOFBId2FTcUwycXR1cXktX3lsWEpIX3VoWkFmaFFneVJOUWVibktkRGVVUkoxR0RSMjdEMjhyUGN1alJtWHhvelFtRWJrTDhuNmF3QzIzM1FEUGVF?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "NaBFID Recruitment 2027 Notification Out For",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (30/100)",
-      "verification_score": 30,
-      "verification_blockers": [
-        "important_dates",
-        "eligibility",
-        "category_wise_fees",
-        "category_wise_age_limit"
-      ]
-    },
-    {
       "id": "a7bb004e3ae2c1",
       "slug": "xat-2027-question-paper-soon-answer-key-and-solution-pdf",
       "title": "XAT 2027 Question Paper Soon: Answer Key and Solution PDF",
@@ -5745,40 +5537,268 @@
       ]
     },
     {
-      "id": "92cdb9386ebfcb",
-      "slug": "crpf-paramedical-staff-recruitment-2027-apply-online-for-502-si",
-      "title": "CRPF Paramedical Staff Recruitment 2027 – Apply Online for 502 SI, ASI, HC & Constable Posts",
+      "id": "9c1fcef21e3622",
+      "slug": "latest-job-460e8ebb7b",
+      "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
       "category": "Latest Job",
       "intent": "latest_job",
-      "snippet": "CRPF Paramedical Staff Recruitment 2027 – Apply Online for 502 SI, ASI, HC & Constable Posts — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
+      "snippet": "केंद्रीय दत्तक संसाधन प्राधिकरण | विभिन्न पद | प्रतिनियुक्ति | 13/08/2025",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
       "google_search_trending": false,
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650371,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849159,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
-        "GovtJobGuru"
+        "Rojgar Samachar"
       ],
       "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/crpf-paramedical-staff-recruitment-2027/",
+      "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
       "backup_url": "",
       "keywords": [
-        "CRPF Paramedical Staff Recruitment 2027 Apply",
+        "2027",
         "Latest Job 2027",
         "Govt Job"
       ],
       "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (80/100)",
-      "verification_score": 80,
+      "ui_status_label": "Manual Check Hold (42/100)",
+      "verification_score": 42,
       "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
+        "total_posts",
+        "eligibility",
+        "category_wise_fees",
+        "category_wise_age_limit"
+      ]
+    },
+    {
+      "id": "57e164c5341250",
+      "slug": "office-of-the-controller-general-of-patents-designs-trade-marks",
+      "title": "Office of The Controller General of Patents, Designs & Trade Marks",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Office of The Controller General of Patents, Designs &amp; Trade Marks | Intern - 10 Vacancy | 15-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849150,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/cgpdtm-intern-recruitment-2027-3096106",
+      "backup_url": "",
+      "keywords": [
+        "Office of The Controller General of",
+        "Office of The Controller General of 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (82/100)",
+      "verification_score": 82,
+      "verification_blockers": [
+        "category_wise_fees"
+      ]
+    },
+    {
+      "id": "8e7983c1c5ba1f",
+      "slug": "swarna-jayanti-haryana-institute-for-fiscal-management-research-assistan",
+      "title": "Swarna Jayanti Haryana Institute for Fiscal Management — Research Assistant, Research Coordinator (HQ)",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Swarna Jayanti Haryana Institute for Fiscal Management | Research Assistant, Research Coordinator (HQ) - 3 Vacancy | 13-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849149,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
+      "backup_url": "",
+      "keywords": [
+        "Swarna Jayanti Haryana Institute for Fiscal",
+        "Swarna Jayanti Haryana Institute for Fiscal 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (78/100)",
+      "verification_score": 78,
+      "verification_blockers": [
+        "category_wise_fees",
+        "category_wise_age_limit"
+      ]
+    },
+    {
+      "id": "26c71be0ce7350",
+      "slug": "all-india-institute-of-medical-sciences-bibinagar",
+      "title": "All India Institute of Medical Sciences, Bibinagar",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): All India Institute of Medical Sciences, Bibinagar | Yoga Spokesperson - 1 Vacancy | 16-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849144,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/aiims-bibinagar-yoga-spokesperson-recruitment-2027-3096071",
+      "backup_url": "",
+      "keywords": [
+        "All India Institute of Medical Sciences",
+        "All India Institute of Medical Sciences 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (54/100)",
+      "verification_score": 54,
+      "verification_blockers": [
+        "category_wise_fees",
+        "official_links"
+      ]
+    },
+    {
+      "id": "9464536f87d0bc",
+      "slug": "office-of-the-cdm-pho-cum-district-mission-director-nabarangpur",
+      "title": "Office of the CDM & PHO cum District Mission Director, Nabarangpur",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Office of the CDM &amp; PHO cum District Mission Director, Nabarangpur | Peer Supporter - 2 Vacancy | 15-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849143,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/cdm-pho-peer-supporter-recruitment-2027-3096069",
+      "backup_url": "",
+      "keywords": [
+        "Office of the CDM PHO cum",
+        "Office of the CDM PHO cum 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (84/100)",
+      "verification_score": 84,
+      "verification_blockers": [
+        "category_wise_fees"
+      ]
+    },
+    {
+      "id": "9697051acda98b",
+      "slug": "professor-jayashankar-telangana-agricultural-university",
+      "title": "Professor Jayashankar Telangana Agricultural University",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Professor Jayashankar Telangana Agricultural University | Teaching Associate - 1 Vacancy | 07-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849142,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-recruitment-2027-3096067",
+      "backup_url": "",
+      "keywords": [
+        "Professor Jayashankar Telangana Agricultural University",
+        "Professor Jayashankar Telangana Agricultural University 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (78/100)",
+      "verification_score": 78,
+      "verification_blockers": [
+        "category_wise_fees",
+        "category_wise_age_limit"
+      ]
+    },
+    {
+      "id": "dc4ba5d6c32dcb",
+      "slug": "defence-research-and-development-laboratory-drdl-ministry-of-defence-con",
+      "title": "Defence Research and Development Laboratory (DRDL), Ministry of Defence — Consultant (Admin)",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Defence Research and Development Laboratory (DRDL), Ministry of Defence | Consultant (Admin) - 1 Vacancy | 24-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679119,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/drdl-consultant-admin-recruitment-2027-3096065",
+      "backup_url": "",
+      "keywords": [
+        "Defence Research and Development Laboratory DRDL",
+        "Defence Research and Development Laboratory DRDL 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (42/100)",
+      "verification_score": 42,
+      "verification_blockers": [
+        "category_wise_fees",
+        "official_links"
       ]
     },
     {
@@ -5796,9 +5816,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650386,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849104,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5829,9 +5849,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650385,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849103,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5862,9 +5882,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650384,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849102,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5895,9 +5915,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650382,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849100,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5928,9 +5948,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650381,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849099,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5961,9 +5981,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650380,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849098,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5994,9 +6014,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650379,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849097,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6027,9 +6047,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650378,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849096,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6060,9 +6080,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650377,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849095,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6093,9 +6113,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650376,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849094,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6126,9 +6146,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650374,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849091,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -6158,9 +6178,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 09:30:50 PM IST",
-      "fetched_epoch_ms": 1798905650373,
-      "published_at_ist": "02 Jan 2027, 09:30 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849090,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -6174,6 +6194,75 @@
       ],
       "ui_status_bucket": "portal_30",
       "ui_status_label": "Active Portal (48/100)"
+    },
+    {
+      "id": "be94545941d5ce",
+      "slug": "dpo-shamli-anganwadi-bharti-2027-apply-online-for-176-aww",
+      "title": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts — Official listing from GovtJobGuru",
+      "source_tier": "job_portal",
+      "priority_tier": 3,
+      "trend_score": 48,
+      "trend_heat": "📈 Active Portal (30–49)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798912849089,
+      "published_at_ist": "02 Jan 2027, 11:30 PM IST",
+      "sources": [
+        "GovtJobGuru"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://govtjobguru.in/jobs/dpo-shamli-anganwadi-bharti-2027/",
+      "backup_url": "",
+      "keywords": [
+        "DPO Shamli Anganwadi Bharti 2027 Apply",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "portal_30",
+      "ui_status_label": "Active Portal (48/100)"
+    },
+    {
+      "id": "743c4dec745c7f",
+      "slug": "ayub-registers-highest-pakistan-list-a-score-with-264",
+      "title": "Ayub registers highest Pakistan List A score with 264*",
+      "category": "Result",
+      "snippet": "saim ayub 264 scorecard",
+      "trend_score": 80,
+      "trend_heat": "🔥 Super Hot (Last 2h)",
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 09:30:46 PM IST",
+      "fetched_epoch_ms": 1798819246518,
+      "published_at_ist": "01 Jan 2027, 08:50 PM IST",
+      "sources": [
+        "GoogleTrendsIN"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.espn.in/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
+      "backup_url": "",
+      "keywords": [
+        "Ayub registers highest Pakistan List A",
+        "Ayub registers highest Pakistan List A 2027",
+        "Result 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (80/100)",
+      "verification_score": 50,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Subject-Wise Syllabus Cards",
+        "Missing Verified 90-Day / 30-Day Master Plan"
+      ]
     },
     {
       "id": "ca4c9ec671c79b",
@@ -6330,6 +6419,40 @@
       "ui_status_label": "High Priority (66/100)"
     },
     {
+      "id": "5b3e25e6cffb7f",
+      "slug": "wbp-constable-notification-2027-out-for-11056-posts-at-psc",
+      "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
+      "category": "Latest Job",
+      "snippet": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy    Adda247",
+      "trend_score": 66,
+      "trend_heat": "🔥 Super Hot (Last 2h)",
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449916,
+      "published_at_ist": "01 Jan 2027, 09:52 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4MjBFbG5qR19sa3NudmNiSFk1a19taXV6WF9IWF94cktDZDd5OEppQlVORk0xU1lNWFVDeHFCa2JPTVdvSVdFMUxoakYwcVhiY2FHbnFhSl9GTWo2NEY4UWVzQkVtQk9RSVVfbDlJS3k2eG41UnBmaDA5UEp4dw?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "WBP Constable Notification 2027 Out For",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 80,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
       "id": "0b594757d7be71",
       "slug": "karnataka-pu-lecturer-recruitment-2026-last-date-extended-to-31",
       "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
@@ -6388,6 +6511,76 @@
       ],
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (66/100)"
+    },
+    {
+      "id": "bd6a872c0fcd21",
+      "slug": "si-met-confidential-assistant-to-principal-recruitment-2027-apply-offlin",
+      "title": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline",
+      "category": "Latest Job",
+      "snippet": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline    FreeJobAlert.Com",
+      "trend_score": 66,
+      "trend_heat": "⚡ Trending Now",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449908,
+      "published_at_ist": "01 Jan 2027, 08:20 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQk1LUmY3VzRnVHpfUzY3eHhsUmZYRGpFcTE3eEhCYTJTdzJEdVhHaWNFTC0zUXBuZHYwQnI4U0VFVzR3Y3F1ZnItSHVHUzFBRE1BQUNwaXNlTFYzTVNGa1B2TDVxRXJuanlDM3BBbUowTGRKbUxMMEpEN2JwM1ZjSzZRNTVrbVp6SkpoMm1WLWZNN0hDQ1dXMUhvN1FmVHJpX0pERmYxMVpkMzlp?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "SI-MET Confidential Assistant to Principal Recruitment",
+        "SI-MET Confidential Assistant to Principal Recruitment 2027",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 80,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
+    },
+    {
+      "id": "0592e4f1a51c5c",
+      "slug": "cutn-subject-experts-recruitment-2027-apply-online",
+      "title": "CUTN Subject Experts Recruitment 2027 – Apply Online",
+      "category": "Latest Job",
+      "snippet": "CUTN Subject Experts Recruitment 2027 – Apply Online    FreeJobAlert.Com",
+      "trend_score": 66,
+      "trend_heat": "⚡ Trending Now",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449907,
+      "published_at_ist": "01 Jan 2027, 08:30 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHlobU9XS0RDQm9KRE9NNlZrWFhzMEtpSldvaWxWSDFEZldqUzlGWk0zVXkzMFFvcTBfaUlxNm1NVjlaZDdULVI0Q2FOSDF4dEE5cVRzOXBkT3JFYkczTjRLZzhvRXN5QXpNbW9pa0U0U2RvTzZCWmt3LWt4N2paYVNydGowcm8xeUtz?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "CUTN Subject Experts Recruitment 2027 Apply",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 70,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
+      ]
     },
     {
       "id": "a21221f0f83654",
@@ -6661,6 +6854,41 @@
       ]
     },
     {
+      "id": "c74d3c39731708",
+      "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket",
+      "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
+      "category": "Admit Card",
+      "snippet": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise    Adda247",
+      "trend_score": 66,
+      "trend_heat": "⚡ Trending Now",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
+      "fetched_epoch_ms": 1798812046541,
+      "published_at_ist": "01 Jan 2027, 05:00 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2ZWUkdpU1dmYm1PT1RRNXBKZDI5UzF4QTRvWlVVR25CWFIzSnd0akxYb1hrc2ZVVmpGT1JpUlY4aktCUTFOT091NzN1ZWtDWlRjS25ORG9jNUpodTM5c1ZOQ2h2bDd4WmR0RGVQUFlVVUFF?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "RRB NTPC UG Admit Card 2027",
+        "Admit Card 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 20,
+      "verification_blockers": [
+        "important_dates",
+        "total_posts",
+        "official_links"
+      ]
+    },
+    {
       "id": "8f6b2a1b48d2ee",
       "slug": "hssc-recruitment-2027-11-317-vacancies-announced-across-9-notifications",
       "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
@@ -6693,6 +6921,77 @@
       "verification_blockers": [
         "category_wise_fees",
         "category_wise_age_limit"
+      ]
+    },
+    {
+      "id": "53885ff885a571",
+      "slug": "gkk-recruitment-2027-8-posts-offline-form",
+      "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
+      "category": "Latest Job",
+      "snippet": "GKK Recruitment 2027: 8 Posts, Offline Form    FreeJobAlert.Com",
+      "trend_score": 60,
+      "trend_heat": "⚡ Trending Now",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449910,
+      "published_at_ist": "01 Jan 2027, 09:20 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzhuNHFLZWR6YzlXcERQMDVReEVNNkNyUDVGSUNHWnlKdlFWRFNvY014QVJjOXlFRjhha0VyLXN5ampraC1VZVRRbUhCTlM5ektNanhIT0VvWkFHSGRTSzBqYk1oUXJRUWNiOF93bXVNQk9SUjZVRDQtVkZvbmlZTWU4ZUs2QnlqSlFvbDc3SzR2Y1d6WmQ1QlhBQUUzLW55MERpQ0thbk8xZw?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "GKK Recruitment 2027 8 Posts Offline",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (60/100)",
+      "verification_score": 60,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Subject-Wise Syllabus Cards",
+        "Missing Verified Age Limit & Relaxation"
+      ]
+    },
+    {
+      "id": "9b5116d871fb55",
+      "slug": "mht-cet-2027-admission-maharashtra-govt-tightens-minority-quota-rules",
+      "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
+      "category": "Admission",
+      "snippet": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges    Shiksha.com",
+      "trend_score": 60,
+      "trend_heat": "⚡ Trending Now",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449900,
+      "published_at_ist": "01 Jan 2027, 09:26 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOTU3RnY5OFU5ZkU3azVXakNSYk9FaU5qZF9nU3NUTTVvWWFZM2ZMZndHeVR6MjVkbzMwNDNnR05fVGJvX1dKLUpzelFRTmFHRXJ3X0RyNWU1M2tyQUU3dndfMVFLWE5vdnBBLUtyeUtYbHZMeGJneU1DVjJLRVc5dGNvV1d2Z2I2QmJUMzFzMllpbFRkMXZDdHNUY1BPeWtGR0JPbTNuVVpEd0R5NllIRnVxNG55d0JMd1dCamZFZHc0aFZRd21DcTFPREE?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "MHT CET 2027 Admission Maharashtra Govt",
+        "Admission 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (60/100)",
+      "verification_score": 70,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Age Limit & Relaxation"
       ]
     },
     {
@@ -7054,43 +7353,6 @@
       "ui_status_label": "High Priority (50/100)"
     },
     {
-      "id": "743c4dec745c7f",
-      "slug": "ayub-registers-highest-pakistan-list-a-score-with-264",
-      "title": "Ayub registers highest Pakistan List A score with 264*",
-      "category": "Result",
-      "snippet": "saim ayub 264 scorecard",
-      "trend_score": 80,
-      "trend_heat": "🔥 Super Hot (Last 2h)",
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 09:30:46 PM IST",
-      "fetched_epoch_ms": 1798819246518,
-      "published_at_ist": "01 Jan 2027, 08:50 PM IST",
-      "sources": [
-        "GoogleTrendsIN"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.espn.in/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
-      "backup_url": "",
-      "keywords": [
-        "Ayub registers highest Pakistan List A",
-        "Ayub registers highest Pakistan List A 2027",
-        "Result 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (50/100)",
-      "verification_score": 50,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Subject-Wise Syllabus Cards",
-        "Missing Verified 90-Day / 30-Day Master Plan"
-      ]
-    },
-    {
       "id": "f1b8181f1cfd35",
       "slug": "ceed-uceed-admit-card-2027-released-download-and-exam-schedule",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
@@ -7121,40 +7383,6 @@
       "verification_score": 75,
       "verification_blockers": [
         "Missing Verified State-Matched Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "5b3e25e6cffb7f",
-      "slug": "wbp-constable-notification-2027-out-for-11056-posts-at-psc",
-      "title": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy",
-      "category": "Latest Job",
-      "snippet": "WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy    Adda247",
-      "trend_score": 66,
-      "trend_heat": "🔥 Super Hot (Last 2h)",
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449916,
-      "published_at_ist": "01 Jan 2027, 09:52 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4MjBFbG5qR19sa3NudmNiSFk1a19taXV6WF9IWF94cktDZDd5OEppQlVORk0xU1lNWFVDeHFCa2JPTVdvSVdFMUxoakYwcVhiY2FHbnFhSl9GTWo2NEY4UWVzQkVtQk9RSVVfbDlJS3k2eG41UnBmaDA5UEp4dw?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "WBP Constable Notification 2027 Out For",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (80/100)",
-      "verification_score": 80,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
       ]
     },
     {
@@ -7192,76 +7420,6 @@
       ]
     },
     {
-      "id": "bd6a872c0fcd21",
-      "slug": "si-met-confidential-assistant-to-principal-recruitment-2027-apply-offlin",
-      "title": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline",
-      "category": "Latest Job",
-      "snippet": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline    FreeJobAlert.Com",
-      "trend_score": 66,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449908,
-      "published_at_ist": "01 Jan 2027, 08:20 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQk1LUmY3VzRnVHpfUzY3eHhsUmZYRGpFcTE3eEhCYTJTdzJEdVhHaWNFTC0zUXBuZHYwQnI4U0VFVzR3Y3F1ZnItSHVHUzFBRE1BQUNwaXNlTFYzTVNGa1B2TDVxRXJuanlDM3BBbUowTGRKbUxMMEpEN2JwM1ZjSzZRNTVrbVp6SkpoMm1WLWZNN0hDQ1dXMUhvN1FmVHJpX0pERmYxMVpkMzlp?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "SI-MET Confidential Assistant to Principal Recruitment",
-        "SI-MET Confidential Assistant to Principal Recruitment 2027",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (80/100)",
-      "verification_score": 80,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "0592e4f1a51c5c",
-      "slug": "cutn-subject-experts-recruitment-2027-apply-online",
-      "title": "CUTN Subject Experts Recruitment 2027 – Apply Online",
-      "category": "Latest Job",
-      "snippet": "CUTN Subject Experts Recruitment 2027 – Apply Online    FreeJobAlert.Com",
-      "trend_score": 66,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449907,
-      "published_at_ist": "01 Jan 2027, 08:30 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHlobU9XS0RDQm9KRE9NNlZrWFhzMEtpSldvaWxWSDFEZldqUzlGWk0zVXkzMFFvcTBfaUlxNm1NVjlaZDdULVI0Q2FOSDF4dEE5cVRzOXBkT3JFYkczTjRLZzhvRXN5QXpNbW9pa0U0U2RvTzZCWmt3LWt4N2paYVNydGowcm8xeUtz?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "CUTN Subject Experts Recruitment 2027 Apply",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (70/100)",
-      "verification_score": 70,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Age Limit & Relaxation"
-      ]
-    },
-    {
       "id": "6522c7f61f96db",
       "slug": "kerala-house-photographer-recruitment-2027-apply-offline",
       "title": "Kerala House Photographer Recruitment 2027 – Apply Offline",
@@ -7293,112 +7451,6 @@
       "verification_blockers": [
         "Missing Verified Official Working Link / PDF",
         "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
-      "id": "c74d3c39731708",
-      "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket",
-      "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
-      "category": "Admit Card",
-      "snippet": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise    Adda247",
-      "trend_score": 66,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
-      "fetched_epoch_ms": 1798812046541,
-      "published_at_ist": "01 Jan 2027, 05:00 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2ZWUkdpU1dmYm1PT1RRNXBKZDI5UzF4QTRvWlVVR25CWFIzSnd0akxYb1hrc2ZVVmpGT1JpUlY4aktCUTFOT091NzN1ZWtDWlRjS25ORG9jNUpodTM5c1ZOQ2h2bDd4WmR0RGVQUFlVVUFF?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "RRB NTPC UG Admit Card 2027",
-        "Admit Card 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (20/100)",
-      "verification_score": 20,
-      "verification_blockers": [
-        "important_dates",
-        "total_posts",
-        "official_links"
-      ]
-    },
-    {
-      "id": "53885ff885a571",
-      "slug": "gkk-recruitment-2027-8-posts-offline-form",
-      "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
-      "category": "Latest Job",
-      "snippet": "GKK Recruitment 2027: 8 Posts, Offline Form    FreeJobAlert.Com",
-      "trend_score": 60,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449910,
-      "published_at_ist": "01 Jan 2027, 09:20 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzhuNHFLZWR6YzlXcERQMDVReEVNNkNyUDVGSUNHWnlKdlFWRFNvY014QVJjOXlFRjhha0VyLXN5ampraC1VZVRRbUhCTlM5ektNanhIT0VvWkFHSGRTSzBqYk1oUXJRUWNiOF93bXVNQk9SUjZVRDQtVkZvbmlZTWU4ZUs2QnlqSlFvbDc3SzR2Y1d6WmQ1QlhBQUUzLW55MERpQ0thbk8xZw?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "GKK Recruitment 2027 8 Posts Offline",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (60/100)",
-      "verification_score": 60,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Subject-Wise Syllabus Cards",
-        "Missing Verified Age Limit & Relaxation"
-      ]
-    },
-    {
-      "id": "9b5116d871fb55",
-      "slug": "mht-cet-2027-admission-maharashtra-govt-tightens-minority-quota-rules",
-      "title": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges",
-      "category": "Admission",
-      "snippet": "MHT CET 2027 Admission: Maharashtra Govt Tightens Minority Quota Rules for Colleges    Shiksha.com",
-      "trend_score": 60,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449900,
-      "published_at_ist": "01 Jan 2027, 09:26 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOTU3RnY5OFU5ZkU3azVXakNSYk9FaU5qZF9nU3NUTTVvWWFZM2ZMZndHeVR6MjVkbzMwNDNnR05fVGJvX1dKLUpzelFRTmFHRXJ3X0RyNWU1M2tyQUU3dndfMVFLWE5vdnBBLUtyeUtYbHZMeGJneU1DVjJLRVc5dGNvV1d2Z2I2QmJUMzFzMllpbFRkMXZDdHNUY1BPeWtGR0JPbTNuVVpEd0R5NllIRnVxNG55d0JMd1dCamZFZHc0aFZRd21DcTFPREE?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "MHT CET 2027 Admission Maharashtra Govt",
-        "Admission 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (70/100)",
-      "verification_score": 70,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Age Limit & Relaxation"
       ]
     },
     {
