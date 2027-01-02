@@ -1,8 +1,9 @@
 /* ============================================================================
- * Sarkari Naukar Banega — Live Trending Form Boxes Runtime Controller (v2.1)
+ * Sarkari Naukar Banega — Live Trending Form Boxes Runtime Controller (v2.2)
  * File: snb_trending_boxes_runtime.js
  * - Exact original compact box height & proportions (34px mobile, 38px desktop)
- * - ZERO yellow blinking / shifting highlight (clean static crisp borders)
+ * - Clean border highlight blink on every box in its OWN border color
+ * - ZERO yellow shifting highlight / box-to-box spotlight jump
  * - Post Name ONLY inside each box (ZERO category pills/badges)
  * - Strictly 2 horizontal lines for ANY box count (4->2x2, 6->3x2, 8->4x2, 10->5x2)
  * - Reads 3-hour Multi-AI live output: snb_trending_boxes_live.json
@@ -10,27 +11,27 @@
  * ============================================================================ */
 (function () {
   "use strict";
-  if (window.__SNB_TRENDING_BOXES_RUNTIME_V21__) return;
-  window.__SNB_TRENDING_BOXES_RUNTIME_V21__ = true;
+  if (window.__SNB_TRENDING_BOXES_RUNTIME_V22__) return;
+  window.__SNB_TRENDING_BOXES_RUNTIME_V22__ = true;
 
   var DEFAULT_BOX_COUNT = 6;
-  var STYLE_ID = "snbTrendingBoxesControllerCssV21";
+  var STYLE_ID = "snbTrendingBoxesControllerCssV22";
   var LAST_RENDER_SIG = "";
   var CACHED_LIVE_DOC = null;
   var CACHED_CFG_DOC = null;
 
-  /* Exact original pastel fills & crisp static borders matching original 6-box layout */
+  /* Exact original pastel fills + own-color border highlight blink palette (NO shifting yellow) */
   var PASTEL_THEMES = [
-    { bg: "#dcfce7", border: "#449956", text: "#0f5132" }, // 1. Soft Mint Green
-    { bg: "#e1f1fe", border: "#2179a7", text: "#0c4a6e" }, // 2. Soft Sky Blue
-    { bg: "#fff8c1", border: "#277c9b", text: "#713f12" }, // 3. Soft Cream Yellow
-    { bg: "#fce6f2", border: "#2e76a6", text: "#831843" }, // 4. Soft Rose Pink
-    { bg: "#f8e4fd", border: "#2d77a6", text: "#4c1d95" }, // 5. Soft Lavender
-    { bg: "#ffeed4", border: "#2e779a", text: "#9a3412" }, // 6. Soft Peach
-    { bg: "#e6fbf8", border: "#0f766e", text: "#115e59" }, // 7. Official Teal
-    { bg: "#eef2ff", border: "#3b5bdb", text: "#312e81" }, // 8. Soft Indigo
-    { bg: "#ecfdf5", border: "#059669", text: "#065f46" }, // 9. Soft Emerald
-    { bg: "#fef2f2", border: "#be123c", text: "#881337" }  // 10. Soft Coral
+    { bg: "#dcfce7", border: "#449956", bright: "#16a34a", ring: "rgba(34, 197, 94, 0.38)",  glow: "rgba(34, 197, 94, 0.45)",  text: "#0f5132" }, // 1. Mint Green
+    { bg: "#e1f1fe", border: "#2179a7", bright: "#0284c7", ring: "rgba(14, 165, 233, 0.38)", glow: "rgba(14, 165, 233, 0.45)", text: "#0c4a6e" }, // 2. Sky Blue
+    { bg: "#fff8c1", border: "#277c9b", bright: "#0d9488", ring: "rgba(20, 184, 166, 0.38)", glow: "rgba(20, 184, 166, 0.45)", text: "#713f12" }, // 3. Cream Teal
+    { bg: "#fce6f2", border: "#be185d", bright: "#ec4899", ring: "rgba(236, 72, 153, 0.36)", glow: "rgba(236, 72, 153, 0.44)", text: "#831843" }, // 4. Rose Pink
+    { bg: "#f8e4fd", border: "#7e22ce", bright: "#a855f7", ring: "rgba(168, 85, 247, 0.36)", glow: "rgba(168, 85, 247, 0.44)", text: "#4c1d95" }, // 5. Lavender
+    { bg: "#ffeed4", border: "#c2410c", bright: "#f97316", ring: "rgba(249, 115, 22, 0.36)", glow: "rgba(249, 115, 22, 0.44)", text: "#9a3412" }, // 6. Soft Peach
+    { bg: "#e6fbf8", border: "#0f766e", bright: "#14b8a6", ring: "rgba(20, 184, 166, 0.36)", glow: "rgba(20, 184, 166, 0.44)", text: "#115e59" }, // 7. Official Teal
+    { bg: "#eef2ff", border: "#3b5bdb", bright: "#6366f1", ring: "rgba(99, 102, 241, 0.36)", glow: "rgba(99, 102, 241, 0.44)", text: "#312e81" }, // 8. Soft Indigo
+    { bg: "#ecfdf5", border: "#059669", bright: "#10b981", ring: "rgba(16, 185, 129, 0.36)", glow: "rgba(16, 185, 129, 0.44)", text: "#065f46" }, // 9. Soft Emerald
+    { bg: "#fef2f2", border: "#be123c", bright: "#f43f5e", ring: "rgba(244, 63, 94, 0.36)",  glow: "rgba(244, 63, 94, 0.44)",  text: "#881337" }  // 10. Soft Coral
   ];
 
   function esc(s) {
@@ -42,13 +43,26 @@
   }
 
   function injectCss() {
-    var oldV20 = document.getElementById("snbTrendingBoxesControllerCssV20");
-    if (oldV20 && oldV20.parentNode) oldV20.parentNode.removeChild(oldV20);
+    var oldIds = ["snbTrendingBoxesControllerCssV20", "snbTrendingBoxesControllerCssV21"];
+    for (var i = 0; i < oldIds.length; i++) {
+      var oldEl = document.getElementById(oldIds[i]);
+      if (oldEl && oldEl.parentNode) oldEl.parentNode.removeChild(oldEl);
+    }
     if (document.getElementById(STYLE_ID)) return;
 
     var st = document.createElement("style");
     st.id = STYLE_ID;
     st.textContent = [
+      "@keyframes snbOwnBorderBlink {",
+      "  0%, 100% {",
+      "    border-color: var(--snb-base-border, #2179a7);",
+      "    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);",
+      "  }",
+      "  50% {",
+      "    border-color: var(--snb-bright-border, #0284c7);",
+      "    box-shadow: 0 0 0 1.4px var(--snb-blink-ring, rgba(14, 165, 233, 0.38)), 0 0 6px var(--snb-blink-glow, rgba(14, 165, 233, 0.45));",
+      "  }",
+      "}",
       ".snb-tb-managed {",
       "  display: grid !important;",
       "  grid-template-columns: repeat(var(--snb-tb-cols, 3), minmax(0, 1fr)) !important;",
@@ -68,8 +82,7 @@
       "  padding: 2px 5px !important;",
       "  border-radius: 6px !important;",
       "  border: 1.8px solid var(--snb-base-border, #2179a7) !important;",
-      "  box-shadow: none !important;",
-      "  animation: none !important;",
+      "  animation: snbOwnBorderBlink 1.7s ease-in-out infinite !important;",
       "  text-decoration: none !important;",
       "  cursor: pointer !important;",
       "  box-sizing: border-box !important;",
@@ -287,10 +300,13 @@
         card.style.background = th.bg;
         card.style.color = th.text;
         card.style.setProperty("--snb-base-border", th.border);
+        card.style.setProperty("--snb-bright-border", th.bright);
+        card.style.setProperty("--snb-blink-ring", th.ring);
+        card.style.setProperty("--snb-blink-glow", th.glow);
         card.setAttribute("data-post-id", item.id || "");
         card.setAttribute("data-rank", String(idx + 1));
 
-        /* Post Name ONLY — static crisp border, zero yellow blink */
+        /* Post Name ONLY — own-color border highlight blink, zero shifting yellow */
         card.innerHTML = '<div class="snb-tb-title">' + esc(item.title) + "</div>";
 
         card.addEventListener("click", function (ev) {
