@@ -1,0 +1,60 @@
+name: SNB Live Post Bug & Broken-Link Auto-Auditor (Twice Daily)
+
+on:
+  schedule:
+    - cron: "50 0,12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snb-live-health-auditor
+  cancel-in-progress: false
+
+jobs:
+  audit-and-heal-live-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Dependencies
+        run: pip install --quiet requests urllib3
+
+      - name: Step 1 - Heal Duplicate Live Posts (Same-Intent Dedup)
+        run: |
+          if [ -f snb_live_dedup_healer.py ]; then
+            python3 snb_live_dedup_healer.py
+          fi
+
+      - name: Step 2 - Run Live Post Bug & Broken-Link Auto-Auditor
+        run: python3 snb_live_post_bug_auditor.py
+
+      - name: Commit & Safe Retry Push
+        run: |
+          git config user.name "snb-health-auditor-bot"
+          git config user.email "bot@sarkarinaukarbanega.local"
+          git add jobs_database.json jobs_part1_latest.json jobs_part2_results_admit.json jobs_part3_keys_syl_adm.json jobs_dates.json jobs_links.json jobs_content.json jobs_content_*.json snb_live_health_report.json snb_live_dedup_report.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-heal live post bugs, swapped fees, broken links & stale dates"
+            for i in 1 2 3; do
+              git pull --rebase origin main || git pull --rebase origin master || true
+              if git push; then
+                echo "Push succeeded on attempt $i"
+                exit 0
+              fi
+              sleep 5
+            done
+            echo "Push failed after 3 attempts"
+            exit 1
+          else
+            echo "All live posts are already clean — no changes to commit."
+          fi
