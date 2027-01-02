@@ -1,12 +1,36 @@
 {
-  "healed_at_ist": "2027-01-02 14:55:31 IST",
-  "total_records_before": 316,
-  "total_records_after": 303,
-  "live_posts_before": 165,
-  "live_posts_after": 152,
-  "duplicate_live_posts_removed": 13,
+  "healed_at_ist": "2027-01-02 17:06:08 IST",
+  "total_records_before": 171,
+  "total_records_after": 155,
+  "live_posts_before": 171,
+  "live_posts_after": 155,
+  "duplicate_live_posts_removed": 16,
   "countdown_prefix_titles_cleaned": 1,
   "merged_clusters": [
+    {
+      "category": "admit_cards",
+      "kept_id": "9e873255cc90",
+      "kept_title": "NHM MP Staff Nurse Admit Card 2027 Out",
+      "removed_duplicates": [
+        {
+          "id": "rev_52c539ee34d995f8",
+          "title": "NHM MP Staff Nurse Admit Card 2026 Out, Download Hall Ticket for 301 Posts",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "rev_f1c36060d837c366",
+      "kept_title": "SSC GD Constable Medical Admit Card 2027 Out for 47,295 Shortlisted Candidates; Get Link Here",
+      "removed_duplicates": [
+        {
+          "id": "rev_0df632f19da0ae48",
+          "title": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in",
+          "reason": "same_official_url"
+        }
+      ]
+    },
     {
       "category": "latest_jobs",
       "kept_id": "6af1c7ed0546",
@@ -16,6 +40,18 @@
           "id": "327280b3b5bb",
           "title": "UP Police SI Online Form 2026 (1668 Vacancies)",
           "reason": "exact_canonical_title"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "234683e4f167",
+      "kept_title": "DRDO CEPTAM 11 Technician-A Final Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "5a0c4f546993",
+          "title": "DRDO CEPTAM-11 Tech-A Final Result 2026",
+          "reason": "same_intent"
         }
       ]
     },
@@ -50,12 +86,12 @@
     },
     {
       "category": "results",
-      "kept_id": "74e1e6a2c502",
-      "kept_title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
+      "kept_id": "06352825c20d",
+      "kept_title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
       "removed_duplicates": [
         {
-          "id": "06352825c20d",
-          "title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
+          "id": "74e1e6a2c502",
+          "title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
           "reason": "same_official_url"
         }
       ]
@@ -74,18 +110,6 @@
           "id": "e5250bc2c433",
           "title": "UPSC CDS I Final Result 2026 Out",
           "reason": "semantic_jaccard(0.75)"
-        }
-      ]
-    },
-    {
-      "category": "results",
-      "kept_id": "234683e4f167",
-      "kept_title": "DRDO CEPTAM 11 Technician-A Final Result 2026",
-      "removed_duplicates": [
-        {
-          "id": "5a0c4f546993",
-          "title": "DRDO CEPTAM-11 Tech-A Final Result 2026",
-          "reason": "same_intent"
         }
       ]
     },
@@ -127,6 +151,18 @@
     },
     {
       "category": "answer_keys",
+      "kept_id": "f45e441c2fa4",
+      "kept_title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
+      "removed_duplicates": [
+        {
+          "id": "4cc1fea1a554",
+          "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
       "kept_id": "6e0d0b97bd55",
       "kept_title": "UPSSSC Forest Guard / Wildlife Guard Final Answer Key 2026",
       "removed_duplicates": [
@@ -139,13 +175,13 @@
     },
     {
       "category": "answer_keys",
-      "kept_id": "f45e441c2fa4",
-      "kept_title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
+      "kept_id": "73bb6e126d89",
+      "kept_title": "CISF ASI Paramedical Answer Key 2026 Out",
       "removed_duplicates": [
         {
-          "id": "4cc1fea1a554",
-          "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
-          "reason": "same_intent"
+          "id": "5e6bef022403",
+          "title": "CISF ASI Paramedical Staff Answer Key 2026 – Out",
+          "reason": "semantic_jaccard(0.75)"
         }
       ]
     }

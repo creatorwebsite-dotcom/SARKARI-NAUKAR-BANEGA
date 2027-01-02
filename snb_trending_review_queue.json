@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 04:19:05 PM IST",
+  "last_synced_ist": "02 Jan 2027, 05:04:38 PM IST",
   "last_synced_epoch_ms": 1798886371060,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 82,
+  "total_pending_review": 77,
   "added_this_run": 15,
   "remaining_unpublished_backlog": 3,
   "scan_stats": {
@@ -696,88 +696,6 @@
           "Missing Verified State-Matched Official Working Link / PDF"
         ],
         "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
-      }
-    },
-    {
-      "id": "rev_a9b57276fac91532",
-      "trend_hash": "a9b57276fac91532",
-      "slug": "jee-advanced-2027-marks-vs-rank-expected-scores-rank-analysis-iit-admission-guide",
-      "title": "JEE Advanced 2027 Marks vs Rank: Expected Scores, Rank Analysis & IIT Admission Guide",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "JEE Advanced 2027",
-      "state": "All India",
-      "short_summary": "JEE Advanced 2027 Marks vs Rank: Expected Scores, Rank Analysis & IIT Admission Guide",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 30,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "portals_crawled": [],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {},
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "02 Jan 2027",
-        "verified_at_ist": "02 Jan 2027, 10:05:51 AM IST",
-        "verified_epoch_ms": 1798864551974,
-        "trace": [
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 90,
-        "stage2_blockers": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 04:19:05 PM IST"
       }
     },
     {
@@ -2826,124 +2744,6 @@
       }
     },
     {
-      "id": "rev_5e5f0b471680823c",
-      "trend_hash": "5e5f0b471680823c",
-      "slug": "jee-main-live-photo-verification-2027-how-to-capture-photo-rules-guidelines",
-      "title": "JEE Main Live Photo Verification 2027: How to Capture, Photo Rules & Guidelines",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "National Testing Agency (NTA)",
-      "state": "All India",
-      "short_summary": "Details regarding JEE Main Live Photo Verification 2027, exam dates, photo rules, guidelines, and city intimation for Joint Entrance Examination (JEE) Main 2027.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "December 30, 2026",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "28 January 2027"
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": "Online (UPI / Debit Card / Credit Card / Net Banking)"
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-          "official_website": "https://jeemain.nta.nic.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://jeemain.nta.nic.in/",
-            "label": "jeemain.nta.nic.in",
-            "http_status": 200,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-            "label": "JEE Main Information Bulletin 2027",
-            "http_status": 200,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://nta.ac.in/",
-            "label": "National Testing Agency",
-            "http_status": 200,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
-            "label": "Syllabus",
-            "http_status": 200,
-            "is_pdf_verified": true
-          },
-          {
-            "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
-            "label": "Information Bulletin",
-            "http_status": 200,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 94,
-        "working_official_links_count": 3,
-        "verified_pdfs_count": 1,
-        "portals_crawled": [
-          "freejobalert.com"
-        ],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {
-          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
-          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
-          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
-        },
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 50,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 05:39:35 PM IST",
-        "verified_epoch_ms": 1798805375278,
-        "trace": [
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (18840 chars, 4 official links extracted)",
-          "Double-Verification consensus: 0/3 fields cross/official-verified",
-          "Verified 3 working official links + 1 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 70,
-        "stage2_blockers": [
-          "Missing Verified Apply/Last Date"
-        ],
-        "stage2_audited_at_ist": "01 Jan 2027, 05:46:00 PM IST"
-      }
-    },
-    {
       "id": "rev_733e3e7830f8a453",
       "trend_hash": "733e3e7830f8a453",
       "slug": "gmsh-16-house-surgeon-recruitment-2026",
@@ -3081,84 +2881,6 @@
           "Missing Verified Official Working Link / PDF"
         ],
         "stage2_audited_at_ist": "01 Jan 2027, 06:19:16 PM IST"
-      }
-    },
-    {
-      "id": "rev_6fc2842264cc194e",
-      "trend_hash": "6fc2842264cc194e",
-      "slug": "tamil-nadu-government-changes-hiring-rules-check-which-local-body-jobs-will-come-under-tnpsc",
-      "title": "Tamil Nadu government changes hiring rules: Check which local body jobs will come under TNPSC",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Tamil Nadu Government",
-      "state": "Tamil Nadu",
-      "short_summary": "The Tamil Nadu state government has changed the recruitment process for several corporation, municipality, and town panchayat posts including junior assistants and tax collectors.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [
-        "Junior Assistant",
-        "Tax Collector"
-      ],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:06:13 PM IST",
-        "verified_epoch_ms": 1798799773431,
-        "trace": [
-          "Hop0 crawled source (3 chars, 0 official links)",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
       }
     },
     {
@@ -3866,65 +3588,6 @@
           "Missing Verified State-Matched Official Working Link / PDF"
         ],
         "stage2_audited_at_ist": "01 Jan 2027, 10:18:42 PM IST"
-      }
-    },
-    {
-      "id": "rev_d2d2caec2b08e8df",
-      "trend_hash": "d2d2caec2b08e8df",
-      "slug": "slat-test-1-analysis-check-paper-difficulty-2027-shift-wise-expected-cut-off-analysis",
-      "title": "Slat Test 1 Analysis Check Paper Difficulty 2027 Shift-Wise Expected Cut-Off & Analysis",
-      "category": "Cut-Off",
-      "intent": "cutoff",
-      "primary_cta": "Check Official Cut-Off",
-      "organization": "Slat Test 1",
-      "state": "All India",
-      "short_summary": "Verified shift-wise cut-off & good attempts for Slat Test 1 Analysis Check Paper Difficulty 2027.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "mains_result_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 12:05:53 PM IST",
-        "verified_epoch_ms": 1798785353954,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 50,
-        "stage2_blockers": [
-          "Missing Verified State-Matched Official Working Link / PDF",
-          "Missing Verified Stage/Release Date"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 12:18:06 AM IST"
       }
     },
     {
@@ -4643,59 +4306,6 @@
         "trend_date_display": "01 Jan 2027",
         "verified_at_ist": "01 Jan 2027, 10:05:55 AM IST",
         "verified_epoch_ms": 1798778155812,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a795625b2d03e2ea",
-      "trend_hash": "a795625b2d03e2ea",
-      "slug": "neet-pg-2026-counselling-mcc-awaiting-revised-result-from-nbe-amid-speculation-over-cutoff-perce",
-      "title": "NEET PG 2026 counselling: MCC Awaiting Revised Result from NBE amid speculation over cutoff percentile...",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "NEET PG 2026",
-      "state": "All India",
-      "short_summary": "NEET PG 2026 counselling: MCC Awaiting Revised Result from NBE amid speculation over cutoff percentile... — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 56,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 10:05:56 AM IST",
-        "verified_epoch_ms": 1798778156554,
         "trace": [
           "Verified 0 working official links + 0 official PDFs",
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
