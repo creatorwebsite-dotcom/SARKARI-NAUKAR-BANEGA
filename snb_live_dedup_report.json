@@ -1,10 +1,10 @@
 {
-  "healed_at_ist": "2027-01-02 11:55:30 IST",
-  "total_records_before": 325,
-  "total_records_after": 310,
-  "live_posts_before": 168,
-  "live_posts_after": 153,
-  "duplicate_live_posts_removed": 15,
+  "healed_at_ist": "2027-01-02 14:55:31 IST",
+  "total_records_before": 316,
+  "total_records_after": 303,
+  "live_posts_before": 165,
+  "live_posts_after": 152,
+  "duplicate_live_posts_removed": 13,
   "countdown_prefix_titles_cleaned": 1,
   "merged_clusters": [
     {
@@ -50,12 +50,12 @@
     },
     {
       "category": "results",
-      "kept_id": "06352825c20d",
-      "kept_title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
+      "kept_id": "74e1e6a2c502",
+      "kept_title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
       "removed_duplicates": [
         {
-          "id": "74e1e6a2c502",
-          "title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
+          "id": "06352825c20d",
+          "title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
           "reason": "same_official_url"
         }
       ]
@@ -95,11 +95,6 @@
       "kept_title": "Bihar BPSC School Teacher TRE 4 Exam Date 2026",
       "removed_duplicates": [
         {
-          "id": "5ca6e7b2b363",
-          "title": "BPSC Bihar AEDO Exam Date 2026",
-          "reason": "same_official_url"
-        },
-        {
           "id": "e01b340f6bb0",
           "title": "BPSC School Teacher TRE 4.0 Exam Date 2027",
           "reason": "same_intent"
@@ -132,18 +127,6 @@
     },
     {
       "category": "answer_keys",
-      "kept_id": "f45e441c2fa4",
-      "kept_title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
-      "removed_duplicates": [
-        {
-          "id": "4cc1fea1a554",
-          "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
-          "reason": "same_intent"
-        }
-      ]
-    },
-    {
-      "category": "answer_keys",
       "kept_id": "6e0d0b97bd55",
       "kept_title": "UPSSSC Forest Guard / Wildlife Guard Final Answer Key 2026",
       "removed_duplicates": [
@@ -156,13 +139,13 @@
     },
     {
       "category": "answer_keys",
-      "kept_id": "5e6bef022403",
-      "kept_title": "CISF ASI Paramedical Staff Answer Key 2026 – Out",
+      "kept_id": "f45e441c2fa4",
+      "kept_title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
       "removed_duplicates": [
         {
-          "id": "73bb6e126d89",
-          "title": "CISF ASI Paramedical Answer Key 2026 Out",
-          "reason": "semantic_jaccard(0.75)"
+          "id": "4cc1fea1a554",
+          "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
+          "reason": "same_intent"
         }
       ]
     }
