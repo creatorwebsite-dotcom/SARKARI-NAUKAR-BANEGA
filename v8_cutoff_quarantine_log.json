@@ -1,7 +1,7 @@
 {
-  "last_updated_ist": "02 Jan 2027, 05:46:39 AM IST",
+  "last_updated_ist": "02 Jan 2027, 06:47:09 AM IST",
   "last_run_diagnostics": {
-    "run_at_ist": "02 Jan 2027, 05:46:39 AM IST",
+    "run_at_ist": "02 Jan 2027, 06:47:09 AM IST",
     "window": "2026-12-13 .. 2027-01-02",
     "bing_news_urls": 6,
     "relevant_articles_fetched": 6,
@@ -25,7 +25,7 @@
     "analysis_live_shifts": 13,
     "bundle_errors": [],
     "last_error": "",
-    "elapsed_sec": 56.2
+    "elapsed_sec": 72.7
   },
   "quarantined": [
     {
@@ -1462,6 +1462,25 @@
     },
     {
       "timestamp_ist": "02 Jan 2027, 05:46:39 AM IST",
+      "reason": "Missing both verified UR cut-offs and complete sectional analysis",
+      "record": {
+        "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
+        "exam_date": "2026-12-19",
+        "source_url": "https://www.jagranjosh.com/articles/slat-2027-test-1-analysis-check-paper-difficulty-good-attempts-and-cut-off-1800020870-1",
+        "shift_no": 1,
+        "shift_timing": "09:00 AM - 10:00 AM",
+        "difficulty": "Easy to Moderate",
+        "good_attempts": "45–50",
+        "max_marks": "60",
+        "has_sectional_cutoff": false,
+        "sectional_good_attempts": [],
+        "sectional_cutoffs": [],
+        "cutoffs": {},
+        "extraction_mode": "OPTION_B_GENERATIVE_AI"
+      }
+    },
+    {
+      "timestamp_ist": "02 Jan 2027, 06:47:09 AM IST",
       "reason": "Missing both verified UR cut-offs and complete sectional analysis",
       "record": {
         "exam_id": "slat_test_1_analysis_check_paper_difficulty_2027",
