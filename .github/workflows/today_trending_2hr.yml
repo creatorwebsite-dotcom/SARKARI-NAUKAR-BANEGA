@@ -24,7 +24,7 @@ concurrency:
 jobs:
   sync-today-trending:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     env:
       SNB_TODAY_TRENDING_JSON: "today_trending_2day.json"
@@ -43,6 +43,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Install Anti-Bot Scraping Packages (21 Approved Portals + Employment News)
+        run: |
+          python -m pip install --upgrade pip -q
+          pip install -q requests beautifulsoup4 lxml curl_cffi
 
       - name: Run 2-Hourly Today Trending Engine (Strict 2-Day Permanent Purge)
         run: |
