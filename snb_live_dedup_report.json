@@ -1,0 +1,349 @@
+{
+  "healed_at_ist": "2027-01-02 10:03:08 IST",
+  "total_records_before": 318,
+  "total_records_after": 284,
+  "live_posts_before": 185,
+  "live_posts_after": 151,
+  "duplicate_live_posts_removed": 34,
+  "countdown_prefix_titles_cleaned": 0,
+  "merged_clusters": [
+    {
+      "category": "latest_jobs",
+      "kept_id": "6af1c7ed0546",
+      "kept_title": "UP Police SI Online Form 2027 (1668 Vacancies)",
+      "removed_duplicates": [
+        {
+          "id": "327280b3b5bb",
+          "title": "UP Police SI Online Form 2026 (1668 Vacancies)",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "30501923e395",
+      "kept_title": "CISF Constable / Driver 2024 Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "64144ae00019",
+          "title": "CISF Constable Driver & DCPO Result 2027",
+          "reason": "same_intent"
+        },
+        {
+          "id": "866fd98f795f",
+          "title": "CISF Constable Driver Result 2026 – Out",
+          "reason": "semantic_jaccard(0.75)"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "ed7ecafed443",
+      "kept_title": "UPSSSC Junior Engineer Electrical Eligibility Result 2026 | Advt. No.25-Exam/2026",
+      "removed_duplicates": [
+        {
+          "id": "be523a542d5d",
+          "title": "UPSSSC Combined Junior Engineer Mechanical Eligibility Result 2026 | Advt. No. 24-Exam/2026",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "8096461ef4cc",
+      "kept_title": "UPSC CGSPE Combined Geo Scientist Admit Card 2027",
+      "removed_duplicates": [
+        {
+          "id": "0a6ed38b2117",
+          "title": "UPSC Geo Scientist Admit Card 2027",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "f45e441c2fa4",
+      "kept_title": "UPSSSC Forest Guard / Wild Life Guard Final Answer Key 2026 | Advt. No. 12-Exam/2026",
+      "removed_duplicates": [
+        {
+          "id": "2eb488ebd55c",
+          "title": "UPSSSC Scientific and Lab Assistant Final Answer Key 2026 | Advt. No. 15-Exam/2026",
+          "reason": "same_official_url"
+        },
+        {
+          "id": "eccbcdd85cb5",
+          "title": "UPSSSC Auditor and Assistant Accountant Answer Key 2026",
+          "reason": "same_official_url"
+        },
+        {
+          "id": "4cc1fea1a554",
+          "title": "UPSSSC Forensic Science Laboratory Final Answer Key 2026",
+          "reason": "same_official_url"
+        },
+        {
+          "id": "a2ac19eb33c5",
+          "title": "UPSSSC Auditor / Assistant Accountant Answer Key 2026",
+          "reason": "exact_canonical_title"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "dabc02153146",
+      "kept_title": "UP PGT Teacher Answer Key 2026 – Out",
+      "removed_duplicates": [
+        {
+          "id": "b23771ba21e4",
+          "title": "UPESSC UP TGT Teacher Answer Key Objection 2026",
+          "reason": "same_intent"
+        },
+        {
+          "id": "75792c25e9c7",
+          "title": "UPESSC UP PGT Teacher Answer Key 2026",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "ffde72d34f70",
+      "kept_title": "NTA CSIR UGC NET December Answer Key 2026 – Out",
+      "removed_duplicates": [
+        {
+          "id": "e6ee5c23bbfd",
+          "title": "NTA UGC NET JRF December Answer Key 2026",
+          "reason": "entity_subset_match(3/3)"
+        },
+        {
+          "id": "3bb621d61a76",
+          "title": "NTA UGC NET Answer Key 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "9b0c91214539",
+      "kept_title": "UPSSSC PET Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "bc4c49be9166",
+          "title": "UPSSSC PET Result 2026 – Out",
+          "reason": "exact_canonical_title"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "74e1e6a2c502",
+      "kept_title": "UPSSSC Junior Engineer JE (Electrical) Eligibility Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "06352825c20d",
+          "title": "UPSSSC Junior Engineer JE (Mechanical) Eligibility Result 2026",
+          "reason": "same_official_url"
+        },
+        {
+          "id": "2ec1fc48cbc6",
+          "title": "UPSSSC Regional Youth Welfare Officer Eligibility Result 2026",
+          "reason": "same_official_url"
+        },
+        {
+          "id": "db08ad2f0b83",
+          "title": "UPSSSC Sports Directorate Eligibility Result 2026",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "67f3184c3811",
+      "kept_title": "Railway RRB Technician Grade III CEN 02/2026 Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "6bcbee609220",
+          "title": "Railway RRB Technician Grade-III Result / Score Card 2026 – Out",
+          "reason": "exact_canonical_title"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "692227bb4636",
+      "kept_title": "UPSC CDS I 2026 OTA Final Result",
+      "removed_duplicates": [
+        {
+          "id": "526e796cd037",
+          "title": "UPSC CDS-I OTA Final Result 2026",
+          "reason": "exact_canonical_title"
+        },
+        {
+          "id": "e5250bc2c433",
+          "title": "UPSC CDS I Final Result 2026 Out",
+          "reason": "semantic_jaccard(0.75)"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "234683e4f167",
+      "kept_title": "DRDO CEPTAM 11 Technician-A Final Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "34e8d8b06390",
+          "title": "DRDO CEPTAM 11 Tech A Final Result 2026 Out",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "9dba3168072c",
+      "kept_title": "Delhi High Court Personal Assistant PA Typing Test Result 2026",
+      "removed_duplicates": [
+        {
+          "id": "37086e8d022a",
+          "title": "Delhi High Court SPA Typing Test Result 2026",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "results",
+      "kept_id": "76f5ed6ed8b3",
+      "kept_title": "Rajasthan RPSC RAS Pre Result with Marks 2026",
+      "removed_duplicates": [
+        {
+          "id": "ceffa3d58d06",
+          "title": "Rajasthan RPSC RAS Pre Result 2026",
+          "reason": "semantic_jaccard(0.80)"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "9e873255cc90",
+      "kept_title": "NHM MP Staff Nurse Admit Card 2027 Out",
+      "removed_duplicates": [
+        {
+          "id": "3645f1b5d4f6",
+          "title": "MP NHM Staff Nurse Admit Card 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "517303af7cc2",
+      "kept_title": "Haryana Special TET Exam Date 2027",
+      "removed_duplicates": [
+        {
+          "id": "70a14d2c7c65",
+          "title": "Haryana Special TET Exam Date 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "5ca6e7b2b363",
+      "kept_title": "BPSC Bihar AEDO Exam Date 2026",
+      "removed_duplicates": [
+        {
+          "id": "e01b340f6bb0",
+          "title": "BPSC School Teacher TRE 4.0 Exam Date 2027",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "223ea1384af8",
+      "kept_title": "NTA Army Cadet College ACCCEE Exam City 2027",
+      "removed_duplicates": [
+        {
+          "id": "9f0ad32b80eb",
+          "title": "NTA Army Cadet College ACCCEE Admit Card 2027",
+          "reason": "semantic_jaccard(0.83)"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "a69f5873baa4",
+      "kept_title": "ISRO URSC Technician and Driver Admit Card 2026",
+      "removed_duplicates": [
+        {
+          "id": "080549bcbc5c",
+          "title": "ISRO URSC Various Post Admit Card 2026",
+          "reason": "same_official_url"
+        },
+        {
+          "id": "b7ae4897ca54",
+          "title": "ISRO URSC Technician-B, Driver & SCD Admit Card 2026 Out",
+          "reason": "entity_subset_match(4/4)"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "2a7622616063",
+      "kept_title": "UPSC Principal & Vice Principal Admit Card 2026",
+      "removed_duplicates": [
+        {
+          "id": "0c90a37789fc",
+          "title": "UPSC Principal and Vice Principal Admit Card 2026 for 828 Post",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "d41ef13a2533",
+      "kept_title": "IBPS Clerk 16th Mains Admit Card 2026",
+      "removed_duplicates": [
+        {
+          "id": "dbaeda6054f7",
+          "title": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+          "reason": "semantic_jaccard(0.80)"
+        }
+      ]
+    },
+    {
+      "category": "admit_cards",
+      "kept_id": "b3ec8e3d3452",
+      "kept_title": "RRB NTPC Graduate Level Admit Card 2026",
+      "removed_duplicates": [
+        {
+          "id": "6932ee34b9f9",
+          "title": "Railway RRB NTPC Graduate Level Admit Card 2026",
+          "reason": "same_intent"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "6e0d0b97bd55",
+      "kept_title": "UPSSSC Forest Guard / Wildlife Guard Final Answer Key 2026",
+      "removed_duplicates": [
+        {
+          "id": "55a13ce6317d",
+          "title": "UPSSSC Vidhan Bhawan Guard / Fire Guard Answer Key 2026",
+          "reason": "same_official_url"
+        }
+      ]
+    },
+    {
+      "category": "answer_keys",
+      "kept_id": "73bb6e126d89",
+      "kept_title": "CISF ASI Paramedical Answer Key 2026 Out",
+      "removed_duplicates": [
+        {
+          "id": "5e6bef022403",
+          "title": "CISF ASI Paramedical Staff Answer Key 2026 – Out",
+          "reason": "semantic_jaccard(0.75)"
+        }
+      ]
+    }
+  ]
+}
