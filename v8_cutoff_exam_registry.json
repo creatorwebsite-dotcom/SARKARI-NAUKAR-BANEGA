@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "retention_days": 20,
-  "window_start_iso": "2026-12-13",
-  "window_end_iso": "2027-01-02",
-  "last_synced_ist": "02 Jan 2027, 02:47:37 PM IST",
+  "window_start_iso": "2026-12-14",
+  "window_end_iso": "2027-01-03",
+  "last_synced_ist": "03 Jan 2027, 12:47:37 AM IST",
   "tracked_exams": {
     "ibps_rrb_clerk_2026": {
       "exam_id": "ibps_rrb_clerk_2026",
@@ -11,48 +11,6 @@
       "exam_year": 2026,
       "has_sectional_cutoff": true,
       "dates": {
-        "2026-12-13": {
-          "display_date": "13 Dec 2026",
-          "expires_at_ist": "2027-01-02T23:59:59+05:30",
-          "shifts": {
-            "shift_1": {
-              "shift_no": 1,
-              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
-              "has_cutoffs": true,
-              "good_attempts": "116-146",
-              "sections_count": 5,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": {
-                "min": 57.38,
-                "max": 63.82
-              },
-              "locked": true,
-              "updated_at_ist": "21 Dec 2026, 01:37:15 AM IST"
-            },
-            "shift_3": {
-              "shift_no": 3,
-              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
-              "has_cutoffs": false,
-              "good_attempts": "61-69",
-              "sections_count": 2,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": null,
-              "locked": false,
-              "updated_at_ist": "25 Dec 2026, 11:18:45 PM IST"
-            },
-            "shift_2": {
-              "shift_no": 2,
-              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
-              "has_cutoffs": false,
-              "good_attempts": "67-74",
-              "sections_count": 2,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": null,
-              "locked": false,
-              "updated_at_ist": "27 Dec 2026, 02:26:14 AM IST"
-            }
-          }
-        },
         "2026-12-20": {
           "display_date": "20 Dec 2026",
           "expires_at_ist": "2027-01-09T23:59:59+05:30",
@@ -66,7 +24,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "02 Jan 2027, 03:46:58 AM IST"
+              "updated_at_ist": "03 Jan 2027, 12:46:56 AM IST"
             },
             "shift_3": {
               "shift_no": 3,
@@ -105,7 +63,7 @@
               "sectional_cutoffs_count": 0,
               "ur_cutoff": null,
               "locked": false,
-              "updated_at_ist": "02 Jan 2027, 03:47:01 AM IST"
+              "updated_at_ist": "03 Jan 2027, 12:46:59 AM IST"
             }
           }
         }
@@ -240,37 +198,6 @@
       "exam_year": 2026,
       "has_sectional_cutoff": true,
       "dates": {
-        "2026-12-13": {
-          "display_date": "13 Dec 2026",
-          "expires_at_ist": "2027-01-02T23:59:59+05:30",
-          "shifts": {
-            "shift_2": {
-              "shift_no": 2,
-              "cutoff_status": "ANALYSIS_LIVE_AWAITING_CUTOFF",
-              "has_cutoffs": false,
-              "good_attempts": "67-74",
-              "sections_count": 2,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": null,
-              "locked": false,
-              "updated_at_ist": "27 Dec 2026, 02:26:21 AM IST"
-            },
-            "shift_1": {
-              "shift_no": 1,
-              "cutoff_status": "VERIFIED_CUTOFF_LOCKED",
-              "has_cutoffs": true,
-              "good_attempts": "95-105",
-              "sections_count": 4,
-              "sectional_cutoffs_count": 0,
-              "ur_cutoff": {
-                "min": 45.25,
-                "max": 86.5
-              },
-              "locked": true,
-              "updated_at_ist": "01 Jan 2027, 09:47:26 PM IST"
-            }
-          }
-        },
         "2026-12-27": {
           "display_date": "27 Dec 2026",
           "expires_at_ist": "2027-01-16T23:59:59+05:30",
