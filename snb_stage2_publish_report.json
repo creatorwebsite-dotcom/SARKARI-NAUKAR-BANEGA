@@ -1,83 +1,86 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 10:19:45 AM IST",
+  "audited_at_ist": "02 Jan 2027, 12:18:06 PM IST",
   "dry_run": false,
   "items_audited": 6,
   "summary": {
     "auto_published_live_count": 4,
     "auto_published_ids": [
-      "rev_c932a922466d3bbe",
-      "rev_c7b5901a3593c21a",
-      "a82488255773",
-      "7490d25f06c9"
+      "c2ce45bedf37",
+      "7490d25f06c9",
+      "rev_ba1df3b745d8af14",
+      "rev_9bd5387c6787be6f"
     ],
     "held_in_review_count": 2,
-    "total_live_portal_posts": 155,
+    "total_live_portal_posts": 157,
     "part_counts": {
-      "part1_latest": 38,
-      "part2_results_admit": 92,
-      "part3_keys_syl_adm": 25
+      "part1_latest": 40,
+      "part2_results_admit": 89,
+      "part3_keys_syl_adm": 28
     }
   },
   "published_posts": [
     {
-      "id": "rev_c932a922466d3bbe",
-      "title": "JEE Main 2027 OBC cut-off: Check previous 5 years' qualifying percentile for NITs",
-      "category": "results",
-      "link": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612311271073850.pdf",
-      "all_links_count": 8,
-      "pattern_rows": 0,
-      "syllabus_cards": 0,
-      "prep_cards": 0
-    },
-    {
-      "id": "rev_c7b5901a3593c21a",
-      "title": "21 Zone Panels Out: ISRO Final Result 2027 Declared",
-      "category": "results",
-      "link": "https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
-      "all_links_count": 3,
-      "pattern_rows": 0,
-      "syllabus_cards": 0,
-      "prep_cards": 0
-    },
-    {
-      "id": "a82488255773",
-      "title": "NTA CUET PG Online Form 2027",
+      "id": "c2ce45bedf37",
+      "title": "MPESB MP Police Constable Driver Online Form 2026",
       "category": "latest_jobs",
-      "link": "https://nta.gov.in/exams/cuet-pg/",
-      "all_links_count": 6,
+      "link": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
+      "all_links_count": 1,
       "pattern_rows": 1,
-      "syllabus_cards": 3,
+      "syllabus_cards": 2,
       "prep_cards": 4
     },
     {
       "id": "7490d25f06c9",
-      "title": "Railway RRC WR Apprentice Online Form 2027",
+      "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
       "category": "latest_jobs",
       "link": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
       "all_links_count": 3,
       "pattern_rows": 1,
       "syllabus_cards": 2,
       "prep_cards": 4
+    },
+    {
+      "id": "rev_ba1df3b745d8af14",
+      "title": "NEET PG 2026 Round 3 Schedule: Register by January 6",
+      "category": "admissions",
+      "link": "https://tajmahal.gov.in/travel-information.aspx/getting-around-taj-mahal.aspx",
+      "all_links_count": 8,
+      "pattern_rows": 1,
+      "syllabus_cards": 3,
+      "prep_cards": 4
+    },
+    {
+      "id": "rev_9bd5387c6787be6f",
+      "title": "HSSC Recruitment 2027: Notification out for 10,983 vacancies, check SI, Patwari, TGT, conductor posts and application dates",
+      "category": "latest_jobs",
+      "link": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+      "all_links_count": 8,
+      "pattern_rows": 4,
+      "syllabus_cards": 4,
+      "prep_cards": 4
     }
   ],
   "held_posts": [
     {
-      "id": "rev_637b090fb37c693b",
-      "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
-      "score": 70,
+      "id": "0bcabd28e6ac",
+      "title": "RCF Kapurthala Apprentice Online Form 2026",
+      "score": 80,
       "blockers": [
         "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date",
-        "Missing Verified Age Limit & Relaxation"
+        "Missing Verified Subject-Wise Syllabus Cards"
       ]
     },
     {
-      "id": "rev_8e356641160a20d7",
-      "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
-      "score": 90,
+      "id": "rev_b326d2701a634ff8",
+      "title": "Ayub registers highest Pakistan List A score with 264*",
+      "score": 50,
       "blockers": [
-        "Missing Verified Apply/Last Date"
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date",
+        "Missing Verified Subject-Wise Syllabus Cards",
+        "Missing Verified 90-Day / 30-Day Master Plan",
+        "Missing Verified Age Limit & Relaxation"
       ]
     }
   ]

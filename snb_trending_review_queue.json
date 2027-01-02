@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 10:19:45 AM IST",
+  "last_synced_ist": "02 Jan 2027, 12:18:06 PM IST",
   "last_synced_epoch_ms": 1798864552606,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 86,
+  "total_pending_review": 84,
   "added_this_run": 3,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
@@ -569,198 +569,6 @@
       }
     },
     {
-      "id": "rev_ba1df3b745d8af14",
-      "trend_hash": "ba1df3b745d8af14",
-      "slug": "neet-pg-2026-round-3-schedule-register-by-january-6",
-      "title": "NEET PG 2026 Round 3 Schedule: Register by January 6",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "NEET PG 2026",
-      "state": "All India",
-      "short_summary": "NEET PG 2026 Round 3 Schedule: Register by January 6.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "January 6",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 42,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "portals_crawled": [
-          "user.freejobalert.com"
-        ],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {},
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "02 Jan 2027",
-        "verified_at_ist": "02 Jan 2027, 02:08:09 AM IST",
-        "verified_epoch_ms": 1798835889580,
-        "trace": [
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested user.freejobalert.com (2991 chars, 0 official links extracted)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 80,
-        "stage2_blockers": [
-          "Missing Verified State-Matched Official Working Link / PDF",
-          "Missing Verified Age Limit & Relaxation"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
-      }
-    },
-    {
-      "id": "rev_9bd5387c6787be6f",
-      "trend_hash": "9bd5387c6787be6f",
-      "slug": "hssc-recruitment-2027-notification-out-for-11-317-vacancies-check-si-patwari-tgt-conductor-posts",
-      "title": "HSSC Recruitment 2027: Notification out for 11,317 vacancies, check SI, Patwari, TGT, conductor posts and application dates",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Haryana Staff Selection Commission (HSSC)",
-      "state": "All India",
-      "short_summary": "Haryana Staff Selection Commission (HSSC) has released the recruitment notification for 11,317 posts in different government departments of the state, covering Group C, teaching, healthcare, technical and other departmental posts.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "January 1, 2027",
-        "apply_start_date": "January 11, 2027",
-        "last_date": "January 23, 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "11,317",
-      "post_classifications": [
-        "TGT Teachers",
-        "Coaches and Accountants",
-        "Pharmacists, Ayurvedic Dispensers and others",
-        "Roadways Conductors",
-        "ITI Instructors",
-        "Auction Recorders",
-        "Canal Patwari",
-        "Haryana Police Sub-Inspector",
-        "Food and Supplies Department SI",
-        "Women Supervisors",
-        "Other posts"
-      ],
-      "eligibility": [
-        "Candidates must possess the degree, diploma or other qualification prescribed for their selected post.",
-        "Applicants must meet the prescribed age criteria.",
-        "Several Group C vacancies are linked to the Haryana CET Group C examination."
-      ],
-      "category_wise_fees": {
-        "general_ur": "rs 877",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": "https://hssc.gov.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://hssc.gov.in/",
-            "label": "hssc.gov.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 80,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 0,
-        "portals_crawled": [],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {},
-        "needs_manual_check": [
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "02 Jan 2027",
-        "verified_at_ist": "02 Jan 2027, 02:08:18 AM IST",
-        "verified_epoch_ms": 1798835898244,
-        "trace": [
-          "Hop0 crawled source (6819 chars, 1 official links)",
-          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=haryana)",
-          "Double-Verification consensus: 0/0 fields cross/official-verified",
-          "Verified 1 working official links + 0 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 90,
-        "stage2_blockers": [
-          "Missing Verified Age Limit & Relaxation"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 02:11:02 AM IST"
-      }
-    },
-    {
       "id": "rev_8efca1d7a31307bd",
       "trend_hash": "8efca1d7a31307bd",
       "slug": "okdiscd-field-investigator-recruitment-2027-4-posts-apply-offline",
@@ -1247,14 +1055,15 @@
           "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
         ],
         "stage2_audited": true,
-        "stage2_score": 60,
+        "stage2_score": 50,
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF",
           "Missing Verified Apply/Last Date",
           "Missing Verified Subject-Wise Syllabus Cards",
+          "Missing Verified 90-Day / 30-Day Master Plan",
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 04:17:21 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 12:18:06 PM IST"
       }
     },
     {
