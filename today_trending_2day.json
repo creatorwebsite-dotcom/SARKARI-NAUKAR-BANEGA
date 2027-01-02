@@ -5,21 +5,21 @@
   "retention_days": 2,
   "min_portal_score": 30,
   "high_priority_score": 50,
-  "last_synced_ist": "02 Jan 2027, 08:25:54 PM IST",
-  "last_synced_epoch_ms": 1798901679139,
+  "last_synced_ist": "02 Jan 2027, 09:05:42 PM IST",
+  "last_synced_epoch_ms": 1798904066712,
   "total_active_2day": 118,
   "permanently_deleted_older_than_2days": 0,
   "permanently_deleted_below_score": 0,
-  "hidden_already_live_count": 12,
+  "hidden_already_live_count": 15,
   "ui_bucket_counts": {
     "all": 118,
     "ready_100": 3,
-    "official_emp": 22,
+    "official_emp": 25,
     "high_50": 57,
-    "portal_30": 15,
+    "portal_30": 12,
     "manual_hold": 21
   },
-  "portals_responded": "18/21",
+  "portals_responded": "16/21",
   "date_columns": [
     {
       "date_iso": "2027-01-02",
@@ -118,6 +118,108 @@
           "verification_score": 100
         },
         {
+          "id": "687687b72fb51c",
+          "slug": "mangalore-university-deo-research-assistant-and-more",
+          "title": "Mangalore University — DEO, Research Assistant and More",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Mangalore University has announced 7 vacancies across various posts. The recruitment drive includes DEO, Junior Research Fellow, Research Assistant, Technical Assistant, and other positions. The last date to send the application by email is 18 January 2027. Further details are available at mangaloreuniversity.ac.in.",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 55,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066712,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+          "sources": [
+            "Employment News",
+            "FreeJobAlert"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://www.freejobalert.com/articles/mangalore-university-recruitment-2027-deo-junior-research-fellow-3096114",
+          "backup_url": "",
+          "keywords": [
+            "Mangalore University DEO Research Assistant and",
+            "Mangalore University DEO Research Assistant and 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "0b6aca0a22fdcd",
+          "slug": "office-of-the-district-magistrate-collector-jhargram",
+          "title": "Office of the District Magistrate & Collector, Jhargram",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Office of the Collector and District Magistrate, Dang-Ahwa (Collector Office Dang-Ahwa) has released the notification for the post of District Project Officer. Eligible candidates can submit their offline applications till 25 January 2027. Further details are available at dangs.nic.in.",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 55,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066711,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+          "sources": [
+            "Employment News",
+            "FreeJobAlert"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://www.freejobalert.com/articles/jhargram-district-assistant-accountant-recruitment-2026-3096112",
+          "backup_url": "https://www.freejobalert.com/articles/collector-office-dang-ahwa-district-project-officer-recruitment-2027-3096108",
+          "keywords": [
+            "Office of the District Magistrate Collector",
+            "Office of the District Magistrate Collector 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "4340c6efd9f62d",
+          "slug": "office-of-the-district-programme-officer-rampur",
+          "title": "Office of the District Programme Officer, Rampur",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Office of the District Programme Officer, ICDS, Prayagraj has published the Recruitment 2027 notification for 294 Anganwadi Sahayika posts. Online applications will be accepted till 22 January 2027. Eligible candidates can apply through the official website, upanganwadibharti.in.",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 55,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066710,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+          "sources": [
+            "Employment News",
+            "FreeJobAlert"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://www.freejobalert.com/articles/district-programme-officer-rampur-anganwadi-sahayika-recruitment-2027-3096104",
+          "backup_url": "https://www.freejobalert.com/articles/district-programme-officer-bahraich-anganwadi-recruitment-2027-3096102",
+          "keywords": [
+            "Office of the District Programme Officer",
+            "Office of the District Programme Officer 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
           "id": "da56a0dbeec76c",
           "slug": "office-of-the-collector-and-district-magistrate-dang-ahwa",
           "title": "Office of the Collector and District Magistrate, Dang-Ahwa",
@@ -152,40 +254,6 @@
           "ui_status_label": "Employment News / Rojgar Samachar"
         },
         {
-          "id": "4340c6efd9f62d",
-          "slug": "office-of-the-district-programme-officer-rampur",
-          "title": "Office of the District Programme Officer, Rampur",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Office of the District Programme Officer, ICDS, Prayagraj has published the Recruitment 2027 notification for 294 Anganwadi Sahayika posts. Online applications will be accepted till 22 January 2027. Eligible candidates can apply through the official website, upanganwadibharti.in.",
-          "source_tier": "employment_news",
-          "priority_tier": 1,
-          "trend_score": 55,
-          "trend_heat": "🏛️ Official Employment News (0-Limit)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679138,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-          "sources": [
-            "Employment News",
-            "FreeJobAlert"
-          ],
-          "sources_count": 2,
-          "primary_url": "https://www.freejobalert.com/articles/district-programme-officer-rampur-anganwadi-sahayika-recruitment-2027-3096104",
-          "backup_url": "https://www.freejobalert.com/articles/district-programme-officer-bahraich-anganwadi-recruitment-2027-3096102",
-          "keywords": [
-            "Office of the District Programme Officer",
-            "Office of the District Programme Officer 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "official_emp",
-          "ui_status_label": "Employment News / Rojgar Samachar"
-        },
-        {
           "id": "9c1fcef21e3622",
           "slug": "latest-job-460e8ebb7b",
           "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
@@ -200,9 +268,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679136,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066708,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -232,9 +300,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679135,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066707,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -264,9 +332,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679134,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066706,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -296,9 +364,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679133,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066705,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -328,9 +396,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679132,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066704,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -360,9 +428,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679131,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066703,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -392,9 +460,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679130,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066702,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Rojgar Samachar"
           ],
@@ -403,6 +471,39 @@
           "backup_url": "",
           "keywords": [
             "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "894d45e819d88b",
+          "slug": "punjab-sind-bank",
+          "title": "Punjab & Sind Bank",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Punjab &amp; Sind Bank | Chief Technology Officer - 1 Vacancy | 18-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066701,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/psb-chief-technology-officer-cto-recruitment-2027-3096116",
+          "backup_url": "",
+          "keywords": [
+            "Punjab Sind Bank",
+            "Punjab Sind Bank 2027",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -424,9 +525,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679129,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066700,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -457,9 +558,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679128,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066699,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -490,9 +591,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679127,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066698,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -523,9 +624,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679126,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066697,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -556,9 +657,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679125,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066696,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -589,9 +690,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679124,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066695,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -622,9 +723,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679123,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066694,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -655,9 +756,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679122,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066693,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -688,9 +789,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679121,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066692,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -721,9 +822,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679120,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066691,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "Employment News"
           ],
@@ -913,9 +1014,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679112,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066686,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep",
             "SarkariAlert"
@@ -946,9 +1047,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679109,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066683,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "NaukriNama",
             "MajhiNaukri"
@@ -1255,9 +1356,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679111,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066685,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "GovtJobGuru",
             "JobRasta"
@@ -1526,9 +1627,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679114,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066688,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "FreeJobAlert",
             "GovtJobGuru"
@@ -1559,9 +1660,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679107,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066681,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "MajhiNaukri",
             "MahaSarkar"
@@ -1665,6 +1766,46 @@
           ],
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (50/100)"
+        },
+        {
+          "id": "3d27eb00ac7a00",
+          "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
+          "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
+          "source_tier": "job_portal",
+          "priority_tier": 2,
+          "trend_score": 78,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066689,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+          "sources": [
+            "JobRasta",
+            "MajhiNaukri",
+            "SarkariAlert",
+            "News"
+          ],
+          "sources_count": 4,
+          "primary_url": "https://jobrasta.com/crpf-paramedical-staff-recruitment/",
+          "backup_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
+          "keywords": [
+            "CRPF Paramedical Staff Recruitment 2027 Notification",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "manual_hold",
+          "ui_status_label": "Manual Check Hold (80/100)",
+          "verification_score": 80,
+          "verification_blockers": [
+            "Missing Verified State-Matched Official Working Link / PDF",
+            "Missing Verified Apply/Last Date"
+          ]
         },
         {
           "id": "68e204d5747365",
@@ -1877,40 +2018,6 @@
           ]
         },
         {
-          "id": "3d27eb00ac7a00",
-          "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
-          "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
-          "category": "Latest Job",
-          "snippet": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online    Adda247",
-          "trend_score": 56,
-          "trend_heat": "⚡ Trending Now",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-          "fetched_epoch_ms": 1798898445855,
-          "published_at_ist": "02 Jan 2027, 03:30 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjUtZDE2cnBaQ1NGRENPenVfbmdsWjN0bFlMVHozeHE3NTUxUHlyQ2JwcFJYaTF6Q2NMM0tGb3JaRjF0RHV5X084NDdvaDFHTXc3LXMzRlVJT0JBUWtWbmxqNTU1MnBxQUNSLUp2Vm9sWUVybk5PT0FtbngtRjdxeWFCaU9Rdl9pMVVESEpn?oc=5",
-          "backup_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWNldDdRQ3hlbGNuMzdCQTNvT05yUXFER0RzZVB3aEdHMkNYMUllMU10cmZ5RURra0hOOVdPU3d0UmtFdGRQaEVGeGJCcmlBaVptemFnd2MwM0pmWFJBWHpTaVZJVkpUbUR4N3JFMGdlWUVHR2YwZVZySHpiOWluMmtIRnU?oc=5",
-          "keywords": [
-            "CRPF Paramedical Staff Recruitment 2027 Notification",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (80/100)",
-          "verification_score": 80,
-          "verification_blockers": [
-            "Missing Verified State-Matched Official Working Link / PDF",
-            "Missing Verified Apply/Last Date"
-          ]
-        },
-        {
           "id": "92cdb9386ebfcb",
           "slug": "crpf-paramedical-staff-recruitment-2027-apply-online-for-502-si",
           "title": "CRPF Paramedical Staff Recruitment 2027 – Apply Online for 502 SI, ASI, HC & Constable Posts",
@@ -1925,9 +2032,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679062,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066639,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -1948,38 +2055,6 @@
           ]
         },
         {
-          "id": "aea0c4117c5d53",
-          "slug": "sjhifm-recruitment-2027-apply-online-for-3-research-assistant-research",
-          "title": "SJHIFM Recruitment 2027 – Apply Online for 3 Research Assistant, Research Coordinator Posts",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Swarna Jayanti Haryana Institute for Fiscal Management (SJHIFM) has released Notification No. SJHIFM-2026/2969 for 3 vacancies, including Research Assistant and Research Coordinator (HQ) posts. Eligible candidates can apply online till 13 January 2027.",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679101,
-          "published_at_ist": "02 Jan 2027, 06:30 PM IST",
-          "sources": [
-            "FreeJobAlert"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
-          "backup_url": "",
-          "keywords": [
-            "SJHIFM Recruitment 2027 Apply Online for",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
           "id": "5b769ac9874983",
           "slug": "india-post-gds-result-2026-circle-wise-2nd-merit-list",
           "title": "India Post GDS Result 2026 : Circle Wise 2nd Merit List",
@@ -1994,9 +2069,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679077,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066656,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2027,9 +2102,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679076,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066655,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2060,9 +2135,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679075,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066654,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2093,9 +2168,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679073,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066652,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2126,9 +2201,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679072,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066651,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2159,9 +2234,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679071,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066650,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2192,9 +2267,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679070,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066649,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2225,9 +2300,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679069,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066648,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2258,9 +2333,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679068,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066647,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2291,9 +2366,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679067,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066646,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -2324,9 +2399,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679065,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066642,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2356,9 +2431,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679064,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+          "fetched_epoch_ms": 1798904066641,
+          "published_at_ist": "02 Jan 2027, 09:04 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2367,70 +2442,6 @@
           "backup_url": "",
           "keywords": [
             "JKSSB Recruitment 2027 Apply Online for",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "be94545941d5ce",
-          "slug": "dpo-shamli-anganwadi-bharti-2027-apply-online-for-176-aww",
-          "title": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679063,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/dpo-shamli-anganwadi-bharti-2027/",
-          "backup_url": "",
-          "keywords": [
-            "DPO Shamli Anganwadi Bharti 2027 Apply",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "e8d6bbea745e24",
-          "slug": "krfb-recruitment-2027-apply-online-for-241-project-engineer-site",
-          "title": "KRFB Recruitment 2027 – Apply Online for 241 Project Engineer & Site Supervisor Posts",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "KRFB Recruitment 2027 – Apply Online for 241 Project Engineer & Site Supervisor Posts — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-          "fetched_epoch_ms": 1798901679060,
-          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/krfb-recruitment-2027/",
-          "backup_url": "",
-          "keywords": [
-            "KRFB Recruitment 2027 Apply Online for",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -3897,6 +3908,108 @@
       "verification_score": 100
     },
     {
+      "id": "687687b72fb51c",
+      "slug": "mangalore-university-deo-research-assistant-and-more",
+      "title": "Mangalore University — DEO, Research Assistant and More",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Mangalore University has announced 7 vacancies across various posts. The recruitment drive includes DEO, Junior Research Fellow, Research Assistant, Technical Assistant, and other positions. The last date to send the application by email is 18 January 2027. Further details are available at mangaloreuniversity.ac.in.",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 55,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066712,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+      "sources": [
+        "Employment News",
+        "FreeJobAlert"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://www.freejobalert.com/articles/mangalore-university-recruitment-2027-deo-junior-research-fellow-3096114",
+      "backup_url": "",
+      "keywords": [
+        "Mangalore University DEO Research Assistant and",
+        "Mangalore University DEO Research Assistant and 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "0b6aca0a22fdcd",
+      "slug": "office-of-the-district-magistrate-collector-jhargram",
+      "title": "Office of the District Magistrate & Collector, Jhargram",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Office of the Collector and District Magistrate, Dang-Ahwa (Collector Office Dang-Ahwa) has released the notification for the post of District Project Officer. Eligible candidates can submit their offline applications till 25 January 2027. Further details are available at dangs.nic.in.",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 55,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066711,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+      "sources": [
+        "Employment News",
+        "FreeJobAlert"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://www.freejobalert.com/articles/jhargram-district-assistant-accountant-recruitment-2026-3096112",
+      "backup_url": "https://www.freejobalert.com/articles/collector-office-dang-ahwa-district-project-officer-recruitment-2027-3096108",
+      "keywords": [
+        "Office of the District Magistrate Collector",
+        "Office of the District Magistrate Collector 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "4340c6efd9f62d",
+      "slug": "office-of-the-district-programme-officer-rampur",
+      "title": "Office of the District Programme Officer, Rampur",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Office of the District Programme Officer, ICDS, Prayagraj has published the Recruitment 2027 notification for 294 Anganwadi Sahayika posts. Online applications will be accepted till 22 January 2027. Eligible candidates can apply through the official website, upanganwadibharti.in.",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 55,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066710,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+      "sources": [
+        "Employment News",
+        "FreeJobAlert"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://www.freejobalert.com/articles/district-programme-officer-rampur-anganwadi-sahayika-recruitment-2027-3096104",
+      "backup_url": "https://www.freejobalert.com/articles/district-programme-officer-bahraich-anganwadi-recruitment-2027-3096102",
+      "keywords": [
+        "Office of the District Programme Officer",
+        "Office of the District Programme Officer 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
       "id": "da56a0dbeec76c",
       "slug": "office-of-the-collector-and-district-magistrate-dang-ahwa",
       "title": "Office of the Collector and District Magistrate, Dang-Ahwa",
@@ -3931,40 +4044,6 @@
       "ui_status_label": "Employment News / Rojgar Samachar"
     },
     {
-      "id": "4340c6efd9f62d",
-      "slug": "office-of-the-district-programme-officer-rampur",
-      "title": "Office of the District Programme Officer, Rampur",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Office of the District Programme Officer, ICDS, Prayagraj has published the Recruitment 2027 notification for 294 Anganwadi Sahayika posts. Online applications will be accepted till 22 January 2027. Eligible candidates can apply through the official website, upanganwadibharti.in.",
-      "source_tier": "employment_news",
-      "priority_tier": 1,
-      "trend_score": 55,
-      "trend_heat": "🏛️ Official Employment News (0-Limit)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679138,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-      "sources": [
-        "Employment News",
-        "FreeJobAlert"
-      ],
-      "sources_count": 2,
-      "primary_url": "https://www.freejobalert.com/articles/district-programme-officer-rampur-anganwadi-sahayika-recruitment-2027-3096104",
-      "backup_url": "https://www.freejobalert.com/articles/district-programme-officer-bahraich-anganwadi-recruitment-2027-3096102",
-      "keywords": [
-        "Office of the District Programme Officer",
-        "Office of the District Programme Officer 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "official_emp",
-      "ui_status_label": "Employment News / Rojgar Samachar"
-    },
-    {
       "id": "9c1fcef21e3622",
       "slug": "latest-job-460e8ebb7b",
       "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
@@ -3979,9 +4058,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679136,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066708,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4011,9 +4090,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679135,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066707,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4043,9 +4122,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679134,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066706,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4075,9 +4154,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679133,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066705,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4107,9 +4186,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679132,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066704,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4139,9 +4218,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679131,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066703,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4171,9 +4250,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679130,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066702,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Rojgar Samachar"
       ],
@@ -4182,6 +4261,39 @@
       "backup_url": "",
       "keywords": [
         "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "894d45e819d88b",
+      "slug": "punjab-sind-bank",
+      "title": "Punjab & Sind Bank",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Punjab &amp; Sind Bank | Chief Technology Officer - 1 Vacancy | 18-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066701,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/psb-chief-technology-officer-cto-recruitment-2027-3096116",
+      "backup_url": "",
+      "keywords": [
+        "Punjab Sind Bank",
+        "Punjab Sind Bank 2027",
         "Latest Job 2027",
         "Govt Job"
       ],
@@ -4203,9 +4315,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679129,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066700,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4236,9 +4348,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679128,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066699,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4269,9 +4381,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679127,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066698,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4302,9 +4414,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679126,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066697,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4335,9 +4447,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679125,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066696,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4368,9 +4480,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679124,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066695,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4401,9 +4513,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679123,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066694,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4434,9 +4546,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679122,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066693,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4467,9 +4579,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679121,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066692,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4500,9 +4612,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679120,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066691,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "Employment News"
       ],
@@ -4692,9 +4804,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679112,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066686,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep",
         "SarkariAlert"
@@ -4725,9 +4837,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679109,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066683,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "NaukriNama",
         "MajhiNaukri"
@@ -5034,9 +5146,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679111,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066685,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "GovtJobGuru",
         "JobRasta"
@@ -5305,9 +5417,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679114,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066688,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "FreeJobAlert",
         "GovtJobGuru"
@@ -5338,9 +5450,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679107,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066681,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "MajhiNaukri",
         "MahaSarkar"
@@ -5444,6 +5556,46 @@
       ],
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (50/100)"
+    },
+    {
+      "id": "3d27eb00ac7a00",
+      "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "CRPF Paramedical Staff Bharti 2027: केंद्रीय राखीव पोलीस दलात पॅरामेडिकल स्टाफ पदांच्या 502 जागांसाठी भरती — Official listing from MajhiNaukri",
+      "source_tier": "job_portal",
+      "priority_tier": 2,
+      "trend_score": 78,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066689,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
+      "sources": [
+        "JobRasta",
+        "MajhiNaukri",
+        "SarkariAlert",
+        "News"
+      ],
+      "sources_count": 4,
+      "primary_url": "https://jobrasta.com/crpf-paramedical-staff-recruitment/",
+      "backup_url": "https://majhinaukri.in/crpf-paramedical-staff-bharti/",
+      "keywords": [
+        "CRPF Paramedical Staff Recruitment 2027 Notification",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "manual_hold",
+      "ui_status_label": "Manual Check Hold (80/100)",
+      "verification_score": 80,
+      "verification_blockers": [
+        "Missing Verified State-Matched Official Working Link / PDF",
+        "Missing Verified Apply/Last Date"
+      ]
     },
     {
       "id": "68e204d5747365",
@@ -5656,40 +5808,6 @@
       ]
     },
     {
-      "id": "3d27eb00ac7a00",
-      "slug": "crpf-paramedical-staff-recruitment-2027-notification-out-for-502-posts",
-      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
-      "category": "Latest Job",
-      "snippet": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online    Adda247",
-      "trend_score": 56,
-      "trend_heat": "⚡ Trending Now",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-      "fetched_epoch_ms": 1798898445855,
-      "published_at_ist": "02 Jan 2027, 03:30 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjUtZDE2cnBaQ1NGRENPenVfbmdsWjN0bFlMVHozeHE3NTUxUHlyQ2JwcFJYaTF6Q2NMM0tGb3JaRjF0RHV5X084NDdvaDFHTXc3LXMzRlVJT0JBUWtWbmxqNTU1MnBxQUNSLUp2Vm9sWUVybk5PT0FtbngtRjdxeWFCaU9Rdl9pMVVESEpn?oc=5",
-      "backup_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWNldDdRQ3hlbGNuMzdCQTNvT05yUXFER0RzZVB3aEdHMkNYMUllMU10cmZ5RURra0hOOVdPU3d0UmtFdGRQaEVGeGJCcmlBaVptemFnd2MwM0pmWFJBWHpTaVZJVkpUbUR4N3JFMGdlWUVHR2YwZVZySHpiOWluMmtIRnU?oc=5",
-      "keywords": [
-        "CRPF Paramedical Staff Recruitment 2027 Notification",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (80/100)",
-      "verification_score": 80,
-      "verification_blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
       "id": "92cdb9386ebfcb",
       "slug": "crpf-paramedical-staff-recruitment-2027-apply-online-for-502-si",
       "title": "CRPF Paramedical Staff Recruitment 2027 – Apply Online for 502 SI, ASI, HC & Constable Posts",
@@ -5704,9 +5822,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679062,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066639,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -5727,38 +5845,6 @@
       ]
     },
     {
-      "id": "aea0c4117c5d53",
-      "slug": "sjhifm-recruitment-2027-apply-online-for-3-research-assistant-research",
-      "title": "SJHIFM Recruitment 2027 – Apply Online for 3 Research Assistant, Research Coordinator Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Swarna Jayanti Haryana Institute for Fiscal Management (SJHIFM) has released Notification No. SJHIFM-2026/2969 for 3 vacancies, including Research Assistant and Research Coordinator (HQ) posts. Eligible candidates can apply online till 13 January 2027.",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679101,
-      "published_at_ist": "02 Jan 2027, 06:30 PM IST",
-      "sources": [
-        "FreeJobAlert"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
-      "backup_url": "",
-      "keywords": [
-        "SJHIFM Recruitment 2027 Apply Online for",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
       "id": "5b769ac9874983",
       "slug": "india-post-gds-result-2026-circle-wise-2nd-merit-list",
       "title": "India Post GDS Result 2026 : Circle Wise 2nd Merit List",
@@ -5773,9 +5859,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679077,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066656,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5806,9 +5892,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679076,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066655,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5839,9 +5925,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679075,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066654,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5872,9 +5958,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679073,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066652,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5905,9 +5991,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679072,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066651,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5938,9 +6024,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679071,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066650,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5971,9 +6057,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679070,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066649,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6004,9 +6090,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679069,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066648,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6037,9 +6123,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679068,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066647,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6070,9 +6156,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679067,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066646,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -6103,9 +6189,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679065,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066642,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -6135,9 +6221,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679064,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 09:04:26 PM IST",
+      "fetched_epoch_ms": 1798904066641,
+      "published_at_ist": "02 Jan 2027, 09:04 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -6146,70 +6232,6 @@
       "backup_url": "",
       "keywords": [
         "JKSSB Recruitment 2027 Apply Online for",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "be94545941d5ce",
-      "slug": "dpo-shamli-anganwadi-bharti-2027-apply-online-for-176-aww",
-      "title": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "DPO Shamli Anganwadi Bharti 2027 – Apply Online for 176 AWW & AWH Posts — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679063,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/dpo-shamli-anganwadi-bharti-2027/",
-      "backup_url": "",
-      "keywords": [
-        "DPO Shamli Anganwadi Bharti 2027 Apply",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "e8d6bbea745e24",
-      "slug": "krfb-recruitment-2027-apply-online-for-241-project-engineer-site",
-      "title": "KRFB Recruitment 2027 – Apply Online for 241 Project Engineer & Site Supervisor Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "KRFB Recruitment 2027 – Apply Online for 241 Project Engineer & Site Supervisor Posts — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
-      "fetched_epoch_ms": 1798901679060,
-      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/krfb-recruitment-2027/",
-      "backup_url": "",
-      "keywords": [
-        "KRFB Recruitment 2027 Apply Online for",
         "Latest Job 2027",
         "Govt Job"
       ],
