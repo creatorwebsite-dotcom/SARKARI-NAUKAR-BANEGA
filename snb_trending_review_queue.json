@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 05:04:38 PM IST",
+  "last_synced_ist": "2/1/2027, 5:33:32 pm IST",
   "last_synced_epoch_ms": 1798886371060,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 77,
+  "total_pending_review": 76,
   "added_this_run": 15,
   "remaining_unpublished_backlog": 3,
   "scan_stats": {
@@ -147,126 +147,6 @@
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF",
           "Missing Verified Stage/Release Date"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
-      }
-    },
-    {
-      "id": "rev_c5c52f318460abde",
-      "trend_hash": "c5c52f318460abde",
-      "slug": "jee-main-2027-scribe-registration-begins-for-pwd-pwbd-candidates-apply-by-january-4",
-      "title": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "National Testing Agency (NTA)",
-      "state": "All India",
-      "short_summary": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "December 30, 2026",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "13 January 2027",
-        "prelims_exam_date": "28 January 2027"
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": "Online (UPI / Debit Card / Credit Card / Net Banking)"
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-          "official_website": "https://jeemain.nta.nic.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://jeemain.nta.nic.in/",
-            "label": "jeemain.nta.nic.in",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
-            "label": "JEE Main Information Bulletin 2027",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          },
-          {
-            "url": "https://www.nta.gov.in/",
-            "label": "NTA Official Website",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
-            "label": "Click to Download",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 100,
-        "working_official_links_count": 3,
-        "verified_pdfs_count": 1,
-        "portals_crawled": [
-          "freejobalert.com"
-        ],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {
-          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
-          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
-          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
-        },
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 66,
-        "trend_date_display": "02 Jan 2027",
-        "verified_at_ist": "02 Jan 2027, 04:08:34 PM IST",
-        "verified_epoch_ms": 1798886314489,
-        "trace": [
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
-          "Harvested freejobalert.com (18831 chars, 4 official links extracted)",
-          "Double-Verification consensus: 0/3 fields cross/official-verified",
-          "Verified 3 working official links + 1 official PDFs",
-          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 90,
-        "stage2_blockers": [
-          "Missing Verified Age Limit & Relaxation"
         ],
         "stage2_audited_at_ist": "02 Jan 2027, 04:12:57 PM IST"
       }
