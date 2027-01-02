@@ -372,6 +372,14 @@
     "  background: #2563eb; border-color: #2563eb; color: #ffffff;",
     "  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #60a5fa;",
     "}",
+    ".sn-ah-lang-btn[data-lang=\"hi\"].sn-on {",
+    "  background: #ea6a12; border-color: #ea6a12; color: #ffffff;",
+    "  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #fb923c;",
+    "}",
+    ".sn-ah-lang-btn[data-lang=\"hinglish\"].sn-on {",
+    "  background: #16a34a; border-color: #16a34a; color: #ffffff;",
+    "  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #4ade80;",
+    "}",
     ".sn-ah-tool-grp { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }",
     ".sn-ah-tbtn {",
     "  border: 1.5px solid #cbd5e1; background: #eef2f6; color: #0f172a;",
@@ -1156,7 +1164,7 @@
   function prefetchTaosJson() {
     if (TAOS_DATA) return Promise.resolve(TAOS_DATA);
     if (TAOS_FETCHING) return TAOS_FETCHING;
-    TAOS_FETCHING = fetch("./aspirant_masterbook_50.json?v=81", { cache: "no-cache" })
+    TAOS_FETCHING = fetch("./aspirant_masterbook_50.json?v=82", { cache: "no-cache" })
       .then(function (res) { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
       .then(function (json) { TAOS_DATA = json; return json; })
       .catch(function (err) { TAOS_FETCHING = null; throw err; });
@@ -1559,7 +1567,7 @@
       +   '<div class="sn-ah-paper">'
       +     '<div class="sn-ah-lesson-pill">Lesson #' + baseLs.lessonNumber + ' / ' + data.lessons.length + ' \u2022 Two Aspirants, One Seat</div>'
       +     '<h1 class="sn-ah-lesson-h1">' + escHtml(ls.title) + '</h1>'
-      +     '<div class="sn-ah-dtip">\uD83D\uDCA1 Double-Tap ANY English word below to instantly view its Real Photo, Hinglish Meaning, Synonyms &amp; Antonyms!</div>'
+      +     '<div class="sn-ah-dtip">' + (TAOS_PREFS.lang === "hi" ? '\uD83D\uDCA1 \u0915\u093F\u0938\u0940 \u092D\u0940 \u0905\u0902\u0917\u094D\u0930\u0947\u091C\u093C\u0940 \u0936\u092C\u094D\u0926 \u092A\u0930 Double-Tap \u0915\u0930\u0915\u0947 \u0924\u0941\u0930\u0902\u0924 \u0909\u0938\u0915\u093E \u092B\u094B\u091F\u094B, \u0905\u0930\u094D\u0925 \u0914\u0930 \u0938\u092E\u093E\u0928\u093E\u0930\u094D\u0925\u0940 \u0936\u092C\u094D\u0926 \u0926\u0947\u0916\u0947\u0902!' : (TAOS_PREFS.lang === "hinglish" ? '\uD83D\uDCA1 Kisi bhi English word par Double-Tap karein \u2014 turant Real Photo, Hinglish Meaning, Synonyms &amp; Antonyms dekhein!' : '\uD83D\uDCA1 Double-Tap ANY English word below to instantly view its Real Photo, Hinglish Meaning, Synonyms &amp; Antonyms!')) + '</div>'
       +     '<div class="sn-ah-prose" style="font-size:' + TAOS_PREFS.fontSize + 'px;">'
       +       '<p><strong>' + L.hook + '</strong> ' + escHtml(ls.dopamineHook) + '</p>'
       +       '<p><strong>' + L.scene + '</strong> ' + escHtml(ls.story) + '</p>'
