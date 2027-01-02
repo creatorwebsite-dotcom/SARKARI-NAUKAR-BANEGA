@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 04:12:57 PM IST",
+  "last_synced_ist": "02 Jan 2027, 04:19:05 PM IST",
   "last_synced_epoch_ms": 1798886371060,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 83,
+  "total_pending_review": 82,
   "added_this_run": 15,
   "remaining_unpublished_backlog": 3,
   "scan_stats": {
@@ -775,9 +775,9 @@
         "stage2_audited": true,
         "stage2_score": 90,
         "stage2_blockers": [
-          "Missing Verified State-Matched Official Working Link / PDF"
+          "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 10:06:06 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:19:05 PM IST"
       }
     },
     {
@@ -868,107 +868,6 @@
       }
     },
     {
-      "id": "rev_f5c9bad90c4fdf2c",
-      "trend_hash": "f5c9bad90c4fdf2c",
-      "slug": "wb-police-recruitment-2027-notification-out-for-11-056-constable-lady-constable-posts-check-vaca",
-      "title": "WB Police recruitment 2027: Notification out for 11,056 constable & lady constable posts; check vacancy & other details",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Uttar Pradesh Police Recruitment and Promotion Board, Lucknow",
-      "state": "Uttar Pradesh",
-      "short_summary": "Uttar Pradesh Police Recruitment and Promotion Board, Lucknow has announced Direct Recruitment–2026 for 2954 Constable Civil Police and Constable Special Security Force posts.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "10 December 2026",
-        "apply_start_date": "11-12-2026",
-        "last_date": "10 January 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "2954",
-      "post_classifications": [
-        "Constable Civil Police (Male/Female)",
-        "Constable Special Security Force (Male)"
-      ],
-      "eligibility": [
-        "Class 12 from a board established by law in India, or a Government-recognised equivalent"
-      ],
-      "category_wise_fees": {
-        "general_ur": "Rs. 500",
-        "obc_ews": "Rs. 500",
-        "sc_st_pwbd_female": "Rs. 400",
-        "payment_mode": "Online"
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "18 years",
-        "maximum_age": "Men: under 22 years; Women: under 25 years",
-        "age_as_on": "01-07-2026",
-        "obc_relaxation": "5 years",
-        "sc_st_relaxation": "5 years",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [
-        "document scrutiny"
-      ],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 60,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "portals_crawled": [
-          "freejobalert.com"
-        ],
-        "portals_blocked": [],
-        "cross_verified_fields_count": 0,
-        "field_verification_badges": {
-          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
-          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
-          "total_posts": "SINGLE_PORTAL_EXTRACTED",
-          "fee:general_ur": "SINGLE_PORTAL_EXTRACTED",
-          "fee:obc_ews": "SINGLE_PORTAL_EXTRACTED",
-          "fee:sc_st_pwbd_female": "SINGLE_PORTAL_EXTRACTED",
-          "age:age_as_on": "SINGLE_PORTAL_EXTRACTED",
-          "age:obc_relaxation": "SINGLE_PORTAL_EXTRACTED"
-        },
-        "needs_manual_check": [
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 58,
-        "trend_date_display": "02 Jan 2027",
-        "verified_at_ist": "02 Jan 2027, 02:06:09 AM IST",
-        "verified_epoch_ms": 1798835769339,
-        "trace": [
-          "Hop0 crawled source (3 chars, 0 official links)",
-          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=wb)",
-          "Harvested freejobalert.com (27663 chars, 0 official links extracted)",
-          "Double-Verification consensus: 0/8 fields cross/official-verified",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
-        ],
-        "stage2_audited": true,
-        "stage2_score": 90,
-        "stage2_blockers": [
-          "Missing Verified State-Matched Official Working Link / PDF"
-        ],
-        "stage2_audited_at_ist": "02 Jan 2027, 08:18:22 AM IST"
-      }
-    },
-    {
       "id": "rev_791dc01a93bd3bdd",
       "trend_hash": "791dc01a93bd3bdd",
       "slug": "jkbose-12th-result-2026",
@@ -1029,7 +928,7 @@
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 08:18:22 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:19:05 PM IST"
       }
     },
     {
@@ -1113,12 +1012,13 @@
           "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
         ],
         "stage2_audited": true,
-        "stage2_score": 80,
+        "stage2_score": 70,
         "stage2_blockers": [
           "Missing Verified State-Matched Official Working Link / PDF",
-          "Missing Verified Apply/Last Date"
+          "Missing Verified Apply/Last Date",
+          "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 08:18:22 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:19:05 PM IST"
       }
     },
     {
@@ -1675,7 +1575,7 @@
         "stage2_blockers": [
           "Missing Verified Age Limit & Relaxation"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 06:17:21 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:19:05 PM IST"
       }
     },
     {
@@ -1832,7 +1732,7 @@
           "Missing Verified State-Matched Official Working Link / PDF",
           "Missing Verified Apply/Last Date"
         ],
-        "stage2_audited_at_ist": "02 Jan 2027, 04:17:21 AM IST"
+        "stage2_audited_at_ist": "02 Jan 2027, 04:19:05 PM IST"
       }
     },
     {
