@@ -5,21 +5,21 @@
   "retention_days": 2,
   "min_portal_score": 30,
   "high_priority_score": 50,
-  "last_synced_ist": "02 Jan 2027, 08:11:25 PM IST",
-  "last_synced_epoch_ms": 1798900790558,
+  "last_synced_ist": "02 Jan 2027, 08:25:54 PM IST",
+  "last_synced_epoch_ms": 1798901679139,
   "total_active_2day": 118,
   "permanently_deleted_older_than_2days": 0,
-  "permanently_deleted_below_score": 21,
-  "hidden_already_live_count": 27,
+  "permanently_deleted_below_score": 0,
+  "hidden_already_live_count": 12,
   "ui_bucket_counts": {
     "all": 118,
     "ready_100": 3,
-    "official_emp": 0,
-    "high_50": 52,
-    "portal_30": 38,
-    "manual_hold": 25
+    "official_emp": 22,
+    "high_50": 57,
+    "portal_30": 15,
+    "manual_hold": 21
   },
-  "portals_responded": "15/21",
+  "portals_responded": "18/21",
   "date_columns": [
     {
       "date_iso": "2027-01-02",
@@ -118,6 +118,727 @@
           "verification_score": 100
         },
         {
+          "id": "da56a0dbeec76c",
+          "slug": "office-of-the-collector-and-district-magistrate-dang-ahwa",
+          "title": "Office of the Collector and District Magistrate, Dang-Ahwa",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Office of the Collector and District Magistrate, Dang-Ahwa (Collector Office Dang-Ahwa) has released the notification for the post of District Project Officer. Eligible candidates can submit their offline applications till 25 January 2027. Further details are available at dangs.nic.in.",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 55,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679139,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News",
+            "FreeJobAlert"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://www.freejobalert.com/articles/collector-office-dang-ahwa-district-project-officer-recruitment-2027-3096108",
+          "backup_url": "",
+          "keywords": [
+            "Office of the Collector and District",
+            "Office of the Collector and District 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "4340c6efd9f62d",
+          "slug": "office-of-the-district-programme-officer-rampur",
+          "title": "Office of the District Programme Officer, Rampur",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Office of the District Programme Officer, ICDS, Prayagraj has published the Recruitment 2027 notification for 294 Anganwadi Sahayika posts. Online applications will be accepted till 22 January 2027. Eligible candidates can apply through the official website, upanganwadibharti.in.",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 55,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679138,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News",
+            "FreeJobAlert"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://www.freejobalert.com/articles/district-programme-officer-rampur-anganwadi-sahayika-recruitment-2027-3096104",
+          "backup_url": "https://www.freejobalert.com/articles/district-programme-officer-bahraich-anganwadi-recruitment-2027-3096102",
+          "keywords": [
+            "Office of the District Programme Officer",
+            "Office of the District Programme Officer 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "9c1fcef21e3622",
+          "slug": "latest-job-460e8ebb7b",
+          "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "केंद्रीय दत्तक संसाधन प्राधिकरण | विभिन्न पद | प्रतिनियुक्ति | 13/08/2025",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679136,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "59662ceefacfbb",
+          "slug": "latest-job-88a2f55db7",
+          "title": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण — वरिष्ठ सलाहकार (शहर बाढ़ प्रबंधन) — अनुबंध आधार पर",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण | वरिष्ठ सलाहकार (शहर बाढ़ प्रबंधन) | अनुबंध आधार पर | 08/08/2025",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679135,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "aeb99938cb2001",
+          "slug": "latest-job-5dfc0e15f0",
+          "title": "पदुच्चेरी सरकार, मुख्य सचिवालय — सहायक निदेशक — प्रतिनियुक्ति",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "पदुच्चेरी सरकार, मुख्य सचिवालय | सहायक निदेशक | प्रतिनियुक्ति | 06/08/2025",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679134,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "2671ff1fc1a78c",
+          "slug": "latest-job-e621f8bdb0",
+          "title": "विज्ञापन कैसे करें",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "विज्ञापन कैसे करें रेट कार्ड विज्ञापन कैसे करें — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679133,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "cd4d73523c79d8",
+          "slug": "latest-job-d4a29d0b79",
+          "title": "नई विज्ञापन नीति",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "नई विज्ञापन नीति — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679132,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "http://employmentnews.gov.in/writereaddata/Modified%20Policy%20Guidelines%20for%20Publication%20of%20Advertisement%20in%20Employment%20News%20and%20Rozgar%20Samachar.pdf",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "242f201085cde5",
+          "slug": "latest-job-18776933f4",
+          "title": "विज्ञापनदाताओं के लिए सूचना",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "विज्ञापनदाताओं के लिए सूचना — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679131,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "http://rojgarsamachar.gov.in/NewRS/advt_00.pdf",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "6ac082a84c2a25",
+          "slug": "latest-job-61074bde2c",
+          "title": "ग्लोबल साउथ की तीसरी आवाज़ शिखर सम्मेलन परिणाम और रोडमैप",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "ग्लोबल साउथ की तीसरी आवाज़ शिखर सम्मेलन परिणाम और रोडमैप — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679130,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Rojgar Samachar"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://rojgarsamachar.gov.in/NewRS/MoreContentNew.aspx?n=SpecialContent&k=60497",
+          "backup_url": "",
+          "keywords": [
+            "2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "469373f946f2d7",
+          "slug": "institute-of-liver-biliary-sciences",
+          "title": "Institute of Liver & Biliary Sciences",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Institute of Liver &amp; Biliary Sciences | Clinical Research Coordinator - 1 Vacancy | 07-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679129,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/ilbs-clinical-research-coordinator-recruitment-2027-3096110",
+          "backup_url": "",
+          "keywords": [
+            "Institute of Liver Biliary Sciences",
+            "Institute of Liver Biliary Sciences 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "57e164c5341250",
+          "slug": "office-of-the-controller-general-of-patents-designs-trade-marks",
+          "title": "Office of The Controller General of Patents, Designs & Trade Marks",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Office of The Controller General of Patents, Designs &amp; Trade Marks | Intern - 10 Vacancy | 15-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679128,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/cgpdtm-intern-recruitment-2027-3096106",
+          "backup_url": "",
+          "keywords": [
+            "Office of The Controller General of",
+            "Office of The Controller General of 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "8e7983c1c5ba1f",
+          "slug": "swarna-jayanti-haryana-institute-for-fiscal-management-research-assistan",
+          "title": "Swarna Jayanti Haryana Institute for Fiscal Management — Research Assistant, Research Coordinator (HQ)",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Swarna Jayanti Haryana Institute for Fiscal Management | Research Assistant, Research Coordinator (HQ) - 3 Vacancy | 13-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679127,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
+          "backup_url": "",
+          "keywords": [
+            "Swarna Jayanti Haryana Institute for Fiscal",
+            "Swarna Jayanti Haryana Institute for Fiscal 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "733ed9025e2667",
+          "slug": "uttar-pradesh-subordinate-services-selection-commission-combined-junior",
+          "title": "Uttar Pradesh Subordinate Services Selection Commission — Combined Junior Assistant (Graduate Level) Main Examination",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Uttar Pradesh Subordinate Services Selection Commission | Combined Junior Assistant (Graduate Level) Main Examination - 667 Vacancy | 08-02-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679126,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/upsssc-lower-pcs-recruitment-2027-3096082",
+          "backup_url": "",
+          "keywords": [
+            "Uttar Pradesh Subordinate Services Selection Commission",
+            "Uttar Pradesh Subordinate Services Selection Commission 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "34d42ea08f5bc4",
+          "slug": "acharya-n-g-ranga-agricultural-university",
+          "title": "Acharya N.G. Ranga Agricultural University",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Acharya N.G. Ranga Agricultural University | Senior Research Fellow - 1 Vacancy | 08-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679125,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/angrau-senior-research-fellow-recruitment-2027-3096086",
+          "backup_url": "",
+          "keywords": [
+            "Acharya N G Ranga Agricultural University",
+            "Acharya N G Ranga Agricultural University 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "5564fbd44f0810",
+          "slug": "education-recruitment-directorate-punjab-master-cadre-teacher-and-specia",
+          "title": "Education Recruitment Directorate Punjab — Master Cadre Teacher and Special Educator Teacher",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Education Recruitment Directorate Punjab | Master Cadre Teacher and Special Educator Teacher - 5051 Vacancy | 10-02-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679124,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/punjab-master-cadre-recruitment-2027-3096075",
+          "backup_url": "",
+          "keywords": [
+            "Education Recruitment Directorate Punjab Master Cadre",
+            "Education Recruitment Directorate Punjab Master Cadre 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "443aa76f9156e0",
+          "slug": "chhattisgarh-swami-vivekanand-technical-university-bhilai-assistant-prof",
+          "title": "Chhattisgarh Swami Vivekanand Technical University, Bhilai — Assistant Professor, Lecturer",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Chhattisgarh Swami Vivekanand Technical University, Bhilai | Assistant Professor, Lecturer - 44 Vacancy | 22-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679123,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/csvtu-recruitment-2026-assistant-professor-lecturer-3096073",
+          "backup_url": "",
+          "keywords": [
+            "Chhattisgarh Swami Vivekanand Technical University Bhilai",
+            "Chhattisgarh Swami Vivekanand Technical University Bhilai 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "26c71be0ce7350",
+          "slug": "all-india-institute-of-medical-sciences-bibinagar",
+          "title": "All India Institute of Medical Sciences, Bibinagar",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): All India Institute of Medical Sciences, Bibinagar | Yoga Spokesperson - 1 Vacancy | 16-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679122,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/aiims-bibinagar-yoga-spokesperson-recruitment-2027-3096071",
+          "backup_url": "",
+          "keywords": [
+            "All India Institute of Medical Sciences",
+            "All India Institute of Medical Sciences 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "9464536f87d0bc",
+          "slug": "office-of-the-cdm-pho-cum-district-mission-director-nabarangpur",
+          "title": "Office of the CDM & PHO cum District Mission Director, Nabarangpur",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Office of the CDM &amp; PHO cum District Mission Director, Nabarangpur | Peer Supporter - 2 Vacancy | 15-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679121,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/cdm-pho-peer-supporter-recruitment-2027-3096069",
+          "backup_url": "",
+          "keywords": [
+            "Office of the CDM PHO cum",
+            "Office of the CDM PHO cum 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "9697051acda98b",
+          "slug": "professor-jayashankar-telangana-agricultural-university",
+          "title": "Professor Jayashankar Telangana Agricultural University",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Professor Jayashankar Telangana Agricultural University | Teaching Associate - 1 Vacancy | 07-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679120,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-recruitment-2027-3096067",
+          "backup_url": "",
+          "keywords": [
+            "Professor Jayashankar Telangana Agricultural University",
+            "Professor Jayashankar Telangana Agricultural University 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "dc4ba5d6c32dcb",
+          "slug": "defence-research-and-development-laboratory-drdl-ministry-of-defence-con",
+          "title": "Defence Research and Development Laboratory (DRDL), Ministry of Defence — Consultant (Admin)",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Defence Research and Development Laboratory (DRDL), Ministry of Defence | Consultant (Admin) - 1 Vacancy | 24-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679119,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/drdl-consultant-admin-recruitment-2027-3096065",
+          "backup_url": "",
+          "keywords": [
+            "Defence Research and Development Laboratory DRDL",
+            "Defence Research and Development Laboratory DRDL 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "4931307e53bd76",
+          "slug": "assam-agricultural-university-it-expert-ite",
+          "title": "Assam Agricultural University — IT Expert (ITE)",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Assam Agricultural University | IT Expert (ITE) - 1 Vacancy | 18-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679118,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/aau-it-expert-ite-recruitment-2026-3096063",
+          "backup_url": "",
+          "keywords": [
+            "Assam Agricultural University IT Expert ITE",
+            "Assam Agricultural University IT Expert ITE 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
+          "id": "39e3a3be068611",
+          "slug": "indian-institute-of-technology-kanpur",
+          "title": "Indian Institute of Technology Kanpur",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "Employment News Weekly (FreeJobAlert): Indian Institute of Technology Kanpur | Project Associate - 1 Vacancy | 18-01-2027 | Get Details",
+          "source_tier": "employment_news",
+          "priority_tier": 1,
+          "trend_score": 43,
+          "trend_heat": "🏛️ Official Employment News (0-Limit)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679117,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "Employment News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://www.freejobalert.com/articles/iit-kanpur-project-associate-recruitment-2027-3096061",
+          "backup_url": "",
+          "keywords": [
+            "Indian Institute of Technology Kanpur",
+            "Indian Institute of Technology Kanpur 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "official_emp",
+          "ui_status_label": "Employment News / Rojgar Samachar"
+        },
+        {
           "id": "82af1bc325f7b4",
           "slug": "punjab-master-cadre-recruitment-2027-notification-out-apply-online-for",
           "title": "Punjab Master Cadre Recruitment 2027 Notification Out – Apply Online for 5,051 Posts",
@@ -187,14 +908,14 @@
           "source_tier": "job_portal",
           "priority_tier": 2,
           "trend_score": 67,
-          "trend_heat": "🔥 High Priority (50+ Search Viral)",
-          "google_search_trending": true,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790555,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679112,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep",
             "SarkariAlert"
@@ -220,14 +941,14 @@
           "source_tier": "job_portal",
           "priority_tier": 2,
           "trend_score": 67,
-          "trend_heat": "🔥 High Priority (50+ Search Viral)",
-          "google_search_trending": true,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790553,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679109,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "NaukriNama",
             "MajhiNaukri"
@@ -254,14 +975,14 @@
           "source_tier": "job_portal",
           "priority_tier": 2,
           "trend_score": 67,
-          "trend_heat": "🔥 High Priority (50+ Search Viral)",
-          "google_search_trending": true,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790548,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679106,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "GovtJobsPortal",
             "SarkariAlert"
@@ -426,6 +1147,42 @@
           "ui_status_label": "High Priority (66/100)"
         },
         {
+          "id": "715b8fe7073c5c",
+          "slug": "ppsc-assistant-professor-recruitment-2027-out-1091-vacancies-notificatio",
+          "title": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online",
+          "category": "Latest Job",
+          "snippet": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online    Adda247",
+          "trend_score": 66,
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+          "fetched_epoch_ms": 1798898445836,
+          "published_at_ist": "02 Jan 2027, 06:32 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTExhSFp0Y2xxVHVfSGxUMlRyMEttSmpCUWluSjUtNmRqdzZ0N2Z1TXEwOF9TUGw0eUlHb1RVZHhPWldPT0hlWHdoQXptejNfNmNib2lQTWc1Z2lqbjB2LXg1a1A4STJXc2xoRXVLOTJzaklpQUFiX25MQm9OSTdSd2lJaE9NVlhIbVNyOW9R?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "PPSC Assistant Professor Recruitment 2027 OUT",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 20,
+          "verification_blockers": [
+            "important_dates",
+            "eligibility",
+            "category_wise_fees",
+            "category_wise_age_limit"
+          ]
+        },
+        {
           "id": "2e8d8183d94d6a",
           "slug": "jee-main-2027-scribe-registration-begins-for-pwd-pwbd-candidates",
           "title": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
@@ -482,6 +1239,39 @@
           ],
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (66/100)"
+        },
+        {
+          "id": "caf54877b201b6",
+          "slug": "rrc-swr-sports-quota-recruitment-2027-apply-online-for-46",
+          "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
+          "category": "Latest Job",
+          "intent": "latest_job",
+          "snippet": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts — Official listing from GovtJobGuru",
+          "source_tier": "job_portal",
+          "priority_tier": 2,
+          "trend_score": 60,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-02",
+          "date_display": "02 Jan 2027",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679111,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+          "sources": [
+            "GovtJobGuru",
+            "JobRasta"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
+          "backup_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
+          "keywords": [
+            "RRC SWR Sports Quota Recruitment 2027",
+            "Latest Job 2027",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (60/100)"
         },
         {
           "id": "fbe32d9234ae49",
@@ -736,9 +1526,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790557,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679114,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "FreeJobAlert",
             "GovtJobGuru"
@@ -769,9 +1559,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790550,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679107,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "MajhiNaukri",
             "MahaSarkar"
@@ -886,14 +1676,14 @@
           "source_tier": "job_portal",
           "priority_tier": 2,
           "trend_score": 67,
-          "trend_heat": "🔥 High Priority (50+ Search Viral)",
-          "google_search_trending": true,
+          "trend_heat": "⚡ High Priority (50+)",
+          "google_search_trending": false,
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790551,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679108,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "MajhiNaukri",
             "SarkariAlert"
@@ -982,42 +1772,6 @@
             "important_dates",
             "total_posts",
             "official_links"
-          ]
-        },
-        {
-          "id": "715b8fe7073c5c",
-          "slug": "ppsc-assistant-professor-recruitment-2027-out-1091-vacancies-notificatio",
-          "title": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online",
-          "category": "Latest Job",
-          "snippet": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online    Adda247",
-          "trend_score": 66,
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-          "fetched_epoch_ms": 1798898445836,
-          "published_at_ist": "02 Jan 2027, 06:32 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTExhSFp0Y2xxVHVfSGxUMlRyMEttSmpCUWluSjUtNmRqdzZ0N2Z1TXEwOF9TUGw0eUlHb1RVZHhPWldPT0hlWHdoQXptejNfNmNib2lQTWc1Z2lqbjB2LXg1a1A4STJXc2xoRXVLOTJzaklpQUFiX25MQm9OSTdSd2lJaE9NVlhIbVNyOW9R?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "PPSC Assistant Professor Recruitment 2027 OUT",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (20/100)",
-          "verification_score": 20,
-          "verification_blockers": [
-            "important_dates",
-            "eligibility",
-            "category_wise_fees",
-            "category_wise_age_limit"
           ]
         },
         {
@@ -1171,9 +1925,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790475,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679062,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -1208,8 +1962,8 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790542,
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679101,
           "published_at_ist": "02 Jan 2027, 06:30 PM IST",
           "sources": [
             "FreeJobAlert"
@@ -1219,169 +1973,6 @@
           "backup_url": "",
           "keywords": [
             "SJHIFM Recruitment 2027 Apply Online for",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "bd3c47a24b4d31",
-          "slug": "cdri-technician-admit-card-2027-out-download-trade-test-hall",
-          "title": "CDRI Technician Admit Card 2027 Out - Download Trade Test Hall Ticket (Advt No. 10/2025)",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "CDRI has released the admit card for the Trade Test for Technician posts under Advertisement No. 10/2025. The download link is now live on the official website, cdri.res.in. Candidates who applied can open the link and download their Trade Test admit card. Below you will find an overview, the direct download link, the",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790541,
-          "published_at_ist": "02 Jan 2027, 06:19 PM IST",
-          "sources": [
-            "FreeJobAlert"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/cdri-technician-admit-card-2027-3096093",
-          "backup_url": "",
-          "keywords": [
-            "CDRI Technician Admit Card 2027 Out",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "7736a543873869",
-          "slug": "dvc-document-verification-list-2027-out-download-executive-trainee-manag",
-          "title": "DVC Document Verification List 2027 Out - Download Executive Trainee & Management Trainee PDF",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "Damodar Valley Corporation (DVC) has released the list of provisionally shortlisted candidates for Document Verification (DV) for Executive Trainees (ETs) in DVC and Management Trainees (MTs) in BPSCL, recruited through GATE-2025. DV will be held from 11-01-2027 to 22-01-2027 at DVC Towers, Kolkata, from 10:00 AM onwar",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790540,
-          "published_at_ist": "02 Jan 2027, 06:16 PM IST",
-          "sources": [
-            "FreeJobAlert"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/dvc-executive-trainee-document-verification-list-2027-3096092",
-          "backup_url": "",
-          "keywords": [
-            "DVC Document Verification List 2027 Out",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "679f653158c4cd",
-          "slug": "maharashtra-charity-commissioner-skill-test-result-2027-out-download-hig",
-          "title": "Maharashtra Charity Commissioner Skill Test Result 2027 Out - Download Higher & Lower Grade Stenographer PDF",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "The Office of the Charity Commissioner, Maharashtra State (Charity Commissioner Maharashtra) has declared the Stenographer Skill Test Result 2027 for the Stenographer (Higher Grade) and Stenographer (Lower Grade) direct recruitment under Advertisement 01/2025. The result was released on 01-01-2027 for the professional",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790539,
-          "published_at_ist": "02 Jan 2027, 06:13 PM IST",
-          "sources": [
-            "FreeJobAlert"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/maharashtra-charity-commissioner-stenographer-skill-test-result-2027-3096090",
-          "backup_url": "",
-          "keywords": [
-            "Maharashtra Charity Commissioner Skill Test Result",
-            "Maharashtra Charity Commissioner Skill Test Result 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "7bbbadc5fb947b",
-          "slug": "yadadri-ayush-revised-provisional-merit-list-2027-out-download-medical",
-          "title": "Yadadri AYUSH Revised Provisional Merit List 2027 Out - Download Medical Officer & Dietician PDF",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "Telangana Employment Assistance Mission (TEAM), Yadadri Bhuvanagiri District has released the Yadadri AYUSH Revised Provisional Merit List 2027 for the posts of AYUSH Medical Officer and AYUSH Dietician on an outsourcing basis. The posts belong to the Govt. AYUSH Public Health Programme, Yadadri Bhuvanagiri District. T",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790538,
-          "published_at_ist": "02 Jan 2027, 06:10 PM IST",
-          "sources": [
-            "FreeJobAlert"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/yadadri-ayush-medical-officer-revised-provisional-merit-list-2027-3096088",
-          "backup_url": "",
-          "keywords": [
-            "Yadadri AYUSH Revised Provisional Merit List",
-            "Yadadri AYUSH Revised Provisional Merit List 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "2ca33c2b4bcaac",
-          "slug": "kea-kreis-teacher-final-score-list-2027-out-download-rpc",
-          "title": "KEA KREIS Teacher Final Score List 2027 Out - Download RPC & KK Teachers Marks List PDF",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "The Karnataka Examination Authority (KEA) has released the final score list (final marks list) for the KREIS Teachers Recruitment Posts - Examination 2026-27. There are two lists, both released on 02-01-2027: one for the Kalyana Karnataka (KK) cadre and one for the Rest of Karnataka (RPC) cadre. Each list is sorted pos",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790537,
-          "published_at_ist": "02 Jan 2027, 06:09 PM IST",
-          "sources": [
-            "FreeJobAlert"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.freejobalert.com/articles/kea-kreis-teacher-diploma-drawing-teacher-final-score-list-2027-3096087",
-          "backup_url": "",
-          "keywords": [
-            "KEA KREIS Teacher Final Score List",
-            "KEA KREIS Teacher Final Score List 2027",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -1403,9 +1994,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790521,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679077,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1436,9 +2027,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790520,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679076,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1469,9 +2060,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790519,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679075,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1502,9 +2093,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790517,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679073,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1535,9 +2126,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790516,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679072,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1568,9 +2159,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790515,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679071,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1601,9 +2192,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790514,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679070,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1634,9 +2225,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790513,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679069,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1667,9 +2258,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790512,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679068,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1700,9 +2291,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790511,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679067,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "SarkariPrep"
           ],
@@ -1713,303 +2304,6 @@
             "RRB Paramedical Admit Card 2026 Out",
             "RRB Paramedical Admit Card 2026 Out 2027",
             "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "f5b2cfc673c81b",
-          "slug": "cbse-sarkari-result-10th-12th-2024",
-          "title": "CBSE Sarkari Result 10th, 12th 2024",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "CBSE Sarkari Result 10th, 12th 2024 — Official listing from SarkariNaukriExams",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790501,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "SarkariNaukriExams"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.sarkarinaukriexams.com/cbse-board-result",
-          "backup_url": "",
-          "keywords": [
-            "CBSE Sarkari Result 10th 12th 2024",
-            "CBSE Sarkari Result 10th 12th 2024 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "05db6a51a3e2bd",
-          "slug": "up-board-sarkari-result-2024-upmsp-class-10th-12th-sarkariresult",
-          "title": "UP Board Sarkari Result 2024 | UPMSP Class 10th, 12th SarkariResult",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "UP Board Sarkari Result 2024 | UPMSP Class 10th, 12th SarkariResult — Official listing from SarkariNaukriExams",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790500,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "SarkariNaukriExams"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.sarkarinaukriexams.com/up-board-class-10th-12th-exam-time-table",
-          "backup_url": "",
-          "keywords": [
-            "UP Board Sarkari Result 2024 UPMSP",
-            "UP Board Sarkari Result 2024 UPMSP 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "d8bb23b056f915",
-          "slug": "tata-steel-apprentice-admit-card-2024-snti-ta-exam-15",
-          "title": "Tata Steel Apprentice Admit Card 2024 (डाउनलोड लिंक जारी!), SNTI TA Exam 15 April 10th and ITI",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "Tata Steel Apprentice Admit Card 2024 (डाउनलोड लिंक जारी!), SNTI TA Exam 15 April 10th and ITI — Official listing from SarkariNaukriExams",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790499,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "SarkariNaukriExams"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.sarkarinaukriexams.com/tata-steel-apprentice-admit-card",
-          "backup_url": "",
-          "keywords": [
-            "Tata Steel Apprentice Admit Card 2024",
-            "Tata Steel Apprentice Admit Card 2024 2027",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "d86fa448b6b0a4",
-          "slug": "uppsc-topper-list-2023-up-pcs-topper-2021-22-final",
-          "title": "UPPSC Topper List 2023 | UP PCS Topper 2021-22 (Final Result Out!)",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "UPPSC Topper List 2023 | UP PCS Topper 2021-22 (Final Result Out!) — Official listing from SarkariNaukriExams",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790496,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "SarkariNaukriExams"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.sarkarinaukriexams.com/up-pcs-topper",
-          "backup_url": "",
-          "keywords": [
-            "UPPSC Topper List 2023 UP PCS",
-            "UPPSC Topper List 2023 UP PCS 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "2d08450f7bf716",
-          "slug": "rajasthan-bstc-result-2023",
-          "title": "Rajasthan BSTC Result 2023",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "Rajasthan BSTC Result 2023 — Official listing from SarkariNaukriExams",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790494,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "SarkariNaukriExams"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.sarkarinaukriexams.com/rajasthan-bstc-result",
-          "backup_url": "",
-          "keywords": [
-            "Rajasthan BSTC Result 2023",
-            "Rajasthan BSTC Result 2023 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "e00f7f325ee03c",
-          "slug": "ibps-clerk-result-ibps-crp-csa-xvi",
-          "title": "IBPS Clerk Result: IBPS मार्फत ‘लिपिक’ भरती पूर्व परीक्षा निकाल (CRP CSA-XVI)",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "IBPS Clerk Result: IBPS मार्फत ‘लिपिक’ भरती पूर्व परीक्षा निकाल (CRP CSA-XVI) — Official listing from MajhiNaukri",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790487,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "MajhiNaukri"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://majhinaukri.in/result/ibps-result/",
-          "backup_url": "",
-          "keywords": [
-            "IBPS Clerk Result IBPS CRP CSA-XVI",
-            "IBPS Clerk Result IBPS CRP CSA-XVI 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "12c84b471ed6d7",
-          "slug": "indian-air-force-agniveervayu-result-02-2027-phase-i",
-          "title": "Indian Air Force Agniveervayu Result: भारतीय हवाई दल अग्निवीरवायु इनटेक 02/2027 Phase I निकाल",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "Indian Air Force Agniveervayu Result: भारतीय हवाई दल अग्निवीरवायु इनटेक 02/2027 Phase I निकाल — Official listing from MajhiNaukri",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790486,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "MajhiNaukri"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://majhinaukri.in/result/indian-air-force-result/",
-          "backup_url": "",
-          "keywords": [
-            "Indian Air Force Agniveervayu Result 02",
-            "Indian Air Force Agniveervayu Result 02 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "5eca6d02e017dc",
-          "slug": "post-office-gds-result-2026-gds-ii",
-          "title": "[Post Office GDS Result 2026] भारतीय डाक विभाग-GDS मेगाभरती निकाल (यादी II)",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "[Post Office GDS Result 2026] भारतीय डाक विभाग-GDS मेगाभरती निकाल (यादी II) — Official listing from MahaNMK",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790484,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "MahaNMK"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://mahanmk.com/result/post-office-gds-result.html",
-          "backup_url": "",
-          "keywords": [
-            "Post Office GDS Result 2026 -GDS",
-            "Post Office GDS Result 2026 -GDS 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "e839d059ac2785",
-          "slug": "ssc-result-capf-2025",
-          "title": "[SSC Result] दिल्ली पोलीस & CAPF मधील सहाय्यक उपनिरीक्षक परीक्षा 2025",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "[SSC Result] दिल्ली पोलीस & CAPF मधील सहाय्यक उपनिरीक्षक परीक्षा 2025 — Official listing from MahaNMK",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790483,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "MahaNMK"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://mahanmk.com/result/ssc-exam-result.html",
-          "backup_url": "",
-          "keywords": [
-            "SSC Result CAPF 2025",
-            "SSC Result CAPF 2025 2027",
-            "Result 2027",
             "Govt Job"
           ],
           "ui_status_bucket": "portal_30",
@@ -2030,9 +2324,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790478,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679065,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2062,9 +2356,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790477,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679064,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2094,9 +2388,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790476,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679063,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2126,9 +2420,9 @@
           "in_last_2_hours": true,
           "date_iso": "2027-01-02",
           "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790473,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+          "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+          "fetched_epoch_ms": 1798901679060,
+          "published_at_ist": "02 Jan 2027, 08:24 PM IST",
           "sources": [
             "GovtJobGuru"
           ],
@@ -2137,301 +2431,6 @@
           "backup_url": "",
           "keywords": [
             "KRFB Recruitment 2027 Apply Online for",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "46c1dab6281812",
-          "slug": "ncl-trainee-hemm-operator-result-2026",
-          "title": "NCL Trainee HEMM Operator Result 2026",
-          "category": "Result",
-          "intent": "result",
-          "snippet": "NCL Trainee HEMM Operator Result 2026 — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790472,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/ncl-trainee-recruitment-2026/",
-          "backup_url": "",
-          "keywords": [
-            "NCL Trainee HEMM Operator Result 2026",
-            "NCL Trainee HEMM Operator Result 2026 2027",
-            "Result 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "0747c79769799a",
-          "slug": "pspcl-lineman-apprentice-exam-date-2027-out",
-          "title": "PSPCL Lineman Apprentice Exam Date 2027 Out",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "PSPCL Lineman Apprentice Exam Date 2027 Out — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790466,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
-          "backup_url": "",
-          "keywords": [
-            "PSPCL Lineman Apprentice Exam Date 2027",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "5f860adf6267bf",
-          "slug": "psssb-je-mechanical-admit-card-2026-out",
-          "title": "PSSSB JE Mechanical Admit Card 2026 Out",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "PSSSB JE Mechanical Admit Card 2026 Out — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790465,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/psssb-je-recruitment-2026/",
-          "backup_url": "",
-          "keywords": [
-            "PSSSB JE Mechanical Admit Card 2026",
-            "PSSSB JE Mechanical Admit Card 2026 2027",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "6862ee40d89e10",
-          "slug": "allahabad-high-court-private-secretary-stage-ii-admit-card-2026",
-          "title": "Allahabad High Court Private Secretary Stage II Admit Card 2026 Out",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "Allahabad High Court Private Secretary Stage II Admit Card 2026 Out — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790464,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/allahabad-high-court-private-secretary-recruitment-2026/",
-          "backup_url": "",
-          "keywords": [
-            "Allahabad High Court Private Secretary Stage",
-            "Allahabad High Court Private Secretary Stage 2027",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "7d70421061450a",
-          "slug": "jk-bank-po-admit-card-2026-out",
-          "title": "JK Bank PO Admit Card 2026 Out",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "JK Bank PO Admit Card 2026 Out — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790463,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/jk-bank-po-recruitment-2026/",
-          "backup_url": "",
-          "keywords": [
-            "JK Bank PO Admit Card 2026",
-            "JK Bank PO Admit Card 2026 2027",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "30c2911ffadc89",
-          "slug": "cisf-para-medical-staff-admit-card-2026-out",
-          "title": "CISF Para Medical Staff Admit Card 2026 Out",
-          "category": "Admit Card",
-          "intent": "admit_card",
-          "snippet": "CISF Para Medical Staff Admit Card 2026 Out — Official listing from GovtJobGuru",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790461,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobGuru"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://govtjobguru.in/jobs/cisf-para-medical-staff-recruitment-2026/",
-          "backup_url": "",
-          "keywords": [
-            "CISF Para Medical Staff Admit Card",
-            "CISF Para Medical Staff Admit Card 2027",
-            "Admit Card 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "701a28e85c47d4",
-          "slug": "pspcl-clerk-recruitment-2026-450-vacancies-apply-online",
-          "title": "PSPCL Clerk Recruitment 2026: 450 Vacancies, Apply Online",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "PSPCL Clerk Recruitment 2026: 450 Vacancies, Apply Online December 29, 2026 — Official listing from GovtJobsPortal",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790455,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobsPortal"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.govtjobsportal.in/2026/12/pspcl-clerk-recruitment-2026.html",
-          "backup_url": "",
-          "keywords": [
-            "PSPCL Clerk Recruitment 2026 450 Vacancies",
-            "PSPCL Clerk Recruitment 2026 450 Vacancies 2027",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "2464241b648f3f",
-          "slug": "eastern-railway-apprentice-recruitment-2027-for-3-304-posts-eligibility",
-          "title": "Eastern Railway Apprentice Recruitment 2027 for 3,304 Posts, Eligibility, Fee & Apply Online",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "Eastern Railway Apprentice Recruitment 2027 for 3,304 Posts, Eligibility, Fee & Apply Online — Official listing from GovtJobsPortal",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790453,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobsPortal"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.govtjobsportal.in/2026/12/eastern-railway-apprentice-recruitment-2027.html",
-          "backup_url": "",
-          "keywords": [
-            "Eastern Railway Apprentice Recruitment 2027 for",
-            "Latest Job 2027",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "portal_30",
-          "ui_status_label": "Active Portal (48/100)"
-        },
-        {
-          "id": "ebd9d9ef77c865",
-          "slug": "nscl-recruitment-2026-177-vacancies-eligibility-salary-apply",
-          "title": "NSCL Recruitment 2026: 177 Vacancies, Eligibility, Salary & Apply",
-          "category": "Latest Job",
-          "intent": "latest_job",
-          "snippet": "NSCL Recruitment 2026: 177 Vacancies, Eligibility, Salary & Apply — Official listing from GovtJobsPortal",
-          "source_tier": "job_portal",
-          "priority_tier": 3,
-          "trend_score": 48,
-          "trend_heat": "📈 Active Portal (30–49)",
-          "google_search_trending": false,
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-02",
-          "date_display": "02 Jan 2027",
-          "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-          "fetched_epoch_ms": 1798900790449,
-          "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-          "sources": [
-            "GovtJobsPortal"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://www.govtjobsportal.in/2026/12/nscl-recruitment-2026.html",
-          "backup_url": "",
-          "keywords": [
-            "NSCL Recruitment 2026 177 Vacancies Eligibility",
-            "NSCL Recruitment 2026 177 Vacancies Eligibility 2027",
             "Latest Job 2027",
             "Govt Job"
           ],
@@ -2475,6 +2474,40 @@
           ],
           "ui_status_bucket": "high_50",
           "ui_status_label": "High Priority (78/100)"
+        },
+        {
+          "id": "65ad707afad31a",
+          "slug": "mp-assistant-professor-recruitment-2027-notification-out-for-889-posts",
+          "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
+          "category": "Latest Job",
+          "snippet": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details    Jagran Josh",
+          "trend_score": 68,
+          "trend_heat": "📈 Active 24h",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449930,
+          "published_at_ist": "01 Jan 2027, 04:58 PM IST",
+          "sources": [
+            "News",
+            "Jagranjosh"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUm5HWlltNHlnejZWdmd6U3J2a3NfanBXVHVHUHhtSFlpMHBlWTYxTHRQcWNydmZWYUJuZXIxSnoteTlRWEt1R0piUzBYaUIzWHViTGo1MmdVU1RWb2JkM2Z0UHZ5MlR3TnE0OHViaGdacmZmSUlVRHdqaEV6dC16Z24yeUlfTm1PMWdvTUpEazR2dWs5aEw2N2I5ckl0TjJkZm1zUHl3R3JxN0Q0WEFabnU4TjZKa1d3QXd6QmJoRVBESFNMU1BJRGk0d1pFU1dtYWZmeUxWTGJack0wZzJXeWQtOWd4NDJmRk5ScE1zcUFUbERoQk9ZVDJkUdIBggJBVV95cUxQRDZWb0FILXllTlV2X0lFdHdFQTB2bEN1Uml1clpNZkdkbXh2NXdnd21VcTVJYjZJcWtmSl9ueF93YjFGWk5ISUZobGZkUE5wQnluSS1aenpqZFlJM3ZYdEpIdzlpYWlycXRTWDFuT01ZdXhacEx4bXBNSF84YXVkT3BFNjEzb0dTY3NnYnlnZndiM3F5THNxVVJsY21oWS1pbHlCUkVCeGVXV092NlM4emNVM0VzcVhfUG9EenYzZWRpQllGdjF1bWRMSVdFYWNqU3k2Yy1Ka0xkb01uMXJsam5nWVFucmlJcUdKaGhzMFNRN2Q0V1ZCUXlwX2ZBdXJ6Y0E?oc=5",
+          "backup_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTljNVktTk52bXpMT2NRQXZhNmJHZWZrQjVrRHV2SWFpcGRjUGcycTM3V0hfNmNwdWxqSzVmcFo3ZXB2aTNvVmhGTW5Qek9HMTJvaEhxTXpOUk1mdXhrT0FCc2FFeHcwdV9xdGJLMHcwTXVXVnIyTFBOWm1hSXAtNncxckV5bkRmWEtz?oc=5",
+          "keywords": [
+            "MP Assistant Professor Recruitment 2027 Notification",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (68/100)",
+          "verification_score": 90,
+          "verification_blockers": [
+            "Missing Verified Apply/Last Date"
+          ]
         },
         {
           "id": "d320881895cab7",
@@ -2893,6 +2926,76 @@
           "ui_status_label": "High Priority (66/100)"
         },
         {
+          "id": "d311673b5bb0ea",
+          "slug": "jkbose-class-12-result-2026-results-to-be-declared-on",
+          "title": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link",
+          "category": "Result",
+          "snippet": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link    Jagran Josh",
+          "trend_score": 66,
+          "trend_heat": "🔥 Super Hot (Last 2h)",
+          "in_last_2_hours": true,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
+          "fetched_epoch_ms": 1798812046548,
+          "published_at_ist": "01 Jan 2027, 06:45 PM IST",
+          "sources": [
+            "News"
+          ],
+          "sources_count": 1,
+          "primary_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDFmMHpqUl9kMGtHQllHblIwZzJJaExLWmxVZm1zb1ZFaVRWZGVCUGE1MUo2bTZRRzlMOHRxZzFNSGFpaXpvLWZwZU5GVmJPd3MwT1ZTN3IzZ3VEeFVtRHNUclhWUERTM2p1ZFV6Mk56TmtmalRRdDdUS3FiREZzZG5La1AySjFPNk5Za2NrU3IxRk44dUZVVU94bGNiWEN3TkNCMEN5bVZOa2lEUGJEcUZKeXZMT1JPNTF6RU9aa9IBxgFBVV95cUxPNEdmRkhSLXhRMGNqR21GV0NaaWlfNmhzT0xMYTBXMTZ0RmRETDI4ckFfcFhoRTJEOF9wdllDWGh0dW9VeUlLRWVSYnUyUzJxT0JtNnVCTVVrOF9iNG4yTmlEYmxZUEpBdk5oZldfTWlUUmVrUVV6VGNXSGc4WE9SZ2tEVVRWYlEtNkZTRjdzVmxhaHk1SGZweTFxLXpkc3JRMGZpZ25GTl9OX3c4cnExNElZTzNrVUpvcUptVEdLdlZpU2dWSEE?oc=5",
+          "backup_url": "",
+          "keywords": [
+            "JKBOSE Class 12 Result 2026 Results",
+            "JKBOSE Class 12 Result 2026 Results 2027",
+            "Result 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (66/100)",
+          "verification_score": 30,
+          "verification_blockers": [
+            "important_dates",
+            "official_links"
+          ]
+        },
+        {
+          "id": "8f6b2a1b48d2ee",
+          "slug": "hssc-recruitment-2027-11-317-vacancies-announced-across-9-notifications",
+          "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
+          "category": "Latest Job",
+          "snippet": "HSSC Recruitment 2027 notifications have been released for 11,317 posts on the official website. These posts include Group C, Haryana Roadways, TGT, Police SI and technical vacancies. Check complete ...",
+          "trend_score": 62,
+          "trend_heat": "📈 Active 24h",
+          "in_last_2_hours": false,
+          "date_iso": "2027-01-01",
+          "date_display": "01 Jan 2027",
+          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+          "fetched_epoch_ms": 1798826449932,
+          "published_at_ist": "01 Jan 2027, 10:26 AM IST",
+          "sources": [
+            "News",
+            "Jagranjosh"
+          ],
+          "sources_count": 2,
+          "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQWw2R0pIUFdzNi1vRVdNbTMyV3BvbXgyT09WUTdmZGd3QkNPUElzU2lpYkpieVdGQXJxUllWT3NvVWVHNFBsSFl1eHd3cG10b2ptYWNYbHFBY01Kc0JrZTg5TnJKUG9RV01PU0w5WVlZTE9Ea0dudXo5WTJTZHhLaHkwdDRBY1NFdVJHSmpNMHZncnU4SUtaNGZ2emVRRFF4b0xwSE5lLWRGQjAyV0FKTlZrVEVFRGVwZzVVZzQzQzZnR21MLVA0UXl5MlhIbXJXTnAtdkxZRVdhNVnSAeIBQVVfeXFMTkk4cHphbU1IS0drLUhNMEZmUkRsYUhUSkNIZ3pkcTJxZ3d1REtKNEQ1cGRPamhjdU5zX0gydC16dzNxUkRNWHM0Y2hTdlBYMDZ4TkoxRzZ3dDh3X2Zrc09wMEV2MUNiS3U5WmZSUkREOGEwN291UEF6dlE4aWtTTWs0d0w5dlB5S1RxdmQwZmVzTkk5QmFyYVZSSk1LdmxkU1k4Nm01ekhGMHNOSXZNT3FqZzZEV1RzMWphVVRkWWotV2gwM1dGVzJxY1RSN2JMMzVSUVdzWVZQdk0wbG9MdHRxZw?oc=5",
+          "backup_url": "https://www.jagranjosh.com/articles/hssc-recruitment-2027-11317-vacancies-announced-across-9-notifications-check-posts-and-details-1800021405-1",
+          "keywords": [
+            "HSSC Recruitment 2027 11 317 Vacancies",
+            "Latest Job 2027",
+            "Sarkari Result",
+            "Govt Job"
+          ],
+          "ui_status_bucket": "high_50",
+          "ui_status_label": "High Priority (62/100)",
+          "verification_score": 90,
+          "verification_blockers": [
+            "category_wise_fees",
+            "category_wise_age_limit"
+          ]
+        },
+        {
           "id": "d6d59c7cd715b8",
           "slug": "mcc-neet-pg-2026-round-3-counselling-registration-begins-for",
           "title": "MCC NEET PG 2026 round 3 counselling registration begins for MD, MS admissions; choice filling opens tomorrow",
@@ -3288,40 +3391,6 @@
           ]
         },
         {
-          "id": "65ad707afad31a",
-          "slug": "mp-assistant-professor-recruitment-2027-notification-out-for-889-posts",
-          "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
-          "category": "Latest Job",
-          "snippet": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details    Jagran Josh",
-          "trend_score": 68,
-          "trend_heat": "📈 Active 24h",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449930,
-          "published_at_ist": "01 Jan 2027, 04:58 PM IST",
-          "sources": [
-            "News",
-            "Jagranjosh"
-          ],
-          "sources_count": 2,
-          "primary_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUm5HWlltNHlnejZWdmd6U3J2a3NfanBXVHVHUHhtSFlpMHBlWTYxTHRQcWNydmZWYUJuZXIxSnoteTlRWEt1R0piUzBYaUIzWHViTGo1MmdVU1RWb2JkM2Z0UHZ5MlR3TnE0OHViaGdacmZmSUlVRHdqaEV6dC16Z24yeUlfTm1PMWdvTUpEazR2dWs5aEw2N2I5ckl0TjJkZm1zUHl3R3JxN0Q0WEFabnU4TjZKa1d3QXd6QmJoRVBESFNMU1BJRGk0d1pFU1dtYWZmeUxWTGJack0wZzJXeWQtOWd4NDJmRk5ScE1zcUFUbERoQk9ZVDJkUdIBggJBVV95cUxQRDZWb0FILXllTlV2X0lFdHdFQTB2bEN1Uml1clpNZkdkbXh2NXdnd21VcTVJYjZJcWtmSl9ueF93YjFGWk5ISUZobGZkUE5wQnluSS1aenpqZFlJM3ZYdEpIdzlpYWlycXRTWDFuT01ZdXhacEx4bXBNSF84YXVkT3BFNjEzb0dTY3NnYnlnZndiM3F5THNxVVJsY21oWS1pbHlCUkVCeGVXV092NlM4emNVM0VzcVhfUG9EenYzZWRpQllGdjF1bWRMSVdFYWNqU3k2Yy1Ka0xkb01uMXJsam5nWVFucmlJcUdKaGhzMFNRN2Q0V1ZCUXlwX2ZBdXJ6Y0E?oc=5",
-          "backup_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTljNVktTk52bXpMT2NRQXZhNmJHZWZrQjVrRHV2SWFpcGRjUGcycTM3V0hfNmNwdWxqSzVmcFo3ZXB2aTNvVmhGTW5Qek9HMTJvaEhxTXpOUk1mdXhrT0FCc2FFeHcwdV9xdGJLMHcwTXVXVnIyTFBOWm1hSXAtNncxckV5bkRmWEtz?oc=5",
-          "keywords": [
-            "MP Assistant Professor Recruitment 2027 Notification",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (90/100)",
-          "verification_score": 90,
-          "verification_blockers": [
-            "Missing Verified Apply/Last Date"
-          ]
-        },
-        {
           "id": "f1b8181f1cfd35",
           "slug": "ceed-uceed-admit-card-2027-released-download-and-exam-schedule",
           "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
@@ -3560,41 +3629,6 @@
           ]
         },
         {
-          "id": "d311673b5bb0ea",
-          "slug": "jkbose-class-12-result-2026-results-to-be-declared-on",
-          "title": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link",
-          "category": "Result",
-          "snippet": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link    Jagran Josh",
-          "trend_score": 66,
-          "trend_heat": "🔥 Super Hot (Last 2h)",
-          "in_last_2_hours": true,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
-          "fetched_epoch_ms": 1798812046548,
-          "published_at_ist": "01 Jan 2027, 06:45 PM IST",
-          "sources": [
-            "News"
-          ],
-          "sources_count": 1,
-          "primary_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDFmMHpqUl9kMGtHQllHblIwZzJJaExLWmxVZm1zb1ZFaVRWZGVCUGE1MUo2bTZRRzlMOHRxZzFNSGFpaXpvLWZwZU5GVmJPd3MwT1ZTN3IzZ3VEeFVtRHNUclhWUERTM2p1ZFV6Mk56TmtmalRRdDdUS3FiREZzZG5La1AySjFPNk5Za2NrU3IxRk44dUZVVU94bGNiWEN3TkNCMEN5bVZOa2lEUGJEcUZKeXZMT1JPNTF6RU9aa9IBxgFBVV95cUxPNEdmRkhSLXhRMGNqR21GV0NaaWlfNmhzT0xMYTBXMTZ0RmRETDI4ckFfcFhoRTJEOF9wdllDWGh0dW9VeUlLRWVSYnUyUzJxT0JtNnVCTVVrOF9iNG4yTmlEYmxZUEpBdk5oZldfTWlUUmVrUVV6VGNXSGc4WE9SZ2tEVVRWYlEtNkZTRjdzVmxhaHk1SGZweTFxLXpkc3JRMGZpZ25GTl9OX3c4cnExNElZTzNrVUpvcUptVEdLdlZpU2dWSEE?oc=5",
-          "backup_url": "",
-          "keywords": [
-            "JKBOSE Class 12 Result 2026 Results",
-            "JKBOSE Class 12 Result 2026 Results 2027",
-            "Result 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (30/100)",
-          "verification_score": 30,
-          "verification_blockers": [
-            "important_dates",
-            "official_links"
-          ]
-        },
-        {
           "id": "c74d3c39731708",
           "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket",
           "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
@@ -3627,41 +3661,6 @@
             "important_dates",
             "total_posts",
             "official_links"
-          ]
-        },
-        {
-          "id": "8f6b2a1b48d2ee",
-          "slug": "hssc-recruitment-2027-11-317-vacancies-announced-across-9-notifications",
-          "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
-          "category": "Latest Job",
-          "snippet": "HSSC Recruitment 2027 notifications have been released for 11,317 posts on the official website. These posts include Group C, Haryana Roadways, TGT, Police SI and technical vacancies. Check complete ...",
-          "trend_score": 62,
-          "trend_heat": "📈 Active 24h",
-          "in_last_2_hours": false,
-          "date_iso": "2027-01-01",
-          "date_display": "01 Jan 2027",
-          "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-          "fetched_epoch_ms": 1798826449932,
-          "published_at_ist": "01 Jan 2027, 10:26 AM IST",
-          "sources": [
-            "News",
-            "Jagranjosh"
-          ],
-          "sources_count": 2,
-          "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQWw2R0pIUFdzNi1vRVdNbTMyV3BvbXgyT09WUTdmZGd3QkNPUElzU2lpYkpieVdGQXJxUllWT3NvVWVHNFBsSFl1eHd3cG10b2ptYWNYbHFBY01Kc0JrZTg5TnJKUG9RV01PU0w5WVlZTE9Ea0dudXo5WTJTZHhLaHkwdDRBY1NFdVJHSmpNMHZncnU4SUtaNGZ2emVRRFF4b0xwSE5lLWRGQjAyV0FKTlZrVEVFRGVwZzVVZzQzQzZnR21MLVA0UXl5MlhIbXJXTnAtdkxZRVdhNVnSAeIBQVVfeXFMTkk4cHphbU1IS0drLUhNMEZmUkRsYUhUSkNIZ3pkcTJxZ3d1REtKNEQ1cGRPamhjdU5zX0gydC16dzNxUkRNWHM0Y2hTdlBYMDZ4TkoxRzZ3dDh3X2Zrc09wMEV2MUNiS3U5WmZSUkREOGEwN291UEF6dlE4aWtTTWs0d0w5dlB5S1RxdmQwZmVzTkk5QmFyYVZSSk1LdmxkU1k4Nm01ekhGMHNOSXZNT3FqZzZEV1RzMWphVVRkWWotV2gwM1dGVzJxY1RSN2JMMzVSUVdzWVZQdk0wbG9MdHRxZw?oc=5",
-          "backup_url": "https://www.jagranjosh.com/articles/hssc-recruitment-2027-11317-vacancies-announced-across-9-notifications-check-posts-and-details-1800021405-1",
-          "keywords": [
-            "HSSC Recruitment 2027 11 317 Vacancies",
-            "Latest Job 2027",
-            "Sarkari Result",
-            "Govt Job"
-          ],
-          "ui_status_bucket": "manual_hold",
-          "ui_status_label": "Manual Check Hold (90/100)",
-          "verification_score": 90,
-          "verification_blockers": [
-            "category_wise_fees",
-            "category_wise_age_limit"
           ]
         },
         {
@@ -3898,6 +3897,727 @@
       "verification_score": 100
     },
     {
+      "id": "da56a0dbeec76c",
+      "slug": "office-of-the-collector-and-district-magistrate-dang-ahwa",
+      "title": "Office of the Collector and District Magistrate, Dang-Ahwa",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Office of the Collector and District Magistrate, Dang-Ahwa (Collector Office Dang-Ahwa) has released the notification for the post of District Project Officer. Eligible candidates can submit their offline applications till 25 January 2027. Further details are available at dangs.nic.in.",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 55,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679139,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News",
+        "FreeJobAlert"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://www.freejobalert.com/articles/collector-office-dang-ahwa-district-project-officer-recruitment-2027-3096108",
+      "backup_url": "",
+      "keywords": [
+        "Office of the Collector and District",
+        "Office of the Collector and District 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "4340c6efd9f62d",
+      "slug": "office-of-the-district-programme-officer-rampur",
+      "title": "Office of the District Programme Officer, Rampur",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Office of the District Programme Officer, ICDS, Prayagraj has published the Recruitment 2027 notification for 294 Anganwadi Sahayika posts. Online applications will be accepted till 22 January 2027. Eligible candidates can apply through the official website, upanganwadibharti.in.",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 55,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679138,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News",
+        "FreeJobAlert"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://www.freejobalert.com/articles/district-programme-officer-rampur-anganwadi-sahayika-recruitment-2027-3096104",
+      "backup_url": "https://www.freejobalert.com/articles/district-programme-officer-bahraich-anganwadi-recruitment-2027-3096102",
+      "keywords": [
+        "Office of the District Programme Officer",
+        "Office of the District Programme Officer 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "9c1fcef21e3622",
+      "slug": "latest-job-460e8ebb7b",
+      "title": "केंद्रीय दत्तक संसाधन प्राधिकरण — विभिन्न पद — प्रतिनियुक्ति",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "केंद्रीय दत्तक संसाधन प्राधिकरण | विभिन्न पद | प्रतिनियुक्ति | 13/08/2025",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679136,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "59662ceefacfbb",
+      "slug": "latest-job-88a2f55db7",
+      "title": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण — वरिष्ठ सलाहकार (शहर बाढ़ प्रबंधन) — अनुबंध आधार पर",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण | वरिष्ठ सलाहकार (शहर बाढ़ प्रबंधन) | अनुबंध आधार पर | 08/08/2025",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679135,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "aeb99938cb2001",
+      "slug": "latest-job-5dfc0e15f0",
+      "title": "पदुच्चेरी सरकार, मुख्य सचिवालय — सहायक निदेशक — प्रतिनियुक्ति",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "पदुच्चेरी सरकार, मुख्य सचिवालय | सहायक निदेशक | प्रतिनियुक्ति | 06/08/2025",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679134,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "2671ff1fc1a78c",
+      "slug": "latest-job-e621f8bdb0",
+      "title": "विज्ञापन कैसे करें",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "विज्ञापन कैसे करें रेट कार्ड विज्ञापन कैसे करें — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679133,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://rojgarsamachar.gov.in/NewRS/Home.aspx",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "cd4d73523c79d8",
+      "slug": "latest-job-d4a29d0b79",
+      "title": "नई विज्ञापन नीति",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "नई विज्ञापन नीति — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679132,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "http://employmentnews.gov.in/writereaddata/Modified%20Policy%20Guidelines%20for%20Publication%20of%20Advertisement%20in%20Employment%20News%20and%20Rozgar%20Samachar.pdf",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "242f201085cde5",
+      "slug": "latest-job-18776933f4",
+      "title": "विज्ञापनदाताओं के लिए सूचना",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "विज्ञापनदाताओं के लिए सूचना — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679131,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "http://rojgarsamachar.gov.in/NewRS/advt_00.pdf",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "6ac082a84c2a25",
+      "slug": "latest-job-61074bde2c",
+      "title": "ग्लोबल साउथ की तीसरी आवाज़ शिखर सम्मेलन परिणाम और रोडमैप",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "ग्लोबल साउथ की तीसरी आवाज़ शिखर सम्मेलन परिणाम और रोडमैप — Official Rojgar Samachar (rojgarsamachar.gov.in)",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679130,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Rojgar Samachar"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://rojgarsamachar.gov.in/NewRS/MoreContentNew.aspx?n=SpecialContent&k=60497",
+      "backup_url": "",
+      "keywords": [
+        "2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "469373f946f2d7",
+      "slug": "institute-of-liver-biliary-sciences",
+      "title": "Institute of Liver & Biliary Sciences",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Institute of Liver &amp; Biliary Sciences | Clinical Research Coordinator - 1 Vacancy | 07-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679129,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/ilbs-clinical-research-coordinator-recruitment-2027-3096110",
+      "backup_url": "",
+      "keywords": [
+        "Institute of Liver Biliary Sciences",
+        "Institute of Liver Biliary Sciences 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "57e164c5341250",
+      "slug": "office-of-the-controller-general-of-patents-designs-trade-marks",
+      "title": "Office of The Controller General of Patents, Designs & Trade Marks",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Office of The Controller General of Patents, Designs &amp; Trade Marks | Intern - 10 Vacancy | 15-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679128,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/cgpdtm-intern-recruitment-2027-3096106",
+      "backup_url": "",
+      "keywords": [
+        "Office of The Controller General of",
+        "Office of The Controller General of 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "8e7983c1c5ba1f",
+      "slug": "swarna-jayanti-haryana-institute-for-fiscal-management-research-assistan",
+      "title": "Swarna Jayanti Haryana Institute for Fiscal Management — Research Assistant, Research Coordinator (HQ)",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Swarna Jayanti Haryana Institute for Fiscal Management | Research Assistant, Research Coordinator (HQ) - 3 Vacancy | 13-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679127,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2027-research-assistant-research-coordinator-3096095",
+      "backup_url": "",
+      "keywords": [
+        "Swarna Jayanti Haryana Institute for Fiscal",
+        "Swarna Jayanti Haryana Institute for Fiscal 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "733ed9025e2667",
+      "slug": "uttar-pradesh-subordinate-services-selection-commission-combined-junior",
+      "title": "Uttar Pradesh Subordinate Services Selection Commission — Combined Junior Assistant (Graduate Level) Main Examination",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Uttar Pradesh Subordinate Services Selection Commission | Combined Junior Assistant (Graduate Level) Main Examination - 667 Vacancy | 08-02-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679126,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/upsssc-lower-pcs-recruitment-2027-3096082",
+      "backup_url": "",
+      "keywords": [
+        "Uttar Pradesh Subordinate Services Selection Commission",
+        "Uttar Pradesh Subordinate Services Selection Commission 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "34d42ea08f5bc4",
+      "slug": "acharya-n-g-ranga-agricultural-university",
+      "title": "Acharya N.G. Ranga Agricultural University",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Acharya N.G. Ranga Agricultural University | Senior Research Fellow - 1 Vacancy | 08-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679125,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/angrau-senior-research-fellow-recruitment-2027-3096086",
+      "backup_url": "",
+      "keywords": [
+        "Acharya N G Ranga Agricultural University",
+        "Acharya N G Ranga Agricultural University 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "5564fbd44f0810",
+      "slug": "education-recruitment-directorate-punjab-master-cadre-teacher-and-specia",
+      "title": "Education Recruitment Directorate Punjab — Master Cadre Teacher and Special Educator Teacher",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Education Recruitment Directorate Punjab | Master Cadre Teacher and Special Educator Teacher - 5051 Vacancy | 10-02-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679124,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/punjab-master-cadre-recruitment-2027-3096075",
+      "backup_url": "",
+      "keywords": [
+        "Education Recruitment Directorate Punjab Master Cadre",
+        "Education Recruitment Directorate Punjab Master Cadre 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "443aa76f9156e0",
+      "slug": "chhattisgarh-swami-vivekanand-technical-university-bhilai-assistant-prof",
+      "title": "Chhattisgarh Swami Vivekanand Technical University, Bhilai — Assistant Professor, Lecturer",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Chhattisgarh Swami Vivekanand Technical University, Bhilai | Assistant Professor, Lecturer - 44 Vacancy | 22-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679123,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/csvtu-recruitment-2026-assistant-professor-lecturer-3096073",
+      "backup_url": "",
+      "keywords": [
+        "Chhattisgarh Swami Vivekanand Technical University Bhilai",
+        "Chhattisgarh Swami Vivekanand Technical University Bhilai 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "26c71be0ce7350",
+      "slug": "all-india-institute-of-medical-sciences-bibinagar",
+      "title": "All India Institute of Medical Sciences, Bibinagar",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): All India Institute of Medical Sciences, Bibinagar | Yoga Spokesperson - 1 Vacancy | 16-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679122,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/aiims-bibinagar-yoga-spokesperson-recruitment-2027-3096071",
+      "backup_url": "",
+      "keywords": [
+        "All India Institute of Medical Sciences",
+        "All India Institute of Medical Sciences 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "9464536f87d0bc",
+      "slug": "office-of-the-cdm-pho-cum-district-mission-director-nabarangpur",
+      "title": "Office of the CDM & PHO cum District Mission Director, Nabarangpur",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Office of the CDM &amp; PHO cum District Mission Director, Nabarangpur | Peer Supporter - 2 Vacancy | 15-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679121,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/cdm-pho-peer-supporter-recruitment-2027-3096069",
+      "backup_url": "",
+      "keywords": [
+        "Office of the CDM PHO cum",
+        "Office of the CDM PHO cum 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "9697051acda98b",
+      "slug": "professor-jayashankar-telangana-agricultural-university",
+      "title": "Professor Jayashankar Telangana Agricultural University",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Professor Jayashankar Telangana Agricultural University | Teaching Associate - 1 Vacancy | 07-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679120,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-recruitment-2027-3096067",
+      "backup_url": "",
+      "keywords": [
+        "Professor Jayashankar Telangana Agricultural University",
+        "Professor Jayashankar Telangana Agricultural University 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "dc4ba5d6c32dcb",
+      "slug": "defence-research-and-development-laboratory-drdl-ministry-of-defence-con",
+      "title": "Defence Research and Development Laboratory (DRDL), Ministry of Defence — Consultant (Admin)",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Defence Research and Development Laboratory (DRDL), Ministry of Defence | Consultant (Admin) - 1 Vacancy | 24-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679119,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/drdl-consultant-admin-recruitment-2027-3096065",
+      "backup_url": "",
+      "keywords": [
+        "Defence Research and Development Laboratory DRDL",
+        "Defence Research and Development Laboratory DRDL 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "4931307e53bd76",
+      "slug": "assam-agricultural-university-it-expert-ite",
+      "title": "Assam Agricultural University — IT Expert (ITE)",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Assam Agricultural University | IT Expert (ITE) - 1 Vacancy | 18-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679118,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/aau-it-expert-ite-recruitment-2026-3096063",
+      "backup_url": "",
+      "keywords": [
+        "Assam Agricultural University IT Expert ITE",
+        "Assam Agricultural University IT Expert ITE 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
+      "id": "39e3a3be068611",
+      "slug": "indian-institute-of-technology-kanpur",
+      "title": "Indian Institute of Technology Kanpur",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "Employment News Weekly (FreeJobAlert): Indian Institute of Technology Kanpur | Project Associate - 1 Vacancy | 18-01-2027 | Get Details",
+      "source_tier": "employment_news",
+      "priority_tier": 1,
+      "trend_score": 43,
+      "trend_heat": "🏛️ Official Employment News (0-Limit)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679117,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "Employment News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://www.freejobalert.com/articles/iit-kanpur-project-associate-recruitment-2027-3096061",
+      "backup_url": "",
+      "keywords": [
+        "Indian Institute of Technology Kanpur",
+        "Indian Institute of Technology Kanpur 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "official_emp",
+      "ui_status_label": "Employment News / Rojgar Samachar"
+    },
+    {
       "id": "82af1bc325f7b4",
       "slug": "punjab-master-cadre-recruitment-2027-notification-out-apply-online-for",
       "title": "Punjab Master Cadre Recruitment 2027 Notification Out – Apply Online for 5,051 Posts",
@@ -3967,14 +4687,14 @@
       "source_tier": "job_portal",
       "priority_tier": 2,
       "trend_score": 67,
-      "trend_heat": "🔥 High Priority (50+ Search Viral)",
-      "google_search_trending": true,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790555,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679112,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep",
         "SarkariAlert"
@@ -4000,14 +4720,14 @@
       "source_tier": "job_portal",
       "priority_tier": 2,
       "trend_score": 67,
-      "trend_heat": "🔥 High Priority (50+ Search Viral)",
-      "google_search_trending": true,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790553,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679109,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "NaukriNama",
         "MajhiNaukri"
@@ -4034,14 +4754,14 @@
       "source_tier": "job_portal",
       "priority_tier": 2,
       "trend_score": 67,
-      "trend_heat": "🔥 High Priority (50+ Search Viral)",
-      "google_search_trending": true,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790548,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679106,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "GovtJobsPortal",
         "SarkariAlert"
@@ -4206,6 +4926,42 @@
       "ui_status_label": "High Priority (66/100)"
     },
     {
+      "id": "715b8fe7073c5c",
+      "slug": "ppsc-assistant-professor-recruitment-2027-out-1091-vacancies-notificatio",
+      "title": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online",
+      "category": "Latest Job",
+      "snippet": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online    Adda247",
+      "trend_score": 66,
+      "trend_heat": "🔥 Super Hot (Last 2h)",
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
+      "fetched_epoch_ms": 1798898445836,
+      "published_at_ist": "02 Jan 2027, 06:32 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTExhSFp0Y2xxVHVfSGxUMlRyMEttSmpCUWluSjUtNmRqdzZ0N2Z1TXEwOF9TUGw0eUlHb1RVZHhPWldPT0hlWHdoQXptejNfNmNib2lQTWc1Z2lqbjB2LXg1a1A4STJXc2xoRXVLOTJzaklpQUFiX25MQm9OSTdSd2lJaE9NVlhIbVNyOW9R?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "PPSC Assistant Professor Recruitment 2027 OUT",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 20,
+      "verification_blockers": [
+        "important_dates",
+        "eligibility",
+        "category_wise_fees",
+        "category_wise_age_limit"
+      ]
+    },
+    {
       "id": "2e8d8183d94d6a",
       "slug": "jee-main-2027-scribe-registration-begins-for-pwd-pwbd-candidates",
       "title": "JEE Main 2027 Scribe Registration Begins for PwD, PwBD Candidates; Apply by January 4",
@@ -4262,6 +5018,39 @@
       ],
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (66/100)"
+    },
+    {
+      "id": "caf54877b201b6",
+      "slug": "rrc-swr-sports-quota-recruitment-2027-apply-online-for-46",
+      "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "snippet": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts — Official listing from GovtJobGuru",
+      "source_tier": "job_portal",
+      "priority_tier": 2,
+      "trend_score": 60,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-02",
+      "date_display": "02 Jan 2027",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679111,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
+      "sources": [
+        "GovtJobGuru",
+        "JobRasta"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://govtjobguru.in/jobs/rrc-swr-sports-quota-recruitment-2027/",
+      "backup_url": "https://jobrasta.com/rrc-swr-sports-quota-recruitment/",
+      "keywords": [
+        "RRC SWR Sports Quota Recruitment 2027",
+        "Latest Job 2027",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (60/100)"
     },
     {
       "id": "fbe32d9234ae49",
@@ -4516,9 +5305,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790557,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679114,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "FreeJobAlert",
         "GovtJobGuru"
@@ -4549,9 +5338,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790550,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679107,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "MajhiNaukri",
         "MahaSarkar"
@@ -4666,14 +5455,14 @@
       "source_tier": "job_portal",
       "priority_tier": 2,
       "trend_score": 67,
-      "trend_heat": "🔥 High Priority (50+ Search Viral)",
-      "google_search_trending": true,
+      "trend_heat": "⚡ High Priority (50+)",
+      "google_search_trending": false,
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790551,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679108,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "MajhiNaukri",
         "SarkariAlert"
@@ -4762,42 +5551,6 @@
         "important_dates",
         "total_posts",
         "official_links"
-      ]
-    },
-    {
-      "id": "715b8fe7073c5c",
-      "slug": "ppsc-assistant-professor-recruitment-2027-out-1091-vacancies-notificatio",
-      "title": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online",
-      "category": "Latest Job",
-      "snippet": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online    Adda247",
-      "trend_score": 66,
-      "trend_heat": "🔥 Super Hot (Last 2h)",
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 07:30:45 PM IST",
-      "fetched_epoch_ms": 1798898445836,
-      "published_at_ist": "02 Jan 2027, 06:32 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTExhSFp0Y2xxVHVfSGxUMlRyMEttSmpCUWluSjUtNmRqdzZ0N2Z1TXEwOF9TUGw0eUlHb1RVZHhPWldPT0hlWHdoQXptejNfNmNib2lQTWc1Z2lqbjB2LXg1a1A4STJXc2xoRXVLOTJzaklpQUFiX25MQm9OSTdSd2lJaE9NVlhIbVNyOW9R?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "PPSC Assistant Professor Recruitment 2027 OUT",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (20/100)",
-      "verification_score": 20,
-      "verification_blockers": [
-        "important_dates",
-        "eligibility",
-        "category_wise_fees",
-        "category_wise_age_limit"
       ]
     },
     {
@@ -4951,9 +5704,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790475,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679062,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -4988,8 +5741,8 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790542,
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679101,
       "published_at_ist": "02 Jan 2027, 06:30 PM IST",
       "sources": [
         "FreeJobAlert"
@@ -4999,169 +5752,6 @@
       "backup_url": "",
       "keywords": [
         "SJHIFM Recruitment 2027 Apply Online for",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "bd3c47a24b4d31",
-      "slug": "cdri-technician-admit-card-2027-out-download-trade-test-hall",
-      "title": "CDRI Technician Admit Card 2027 Out - Download Trade Test Hall Ticket (Advt No. 10/2025)",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "CDRI has released the admit card for the Trade Test for Technician posts under Advertisement No. 10/2025. The download link is now live on the official website, cdri.res.in. Candidates who applied can open the link and download their Trade Test admit card. Below you will find an overview, the direct download link, the",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790541,
-      "published_at_ist": "02 Jan 2027, 06:19 PM IST",
-      "sources": [
-        "FreeJobAlert"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/cdri-technician-admit-card-2027-3096093",
-      "backup_url": "",
-      "keywords": [
-        "CDRI Technician Admit Card 2027 Out",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "7736a543873869",
-      "slug": "dvc-document-verification-list-2027-out-download-executive-trainee-manag",
-      "title": "DVC Document Verification List 2027 Out - Download Executive Trainee & Management Trainee PDF",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "Damodar Valley Corporation (DVC) has released the list of provisionally shortlisted candidates for Document Verification (DV) for Executive Trainees (ETs) in DVC and Management Trainees (MTs) in BPSCL, recruited through GATE-2025. DV will be held from 11-01-2027 to 22-01-2027 at DVC Towers, Kolkata, from 10:00 AM onwar",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790540,
-      "published_at_ist": "02 Jan 2027, 06:16 PM IST",
-      "sources": [
-        "FreeJobAlert"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/dvc-executive-trainee-document-verification-list-2027-3096092",
-      "backup_url": "",
-      "keywords": [
-        "DVC Document Verification List 2027 Out",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "679f653158c4cd",
-      "slug": "maharashtra-charity-commissioner-skill-test-result-2027-out-download-hig",
-      "title": "Maharashtra Charity Commissioner Skill Test Result 2027 Out - Download Higher & Lower Grade Stenographer PDF",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "The Office of the Charity Commissioner, Maharashtra State (Charity Commissioner Maharashtra) has declared the Stenographer Skill Test Result 2027 for the Stenographer (Higher Grade) and Stenographer (Lower Grade) direct recruitment under Advertisement 01/2025. The result was released on 01-01-2027 for the professional",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790539,
-      "published_at_ist": "02 Jan 2027, 06:13 PM IST",
-      "sources": [
-        "FreeJobAlert"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/maharashtra-charity-commissioner-stenographer-skill-test-result-2027-3096090",
-      "backup_url": "",
-      "keywords": [
-        "Maharashtra Charity Commissioner Skill Test Result",
-        "Maharashtra Charity Commissioner Skill Test Result 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "7bbbadc5fb947b",
-      "slug": "yadadri-ayush-revised-provisional-merit-list-2027-out-download-medical",
-      "title": "Yadadri AYUSH Revised Provisional Merit List 2027 Out - Download Medical Officer & Dietician PDF",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "Telangana Employment Assistance Mission (TEAM), Yadadri Bhuvanagiri District has released the Yadadri AYUSH Revised Provisional Merit List 2027 for the posts of AYUSH Medical Officer and AYUSH Dietician on an outsourcing basis. The posts belong to the Govt. AYUSH Public Health Programme, Yadadri Bhuvanagiri District. T",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790538,
-      "published_at_ist": "02 Jan 2027, 06:10 PM IST",
-      "sources": [
-        "FreeJobAlert"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/yadadri-ayush-medical-officer-revised-provisional-merit-list-2027-3096088",
-      "backup_url": "",
-      "keywords": [
-        "Yadadri AYUSH Revised Provisional Merit List",
-        "Yadadri AYUSH Revised Provisional Merit List 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "2ca33c2b4bcaac",
-      "slug": "kea-kreis-teacher-final-score-list-2027-out-download-rpc",
-      "title": "KEA KREIS Teacher Final Score List 2027 Out - Download RPC & KK Teachers Marks List PDF",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "The Karnataka Examination Authority (KEA) has released the final score list (final marks list) for the KREIS Teachers Recruitment Posts - Examination 2026-27. There are two lists, both released on 02-01-2027: one for the Kalyana Karnataka (KK) cadre and one for the Rest of Karnataka (RPC) cadre. Each list is sorted pos",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790537,
-      "published_at_ist": "02 Jan 2027, 06:09 PM IST",
-      "sources": [
-        "FreeJobAlert"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.freejobalert.com/articles/kea-kreis-teacher-diploma-drawing-teacher-final-score-list-2027-3096087",
-      "backup_url": "",
-      "keywords": [
-        "KEA KREIS Teacher Final Score List",
-        "KEA KREIS Teacher Final Score List 2027",
         "Latest Job 2027",
         "Govt Job"
       ],
@@ -5183,9 +5773,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790521,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679077,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5216,9 +5806,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790520,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679076,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5249,9 +5839,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790519,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679075,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5282,9 +5872,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790517,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679073,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5315,9 +5905,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790516,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679072,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5348,9 +5938,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790515,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679071,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5381,9 +5971,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790514,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679070,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5414,9 +6004,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790513,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679069,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5447,9 +6037,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790512,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679068,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5480,9 +6070,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790511,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679067,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "SarkariPrep"
       ],
@@ -5493,303 +6083,6 @@
         "RRB Paramedical Admit Card 2026 Out",
         "RRB Paramedical Admit Card 2026 Out 2027",
         "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "f5b2cfc673c81b",
-      "slug": "cbse-sarkari-result-10th-12th-2024",
-      "title": "CBSE Sarkari Result 10th, 12th 2024",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "CBSE Sarkari Result 10th, 12th 2024 — Official listing from SarkariNaukriExams",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790501,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "SarkariNaukriExams"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.sarkarinaukriexams.com/cbse-board-result",
-      "backup_url": "",
-      "keywords": [
-        "CBSE Sarkari Result 10th 12th 2024",
-        "CBSE Sarkari Result 10th 12th 2024 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "05db6a51a3e2bd",
-      "slug": "up-board-sarkari-result-2024-upmsp-class-10th-12th-sarkariresult",
-      "title": "UP Board Sarkari Result 2024 | UPMSP Class 10th, 12th SarkariResult",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "UP Board Sarkari Result 2024 | UPMSP Class 10th, 12th SarkariResult — Official listing from SarkariNaukriExams",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790500,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "SarkariNaukriExams"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.sarkarinaukriexams.com/up-board-class-10th-12th-exam-time-table",
-      "backup_url": "",
-      "keywords": [
-        "UP Board Sarkari Result 2024 UPMSP",
-        "UP Board Sarkari Result 2024 UPMSP 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "d8bb23b056f915",
-      "slug": "tata-steel-apprentice-admit-card-2024-snti-ta-exam-15",
-      "title": "Tata Steel Apprentice Admit Card 2024 (डाउनलोड लिंक जारी!), SNTI TA Exam 15 April 10th and ITI",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "Tata Steel Apprentice Admit Card 2024 (डाउनलोड लिंक जारी!), SNTI TA Exam 15 April 10th and ITI — Official listing from SarkariNaukriExams",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790499,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "SarkariNaukriExams"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.sarkarinaukriexams.com/tata-steel-apprentice-admit-card",
-      "backup_url": "",
-      "keywords": [
-        "Tata Steel Apprentice Admit Card 2024",
-        "Tata Steel Apprentice Admit Card 2024 2027",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "d86fa448b6b0a4",
-      "slug": "uppsc-topper-list-2023-up-pcs-topper-2021-22-final",
-      "title": "UPPSC Topper List 2023 | UP PCS Topper 2021-22 (Final Result Out!)",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "UPPSC Topper List 2023 | UP PCS Topper 2021-22 (Final Result Out!) — Official listing from SarkariNaukriExams",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790496,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "SarkariNaukriExams"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.sarkarinaukriexams.com/up-pcs-topper",
-      "backup_url": "",
-      "keywords": [
-        "UPPSC Topper List 2023 UP PCS",
-        "UPPSC Topper List 2023 UP PCS 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "2d08450f7bf716",
-      "slug": "rajasthan-bstc-result-2023",
-      "title": "Rajasthan BSTC Result 2023",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "Rajasthan BSTC Result 2023 — Official listing from SarkariNaukriExams",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790494,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "SarkariNaukriExams"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.sarkarinaukriexams.com/rajasthan-bstc-result",
-      "backup_url": "",
-      "keywords": [
-        "Rajasthan BSTC Result 2023",
-        "Rajasthan BSTC Result 2023 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "e00f7f325ee03c",
-      "slug": "ibps-clerk-result-ibps-crp-csa-xvi",
-      "title": "IBPS Clerk Result: IBPS मार्फत ‘लिपिक’ भरती पूर्व परीक्षा निकाल (CRP CSA-XVI)",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "IBPS Clerk Result: IBPS मार्फत ‘लिपिक’ भरती पूर्व परीक्षा निकाल (CRP CSA-XVI) — Official listing from MajhiNaukri",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790487,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "MajhiNaukri"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://majhinaukri.in/result/ibps-result/",
-      "backup_url": "",
-      "keywords": [
-        "IBPS Clerk Result IBPS CRP CSA-XVI",
-        "IBPS Clerk Result IBPS CRP CSA-XVI 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "12c84b471ed6d7",
-      "slug": "indian-air-force-agniveervayu-result-02-2027-phase-i",
-      "title": "Indian Air Force Agniveervayu Result: भारतीय हवाई दल अग्निवीरवायु इनटेक 02/2027 Phase I निकाल",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "Indian Air Force Agniveervayu Result: भारतीय हवाई दल अग्निवीरवायु इनटेक 02/2027 Phase I निकाल — Official listing from MajhiNaukri",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790486,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "MajhiNaukri"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://majhinaukri.in/result/indian-air-force-result/",
-      "backup_url": "",
-      "keywords": [
-        "Indian Air Force Agniveervayu Result 02",
-        "Indian Air Force Agniveervayu Result 02 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "5eca6d02e017dc",
-      "slug": "post-office-gds-result-2026-gds-ii",
-      "title": "[Post Office GDS Result 2026] भारतीय डाक विभाग-GDS मेगाभरती निकाल (यादी II)",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "[Post Office GDS Result 2026] भारतीय डाक विभाग-GDS मेगाभरती निकाल (यादी II) — Official listing from MahaNMK",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790484,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "MahaNMK"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://mahanmk.com/result/post-office-gds-result.html",
-      "backup_url": "",
-      "keywords": [
-        "Post Office GDS Result 2026 -GDS",
-        "Post Office GDS Result 2026 -GDS 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "e839d059ac2785",
-      "slug": "ssc-result-capf-2025",
-      "title": "[SSC Result] दिल्ली पोलीस & CAPF मधील सहाय्यक उपनिरीक्षक परीक्षा 2025",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "[SSC Result] दिल्ली पोलीस & CAPF मधील सहाय्यक उपनिरीक्षक परीक्षा 2025 — Official listing from MahaNMK",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790483,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "MahaNMK"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://mahanmk.com/result/ssc-exam-result.html",
-      "backup_url": "",
-      "keywords": [
-        "SSC Result CAPF 2025",
-        "SSC Result CAPF 2025 2027",
-        "Result 2027",
         "Govt Job"
       ],
       "ui_status_bucket": "portal_30",
@@ -5810,9 +6103,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790478,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679065,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -5842,9 +6135,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790477,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679064,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -5874,9 +6167,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790476,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679063,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -5906,9 +6199,9 @@
       "in_last_2_hours": true,
       "date_iso": "2027-01-02",
       "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790473,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
+      "fetched_at_ist": "02 Jan 2027, 08:24:39 PM IST",
+      "fetched_epoch_ms": 1798901679060,
+      "published_at_ist": "02 Jan 2027, 08:24 PM IST",
       "sources": [
         "GovtJobGuru"
       ],
@@ -5917,301 +6210,6 @@
       "backup_url": "",
       "keywords": [
         "KRFB Recruitment 2027 Apply Online for",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "46c1dab6281812",
-      "slug": "ncl-trainee-hemm-operator-result-2026",
-      "title": "NCL Trainee HEMM Operator Result 2026",
-      "category": "Result",
-      "intent": "result",
-      "snippet": "NCL Trainee HEMM Operator Result 2026 — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790472,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/ncl-trainee-recruitment-2026/",
-      "backup_url": "",
-      "keywords": [
-        "NCL Trainee HEMM Operator Result 2026",
-        "NCL Trainee HEMM Operator Result 2026 2027",
-        "Result 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "0747c79769799a",
-      "slug": "pspcl-lineman-apprentice-exam-date-2027-out",
-      "title": "PSPCL Lineman Apprentice Exam Date 2027 Out",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "PSPCL Lineman Apprentice Exam Date 2027 Out — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790466,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
-      "backup_url": "",
-      "keywords": [
-        "PSPCL Lineman Apprentice Exam Date 2027",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "5f860adf6267bf",
-      "slug": "psssb-je-mechanical-admit-card-2026-out",
-      "title": "PSSSB JE Mechanical Admit Card 2026 Out",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "PSSSB JE Mechanical Admit Card 2026 Out — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790465,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/psssb-je-recruitment-2026/",
-      "backup_url": "",
-      "keywords": [
-        "PSSSB JE Mechanical Admit Card 2026",
-        "PSSSB JE Mechanical Admit Card 2026 2027",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "6862ee40d89e10",
-      "slug": "allahabad-high-court-private-secretary-stage-ii-admit-card-2026",
-      "title": "Allahabad High Court Private Secretary Stage II Admit Card 2026 Out",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "Allahabad High Court Private Secretary Stage II Admit Card 2026 Out — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790464,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/allahabad-high-court-private-secretary-recruitment-2026/",
-      "backup_url": "",
-      "keywords": [
-        "Allahabad High Court Private Secretary Stage",
-        "Allahabad High Court Private Secretary Stage 2027",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "7d70421061450a",
-      "slug": "jk-bank-po-admit-card-2026-out",
-      "title": "JK Bank PO Admit Card 2026 Out",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "JK Bank PO Admit Card 2026 Out — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790463,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/jk-bank-po-recruitment-2026/",
-      "backup_url": "",
-      "keywords": [
-        "JK Bank PO Admit Card 2026",
-        "JK Bank PO Admit Card 2026 2027",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "30c2911ffadc89",
-      "slug": "cisf-para-medical-staff-admit-card-2026-out",
-      "title": "CISF Para Medical Staff Admit Card 2026 Out",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "snippet": "CISF Para Medical Staff Admit Card 2026 Out — Official listing from GovtJobGuru",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790461,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobGuru"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://govtjobguru.in/jobs/cisf-para-medical-staff-recruitment-2026/",
-      "backup_url": "",
-      "keywords": [
-        "CISF Para Medical Staff Admit Card",
-        "CISF Para Medical Staff Admit Card 2027",
-        "Admit Card 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "701a28e85c47d4",
-      "slug": "pspcl-clerk-recruitment-2026-450-vacancies-apply-online",
-      "title": "PSPCL Clerk Recruitment 2026: 450 Vacancies, Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "PSPCL Clerk Recruitment 2026: 450 Vacancies, Apply Online December 29, 2026 — Official listing from GovtJobsPortal",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790455,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobsPortal"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.govtjobsportal.in/2026/12/pspcl-clerk-recruitment-2026.html",
-      "backup_url": "",
-      "keywords": [
-        "PSPCL Clerk Recruitment 2026 450 Vacancies",
-        "PSPCL Clerk Recruitment 2026 450 Vacancies 2027",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "2464241b648f3f",
-      "slug": "eastern-railway-apprentice-recruitment-2027-for-3-304-posts-eligibility",
-      "title": "Eastern Railway Apprentice Recruitment 2027 for 3,304 Posts, Eligibility, Fee & Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "Eastern Railway Apprentice Recruitment 2027 for 3,304 Posts, Eligibility, Fee & Apply Online — Official listing from GovtJobsPortal",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790453,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobsPortal"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.govtjobsportal.in/2026/12/eastern-railway-apprentice-recruitment-2027.html",
-      "backup_url": "",
-      "keywords": [
-        "Eastern Railway Apprentice Recruitment 2027 for",
-        "Latest Job 2027",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "portal_30",
-      "ui_status_label": "Active Portal (48/100)"
-    },
-    {
-      "id": "ebd9d9ef77c865",
-      "slug": "nscl-recruitment-2026-177-vacancies-eligibility-salary-apply",
-      "title": "NSCL Recruitment 2026: 177 Vacancies, Eligibility, Salary & Apply",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "snippet": "NSCL Recruitment 2026: 177 Vacancies, Eligibility, Salary & Apply — Official listing from GovtJobsPortal",
-      "source_tier": "job_portal",
-      "priority_tier": 3,
-      "trend_score": 48,
-      "trend_heat": "📈 Active Portal (30–49)",
-      "google_search_trending": false,
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-02",
-      "date_display": "02 Jan 2027",
-      "fetched_at_ist": "02 Jan 2027, 08:09:50 PM IST",
-      "fetched_epoch_ms": 1798900790449,
-      "published_at_ist": "02 Jan 2027, 08:09 PM IST",
-      "sources": [
-        "GovtJobsPortal"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://www.govtjobsportal.in/2026/12/nscl-recruitment-2026.html",
-      "backup_url": "",
-      "keywords": [
-        "NSCL Recruitment 2026 177 Vacancies Eligibility",
-        "NSCL Recruitment 2026 177 Vacancies Eligibility 2027",
         "Latest Job 2027",
         "Govt Job"
       ],
@@ -6247,6 +6245,40 @@
       ],
       "ui_status_bucket": "high_50",
       "ui_status_label": "High Priority (78/100)"
+    },
+    {
+      "id": "65ad707afad31a",
+      "slug": "mp-assistant-professor-recruitment-2027-notification-out-for-889-posts",
+      "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
+      "category": "Latest Job",
+      "snippet": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details    Jagran Josh",
+      "trend_score": 68,
+      "trend_heat": "📈 Active 24h",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449930,
+      "published_at_ist": "01 Jan 2027, 04:58 PM IST",
+      "sources": [
+        "News",
+        "Jagranjosh"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUm5HWlltNHlnejZWdmd6U3J2a3NfanBXVHVHUHhtSFlpMHBlWTYxTHRQcWNydmZWYUJuZXIxSnoteTlRWEt1R0piUzBYaUIzWHViTGo1MmdVU1RWb2JkM2Z0UHZ5MlR3TnE0OHViaGdacmZmSUlVRHdqaEV6dC16Z24yeUlfTm1PMWdvTUpEazR2dWs5aEw2N2I5ckl0TjJkZm1zUHl3R3JxN0Q0WEFabnU4TjZKa1d3QXd6QmJoRVBESFNMU1BJRGk0d1pFU1dtYWZmeUxWTGJack0wZzJXeWQtOWd4NDJmRk5ScE1zcUFUbERoQk9ZVDJkUdIBggJBVV95cUxQRDZWb0FILXllTlV2X0lFdHdFQTB2bEN1Uml1clpNZkdkbXh2NXdnd21VcTVJYjZJcWtmSl9ueF93YjFGWk5ISUZobGZkUE5wQnluSS1aenpqZFlJM3ZYdEpIdzlpYWlycXRTWDFuT01ZdXhacEx4bXBNSF84YXVkT3BFNjEzb0dTY3NnYnlnZndiM3F5THNxVVJsY21oWS1pbHlCUkVCeGVXV092NlM4emNVM0VzcVhfUG9EenYzZWRpQllGdjF1bWRMSVdFYWNqU3k2Yy1Ka0xkb01uMXJsam5nWVFucmlJcUdKaGhzMFNRN2Q0V1ZCUXlwX2ZBdXJ6Y0E?oc=5",
+      "backup_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTljNVktTk52bXpMT2NRQXZhNmJHZWZrQjVrRHV2SWFpcGRjUGcycTM3V0hfNmNwdWxqSzVmcFo3ZXB2aTNvVmhGTW5Qek9HMTJvaEhxTXpOUk1mdXhrT0FCc2FFeHcwdV9xdGJLMHcwTXVXVnIyTFBOWm1hSXAtNncxckV5bkRmWEtz?oc=5",
+      "keywords": [
+        "MP Assistant Professor Recruitment 2027 Notification",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (68/100)",
+      "verification_score": 90,
+      "verification_blockers": [
+        "Missing Verified Apply/Last Date"
+      ]
     },
     {
       "id": "d320881895cab7",
@@ -6665,6 +6697,76 @@
       "ui_status_label": "High Priority (66/100)"
     },
     {
+      "id": "d311673b5bb0ea",
+      "slug": "jkbose-class-12-result-2026-results-to-be-declared-on",
+      "title": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link",
+      "category": "Result",
+      "snippet": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link    Jagran Josh",
+      "trend_score": 66,
+      "trend_heat": "🔥 Super Hot (Last 2h)",
+      "in_last_2_hours": true,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
+      "fetched_epoch_ms": 1798812046548,
+      "published_at_ist": "01 Jan 2027, 06:45 PM IST",
+      "sources": [
+        "News"
+      ],
+      "sources_count": 1,
+      "primary_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDFmMHpqUl9kMGtHQllHblIwZzJJaExLWmxVZm1zb1ZFaVRWZGVCUGE1MUo2bTZRRzlMOHRxZzFNSGFpaXpvLWZwZU5GVmJPd3MwT1ZTN3IzZ3VEeFVtRHNUclhWUERTM2p1ZFV6Mk56TmtmalRRdDdUS3FiREZzZG5La1AySjFPNk5Za2NrU3IxRk44dUZVVU94bGNiWEN3TkNCMEN5bVZOa2lEUGJEcUZKeXZMT1JPNTF6RU9aa9IBxgFBVV95cUxPNEdmRkhSLXhRMGNqR21GV0NaaWlfNmhzT0xMYTBXMTZ0RmRETDI4ckFfcFhoRTJEOF9wdllDWGh0dW9VeUlLRWVSYnUyUzJxT0JtNnVCTVVrOF9iNG4yTmlEYmxZUEpBdk5oZldfTWlUUmVrUVV6VGNXSGc4WE9SZ2tEVVRWYlEtNkZTRjdzVmxhaHk1SGZweTFxLXpkc3JRMGZpZ25GTl9OX3c4cnExNElZTzNrVUpvcUptVEdLdlZpU2dWSEE?oc=5",
+      "backup_url": "",
+      "keywords": [
+        "JKBOSE Class 12 Result 2026 Results",
+        "JKBOSE Class 12 Result 2026 Results 2027",
+        "Result 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (66/100)",
+      "verification_score": 30,
+      "verification_blockers": [
+        "important_dates",
+        "official_links"
+      ]
+    },
+    {
+      "id": "8f6b2a1b48d2ee",
+      "slug": "hssc-recruitment-2027-11-317-vacancies-announced-across-9-notifications",
+      "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
+      "category": "Latest Job",
+      "snippet": "HSSC Recruitment 2027 notifications have been released for 11,317 posts on the official website. These posts include Group C, Haryana Roadways, TGT, Police SI and technical vacancies. Check complete ...",
+      "trend_score": 62,
+      "trend_heat": "📈 Active 24h",
+      "in_last_2_hours": false,
+      "date_iso": "2027-01-01",
+      "date_display": "01 Jan 2027",
+      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
+      "fetched_epoch_ms": 1798826449932,
+      "published_at_ist": "01 Jan 2027, 10:26 AM IST",
+      "sources": [
+        "News",
+        "Jagranjosh"
+      ],
+      "sources_count": 2,
+      "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQWw2R0pIUFdzNi1vRVdNbTMyV3BvbXgyT09WUTdmZGd3QkNPUElzU2lpYkpieVdGQXJxUllWT3NvVWVHNFBsSFl1eHd3cG10b2ptYWNYbHFBY01Kc0JrZTg5TnJKUG9RV01PU0w5WVlZTE9Ea0dudXo5WTJTZHhLaHkwdDRBY1NFdVJHSmpNMHZncnU4SUtaNGZ2emVRRFF4b0xwSE5lLWRGQjAyV0FKTlZrVEVFRGVwZzVVZzQzQzZnR21MLVA0UXl5MlhIbXJXTnAtdkxZRVdhNVnSAeIBQVVfeXFMTkk4cHphbU1IS0drLUhNMEZmUkRsYUhUSkNIZ3pkcTJxZ3d1REtKNEQ1cGRPamhjdU5zX0gydC16dzNxUkRNWHM0Y2hTdlBYMDZ4TkoxRzZ3dDh3X2Zrc09wMEV2MUNiS3U5WmZSUkREOGEwN291UEF6dlE4aWtTTWs0d0w5dlB5S1RxdmQwZmVzTkk5QmFyYVZSSk1LdmxkU1k4Nm01ekhGMHNOSXZNT3FqZzZEV1RzMWphVVRkWWotV2gwM1dGVzJxY1RSN2JMMzVSUVdzWVZQdk0wbG9MdHRxZw?oc=5",
+      "backup_url": "https://www.jagranjosh.com/articles/hssc-recruitment-2027-11317-vacancies-announced-across-9-notifications-check-posts-and-details-1800021405-1",
+      "keywords": [
+        "HSSC Recruitment 2027 11 317 Vacancies",
+        "Latest Job 2027",
+        "Sarkari Result",
+        "Govt Job"
+      ],
+      "ui_status_bucket": "high_50",
+      "ui_status_label": "High Priority (62/100)",
+      "verification_score": 90,
+      "verification_blockers": [
+        "category_wise_fees",
+        "category_wise_age_limit"
+      ]
+    },
+    {
       "id": "d6d59c7cd715b8",
       "slug": "mcc-neet-pg-2026-round-3-counselling-registration-begins-for",
       "title": "MCC NEET PG 2026 round 3 counselling registration begins for MD, MS admissions; choice filling opens tomorrow",
@@ -7060,40 +7162,6 @@
       ]
     },
     {
-      "id": "65ad707afad31a",
-      "slug": "mp-assistant-professor-recruitment-2027-notification-out-for-889-posts",
-      "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
-      "category": "Latest Job",
-      "snippet": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details    Jagran Josh",
-      "trend_score": 68,
-      "trend_heat": "📈 Active 24h",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449930,
-      "published_at_ist": "01 Jan 2027, 04:58 PM IST",
-      "sources": [
-        "News",
-        "Jagranjosh"
-      ],
-      "sources_count": 2,
-      "primary_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUm5HWlltNHlnejZWdmd6U3J2a3NfanBXVHVHUHhtSFlpMHBlWTYxTHRQcWNydmZWYUJuZXIxSnoteTlRWEt1R0piUzBYaUIzWHViTGo1MmdVU1RWb2JkM2Z0UHZ5MlR3TnE0OHViaGdacmZmSUlVRHdqaEV6dC16Z24yeUlfTm1PMWdvTUpEazR2dWs5aEw2N2I5ckl0TjJkZm1zUHl3R3JxN0Q0WEFabnU4TjZKa1d3QXd6QmJoRVBESFNMU1BJRGk0d1pFU1dtYWZmeUxWTGJack0wZzJXeWQtOWd4NDJmRk5ScE1zcUFUbERoQk9ZVDJkUdIBggJBVV95cUxQRDZWb0FILXllTlV2X0lFdHdFQTB2bEN1Uml1clpNZkdkbXh2NXdnd21VcTVJYjZJcWtmSl9ueF93YjFGWk5ISUZobGZkUE5wQnluSS1aenpqZFlJM3ZYdEpIdzlpYWlycXRTWDFuT01ZdXhacEx4bXBNSF84YXVkT3BFNjEzb0dTY3NnYnlnZndiM3F5THNxVVJsY21oWS1pbHlCUkVCeGVXV092NlM4emNVM0VzcVhfUG9EenYzZWRpQllGdjF1bWRMSVdFYWNqU3k2Yy1Ka0xkb01uMXJsam5nWVFucmlJcUdKaGhzMFNRN2Q0V1ZCUXlwX2ZBdXJ6Y0E?oc=5",
-      "backup_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQTljNVktTk52bXpMT2NRQXZhNmJHZWZrQjVrRHV2SWFpcGRjUGcycTM3V0hfNmNwdWxqSzVmcFo3ZXB2aTNvVmhGTW5Qek9HMTJvaEhxTXpOUk1mdXhrT0FCc2FFeHcwdV9xdGJLMHcwTXVXVnIyTFBOWm1hSXAtNncxckV5bkRmWEtz?oc=5",
-      "keywords": [
-        "MP Assistant Professor Recruitment 2027 Notification",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (90/100)",
-      "verification_score": 90,
-      "verification_blockers": [
-        "Missing Verified Apply/Last Date"
-      ]
-    },
-    {
       "id": "f1b8181f1cfd35",
       "slug": "ceed-uceed-admit-card-2027-released-download-and-exam-schedule",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
@@ -7332,41 +7400,6 @@
       ]
     },
     {
-      "id": "d311673b5bb0ea",
-      "slug": "jkbose-class-12-result-2026-results-to-be-declared-on",
-      "title": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link",
-      "category": "Result",
-      "snippet": "JKBOSE Class 12 Result 2026: Results to Be Declared on January 2, Check Official Link    Jagran Josh",
-      "trend_score": 66,
-      "trend_heat": "🔥 Super Hot (Last 2h)",
-      "in_last_2_hours": true,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 07:30:46 PM IST",
-      "fetched_epoch_ms": 1798812046548,
-      "published_at_ist": "01 Jan 2027, 06:45 PM IST",
-      "sources": [
-        "News"
-      ],
-      "sources_count": 1,
-      "primary_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDFmMHpqUl9kMGtHQllHblIwZzJJaExLWmxVZm1zb1ZFaVRWZGVCUGE1MUo2bTZRRzlMOHRxZzFNSGFpaXpvLWZwZU5GVmJPd3MwT1ZTN3IzZ3VEeFVtRHNUclhWUERTM2p1ZFV6Mk56TmtmalRRdDdUS3FiREZzZG5La1AySjFPNk5Za2NrU3IxRk44dUZVVU94bGNiWEN3TkNCMEN5bVZOa2lEUGJEcUZKeXZMT1JPNTF6RU9aa9IBxgFBVV95cUxPNEdmRkhSLXhRMGNqR21GV0NaaWlfNmhzT0xMYTBXMTZ0RmRETDI4ckFfcFhoRTJEOF9wdllDWGh0dW9VeUlLRWVSYnUyUzJxT0JtNnVCTVVrOF9iNG4yTmlEYmxZUEpBdk5oZldfTWlUUmVrUVV6VGNXSGc4WE9SZ2tEVVRWYlEtNkZTRjdzVmxhaHk1SGZweTFxLXpkc3JRMGZpZ25GTl9OX3c4cnExNElZTzNrVUpvcUptVEdLdlZpU2dWSEE?oc=5",
-      "backup_url": "",
-      "keywords": [
-        "JKBOSE Class 12 Result 2026 Results",
-        "JKBOSE Class 12 Result 2026 Results 2027",
-        "Result 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (30/100)",
-      "verification_score": 30,
-      "verification_blockers": [
-        "important_dates",
-        "official_links"
-      ]
-    },
-    {
       "id": "c74d3c39731708",
       "slug": "rrb-ntpc-ug-admit-card-2027-out-download-hall-ticket",
       "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
@@ -7399,41 +7432,6 @@
         "important_dates",
         "total_posts",
         "official_links"
-      ]
-    },
-    {
-      "id": "8f6b2a1b48d2ee",
-      "slug": "hssc-recruitment-2027-11-317-vacancies-announced-across-9-notifications",
-      "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
-      "category": "Latest Job",
-      "snippet": "HSSC Recruitment 2027 notifications have been released for 11,317 posts on the official website. These posts include Group C, Haryana Roadways, TGT, Police SI and technical vacancies. Check complete ...",
-      "trend_score": 62,
-      "trend_heat": "📈 Active 24h",
-      "in_last_2_hours": false,
-      "date_iso": "2027-01-01",
-      "date_display": "01 Jan 2027",
-      "fetched_at_ist": "01 Jan 2027, 11:30:49 PM IST",
-      "fetched_epoch_ms": 1798826449932,
-      "published_at_ist": "01 Jan 2027, 10:26 AM IST",
-      "sources": [
-        "News",
-        "Jagranjosh"
-      ],
-      "sources_count": 2,
-      "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQWw2R0pIUFdzNi1vRVdNbTMyV3BvbXgyT09WUTdmZGd3QkNPUElzU2lpYkpieVdGQXJxUllWT3NvVWVHNFBsSFl1eHd3cG10b2ptYWNYbHFBY01Kc0JrZTg5TnJKUG9RV01PU0w5WVlZTE9Ea0dudXo5WTJTZHhLaHkwdDRBY1NFdVJHSmpNMHZncnU4SUtaNGZ2emVRRFF4b0xwSE5lLWRGQjAyV0FKTlZrVEVFRGVwZzVVZzQzQzZnR21MLVA0UXl5MlhIbXJXTnAtdkxZRVdhNVnSAeIBQVVfeXFMTkk4cHphbU1IS0drLUhNMEZmUkRsYUhUSkNIZ3pkcTJxZ3d1REtKNEQ1cGRPamhjdU5zX0gydC16dzNxUkRNWHM0Y2hTdlBYMDZ4TkoxRzZ3dDh3X2Zrc09wMEV2MUNiS3U5WmZSUkREOGEwN291UEF6dlE4aWtTTWs0d0w5dlB5S1RxdmQwZmVzTkk5QmFyYVZSSk1LdmxkU1k4Nm01ekhGMHNOSXZNT3FqZzZEV1RzMWphVVRkWWotV2gwM1dGVzJxY1RSN2JMMzVSUVdzWVZQdk0wbG9MdHRxZw?oc=5",
-      "backup_url": "https://www.jagranjosh.com/articles/hssc-recruitment-2027-11317-vacancies-announced-across-9-notifications-check-posts-and-details-1800021405-1",
-      "keywords": [
-        "HSSC Recruitment 2027 11 317 Vacancies",
-        "Latest Job 2027",
-        "Sarkari Result",
-        "Govt Job"
-      ],
-      "ui_status_bucket": "manual_hold",
-      "ui_status_label": "Manual Check Hold (90/100)",
-      "verification_score": 90,
-      "verification_blockers": [
-        "category_wise_fees",
-        "category_wise_age_limit"
       ]
     },
     {
