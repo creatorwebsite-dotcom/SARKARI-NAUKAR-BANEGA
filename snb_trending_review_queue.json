@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "03 Jan 2027, 12:05:26 AM IST",
-  "last_synced_epoch_ms": 1798914926779,
+  "last_synced_ist": "03 Jan 2027, 02:06:02 AM IST",
+  "last_synced_epoch_ms": 1798922162459,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 25,
-  "added_this_run": 0,
+  "total_pending_review": 26,
+  "added_this_run": 1,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
-    "total_trending_raw": 232,
+    "total_trending_raw": 206,
     "deleted_below_50_score": 0,
-    "skipped_live": 7,
-    "skipped_in_review": 32,
-    "skipped_blog": 5,
-    "skipped_processed": 66,
+    "skipped_live": 5,
+    "skipped_in_review": 55,
+    "skipped_blog": 2,
+    "skipped_processed": 34,
     "purged_from_today_trending_below_50": 0,
     "skipped_below_40pct": 0
   },
@@ -2164,6 +2164,129 @@
       }
     },
     {
+      "id": "rev_2a30435ee3eee7a4",
+      "trend_hash": "2a30435ee3eee7a4",
+      "slug": "mpsc-result-mpsc-2026",
+      "title": "MPSC Result महाराष्ट्र लोकसेवा आयोग MPSC निकाल 2026",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "Maharashtra Public Service Commission",
+      "state": "All India",
+      "short_summary": "The Maharashtra Public Service Commission (MPSC) has released the eligible candidate list for interview for Chief Technical Officer / Officer-in-charge, Group-A (Advt. No. 133/2025). Results, lists and answer keys of other MPSC exams are also available.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "15-07-2025",
+        "prelims_exam_date": "",
+        "prelims_result_date": "",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "13",
+      "post_classifications": [
+        "Chief Technical Officer / Officer-in-charge, Group-A"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "",
+          "official_website": "https://mpsc.gov.in/downloadFile/english/7758"
+        },
+        "official_links": [
+          {
+            "url": "https://mpsc.gov.in/downloadFile/english/7758",
+            "label": "येथे क्लिक करा",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://mpsc.gov.in/downloadFile/english/7760",
+            "label": "येथे क्लिक करा",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://mpsc.gov.in/downloadFile/english/7742",
+            "label": "येथे क्लिक करा",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://mpsc.gov.in/downloadFile/english/7744",
+            "label": "येथे क्लिक करा",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://mpsc.gov.in/",
+            "label": "MPSC",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "http://www.mpsc.meghalaya.gov.in/",
+            "label": "Home | Meghalaya Public Service Commission",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 62,
+        "working_official_links_count": 6,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "OFFICIAL:mpsc.meghalaya.gov.in",
+          "OFFICIAL:mpscmanipur.gov.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 2,
+        "field_verification_badges": {
+          "date:notification_release_date": "OFFICIAL_VERIFIED(1src)",
+          "total_posts": "OFFICIAL_VERIFIED(1src)"
+        },
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active Portal (30–49)",
+        "trend_score": 48,
+        "source_tier": "job_portal",
+        "trend_date_display": "03 Jan 2027",
+        "verified_at_ist": "03 Jan 2027, 02:06:01 AM IST",
+        "verified_epoch_ms": 1798922161847,
+        "trace": [
+          "Hop0 crawled source (14153 chars, 4 official links)",
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=maharashtra)",
+          "Official portal verified & parsed (mpsc.meghalaya.gov.in)",
+          "Official portal verified & parsed (mpscmanipur.gov.in)",
+          "Double-Verification consensus: 2/2 fields cross/official-verified",
+          "Verified 6 working official links + 0 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ],
+        "pre_llm_details_pct": 100,
+        "pre_llm_signals": [
+          "official_link_or_pdf",
+          "stage_dates",
+          "rich_scraped_evidence",
+          "entity_or_domain_signal"
+        ]
+      }
+    },
+    {
       "id": "rev_918a79efadf70c29",
       "trend_hash": "918a79efadf70c29",
       "slug": "institute-of-liver-biliary-sciences-clinical-research-coordinator-recruitment-2027",
@@ -3086,6 +3209,7 @@
     "770d263229a06668": 1798907954,
     "f93b9d86bf4a73be": 1798907972,
     "2dbcfb8f1487d84e": 1798907979,
-    "cda538c8d68ced14": 1798907988
+    "cda538c8d68ced14": 1798907988,
+    "2a30435ee3eee7a4": 1798922161
   }
 }
