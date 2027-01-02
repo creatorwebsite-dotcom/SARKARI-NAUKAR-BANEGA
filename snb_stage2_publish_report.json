@@ -1,76 +1,51 @@
 {
   "schema_version": "2.0",
-  "audited_at_ist": "02 Jan 2027, 08:18:22 AM IST",
+  "audited_at_ist": "02 Jan 2027, 10:06:06 AM IST",
   "dry_run": false,
-  "items_audited": 6,
+  "items_audited": 3,
   "summary": {
     "auto_published_live_count": 2,
     "auto_published_ids": [
-      "a82488255773",
-      "99027e54344a"
+      "rev_c7b5901a3593c21a",
+      "rev_c932a922466d3bbe"
     ],
-    "held_in_review_count": 4,
-    "total_live_portal_posts": 188,
+    "held_in_review_count": 1,
+    "total_live_portal_posts": 153,
     "part_counts": {
-      "part1_latest": 41,
-      "part2_results_admit": 112,
-      "part3_keys_syl_adm": 35
+      "part1_latest": 36,
+      "part2_results_admit": 92,
+      "part3_keys_syl_adm": 25
     }
   },
   "published_posts": [
     {
-      "id": "a82488255773",
-      "title": "NTA CUET PG Online Form 2027",
-      "category": "latest_jobs",
-      "link": "https://nta.gov.in/exams/cuet-pg/",
-      "all_links_count": 7,
-      "pattern_rows": 1,
-      "syllabus_cards": 4,
-      "prep_cards": 4
+      "id": "rev_c7b5901a3593c21a",
+      "title": "21 Zone Panels Out: ISRO Final Result 2027 Declared",
+      "category": "results",
+      "link": "https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
+      "all_links_count": 3,
+      "pattern_rows": 0,
+      "syllabus_cards": 0,
+      "prep_cards": 0
     },
     {
-      "id": "99027e54344a",
-      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
-      "category": "latest_jobs",
-      "link": "https://www.joinindiannavy.gov.in/files/normalisation.pdf",
-      "all_links_count": 5,
-      "pattern_rows": 2,
-      "syllabus_cards": 4,
-      "prep_cards": 4
+      "id": "rev_c932a922466d3bbe",
+      "title": "JEE Main 2027 OBC cut-off: Check previous 5 years' qualifying percentile for NITs",
+      "category": "results",
+      "link": "https://jeemain.nta.nic.in/",
+      "all_links_count": 2,
+      "pattern_rows": 0,
+      "syllabus_cards": 0,
+      "prep_cards": 0
     }
   ],
   "held_posts": [
     {
-      "id": "7490d25f06c9",
-      "title": "Railway RRC WR Apprentice Online Form 2027",
-      "score": 90,
-      "blockers": [
-        "Missing Verified Subject-Wise Syllabus Cards"
-      ]
-    },
-    {
-      "id": "rev_f5c9bad90c4fdf2c",
-      "title": "WB Police recruitment 2027: Notification out for 11,056 constable & lady constable posts; check vacancy & other details",
+      "id": "rev_a9b57276fac91532",
+      "title": "JEE Advanced 2027 Marks vs Rank: Expected Scores, Rank Analysis & IIT Admission Guide",
       "score": 90,
       "blockers": [
         "Missing Verified State-Matched Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_791dc01a93bd3bdd",
-      "title": "JKBOSE 12th Result 2026",
-      "score": 75,
-      "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF"
-      ]
-    },
-    {
-      "id": "rev_46e000e769a80487",
-      "title": "BRIC-NABI Recruitment 2027 – Apply Online for 5 Scientist-D, Scientist-C Posts",
-      "score": 80,
-      "blockers": [
-        "Missing Verified State-Matched Official Working Link / PDF",
-        "Missing Verified Apply/Last Date"
       ]
     }
   ]

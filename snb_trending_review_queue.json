@@ -1,20 +1,102 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "02 Jan 2027, 08:18:22 AM IST",
-  "last_synced_epoch_ms": 1798857325918,
+  "last_synced_ist": "02 Jan 2027, 10:06:06 AM IST",
+  "last_synced_epoch_ms": 1798864552606,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 85,
-  "added_this_run": 0,
+  "total_pending_review": 86,
+  "added_this_run": 3,
   "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 12,
-    "skipped_in_review": 11,
+    "skipped_live": 10,
+    "skipped_in_review": 14,
     "skipped_blog": 1,
-    "skipped_processed": 50
+    "skipped_processed": 49
   },
   "items": [
+    {
+      "id": "rev_a9b57276fac91532",
+      "trend_hash": "a9b57276fac91532",
+      "slug": "jee-advanced-2027-marks-vs-rank-expected-scores-rank-analysis-iit-admission-guide",
+      "title": "JEE Advanced 2027 Marks vs Rank: Expected Scores, Rank Analysis & IIT Admission Guide",
+      "category": "Admission",
+      "intent": "admission",
+      "primary_cta": "Apply / Admission Portal",
+      "organization": "JEE Advanced 2027",
+      "state": "All India",
+      "short_summary": "JEE Advanced 2027 Marks vs Rank: Expected Scores, Rank Analysis & IIT Admission Guide",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": ""
+      },
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 10:05:51 AM IST",
+        "verified_epoch_ms": 1798864551974,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ],
+        "stage2_audited": true,
+        "stage2_score": 90,
+        "stage2_blockers": [
+          "Missing Verified State-Matched Official Working Link / PDF"
+        ],
+        "stage2_audited_at_ist": "02 Jan 2027, 10:06:06 AM IST"
+      }
+    },
     {
       "id": "rev_637b090fb37c693b",
       "trend_hash": "637b090fb37c693b",
@@ -7004,6 +7086,9 @@
     "1483d0d6a6df22cd": 1798842949,
     "637b090fb37c693b": 1798842954,
     "d9d7de37a08e3436": 1798842961,
-    "d3043474cbdc8ffc": 1798850180
+    "d3043474cbdc8ffc": 1798850180,
+    "c7b5901a3593c21a": 1798864532,
+    "c932a922466d3bbe": 1798864546,
+    "a9b57276fac91532": 1798864551
   }
 }
