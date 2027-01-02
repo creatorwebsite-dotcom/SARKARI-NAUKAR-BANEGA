@@ -636,14 +636,16 @@
     "vedas": 50
   },
   "unified_live_count": 163,
-  "unified_review_count": 218,
+  "unified_review_count": 0,
   "content_shards_count": 4,
-  "legacy_content_kb": 647.7,
-  "auto_prune_triggered_last_run": false,
+  "legacy_content_kb": 648.3,
+  "auto_prune_triggered_last_run": true,
   "auto_prune_reset_to_false": true,
-  "auto_prune_deleted_count": 0,
-  "auto_prune_trigger_files": [],
-  "last_shard_guard_ist": "02 Jan 2027, 01:35:38 PM IST",
+  "auto_prune_deleted_count": 209,
+  "auto_prune_trigger_files": [
+    "jobs_content_review.json (782.0KB)"
+  ],
+  "last_shard_guard_ist": "02 Jan 2027, 03:36:33 PM IST",
   "v8_cutoff_last_sync_ist": "02 Jan 2027, 02:47:37 PM IST",
   "v8_cutoff_last_sync_iso": "2026-12-19T17:57:04+05:30",
   "v8_cutoff_total_exams": 155,
