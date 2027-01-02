@@ -1,8 +1,6 @@
 name: SNB Live Trending Form Boxes Auto-Updater (Every 3 Hours)
 
 on:
-  schedule:
-    - cron: "0 */3 * * *"
   workflow_dispatch:
     inputs:
       box_count_override:
@@ -47,15 +45,23 @@ jobs:
           SNB_BOX_COUNT_OVERRIDE: ${{ github.event.inputs.box_count_override }}
         run: python3 snb_trending_boxes_engine.py
 
-      - name: Commit & Push Updated Trending Boxes JSON
+      - name: Commit & Safe Retry Push (Zero Clash with Other Workflows)
         run: |
           git config user.name "snb-trending-bot"
           git config user.email "bot@sarkarinaukarbanega.local"
           git add snb_trending_boxes_live.json snb_trending_boxes_config.json
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update live trending form boxes (3h Multi-AI sync)"
-            git pull --rebase origin main || git pull --rebase origin master || true
-            git push
+            git commit -m "Auto-update live trending form boxes (cron-job.org 3h Multi-AI sync)"
+            for i in 1 2 3; do
+              git pull --rebase origin main || git pull --rebase origin master || true
+              if git push; then
+                echo "Push succeeded on attempt $i"
+                exit 0
+              fi
+              sleep 5
+            done
+            echo "Push failed after 3 attempts"
+            exit 1
           else
             echo "No changes in trending boxes."
           fi
