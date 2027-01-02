@@ -1,20 +1,895 @@
 {
   "schema_version": "1.0",
   "engine": "SNB 6-AI Deep Review Engine (Skydive + Agentic + Narrow + LLM + Devine | Option A/B)",
-  "last_synced_ist": "2/1/2027, 5:33:32 pm IST",
-  "last_synced_epoch_ms": 1798886371060,
+  "last_synced_ist": "02 Jan 2027, 06:07:03 PM IST",
+  "last_synced_epoch_ms": 1798893423154,
   "trigger_source": "cron-job.org",
-  "total_pending_review": 76,
-  "added_this_run": 15,
-  "remaining_unpublished_backlog": 3,
+  "total_pending_review": 60,
+  "added_this_run": 8,
+  "remaining_unpublished_backlog": 0,
   "scan_stats": {
     "total_trending_raw": 240,
-    "skipped_live": 17,
-    "skipped_in_review": 14,
-    "skipped_blog": 2,
-    "skipped_processed": 49
+    "skipped_live": 18,
+    "skipped_in_review": 12,
+    "skipped_blog": 6,
+    "skipped_processed": 59
   },
   "items": [
+    {
+      "id": "rev_74bdb1b4db12a77a",
+      "trend_hash": "74bdb1b4db12a77a",
+      "slug": "dsssb-recruitment-2027-out-for-1-994-vacancies-download-post-wise-notification-pdf",
+      "title": "DSSSB Recruitment 2027 Out for 1,994 Vacancies, Download Post-Wise Notification PDF",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "state": "All India",
+      "short_summary": "Delhi Subordinate Services Selection Board (DSSSB) has released the recruitment notification 07/2026 for 1,994 vacancies across various Group B and Group C posts such as Nursing Officer, Statistical Assistant, Librarian, Assistant Teacher, Patwari, Forest Ranger, and others.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "30 December 2026",
+        "apply_start_date": "7 January 2027",
+        "last_date": "5 February 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1,994",
+      "post_classifications": [
+        "Assistant Teacher (Nursery): Senior Secondary School (Class Twelve) certificate or Intermediate or its equivalent with at least 45% marks from a recognized Board/University and Diploma/Certificate in Nursery Teacher Education programme of a duration of not less than 2 years or B.Ed. (Nursery) from a recognized Institute with Hindi at secondary level.",
+        "Post Graduate Teacher (Computer Science): BE/B.Tech in Computer Science/IT with PG Diploma in Computer Applications or DOEACC B/C Level Diploma and one year of teaching experience; or M.Sc Computer Science/MCA with one year of teaching experience; or ME/M.Tech in Computer Science/IT.",
+        "Music Teacher: BA with Music as a subject or Higher Secondary with one of the prescribed recognised music qualifications.",
+        "Librarian: Degree with Bachelor's Degree or equivalent Diploma in Library Science and two years of library/library computerisation experience or a one-year Certificate in Computer Application.",
+        "Drawing Teacher: Five-year Diploma in Drawing/Painting/Sculpture/Graphic Art; or Master's Degree in Drawing and Painting/Fine Art; or Bachelor's Degree in Drawing/Painting/Fine Art with a two-year full-time Diploma in Painting/Fine Art.",
+        "Labour Welfare Superintendent: Degree with PG Degree/Diploma in Social Work, Labour Welfare, Industrial Relations, Personnel Management or an allied subject.",
+        "Junior Engineer (Horticulture): B.Sc Agriculture or B.Sc Horticulture.",
+        "Food Safety Officer: Bachelor's, Master's or Doctorate Degree in Food Technology, Dairy Technology, Biotechnology, Oil Technology, Agricultural Science, Veterinary Science, Biochemistry, Microbiology, Chemistry, Medicine or other officially recognised equivalent qualification.",
+        "Chemist: Master's Degree in Chemistry, Biochemistry, Microbiology, Dairy Chemistry, Food Technology, Food and Nutrition; or B.Tech in Dairy/Oil; or Degree in Veterinary Sciences; or prescribed associate qualification of the Institution of Chemistry (India) in Food Analysis.",
+        "Forest Ranger: Graduation with prescribed science/agriculture/forestry subjects or BE/B.Tech in specified engineering disciplines. Physical and medical standards also apply.",
+        "Assistant Electric Fitter: Diploma in Electrical Engineering with one year of experience or ITI in Electrical Trade with two years of experience."
+      ],
+      "eligibility": [
+        "10th, 12th, ITI, Diploma, Degree, Post Graduation, B.Sc Nursing, GNM and other post-specific qualifications."
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs. 9",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "Nil",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18 years",
+        "maximum_age": "55 years",
+        "age_as_on": "5 February 2027",
+        "obc_relaxation": "3 years",
+        "sc_st_relaxation": "5 years",
+        "pwbd_relaxation": "10 years"
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_07-2026_1.pdf",
+          "official_website": "https://dsssb.delhi.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://dsssb.delhi.gov.in/",
+            "label": "dsssb.delhi.gov.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+            "label": "Official Vacancy Page",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_07-2026_1.pdf",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 100,
+        "working_official_links_count": 2,
+        "verified_pdfs_count": 1,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED",
+          "fee:general_ur": "SINGLE_PORTAL_EXTRACTED",
+          "fee:sc_st_pwbd_female": "SINGLE_PORTAL_EXTRACTED",
+          "age:minimum_age": "SINGLE_PORTAL_EXTRACTED",
+          "age:maximum_age": "SINGLE_PORTAL_EXTRACTED",
+          "age:age_as_on": "SINGLE_PORTAL_EXTRACTED",
+          "age:obc_relaxation": "SINGLE_PORTAL_EXTRACTED",
+          "age:sc_st_relaxation": "SINGLE_PORTAL_EXTRACTED",
+          "age:pwbd_relaxation": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:01 PM IST",
+        "verified_epoch_ms": 1798893361370,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (37248 chars, 4 official links extracted)",
+          "Double-Verification consensus: 0/12 fields cross/official-verified",
+          "Verified & parsed PDF (14000 chars)",
+          "Verified 2 working official links + 1 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_74ea86924ed77552",
+      "trend_hash": "74ea86924ed77552",
+      "slug": "nabfid-recruitment-2027-notification-out-for-50-analyst-and-senior-analyst-posts-check-official-",
+      "title": "NaBFID Recruitment 2027 Notification Out For 50 Analyst and Senior Analyst Posts, Check Official Notification PDF",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "NaBFID",
+      "state": "All India",
+      "short_summary": "NaBFID Recruitment 2027 notification has been released for 50 Analyst and Senior Analyst posts.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "50",
+      "post_classifications": [
+        "Analyst",
+        "Senior Analyst"
+      ],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "🔥 Super Hot (Last 2h)",
+        "trend_score": 66,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:07 PM IST",
+        "verified_epoch_ms": 1798893367190,
+        "trace": [
+          "69-Portal Discovery: found 0 matching private portals + 0 official hits (state=all)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_89a6e94c02cc8be3",
+      "trend_hash": "89a6e94c02cc8be3",
+      "slug": "cisf-constable-result-2026-out-download-driver-score-card-pdf-at-cisfrectt-cisf-gov-in",
+      "title": "CISF Constable Result 2026 (OUT): Download Driver Score Card PDF at cisfrectt.cisf.gov.in",
+      "category": "Result",
+      "intent": "prelims_result",
+      "primary_cta": "Download Prelims Result / Merit List",
+      "organization": "The Goa Building and Other Constructions Workers Welfare Board (GBOCWWB)",
+      "state": "Goa",
+      "short_summary": "The Goa Building and Other Constructions Workers Welfare Board (GBOCWWB) has released the Light Vehicle Driver Result 2027 as a marklist for the examination held on 29/11/2026.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "prelims_exam_date": "29/11/2026",
+        "prelims_result_date": "02/01/2027",
+        "mains_exam_date": "",
+        "admit_card_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [
+        "Light Vehicle Driver"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "result_url": "",
+          "result_pdf_url": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
+          "official_website": "https://www.goa.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://www.goa.gov.in/",
+            "label": "www.goa.gov.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.goa.gov.in/citizen/recruitment-results/",
+            "label": "Open Goa Government Recruitment Results Page",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
+            "label": "Download GBOCWWB Light Vehicle Driver Result 2027 PDF",
+            "role": "result_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 94,
+        "working_official_links_count": 2,
+        "verified_pdfs_count": 1,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 66,
+        "trend_date_display": "01 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:21 PM IST",
+        "verified_epoch_ms": 1798893381707,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (8275 chars, 3 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 2 working official links + 1 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_33ffdf8af1979299",
+      "trend_hash": "33ffdf8af1979299",
+      "slug": "jee-main-2027-exam-city-change-open-until-january-4",
+      "title": "JEE Main 2027 Exam City Change Open Until January 4",
+      "category": "Admit Card",
+      "intent": "admit_card",
+      "primary_cta": "Download Admit Card / City Slip",
+      "organization": "National Testing Agency (NTA)",
+      "state": "All India",
+      "short_summary": "The National Testing Agency (NTA) has opened the facility for candidates not allotted their first or second preferred Examination City to select another Examination City for Joint Entrance Examination (Main) 2027 (Session 1).",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 30, 2026",
+        "admit_card_date": "13 January 2027",
+        "prelims_exam_date": "28 January 2027",
+        "mains_exam_date": ""
+      },
+      "total_posts": "",
+      "post_classifications": [],
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "admit_card_url": "",
+          "notification_pdf_url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+          "official_website": "https://jeemain.nta.nic.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jeemain.nta.nic.in/",
+            "label": "jeemain.nta.nic.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jeemain.nta.nic.in/document/information-bulletin-2027/",
+            "label": "JEE Main Information Bulletin 2027",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.nta.gov.in/",
+            "label": "NTA Official Website",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://www.nta.gov.in/exams/jee/",
+            "label": "National Testing Agency - JEE Main",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+            "label": "Online Application Form for JEE (Main) 2027 – Session 1",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://examination.nta.gov.in/hi/exams/jee/",
+            "label": "राष्ट्रीय परीक्षा एजेंसी - JEE Main",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jeeadv.ac.in/",
+            "label": "JEE (Advanced) 2027",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://www.nta.gov.in/uploads/202610241890224107_99f99f3e0d.pdf#page=49",
+            "label": "Click to Download",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 100,
+        "working_official_links_count": 7,
+        "verified_pdfs_count": 1,
+        "portals_crawled": [
+          "freejobalert.com",
+          "OFFICIAL:jeemain.nta.nic.in",
+          "OFFICIAL:nta.gov.in",
+          "OFFICIAL:jeemain.nta.nic.in"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:prelims_exam_date": "SINGLE_PORTAL_EXTRACTED",
+          "fee:payment_mode": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [],
+        "trend_heat": "⚡ Trending Now",
+        "trend_score": 50,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:27 PM IST",
+        "verified_epoch_ms": 1798893387728,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (18831 chars, 4 official links extracted)",
+          "Official portal verified & parsed (jeemain.nta.nic.in)",
+          "Official portal verified & parsed (nta.gov.in)",
+          "Official portal verified & parsed (jeemain.nta.nic.in)",
+          "Double-Verification consensus: 0/3 fields cross/official-verified",
+          "Verified 7 working official links + 1 official PDFs",
+          "Option A Primary succeeded (KEY4:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_59e1884b635a08c3",
+      "trend_hash": "59e1884b635a08c3",
+      "slug": "csauk-recruitment-2027-apply-online-for-8-assistant-professor-posts",
+      "title": "CSAUK Recruitment 2027 – Apply Online for 8 Assistant Professor Posts",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Chandra Shekhar Azad University of Agriculture & Technology, Kanpur (CSAUK)",
+      "state": "Uttar Pradesh",
+      "short_summary": "Chandra Shekhar Azad University of Agriculture & Technology, Kanpur (CSAUK) has announced the Recruitment 2027 notification for 8 Assistant Professor posts. Eligible candidates can apply online from 28 December 2026 to 28 January 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "28 December 2026",
+        "last_date": "28 January 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "8",
+      "post_classifications": [
+        "Assistant Professor, Animal Husbandry and Dairying (AK-13)",
+        "Assistant Professor, Animal Husbandry and Dairying (ALK-5)",
+        "Assistant Professor, Poultry Science",
+        "Assistant Professor, Dairy Engineering",
+        "Assistant Professor, Dairy Business Management",
+        "Assistant Professor, Dairy Microbiology"
+      ],
+      "eligibility": [
+        "Master's degree with 55% marks in the concerned/relevant/allied subject plus NET/SLET/SET, or a Ph.D. as per UGC Regulations 2009/2016",
+        "Ph.D. from a foreign university ranked in the top 500 (QS/THE/ARWU)",
+        "For posts in College of Dairy Technology, Etawah, a First-Class B.E./B.Tech./B.S. and/or M.E./M.Tech./M.S. in the relevant discipline, or an Integrated M.Tech. degree"
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs. 1500",
+        "obc_ews": "Rs. 1500",
+        "sc_st_pwbd_female": "Rs. 750",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "40 years",
+        "age_as_on": "closing date of application",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": "https://jntua.ac.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://jntua.ac.in/notifications/6b067867ff0105a5a6189755",
+            "label": "Download JNTUA Assistant Professor Hall Ticket 2026 Notice",
+            "role": "admit_card_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jntua.ac.in/",
+            "label": "jntua.ac.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          },
+          {
+            "url": "https://jntua.ac.in/category/Latest-News",
+            "label": "View JNTUA Latest News",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 74,
+        "working_official_links_count": 3,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {},
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 46,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:45 PM IST",
+        "verified_epoch_ms": 1798893405908,
+        "trace": [
+          "Hop0 crawled source (31878 chars, 2 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (7882 chars, 3 official links extracted)",
+          "Double-Verification consensus: 0/0 fields cross/official-verified",
+          "Verified 3 working official links + 0 official PDFs",
+          "Option A Primary succeeded (CUTOFF_KEY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_7486862c06d59e88",
+      "trend_hash": "7486862c06d59e88",
+      "slug": "hssc-tgt-recruitment-2027-1-470-vacancies-announced-check-subject-wise-posts-eligibility-criteri",
+      "title": "HSSC TGT Recruitment 2027: 1,470 vacancies announced; check subject-wise posts, eligibility criteria and application dates",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Haryana Staff Selection Commission (HSSC)",
+      "state": "Haryana",
+      "short_summary": "The Haryana Staff Selection Commission (HSSC) has announced 1,470 vacancies for Trained Graduate Teacher (TGT) posts in the state's Elementary Education Department under Advertisement No. 03/2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "January 1, 2027",
+        "apply_start_date": "January 11, 2027",
+        "last_date": "January 23, 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1,470",
+      "post_classifications": [
+        "Trained Graduate Teacher (TGT)"
+      ],
+      "eligibility": [
+        "A bachelor's degree with at least 50% marks in the relevant subject as an elective or honours subject.",
+        "The relevant subject must also be a teaching subject in D.Ed., D.El.Ed., JBT or B.Ed.",
+        "Candidates with a four-year B.El.Ed. or an integrated BA/BSc B.Ed. qualification with the required subject marks can also apply.",
+        "Applicants must have qualified HTET or STET in the same subject.",
+        "Hindi or Sanskrit must have been studied at the matriculation level, or Hindi must have been studied in higher education."
+      ],
+      "category_wise_fees": {
+        "general_ur": "Rs 150",
+        "obc_ews": "₹ 0/- (No Fee)",
+        "sc_st_pwbd_female": "Rs 150",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "18 years",
+        "maximum_age": "42 years",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+          "official_website": "https://www.hssc.gov.in/"
+        },
+        "official_links": [
+          {
+            "url": "https://www.hssc.gov.in/",
+            "label": "hssc.gov.in",
+            "role": "official_website",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": false
+          }
+        ],
+        "official_pdfs": [
+          {
+            "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcdc1cd0043/advertisements",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cddf31f90048/advertisements",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          },
+          {
+            "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde81619004d/advertisements",
+            "label": "Download PDF",
+            "role": "notification_pdf_url",
+            "http_status": 200,
+            "is_official": true,
+            "is_pdf_verified": true
+          }
+        ]
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": true,
+        "verification_score": 100,
+        "working_official_links_count": 1,
+        "verified_pdfs_count": 7,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:apply_start_date": "SINGLE_PORTAL_EXTRACTED",
+          "date:last_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED",
+          "fee:general_ur": "SINGLE_PORTAL_EXTRACTED",
+          "fee:obc_ews": "SINGLE_PORTAL_EXTRACTED",
+          "fee:sc_st_pwbd_female": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 40,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:52 PM IST",
+        "verified_epoch_ms": 1798893412264,
+        "trace": [
+          "Hop0 crawled source (8148 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=haryana)",
+          "Harvested freejobalert.com (18404 chars, 10 official links extracted)",
+          "Double-Verification consensus: 0/7 fields cross/official-verified",
+          "Verified 1 working official links + 7 official PDFs",
+          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_c1d6123e496e6695",
+      "trend_hash": "c1d6123e496e6695",
+      "slug": "596-govt-jobs-alert-oicl-ao-recruitment-2027-opens-apply-before-january-12-deadline",
+      "title": "596 Govt Jobs Alert: OICL AO Recruitment 2027 Opens, Apply Before January 12 Deadline",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Oriental Insurance Company Limited",
+      "state": "All India",
+      "short_summary": "Oriental Insurance Company Limited (OICL) has opened Administrative Officer (Scale I) recruitment for 596 posts. Online registration started on December 29, 2026, and closes on January 12, 2027.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "December 31, 2026",
+        "apply_start_date": "December 29, 2026",
+        "last_date": "January 12, 2027",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "January 25, 2027",
+        "mains_exam_date": "March 7, 2027"
+      },
+      "total_posts": "596",
+      "post_classifications": [
+        "Administrative Officer (Scale I)",
+        "Administrative Officer (Scale I) - Specialist (all streams)"
+      ],
+      "eligibility": [
+        "Age is 21 to 30 years as on November 30, 2026",
+        "For Generalist, graduate or postgraduate degree in any discipline with at least 60% marks, or 55% for Scheduled Caste and Scheduled Tribe candidates"
+      ],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "21 years",
+        "maximum_age": "30 years",
+        "age_as_on": "November 30, 2026",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [
+        "Photograph",
+        "Signature",
+        "Left thumb impression",
+        "Handwritten declaration",
+        "Experience certificates (if applicable for Specialist applicants)"
+      ],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 60,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "date:notification_release_date": "SINGLE_PORTAL_EXTRACTED",
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "category_wise_fees",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 37,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:06:56 PM IST",
+        "verified_epoch_ms": 1798893416153,
+        "trace": [
+          "Hop0 crawled source (5608 chars, 0 official links)",
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (26354 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/2 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (BACKUP:gemini-flash-lite-latest)"
+        ]
+      }
+    },
+    {
+      "id": "rev_fe36264dd9dec208",
+      "trend_hash": "fe36264dd9dec208",
+      "slug": "dsssb-recruitment-2027-with-1-994-government-jobs-announced-application-to-start-soon",
+      "title": "DSSSB Recruitment 2027 with 1,994 government jobs announced, application to start soon",
+      "category": "Latest Job",
+      "intent": "latest_job",
+      "primary_cta": "Apply Online",
+      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "state": "Delhi",
+      "short_summary": "The Delhi Subordinate Services Selection Board (DSSSB) has announced 1,994 vacancies across 25 posts in various Delhi government departments.",
+      "status": "pending_review",
+      "published": false,
+      "important_dates": {
+        "notification_release_date": "",
+        "apply_start_date": "",
+        "last_date": "",
+        "extended_date": "",
+        "admit_card_date": "",
+        "prelims_exam_date": "",
+        "mains_exam_date": ""
+      },
+      "total_posts": "1,994",
+      "post_classifications": [],
+      "eligibility": [],
+      "category_wise_fees": {
+        "general_ur": "",
+        "obc_ews": "",
+        "sc_st_pwbd_female": "",
+        "payment_mode": ""
+      },
+      "category_wise_age_limit": {
+        "minimum_age": "",
+        "maximum_age": "",
+        "age_as_on": "",
+        "obc_relaxation": "",
+        "sc_st_relaxation": "",
+        "pwbd_relaxation": ""
+      },
+      "document_verification_requirements": [],
+      "verified_links": {
+        "primary_by_role": {
+          "apply_url": "",
+          "notification_pdf_url": "",
+          "official_website": ""
+        },
+        "official_links": [],
+        "official_pdfs": []
+      },
+      "verification_meta": {
+        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
+        "double_verified": false,
+        "verification_score": 30,
+        "working_official_links_count": 0,
+        "verified_pdfs_count": 0,
+        "portals_crawled": [
+          "freejobalert.com"
+        ],
+        "portals_blocked": [],
+        "cross_verified_fields_count": 0,
+        "field_verification_badges": {
+          "total_posts": "SINGLE_PORTAL_EXTRACTED"
+        },
+        "needs_manual_check": [
+          "important_dates",
+          "eligibility",
+          "category_wise_fees",
+          "category_wise_age_limit",
+          "official_links"
+        ],
+        "trend_heat": "📈 Active 24h",
+        "trend_score": 31,
+        "trend_date_display": "02 Jan 2027",
+        "verified_at_ist": "02 Jan 2027, 06:07:02 PM IST",
+        "verified_epoch_ms": 1798893422521,
+        "trace": [
+          "69-Portal Discovery: found 1 matching private portals + 0 official hits (state=all)",
+          "Harvested freejobalert.com (16807 chars, 0 official links extracted)",
+          "Double-Verification consensus: 0/1 fields cross/official-verified",
+          "Verified 0 working official links + 0 official PDFs",
+          "Option A Primary succeeded (KEY3:gemini-flash-lite-latest)"
+        ]
+      }
+    },
     {
       "id": "rev_4031e136195fba52",
       "trend_hash": "4031e136195fba52",
@@ -4592,1642 +5467,6 @@
           "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
         ]
       }
-    },
-    {
-      "id": "rev_147050d26217bf9e",
-      "trend_hash": "147050d26217bf9e",
-      "slug": "rrc-ser-apprentice-recruitment-2027-3565-posts-apply-online-eligibility-selection-process",
-      "title": "RRC SER Apprentice Recruitment 2027: 3565 Posts Apply Online, Eligibility, Selection Process",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "RRC SER Apprentice",
-      "state": "All India",
-      "short_summary": "RRC SER Apprentice Recruitment 2027: 3565 Posts Apply Online, Eligibility, Selection Process — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "3565",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 10:06:14 AM IST",
-        "verified_epoch_ms": 1798778174340,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_60cf48b34f65f31a",
-      "trend_hash": "60cf48b34f65f31a",
-      "slug": "lucknow-sets-100-rte-admission-target-for-2027-28-after-8-000-seats-remain-vacant",
-      "title": "Lucknow sets 100% RTE admission target for 2027-28 after 8,000 seats remain vacant",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "Lucknow sets 100%",
-      "state": "All India",
-      "short_summary": "Lucknow district administration has set a 100% RTE admission target for 2027-28 after around 8,000 seats remained vacant in the previous academic session.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "2027-01-01",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [
-        "Children aged three to seven from economically weaker families with an annual income of up to Rs 1 lakh can apply for pre-primary and Class I admissions.",
-        "Schools must fall within the child's ward limits."
-      ],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "3",
-        "maximum_age": "7",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://img.etb2bimg.com/files/retail_files/file_17815012461132_Whitepaper_6_.pdf?utm_source=main_menu2&utm_medium=school_education",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": [
-          {
-            "url": "https://img.etb2bimg.com/files/retail_files/file_17815012461132_Whitepaper_6_.pdf?utm_source=main_menu2&utm_medium=school_education",
-            "label": "India’s Education: 25 Years On, The Road to 2035",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": false,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionA_6AI_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 62,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [
-          "category_wise_fees"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 80,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 08:05:34 AM IST",
-        "verified_epoch_ms": 1798770934281,
-        "trace": [
-          "Hop0 crawled source (2990 chars, 1 official links)",
-          "Verified & parsed PDF (14000 chars)",
-          "Verified 0 working official links + 1 official PDFs",
-          "Option A Primary succeeded (PRIMARY:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0739f2944233f2b0",
-      "trend_hash": "0739f2944233f2b0",
-      "slug": "ibps-recruitment-2027-2-vacancies-apply-online",
-      "title": "IBPS Recruitment 2027: 2 Vacancies, Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "IBPS",
-      "state": "All India",
-      "short_summary": "IBPS has announced recruitment for 2 vacancies. Eligible candidates can apply online.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "2",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 08:05:44 AM IST",
-        "verified_epoch_ms": 1798770944651,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0dfa465373ca6f03",
-      "trend_hash": "0dfa465373ca6f03",
-      "slug": "ap-dsc-answer-key-2026-download-pdf-and-raise-objection",
-      "title": "AP DSC Answer Key 2026, Download PDF and Raise Objection",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "AP DSC Answer",
-      "state": "All India",
-      "short_summary": "AP DSC Answer Key 2026, Download PDF and Raise Objection",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 50,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 08:05:47 AM IST",
-        "verified_epoch_ms": 1798770947969,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_f45041d97decd2a0",
-      "trend_hash": "f45041d97decd2a0",
-      "slug": "hssc-group-c-posts-cet-phase-ii-recruitment-2027-apply-online",
-      "title": "HSSC Group C Posts (CET Phase-II) Recruitment 2027: Apply Online",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "HSSC Group C",
-      "state": "All India",
-      "short_summary": "HSSC Group C Posts (CET Phase-II) Recruitment 2027: Apply Online official update.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 66,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:05:52 AM IST",
-        "verified_epoch_ms": 1798756552626,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_60d49416a7d12cf4",
-      "trend_hash": "60d49416a7d12cf4",
-      "slug": "district-health-society-tiruvannamalai-recruitment-2027-31-posts-offline-form",
-      "title": "District Health Society, Tiruvannamalai Recruitment 2027: 31 Posts, Offline Form",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "District Health Society, Tiruvannamalai",
-      "state": "All India",
-      "short_summary": "District Health Society, Tiruvannamalai has announced recruitment for 31 Posts through Offline Form.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "31",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "🔥 Super Hot (Last 2h)",
-        "trend_score": 60,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:05:55 AM IST",
-        "verified_epoch_ms": 1798756555955,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_f84479f0f49671bc",
-      "trend_hash": "f84479f0f49671bc",
-      "slug": "manipur-ssc-special-primary-teacher-recruitment-2026-out-apply-online-for-80-posts",
-      "title": "Manipur SSC Special Primary Teacher Recruitment 2026 Out, Apply Online for 80 Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Manipur SSC Special",
-      "state": "Manipur",
-      "short_summary": "Manipur SSC Special Primary Teacher Recruitment 2026 Out, Apply Online for 80 Posts",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "80",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:05:59 AM IST",
-        "verified_epoch_ms": 1798756559359,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_9ce708ef80a8fdf7",
-      "trend_hash": "9ce708ef80a8fdf7",
-      "slug": "oscsc-admit-card-2027-at-oscsc-in-download-accounts-executive-hall-ticket-pdf-link-shortly",
-      "title": "OSCSC Admit Card 2027 at oscsc.in: Download Accounts Executive Hall Ticket PDF Link shortly",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "primary_cta": "Download Admit Card / City Slip",
-      "organization": "OSCSC",
-      "state": "All India",
-      "short_summary": "OSCSC Admit Card 2027 for Accounts Executive Hall Ticket PDF Link will be available shortly at oscsc.in.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "admit_card_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:06:02 AM IST",
-        "verified_epoch_ms": 1798756562910,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_f5df295e066b6e7d",
-      "trend_hash": "f5df295e066b6e7d",
-      "slug": "jkbose-class-12-result-2026",
-      "title": "JKBOSE Class 12 result 2026",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "JKBOSE",
-      "state": "All India",
-      "short_summary": "JKBOSE Class 12 result 2026 to be declared on January 2; Class 11 result in second week: Shamima Firdous",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:06:06 AM IST",
-        "verified_epoch_ms": 1798756566870,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_89bad5d1da7a41b6",
-      "trend_hash": "89bad5d1da7a41b6",
-      "slug": "uksssc-recruitment-2026-apply-online-for-297-instructor-electrician-instructor-and-more-posts",
-      "title": "UKSSSC Recruitment 2026 – Apply Online for 297 Instructor Electrician, Instructor and More Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC), Dehradun",
-      "state": "All India",
-      "short_summary": "The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has announced the Recruitment 2026 notification for 297 vacancies across various instructor posts.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "12 January 2027",
-        "last_date": "11 February 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "297",
-      "post_classifications": [
-        "Instructor Cosmetology (Diploma/Degree)",
-        "Instructor Cosmetology (ITI/NAC)",
-        "Instructor Carpenter (Diploma/Degree)",
-        "Instructor Carpenter (ITI/NAC)",
-        "Instructor Computer Operator and Programming Assistant (Diploma/Degree)",
-        "Instructor Computer Operator and Programming Assistant (ITI/NAC)",
-        "Instructor Draughtsman Civil (Diploma/Degree)",
-        "Instructor Draughtsman Mechanic (Diploma/Degree)",
-        "Instructor Dress Making (Diploma/Degree)",
-        "Instructor Electrician (Diploma/Degree)",
-        "Instructor Electrician (ITI/NAC)",
-        "Instructor Electrician (Solar Technician) (Diploma/Degree)"
-      ],
-      "eligibility": [
-        "Post-wise: NTC/NAC in the trade with 3 years' experience (ITI/NAC posts), or B.Voc/Degree with 1-2 years' experience or 3-year diploma / DGT Advanced Diploma (Vocational) with 2 years' experience (Diploma/Degree posts); NCIC under DGT for most posts"
-      ],
-      "category_wise_fees": {
-        "general_ur": "Rs. 44",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "21",
-        "maximum_age": "42",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": [
-          {
-            "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
-            "label": "Download UKSSSC notification PDF",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": true,
-        "verification_score": 64,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 04:06:12 AM IST",
-        "verified_epoch_ms": 1798756572428,
-        "trace": [
-          "Hop0 crawled source (53765 chars, 2 official links)",
-          "Verified 0 working official links + 1 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a5f32dc4e8c32b6d",
-      "trend_hash": "a5f32dc4e8c32b6d",
-      "slug": "bihar-neet-ug-stray-round-result-today-check-allotment",
-      "title": "Bihar NEET UG Stray Round Result Today: Check Allotment",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "Bihar NEET UG",
-      "state": "All India",
-      "short_summary": "Bihar NEET UG Stray Round Result Today: Check Allotment — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 04:06:13 AM IST",
-        "verified_epoch_ms": 1798756573098,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_d6a6a5c1a9b383b0",
-      "trend_hash": "d6a6a5c1a9b383b0",
-      "slug": "opsc-recruitment-2026-apply-online-for-187-odisha-administrative-service-odisha-police-service-a",
-      "title": "OPSC Recruitment 2026 – Apply Online for 187 Odisha Administrative Service, Odisha Police Service and More Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "OPSC Recruitment 2026",
-      "state": "All India",
-      "short_summary": "OPSC Recruitment 2026 – Apply Online for 187 Odisha Administrative Service, Odisha Police Service and More Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "18 January 2027",
-        "last_date": "10 February 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "187",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "1 January 2026",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "https://opsc.gov.in/",
-          "notification_pdf_url": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
-          "official_website": "https://opsc.gov.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://opsc.gov.in/",
-            "label": "Apply online for OPSC Recruitment 2026",
-            "role": "apply_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
-            "label": "Download OPSC notification PDF",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": true,
-        "verification_score": 84,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 04:06:19 AM IST",
-        "verified_epoch_ms": 1798756579509,
-        "trace": [
-          "Hop0 crawled source (34367 chars, 2 official links)",
-          "Verified 1 working official links + 1 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a14720d4c544d017",
-      "trend_hash": "a14720d4c544d017",
-      "slug": "jee-main-2027-session-1-schedule-check-paper-wise-dates-and-shift-timings",
-      "title": "JEE Main 2027 Session 1 Schedule: Check Paper-Wise Dates and Shift Timings",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "JEE Main 2027",
-      "state": "All India",
-      "short_summary": "JEE Main 2027 Session 1 Schedule: Check Paper-Wise Dates and Shift Timings — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 31,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 04:06:20 AM IST",
-        "verified_epoch_ms": 1798756580178,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_f553440c35af815b",
-      "trend_hash": "f553440c35af815b",
-      "slug": "nit-faculty-recruitment-2027-out-for-266-posts-apply-link-eligibility",
-      "title": "NIT Faculty Recruitment 2027 Out for 266 Posts, Apply Link, Eligibility",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "NIT",
-      "state": "All India",
-      "short_summary": "NIT Faculty Recruitment 2027 Out for 266 Posts, Apply Link, Eligibility",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "266",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:32 AM IST",
-        "verified_epoch_ms": 1798749332176,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option A failed (PRIMARY:gemini-flash-lite-latest HTTP 429 (circuit-breaker tripped))",
-          "Option A failed (PRIMARY:gemini-2.5-flash-lite HTTP 404)",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0b4c5f0465816630",
-      "trend_hash": "0b4c5f0465816630",
-      "slug": "cris-assistant-manager-recruitment-2026",
-      "title": "CRIS Assistant Manager Recruitment 2026",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "CRIS Assistant Manager",
-      "state": "All India",
-      "short_summary": "CRIS Assistant Manager Recruitment 2026 official update.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:35 AM IST",
-        "verified_epoch_ms": 1798749335680,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_5f5535860070495d",
-      "trend_hash": "5f5535860070495d",
-      "slug": "jee-main-2027-registration-date-session-2-out-last-date-who-can-apply-for-april-attempt",
-      "title": "JEE Main 2027 Registration Date Session 2 (Out): Last Date, Who Can Apply for April Attempt",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "JEE Main 2027",
-      "state": "All India",
-      "short_summary": "JEE Main 2027 Registration Date Session 2 is out, detailing the last date and eligibility for the April attempt.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:39 AM IST",
-        "verified_epoch_ms": 1798749339413,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_a08fc5d98ef8f144",
-      "trend_hash": "a08fc5d98ef8f144",
-      "slug": "punjab-lecturer-cadre-answer-key-2026-out-raise-objection-till-4-january",
-      "title": "Punjab Lecturer Cadre Answer Key 2026 Out, Raise Objection Till 4 January",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "Punjab Lecturer Cadre",
-      "state": "Punjab",
-      "short_summary": "Punjab Lecturer Cadre Answer Key 2026 has been released and objections can be raised till 4 January.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": "4 January"
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 32,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "official_links"
-        ],
-        "trend_heat": "⚡ Trending Now",
-        "trend_score": 56,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:42 AM IST",
-        "verified_epoch_ms": 1798749342333,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_2b755c504bc76a3c",
-      "trend_hash": "2b755c504bc76a3c",
-      "slug": "uceed-2027-admit-card",
-      "title": "UCEED 2027 Admit Card",
-      "category": "Admit Card",
-      "intent": "admit_card",
-      "primary_cta": "Download Admit Card / City Slip",
-      "organization": "UCEED 2027 Admit",
-      "state": "All India",
-      "short_summary": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "admit_card_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_BackupLLM_gemini-flash-lite-latest",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:45 AM IST",
-        "verified_epoch_ms": 1798749345841,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Backup LLM succeeded (BACKUP:gemini-flash-lite-latest)"
-        ]
-      }
-    },
-    {
-      "id": "rev_42cdd59043d5629d",
-      "trend_hash": "42cdd59043d5629d",
-      "slug": "tapmi-mba-admission-2027-29-last-date-to-apply-today-via-cat-xat-nmat",
-      "title": "TAPMI MBA Admission 2027-29; Last Date to Apply Today via CAT, XAT, NMAT",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "TAPMI MBA Admission",
-      "state": "All India",
-      "short_summary": "TAPMI MBA Admission 2027-29; Last Date to Apply Today via CAT, XAT, NMAT — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:49 AM IST",
-        "verified_epoch_ms": 1798749349997,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B failed (BACKUP:gemini-flash-lite-latest HTTP 503)",
-          "Option B failed (BACKUP:QUOTA_CAP_REACHED(8))",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_0de263ff3832d934",
-      "trend_hash": "0de263ff3832d934",
-      "slug": "iiit-bhagalpur-recruitment-2026-apply-online-for-3-executive-engineer-assistant-engineer-and-mor",
-      "title": "IIIT Bhagalpur Recruitment 2026 – Apply Online for 3 Executive Engineer, Assistant Engineer and More Posts",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "IIIT Bhagalpur Recruitment",
-      "state": "All India",
-      "short_summary": "IIIT Bhagalpur Recruitment 2026 – Apply Online for 3 Executive Engineer, Assistant Engineer and More Posts — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "21 January 2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "22",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "62 years",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "https://www.iiitbh.ac.in/Advertisement%20for%20Engagement%20of%20retired%20Government%20Officials%20on%20contract%20basis%20in%20IIIT%20Bhagalpur.pdf",
-          "official_website": "https://iiitbh.ac.in/"
-        },
-        "official_links": [
-          {
-            "url": "https://iiitbh.ac.in/",
-            "label": "IIIT Bhagalpur Official Website",
-            "role": "official_website",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": false
-          }
-        ],
-        "official_pdfs": [
-          {
-            "url": "https://www.iiitbh.ac.in/Advertisement%20for%20Engagement%20of%20retired%20Government%20Officials%20on%20contract%20basis%20in%20IIIT%20Bhagalpur.pdf",
-            "label": "Application Form (Annexure-A)",
-            "role": "notification_pdf_url",
-            "http_status": 200,
-            "is_official": true,
-            "is_pdf_verified": true
-          }
-        ]
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": true,
-        "verification_score": 72,
-        "working_official_links_count": 1,
-        "verified_pdfs_count": 1,
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_fees"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 46,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 02:05:51 AM IST",
-        "verified_epoch_ms": 1798749351609,
-        "trace": [
-          "Hop0 crawled source (22517 chars, 2 official links)",
-          "Verified & parsed PDF (13191 chars)",
-          "Verified 1 working official links + 1 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_27151bc3fe6bab17",
-      "trend_hash": "27151bc3fe6bab17",
-      "slug": "cuet-pg-2027-subject-selection-how-to-select-right-subject-for-your-target-course",
-      "title": "CUET PG 2027 Subject Selection: How to Select Right Subject for Your Target Course",
-      "category": "Admission",
-      "intent": "admission",
-      "primary_cta": "Apply / Admission Portal",
-      "organization": "CUET PG 2027",
-      "state": "All India",
-      "short_summary": "CUET PG 2027 Subject Selection: How to Select Right Subject for Your Target Course — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "apply_start_date": "",
-        "last_date": "",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": ""
-      },
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "",
-        "obc_ews": "",
-        "sc_st_pwbd_female": "",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "",
-        "obc_relaxation": "",
-        "sc_st_relaxation": "",
-        "pwbd_relaxation": ""
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "eligibility",
-          "category_wise_fees",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:52 AM IST",
-        "verified_epoch_ms": 1798749352396,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_3ea8fa44e47debd6",
-      "trend_hash": "3ea8fa44e47debd6",
-      "slug": "clat-2027-controversy-impact-of-revised-answer-key-on-clat-score-and-cutoff",
-      "title": "CLAT 2027 Controversy: Impact of Revised Answer Key on CLAT Score and Cutoff",
-      "category": "Answer Key",
-      "intent": "answer_key",
-      "primary_cta": "Download Answer Key / Raise Objection",
-      "organization": "CLAT 2027 Controversy:",
-      "state": "All India",
-      "short_summary": "CLAT 2027 Controversy: Impact of Revised Answer Key on CLAT Score and Cutoff — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "prelims_exam_date": "",
-        "mains_exam_date": "",
-        "answer_key_date": "",
-        "last_date": ""
-      },
-      "verified_links": {
-        "primary_by_role": {
-          "answer_key_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:05:53 AM IST",
-        "verified_epoch_ms": 1798749353185,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_da64384ce37e8370",
-      "trend_hash": "da64384ce37e8370",
-      "slug": "mhrb-recruitment-2026",
-      "title": "MHRB Recruitment 2026",
-      "category": "Latest Job",
-      "intent": "latest_job",
-      "primary_cta": "Apply Online",
-      "organization": "MHRB Recruitment 2026",
-      "state": "All India",
-      "short_summary": "MHRB Recruitment 2026 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "31 December 2026",
-        "apply_start_date": "",
-        "last_date": "20/01/2027",
-        "extended_date": "",
-        "admit_card_date": "",
-        "prelims_exam_date": "",
-        "mains_exam_date": ""
-      },
-      "total_posts": "13",
-      "post_classifications": [],
-      "eligibility": [],
-      "category_wise_fees": {
-        "general_ur": "Rs. 150/-",
-        "obc_ews": "Rs. 150/-",
-        "sc_st_pwbd_female": "Rs. 150/-",
-        "payment_mode": ""
-      },
-      "category_wise_age_limit": {
-        "minimum_age": "",
-        "maximum_age": "",
-        "age_as_on": "01/01/2026",
-        "obc_relaxation": "3 years",
-        "sc_st_relaxation": "5 years",
-        "pwbd_relaxation": "10 years"
-      },
-      "document_verification_requirements": [],
-      "verified_links": {
-        "primary_by_role": {
-          "apply_url": "",
-          "notification_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 44,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "eligibility",
-          "category_wise_age_limit",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 40,
-        "trend_date_display": "31 Dec 2026",
-        "verified_at_ist": "01 Jan 2027, 02:06:19 AM IST",
-        "verified_epoch_ms": 1798749379964,
-        "trace": [
-          "Hop0 crawled source (28577 chars, 3 official links)",
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
-    },
-    {
-      "id": "rev_f43324db86caf859",
-      "trend_hash": "f43324db86caf859",
-      "slug": "dsssb-je-mechanical-result-2026-out-8-nominated-for-post-code-54-24",
-      "title": "DSSSB JE Mechanical Result 2026 Out: 8 Nominated for Post Code 54/24",
-      "category": "Result",
-      "intent": "prelims_result",
-      "primary_cta": "Download Prelims Result / Merit List",
-      "organization": "DSSSB JE Mechanical",
-      "state": "All India",
-      "short_summary": "DSSSB JE Mechanical Result 2026 Out: 8 Nominated for Post Code 54/24 — Verified official update queued for admin review.",
-      "status": "pending_review",
-      "published": false,
-      "important_dates": {
-        "notification_release_date": "",
-        "prelims_exam_date": "",
-        "prelims_result_date": "",
-        "mains_exam_date": "",
-        "admit_card_date": ""
-      },
-      "total_posts": "",
-      "post_classifications": [],
-      "verified_links": {
-        "primary_by_role": {
-          "result_url": "",
-          "result_pdf_url": "",
-          "official_website": ""
-        },
-        "official_links": [],
-        "official_pdfs": []
-      },
-      "verification_meta": {
-        "engine_used": "OptionB_ZeroLLM_Deterministic",
-        "double_verified": false,
-        "verification_score": 20,
-        "working_official_links_count": 0,
-        "verified_pdfs_count": 0,
-        "needs_manual_check": [
-          "important_dates",
-          "total_posts",
-          "official_links"
-        ],
-        "trend_heat": "📈 Active 24h",
-        "trend_score": 37,
-        "trend_date_display": "01 Jan 2027",
-        "verified_at_ist": "01 Jan 2027, 02:06:20 AM IST",
-        "verified_epoch_ms": 1798749380869,
-        "trace": [
-          "Verified 0 working official links + 0 official PDFs",
-          "Option B Zero-LLM Deterministic Fallback active (100% real narrow-extracted facts)"
-        ]
-      }
     }
   ],
   "processed_hashes": {
@@ -6400,6 +5639,14 @@
     "48b74546150a215c": 1798886347,
     "a53cccc99c70ea05": 1798886355,
     "e9ad0d5b6f020046": 1798886358,
-    "591e74602c62aa1b": 1798886370
+    "591e74602c62aa1b": 1798886370,
+    "74bdb1b4db12a77a": 1798893361,
+    "74ea86924ed77552": 1798893367,
+    "89a6e94c02cc8be3": 1798893381,
+    "33ffdf8af1979299": 1798893387,
+    "59e1884b635a08c3": 1798893405,
+    "7486862c06d59e88": 1798893412,
+    "c1d6123e496e6695": 1798893416,
+    "fe36264dd9dec208": 1798893422
   }
 }
